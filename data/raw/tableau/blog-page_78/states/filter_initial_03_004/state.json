@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_initial_03_004",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 22,
+  "commands": [
+    {
+      "worksheet_name": "ըստ մարզի եւ տեսակի",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Միզապարկի/ Bladder",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_03_004/filter_commands/000.json",
+      "sha256": "2dff97f370f338c8c5b3906f2b6e410b4a7579c5bb6542bbcf37e4ac18b461e0"
+    }
+  ],
+  "target_worksheet_name": "ըստ մարզի եւ տեսակի",
+  "selection": [
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Միզապարկի/ Bladder"
+    }
+  ]
+}

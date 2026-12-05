@@ -1,0 +1,97 @@
+{
+  "sheet_name": "հոգեկան խանգ",
+  "sheets": [
+    {
+      "sheet": "հխ տ",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{8300D203-C10D-48E0-BADC-49A1EEAE41E3}"
+    },
+    {
+      "sheet": "մահ հխ",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{661D1023-9970-4677-8836-4E1C92B25C21}"
+    },
+    {
+      "sheet": "մարզեր",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{4BE93378-7090-450E-800B-1BBE42F79E1B}"
+    },
+    {
+      "sheet": "հոգեկան խանգ",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "հխ տ",
+        "մահ հխ",
+        "մարզեր"
+      ],
+      "windowId": "{2F04C999-5BF3-47C4-A84E-139358CBAD41}"
+    }
+  ],
+  "parameters": [],
+  "filters": {
+    "հխ տ": [],
+    "մահ հխ": [],
+    "մարզեր": [
+      {
+        "column": "Մարզ",
+        "ordinal": 0,
+        "values": [
+          "Արագածոտն/Aragatsotn",
+          "Արարատ/Ararat",
+          "Արմավիր/Armavir",
+          "Գեղարքունիք/Gegharqunik",
+          "Երևան/Yerevan",
+          "Լոռի/Lori",
+          "Կոտայք/Kotayk",
+          "Շիրակ/Shirak",
+          "Սյունիք/Syunik",
+          "Վայոց Ձոր/Vayots Dzor",
+          "Տավուշ/Tavush"
+        ],
+        "globalFieldName": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+        "selection": [
+          "Արագածոտն/Aragatsotn",
+          "Արարատ/Ararat",
+          "Արմավիր/Armavir",
+          "Գեղարքունիք/Gegharqunik",
+          "Երևան/Yerevan",
+          "Լոռի/Lori",
+          "Կոտայք/Kotayk",
+          "Շիրակ/Shirak",
+          "Սյունիք/Syunik",
+          "Վայոց Ձոր/Vayots Dzor",
+          "Տավուշ/Tavush",
+          "all"
+        ],
+        "selectionAlt": [
+          {
+            "fn": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+            "columnFullNames": [
+              "[Մարզ]"
+            ],
+            "domainTables": [
+              {
+                "isSelected": true,
+                "label": "Արագածոտն/Aragatsotn"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "visible_sheets": [
+    "հոգեկան խանգ",
+    "հխ տ",
+    "մահ հխ",
+    "մարզեր"
+  ],
+  "workbook_last_published_at": "2026-08-11T07:32:39.360Z"
+}

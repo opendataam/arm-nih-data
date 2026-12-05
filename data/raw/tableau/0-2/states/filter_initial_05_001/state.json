@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_initial_05_001",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Dashboard 2",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 4,
+  "commands": [
+    {
+      "worksheet_name": "սակ մարզեր",
+      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+      "selected_value": "Արարատ",
+      "local_path": "data/raw/tableau/0-2/states/filter_initial_05_001/filter_commands/000.json",
+      "sha256": "bd6ed5c473ddc574ccbcc24c3692207fce26376d5e732a9f599a548d7f9434ab"
+    }
+  ],
+  "target_worksheet_name": "սակ մարզեր",
+  "selection": [
+    {
+      "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "value": "Արարատ"
+    }
+  ]
+}

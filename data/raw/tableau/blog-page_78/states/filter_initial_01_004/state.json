@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_01_004",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 9,
+  "commands": [
+    {
+      "worksheet_name": "2021 (2)",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+      "column": "Արժեք",
+      "selected_value": "բ. ա/ a. v.",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_01_004/filter_commands/000.json",
+      "sha256": "63329a494aec8fa572fe8f0658430d7c63ac1e189a66fbb8f4830452c6a6b604"
+    },
+    {
+      "worksheet_name": "2021 (2)",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Երևան/ Yerevan",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_01_004/filter_commands/001.json",
+      "sha256": "1d4ed0d0e0db3d15ad53b1e9f21e27c904e81b49be952da56da0f88c14455cae"
+    }
+  ],
+  "target_worksheet_name": "2021 (2)",
+  "selection": [
+    {
+      "column": "Արժեք",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+      "value": "բ. ա/ a. v."
+    },
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Երևան/ Yerevan"
+    }
+  ]
+}

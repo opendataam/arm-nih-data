@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_02_003",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 4,
+  "commands": [
+    {
+      "worksheet_name": "years",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
+      "column": "արժեք",
+      "selected_value": "բ. ա/ a. v.",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_003/filter_commands/000.json",
+      "sha256": "e864f4a1eb9407bbd76191709cd4856079ee7ff28a261a1e573c11024b46ba50"
+    },
+    {
+      "worksheet_name": "years",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
+      "column": "Հիվանդություններ",
+      "selected_value": "Հաստ աղիքի/  Colon",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_003/filter_commands/001.json",
+      "sha256": "9fab4773ca224a13bafcac12a2b5845a0622783de700cf59d65dd8db6edd5a93"
+    }
+  ],
+  "target_worksheet_name": "years",
+  "selection": [
+    {
+      "column": "արժեք",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
+      "value": "բ. ա/ a. v."
+    },
+    {
+      "column": "Հիվանդություններ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
+      "value": "Հաստ աղիքի/  Colon"
+    }
+  ]
+}

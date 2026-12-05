@@ -1,0 +1,141 @@
+{
+  "source_id": "blog-page_18",
+  "fetched_at": "2026-12-05T08:37:26.453503+00:00",
+  "tableau_url": "https://public.tableau.com/views/_16555646323840/Dashboard1",
+  "config_path": "data/raw/tableau/blog-page_18/config.json",
+  "config_sha256": "879f2309020fb27186688b6ce393ae915e1c501d6bec8f075dc17d313ec8479f",
+  "bootstrap_path": "data/raw/tableau/blog-page_18/bootstrap.txt",
+  "bootstrap_sha256": "d1cb794ce20c898121075cc4a8b62f47e570899969fb1ac1349587304825febd",
+  "response_headers": {
+    "x-tsi-request-id": "8bf6b7dc64d00318892ad609888f8493, axPNRV4LSh9N53ljnlch9QAAAJ4",
+    "x-b3-traceid": "93a9888ab4ba4dc3981dbec0a21c427b"
+  },
+  "state_count": 1,
+  "worksheet_count": 4,
+  "row_count": 49,
+  "states": [
+    {
+      "state_id": "initial",
+      "extraction_method": "initial",
+      "dashboard_name": "Dashboard 1",
+      "parent_state_id": null,
+      "worksheet_count": 4,
+      "row_count": 49,
+      "commands": []
+    }
+  ],
+  "worksheets": [
+    {
+      "source_id": "blog-page_18",
+      "state_id": "initial",
+      "worksheet_index": 0,
+      "worksheet_name": "Ըստ մարզերի",
+      "row_count": 11,
+      "column_count": 5,
+      "columns": [
+        "Հիվանդություն-alias",
+        "Մարզ-alias",
+        "ընդ․ բ.ա.-alias",
+        "ընդ․ հ.ա.-alias",
+        "SUM(ընդ․ բ.ա.)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_18/states/initial/worksheets/000_Ըստ_մարզերի.json",
+      "sha256": "aeeb86d1db9886894a0860b56ddfc9b3d767639ca74c7bbe7f27a76d8263bc6c",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_18",
+      "state_id": "initial",
+      "worksheet_index": 1,
+      "worksheet_name": "Մահեր",
+      "row_count": 16,
+      "column_count": 9,
+      "columns": [
+        "բ․ա-alias",
+        "Տարեթիվ (Մահ)-value",
+        "Տարեթիվ (Մահ)-alias",
+        "Տարեթիվ (Մահ)-[federated.172frw91281afp1e45ec00fqe78n].[none:Տարեթիվ (Մահ):qk]-value",
+        "Տարեթիվ (Մահ)-[federated.172frw91281afp1e45ec00fqe78n].[none:Տարեթիվ (Մահ):qk]-alias",
+        "SUM(բ․ա)-alias",
+        "հ․ա-value",
+        "հ․ա-alias",
+        "SUM(հ․ա)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_18/states/initial/worksheets/001_Մահեր.json",
+      "sha256": "be1545efda301afb4d593f4d68c2a7efefb52f1d55108ef5eecda849e4576c5c",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_18",
+      "state_id": "initial",
+      "worksheet_index": 2,
+      "worksheet_name": "Վնասվ",
+      "row_count": 16,
+      "column_count": 9,
+      "columns": [
+        "Արժեքը-alias",
+        "Արժեքը-[federated.172frw91281afp1e45ec00fqe78n].[none:F2:nk]-alias",
+        "Տարեթիվ-value",
+        "Տարեթիվ-alias",
+        "Տարեթիվ-[federated.172frw91281afp1e45ec00fqe78n].[none:Տարեթիվ:qk]-value",
+        "Տարեթիվ-[federated.172frw91281afp1e45ec00fqe78n].[none:Տարեթիվ:qk]-alias",
+        "բ. ա-alias",
+        "հ. ա-value",
+        "հ. ա-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_18/states/initial/worksheets/002_Վնասվ.json",
+      "sha256": "2ce760f695e6426aa6ae6ec5a8fddbc9e76b1586b3966820cc990fb010b24e90",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_18",
+      "state_id": "initial",
+      "worksheet_index": 3,
+      "worksheet_name": "տար",
+      "row_count": 6,
+      "column_count": 8,
+      "columns": [
+        "Արժեք-value",
+        "Արժեք-alias",
+        "Ընդ․-value",
+        "Ընդ․-alias",
+        "Կյանքում առաջին անգամ գրանցված վնասվածքների  և թունավորումների  թիվը/ The number of injuries and poisoning reported for the first time in life-value",
+        "Կյանքում առաջին անգամ գրանցված վնասվածքների  և թունավորումների  թիվը/ The number of injuries and poisoning reported for the first time in life-alias",
+        "Տարիք/ Age-value",
+        "Տարիք/ Age-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_18/states/initial/worksheets/003_տար.json",
+      "sha256": "ab9bd5e9d5f27be4b79204b90eb06d0519207ad6d848a67e7334420527b40f8a",
+      "filters": [
+        {
+          "column": "Ընդ․",
+          "ordinal": 0,
+          "values": [
+            "բ.ա./a.v.",
+            "հ.ա./r.v."
+          ],
+          "globalFieldName": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+          "selection": [
+            "բ.ա./a.v.",
+            "հ.ա./r.v.",
+            "all"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+              "columnFullNames": [
+                "[Ընդ․]"
+              ],
+              "domainTables": [
+                {
+                  "isSelected": true,
+                  "label": "բ.ա./a.v."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

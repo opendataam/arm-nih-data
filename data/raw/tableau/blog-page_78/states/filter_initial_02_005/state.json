@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_02_005",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 4,
+  "commands": [
+    {
+      "worksheet_name": "years",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
+      "column": "արժեք",
+      "selected_value": "բ. ա/ a. v.",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_005/filter_commands/000.json",
+      "sha256": "f1b35d9b0f1d975f1518049fecd84a0a05b80318153746d5ab56a3e1c9ba15cc"
+    },
+    {
+      "worksheet_name": "years",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
+      "column": "Հիվանդություններ",
+      "selected_value": "Շագանակագեղձի/ Prostate",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_005/filter_commands/001.json",
+      "sha256": "5e8b991074edc50e1870302ec9a7023c208091e639a9d01c9dd3bad3d7253b91"
+    }
+  ],
+  "target_worksheet_name": "years",
+  "selection": [
+    {
+      "column": "արժեք",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
+      "value": "բ. ա/ a. v."
+    },
+    {
+      "column": "Հիվանդություններ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
+      "value": "Շագանակագեղձի/ Prostate"
+    }
+  ]
+}

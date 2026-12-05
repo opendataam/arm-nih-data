@@ -1,0 +1,37 @@
+[project]
+name = "arm-nih-data"
+version = "0.1.0"
+description = "Collector and trilingual DuckDB database for Armenia NIH health analytics Tableau dashboards"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "duckdb>=1.1",
+    "lxml>=5.0",
+    "pandas>=2.0",
+    "requests>=2.31",
+    "tableauscraper==0.1.29",
+]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.5"]
+notebook = [
+    "ipykernel>=6",
+    "jupyterlab>=4",
+    "matplotlib>=3.8",
+    "nbclient>=0.10",
+    "nbformat>=5.9",
+]
+
+[project.scripts]
+arm-nih-data = "arm_nih_data.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"

@@ -1,0 +1,89 @@
+{
+  "sheet_name": "Dashboard 1",
+  "sheets": [
+    {
+      "sheet": "Վնասվ",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{84418FC8-3B03-4181-94DD-CC772462D571}"
+    },
+    {
+      "sheet": "Ըստ մարզերի",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{234BE1A9-BA65-4609-9686-02258DDD7A77}"
+    },
+    {
+      "sheet": "տար",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{C1D2799C-5DA9-4462-BED0-6775FBD792C3}"
+    },
+    {
+      "sheet": "Մահեր",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{72AFFE48-2C0C-4C09-94D9-9EBB27FC9DA1}"
+    },
+    {
+      "sheet": "Dashboard 1",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "Ըստ մարզերի",
+        "Մահեր",
+        "Վնասվ",
+        "տար"
+      ],
+      "windowId": "{D0291B65-9E41-4173-BDA3-7A5655E3F595}"
+    }
+  ],
+  "parameters": [],
+  "filters": {
+    "Ըստ մարզերի": [],
+    "Մահեր": [],
+    "Վնասվ": [],
+    "տար": [
+      {
+        "column": "Ընդ․",
+        "ordinal": 0,
+        "values": [
+          "բ.ա./a.v.",
+          "հ.ա./r.v."
+        ],
+        "globalFieldName": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+        "selection": [
+          "բ.ա./a.v.",
+          "հ.ա./r.v.",
+          "all"
+        ],
+        "selectionAlt": [
+          {
+            "fn": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+            "columnFullNames": [
+              "[Ընդ․]"
+            ],
+            "domainTables": [
+              {
+                "isSelected": true,
+                "label": "բ.ա./a.v."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "visible_sheets": [
+    "Dashboard 1",
+    "Վնասվ",
+    "Ըստ մարզերի",
+    "տար",
+    "Մահեր"
+  ],
+  "workbook_last_published_at": "2026-08-18T10:02:32.602Z"
+}

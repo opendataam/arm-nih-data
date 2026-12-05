@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_00_022",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "commands": [
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Արմավիր/ Armavir",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_022/filter_commands/000.json",
+      "sha256": "b227749a0225c6f4bbfccbc1577103e634bf361b6c5f273e4b8abbf7ea32e355"
+    },
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Միզապարկի/ Bladder",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_022/filter_commands/001.json",
+      "sha256": "b25352be87042a5bbbdd47b241df836753ba493930d88276226bc4cb502eb7f5"
+    }
+  ],
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Արմավիր/ Armavir"
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Միզապարկի/ Bladder"
+    }
+  ]
+}

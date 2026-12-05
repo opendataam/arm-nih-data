@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_06_011",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 11,
+  "commands": [
+    {
+      "worksheet_name": "քարտեզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+      "column": "Արժեք",
+      "selected_value": "հ. ա/ r. v.",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_06_011/filter_commands/000.json",
+      "sha256": "e3804cac459288fc702d54f132e80403c71ef2aac32c0cc007ddbebf98dde64a"
+    },
+    {
+      "worksheet_name": "քարտեզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Կրծքագեղձի/ Breast",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_06_011/filter_commands/001.json",
+      "sha256": "16d40bb4ed7882e5fdd874cc6f6364fdf6a3b7aeaa4ac1e3aca1c1779628d880"
+    }
+  ],
+  "target_worksheet_name": "քարտեզ",
+  "selection": [
+    {
+      "column": "Արժեք",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+      "value": "հ. ա/ r. v."
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Կրծքագեղձի/ Breast"
+    }
+  ]
+}

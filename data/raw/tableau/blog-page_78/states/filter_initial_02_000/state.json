@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_02_000",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 4,
+  "commands": [
+    {
+      "worksheet_name": "years",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
+      "column": "արժեք",
+      "selected_value": "բ. ա/ a. v.",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_000/filter_commands/000.json",
+      "sha256": "1d73224feb56bb2cd63a2354960cbb5a441fd2812f2a0c8b6a65e0988c9d3ea0"
+    },
+    {
+      "worksheet_name": "years",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
+      "column": "Հիվանդություններ",
+      "selected_value": "Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_000/filter_commands/001.json",
+      "sha256": "505783f9e8b9421b368e51b2fd5a00a7a2e8bf6b591848a554eb0e249a85e823"
+    }
+  ],
+  "target_worksheet_name": "years",
+  "selection": [
+    {
+      "column": "արժեք",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
+      "value": "բ. ա/ a. v."
+    },
+    {
+      "column": "Հիվանդություններ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
+      "value": "Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues"
+    }
+  ]
+}

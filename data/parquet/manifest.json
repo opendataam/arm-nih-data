@@ -1,0 +1,1316 @@
+{
+  "format_version": 1,
+  "created_at": "2026-12-05T12:29:51.718080+00:00",
+  "source_database": {
+    "file": "arm_nih_data.duckdb",
+    "size_bytes": 17838080,
+    "sha256": "43671578517361896548698ea16bbdc558cad1fd4e98f88d87f638cf742a8f00"
+  },
+  "compressed_database": {
+    "file": "arm_nih_data.duckdb.zst",
+    "compression": "ZStandard",
+    "level": 19,
+    "size_bytes": 596803,
+    "sha256": "535ee963d81cc3ef040e7dcfd7e6c1bfef038ef031f6e16ea2fdc17fabf67cbb"
+  },
+  "parquet_compression": "ZStandard",
+  "verification": "Exact two-way EXCEPT ALL comparison for every table and view",
+  "compression_ratio": 29.889,
+  "objects": [
+    {
+      "name": "dim_field",
+      "kind": "table",
+      "file": "dim_field.parquet",
+      "rows": 429,
+      "columns": [
+        {
+          "name": "field_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "workbook_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_key",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_caption",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "full_field_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "label_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "label_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "label_ru",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 24419,
+      "sha256": "41e616396088c7f08cd62142ab892179b219aef2463e1fb08801bd00a80a23ef",
+      "verified": true
+    },
+    {
+      "name": "dim_region",
+      "kind": "table",
+      "file": "dim_region.parquet",
+      "rows": 12,
+      "columns": [
+        {
+          "name": "region_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_ru",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 1360,
+      "sha256": "db8c93c5ccf26941ddc71fcb37e23a93d9320f02e11df5aa694464277d00704c",
+      "verified": true
+    },
+    {
+      "name": "meta_language",
+      "kind": "table",
+      "file": "meta_language.parquet",
+      "rows": 3,
+      "columns": [
+        {
+          "name": "lang",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_native",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 576,
+      "sha256": "247728391621a2ed10c88172ecba5b49e81c72e2b196ad7ba397022a45f48ac3",
+      "verified": true
+    },
+    {
+      "name": "meta_snapshot",
+      "kind": "table",
+      "file": "meta_snapshot.parquet",
+      "rows": 15,
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "fetched_at",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        },
+        {
+          "name": "config_path",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "config_sha256",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "bootstrap_path",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "bootstrap_sha256",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "response_headers_json",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "worksheet_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "row_count",
+          "type": "INTEGER"
+        }
+      ],
+      "size_bytes": 5372,
+      "sha256": "e2a164a64939a54cd5c445aa47320141058799abe723da81e9263e6a5ca5aa83",
+      "verified": true
+    },
+    {
+      "name": "meta_source",
+      "kind": "table",
+      "file": "meta_source.parquet",
+      "rows": 15,
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "workbook_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "blog_page_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "nih_link_title",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "blog_url",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "canonical_url",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "tableau_url",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "blog_updated",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "local_page_path",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "page_sha256",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "fetched_at",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        }
+      ],
+      "size_bytes": 7933,
+      "sha256": "b3b922419fa5753d17664e4169174506b84d48a78a4c9c5c1af09780acaf2d63",
+      "verified": true
+    },
+    {
+      "name": "meta_state",
+      "kind": "table",
+      "file": "meta_state.parquet",
+      "rows": 237,
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "workbook_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "parent_state_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "extraction_method",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "dashboard_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "dashboard_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "dashboard_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "target_worksheet_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "selection_json",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "row_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "state_year",
+          "type": "INTEGER"
+        }
+      ],
+      "size_bytes": 9544,
+      "sha256": "2914e383db3399dfc97d5050f07defadeda5b7ff0ee3e791dc78dcd8add47067",
+      "verified": true
+    },
+    {
+      "name": "meta_workbook",
+      "kind": "table",
+      "file": "meta_workbook.parquet",
+      "rows": 11,
+      "columns": [
+        {
+          "name": "workbook_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "tableau_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "last_published_at",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "content_version",
+          "type": "INTEGER"
+        },
+        {
+          "name": "twbx_size_bytes",
+          "type": "BIGINT"
+        }
+      ],
+      "size_bytes": 1507,
+      "sha256": "4625110adb2ae37de12c5fd0ead3d955a5ad43ccb87e82f65452310f0bc0d953",
+      "verified": true
+    },
+    {
+      "name": "meta_worksheet",
+      "kind": "table",
+      "file": "meta_worksheet.parquet",
+      "rows": 167,
+      "columns": [
+        {
+          "name": "worksheet_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "workbook_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_ru",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 6954,
+      "sha256": "7b5f7190fb509b8ecadcdb10a2139ac5c78a8ae6c22ace8e2a92036e1ee30a21",
+      "verified": true
+    },
+    {
+      "name": "meta_worksheet_snapshot",
+      "kind": "table",
+      "file": "meta_worksheet_snapshot.parquet",
+      "rows": 389,
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "worksheet_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "column_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "columns_json",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "local_path",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sha256",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "filters_json",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 38405,
+      "sha256": "36c3af497cb320e589d35a3a599704ca57e010203ddc72c234e81fef22400eaf",
+      "verified": true
+    },
+    {
+      "name": "observation",
+      "kind": "table",
+      "file": "observation.parquet",
+      "rows": 41751,
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "row_num",
+          "type": "INTEGER"
+        },
+        {
+          "name": "field_key",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "period_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "region_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_kind",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_number",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "value_bool",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "alias_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "text_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "label_hy",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 229167,
+      "sha256": "7dddee7a692ff1bbfbcec942b1e4753a76307a98f8ec4e29cf25b3f367523f46",
+      "verified": true
+    },
+    {
+      "name": "qc_missing_translation",
+      "kind": "table",
+      "file": "qc_missing_translation.parquet",
+      "rows": 0,
+      "columns": [
+        {
+          "name": "hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "missing_en",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "missing_ru",
+          "type": "BOOLEAN"
+        }
+      ],
+      "size_bytes": 139,
+      "sha256": "5346f79c1f0ba2445c884be332ee1d25c50deff3fc098cba992e39ce164c9000",
+      "verified": true
+    },
+    {
+      "name": "raw_tableau_cell",
+      "kind": "table",
+      "file": "raw_tableau_cell.parquet",
+      "rows": 68292,
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "row_num",
+          "type": "INTEGER"
+        },
+        {
+          "name": "col_num",
+          "type": "INTEGER"
+        },
+        {
+          "name": "field_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "representation",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_number",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "value_bool",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "is_null",
+          "type": "BOOLEAN"
+        }
+      ],
+      "size_bytes": 122864,
+      "sha256": "71f93a0a4e64c234961fddfe5630254ffa90a14bed5b0637fc8fde3d6afb2808",
+      "verified": true
+    },
+    {
+      "name": "state_filter",
+      "kind": "table",
+      "file": "state_filter.parquet",
+      "rows": 359,
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "filter_seq",
+          "type": "INTEGER"
+        },
+        {
+          "name": "column_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "global_field_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_hy",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 4212,
+      "sha256": "bbd237c33a8b8e3a63ec1b9fd70fa78f89e102463b485e769fb67f81379cd485",
+      "verified": true
+    },
+    {
+      "name": "translation",
+      "kind": "table",
+      "file": "translation.parquet",
+      "rows": 615,
+      "columns": [
+        {
+          "name": "text_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "method",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "reviewed",
+          "type": "BOOLEAN"
+        }
+      ],
+      "size_bytes": 26787,
+      "sha256": "8622fee4e553789cee863bbb38498fb5e89e75247a97a23a5c8aedd655a29a25",
+      "verified": true
+    },
+    {
+      "name": "qc_summary",
+      "kind": "view",
+      "file": "qc_summary.parquet",
+      "rows": 10,
+      "columns": [
+        {
+          "name": "check_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "status",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "details",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 1194,
+      "sha256": "791f3fad0c9f5de19544a96ee7b5ff5d19c55817314df856b87cd91b4426b431",
+      "verified": true
+    },
+    {
+      "name": "v_default_observation",
+      "kind": "view",
+      "file": "v_default_observation.parquet",
+      "rows": 23629,
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "extraction_method",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "filter_json",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "workbook_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "workbook_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_title_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_title_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_title_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "dashboard_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "dashboard_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "dashboard_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "worksheet_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_num",
+          "type": "INTEGER"
+        },
+        {
+          "name": "field_key",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_caption",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_label_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_label_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_label_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "period_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "region_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_kind",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_number",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "value_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_bool",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "alias_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "text_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "label_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "label_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "label_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "snapshot_file",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "tableau_url",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "blog_url",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 220299,
+      "sha256": "b6f78aec6170e754e70475387049bfd8f32abb00e568a951b7bceb591e5aa736",
+      "verified": true
+    },
+    {
+      "name": "v_filter_observation",
+      "kind": "view",
+      "file": "v_filter_observation.parquet",
+      "rows": 18122,
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "extraction_method",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "filter_json",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "workbook_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "workbook_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_title_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_title_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_title_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "dashboard_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "dashboard_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "dashboard_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "worksheet_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_num",
+          "type": "INTEGER"
+        },
+        {
+          "name": "field_key",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_caption",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_label_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_label_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_label_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "period_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "region_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_kind",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_number",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "value_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_bool",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "alias_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "text_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "label_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "label_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "label_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "snapshot_file",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "tableau_url",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "blog_url",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 117950,
+      "sha256": "0540349dd460d33ca01485e05f9856642e1cb7912c2063a95850a551a9bf2c7d",
+      "verified": true
+    },
+    {
+      "name": "v_observation",
+      "kind": "view",
+      "file": "v_observation.parquet",
+      "rows": 41751,
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "extraction_method",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "filter_json",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "workbook_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "workbook_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_title_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_title_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_title_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "dashboard_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "dashboard_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "dashboard_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "worksheet_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_num",
+          "type": "INTEGER"
+        },
+        {
+          "name": "field_key",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_caption",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_label_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_label_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_label_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "period_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "region_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_kind",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_number",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "value_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_bool",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "alias_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "text_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "label_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "label_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "label_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "snapshot_file",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "tableau_url",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "blog_url",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 291810,
+      "sha256": "d6aff7e840931ec94b0843d749e32e15d3f6146fca6718c9e6d59316055f842b",
+      "verified": true
+    },
+    {
+      "name": "v_source_inventory",
+      "kind": "view",
+      "file": "v_source_inventory.parquet",
+      "rows": 15,
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "workbook_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "tableau_url",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "blog_url",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "fetched_at",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        },
+        {
+          "name": "state_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "worksheet_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "worksheet_rows",
+          "type": "INTEGER"
+        },
+        {
+          "name": "raw_cells",
+          "type": "BIGINT"
+        },
+        {
+          "name": "observations",
+          "type": "BIGINT"
+        },
+        {
+          "name": "numeric_observations",
+          "type": "BIGINT"
+        },
+        {
+          "name": "years",
+          "type": "BIGINT"
+        },
+        {
+          "name": "first_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "last_year",
+          "type": "INTEGER"
+        }
+      ],
+      "size_bytes": 6243,
+      "sha256": "e64b6bfe33eeca4aa839ccdf215ecd5d2b19f45d92b530c68c91a9b38ce365a7",
+      "verified": true
+    },
+    {
+      "name": "v_state_filter",
+      "kind": "view",
+      "file": "v_state_filter.parquet",
+      "rows": 359,
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "filter_seq",
+          "type": "INTEGER"
+        },
+        {
+          "name": "column_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "column_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "column_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "global_field_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_ru",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 7251,
+      "sha256": "7061e0cf2ed263babeaa077bd11dc7ed4ee992be5bdc62e934a1a4f0aad411de",
+      "verified": true
+    },
+    {
+      "name": "v_workbook_inventory",
+      "kind": "view",
+      "file": "v_workbook_inventory.parquet",
+      "rows": 11,
+      "columns": [
+        {
+          "name": "workbook_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "tableau_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "last_published_at",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_pages",
+          "type": "BIGINT"
+        },
+        {
+          "name": "states",
+          "type": "BIGINT"
+        },
+        {
+          "name": "logical_worksheets",
+          "type": "BIGINT"
+        },
+        {
+          "name": "observations",
+          "type": "BIGINT"
+        }
+      ],
+      "size_bytes": 1836,
+      "sha256": "d3741ea8285afacdbdc938a8a8b76d92e189c668938b89c0fefee05b80abd6a3",
+      "verified": true
+    }
+  ]
+}

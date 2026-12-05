@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_00_038",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "commands": [
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Երևան/ Yerevan",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_038/filter_commands/000.json",
+      "sha256": "a74b993f1afacb04f0e4d6493ae0bfb98b75ee6dd5b55b091c5185241a98e52a"
+    },
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Կրծքագեղձի/ Breast",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_038/filter_commands/001.json",
+      "sha256": "3b73286af3199b19729fd7fc59e3d62bcb9f652c3d4e6cbac50b6c811c598a5d"
+    }
+  ],
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Երևան/ Yerevan"
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Կրծքագեղձի/ Breast"
+    }
+  ]
+}

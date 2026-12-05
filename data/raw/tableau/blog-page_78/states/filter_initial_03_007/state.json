@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_initial_03_007",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 22,
+  "commands": [
+    {
+      "worksheet_name": "ըստ մարզի եւ տեսակի",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Ստամոքսի/ Stomach",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_03_007/filter_commands/000.json",
+      "sha256": "a70fa0436ecab731f7eb9448a341ca694327da5ec0cdd655346030e8a2bf34c6"
+    }
+  ],
+  "target_worksheet_name": "ըստ մարզի եւ տեսակի",
+  "selection": [
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Ստամոքսի/ Stomach"
+    }
+  ]
+}

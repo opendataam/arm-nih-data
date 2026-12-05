@@ -1,0 +1,13 @@
+{
+  "state_id": "navigation_008",
+  "extraction_method": "navigation",
+  "dashboard_name": "Հոսպիտալացումներ",
+  "parent_state_id": null,
+  "worksheet_count": 1,
+  "row_count": 16,
+  "commands": [],
+  "command": {
+    "local_path": "data/raw/tableau/blog-page_991/states/navigation_008/command.json",
+    "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
+  }
+}

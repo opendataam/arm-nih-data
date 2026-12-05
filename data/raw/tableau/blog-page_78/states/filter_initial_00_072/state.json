@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_00_072",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "commands": [
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Սյունիք/ Syunik",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_072/filter_commands/000.json",
+      "sha256": "d77795a0a356bb2b539ecab85ad47840de1303a710a86b90fd44166e7059f14a"
+    },
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_072/filter_commands/001.json",
+      "sha256": "05a67fabf5d2525e3c0e2c246d69c154682b9df9e33615c772126acabe21882d"
+    }
+  ],
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Սյունիք/ Syunik"
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues"
+    }
+  ]
+}

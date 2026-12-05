@@ -1,0 +1,273 @@
+{
+  "source_id": "blog-page_12",
+  "fetched_at": "2026-12-05T08:37:11.130965+00:00",
+  "tableau_url": "https://public.tableau.com/views/aah/Dashboard2",
+  "config_path": "data/raw/tableau/blog-page_12/config.json",
+  "config_sha256": "2301707172fda62597e74603c5fe064fb7b127591d6a3aa9db0f8d2c2117f433",
+  "bootstrap_path": "data/raw/tableau/blog-page_12/bootstrap.txt",
+  "bootstrap_sha256": "21a72567c782099779b07779975f34e88775428c990c08050b2608493aae7a0d",
+  "response_headers": {
+    "x-tsi-request-id": "9f8608604a54d183ebbda0669b0c66bc, axPNNV4LSh9N53ljnlchZwAAALs",
+    "x-b3-traceid": "a6afe2e090bc478ba1092e8f7452d59e"
+  },
+  "state_count": 2,
+  "worksheet_count": 5,
+  "row_count": 165,
+  "states": [
+    {
+      "state_id": "initial",
+      "extraction_method": "initial",
+      "dashboard_name": "Dashboard 2",
+      "parent_state_id": null,
+      "worksheet_count": 4,
+      "row_count": 165,
+      "commands": []
+    },
+    {
+      "state_id": "filter_initial_01_000",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 2",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 0,
+      "commands": [
+        {
+          "worksheet_name": "Bnakan ach",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[F3]",
+          "column": "Ընդ",
+          "selected_value": "բ.ա.",
+          "local_path": "data/raw/tableau/blog-page_12/states/filter_initial_01_000/filter_commands/000.json",
+          "sha256": "f0222128ab629ca108cf6045cf480fb9c3c5cf353f9d18d54e74f60cf2acc7fb"
+        }
+      ],
+      "target_worksheet_name": "Bnakan ach",
+      "selection": [
+        {
+          "column": "Ընդ",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[F3]",
+          "value": "բ.ա."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "source_id": "blog-page_12",
+      "state_id": "initial",
+      "worksheet_index": 0,
+      "worksheet_name": "3 ամյա ",
+      "row_count": 21,
+      "column_count": 5,
+      "columns": [
+        "Տարեթվեր-value",
+        "Տարեթվեր-alias",
+        "Եռամյա միջին ցուցանիշ-value",
+        "Եռամյա միջին ցուցանիշ-alias",
+        "SUM(Եռամյա միջին ցուցանիշ)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_12/states/initial/worksheets/000_3_ամյա.json",
+      "sha256": "172eee154e9a51476ab12149b025144a57d17536132dd6361e1e5af3f4171017",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_12",
+      "state_id": "initial",
+      "worksheet_index": 1,
+      "worksheet_name": "Bnakan ach",
+      "row_count": 64,
+      "column_count": 24,
+      "columns": [
+        "Տեսակ-value",
+        "Տեսակ-alias",
+        "Տեսակ-[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]-value",
+        "Տեսակ-[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]-alias",
+        "Թվական-value",
+        "Թվական-alias",
+        "Թվական-[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (Բնական աճ):nk]-value",
+        "Թվական-[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (Բնական աճ):nk]-alias",
+        "Ընդ-alias",
+        "Ընդ-[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F3:nk]-alias",
+        "Երևան-alias",
+        "SUM(ՀՀ\\RA)-alias",
+        "SUM(ՀՀ\\RA)-[federated.19yl2to1g1zmo412rha951rp7rb7].[win:sum:F4:qk:7]-alias",
+        "Արագածոտն-alias",
+        "Արարատ-alias",
+        "Արմավիր-alias",
+        "Գեղարքունիք-alias",
+        "Լոռի-alias",
+        "Կոտայք-alias",
+        "Շիրակ-alias",
+        "Սյունիք-alias",
+        "Վայոց Ձոր-alias",
+        "Տավուշ-value",
+        "Տավուշ-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_12/states/initial/worksheets/001_Bnakan_ach.json",
+      "sha256": "3882dcb4ff13dc518a2e255d488450c97ceeffabe42a2120335b708c564c76f1",
+      "filters": [
+        {
+          "column": "Ընդ",
+          "ordinal": 25,
+          "values": [
+            "բ.ա.",
+            "հ.ա."
+          ],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[F3]",
+          "selection": [
+            "հ.ա."
+          ],
+          "selectionAlt": []
+        },
+        {
+          "column": "Տեսակ",
+          "ordinal": 0,
+          "values": [
+            "Կենդանի ծնվածների թվաքանակը*",
+            "Մահացածների թվաքանակը*",
+            "այդ թվում՝ մինչև 1 տարեկան երեխաներ**",
+            "Բնական աճ"
+          ],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+          "selection": [
+            "Կենդանի ծնվածների թվաքանակը*",
+            "Մահացածների թվաքանակը*",
+            "այդ թվում՝ մինչև 1 տարեկան երեխաներ**",
+            "Բնական աճ",
+            "all"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+              "columnFullNames": [
+                "[Տեսակ]"
+              ],
+              "domainTables": [
+                {
+                  "isSelected": true,
+                  "label": "Կենդանի ծնվածների թվաքանակը/  Number of live births "
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page_12",
+      "state_id": "initial",
+      "worksheet_index": 2,
+      "worksheet_name": "Bnakan ach (2)",
+      "row_count": 64,
+      "column_count": 8,
+      "columns": [
+        "Տեսակ-value",
+        "Տեսակ-alias",
+        "Թվական-value",
+        "Թվական-alias",
+        "Ընդ-alias",
+        "ՀՀ\\RA-value",
+        "ՀՀ\\RA-alias",
+        "SUM(ՀՀ\\RA)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_12/states/initial/worksheets/002_Bnakan_ach_2.json",
+      "sha256": "1aafda87db5672404d5a8219f8bfc4b8e70133f5cf2aea3ac2a82f7971af9b74",
+      "filters": [
+        {
+          "column": "Տեսակ",
+          "ordinal": 0,
+          "values": [
+            "Կենդանի ծնվածների թվաքանակը*",
+            "Մահացածների թվաքանակը*",
+            "այդ թվում՝ մինչև 1 տարեկան երեխաներ**",
+            "Բնական աճ"
+          ],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+          "selection": [
+            "Կենդանի ծնվածների թվաքանակը*",
+            "Մահացածների թվաքանակը*",
+            "այդ թվում՝ մինչև 1 տարեկան երեխաներ**",
+            "Բնական աճ",
+            "all"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+              "columnFullNames": [
+                "[Տեսակ]"
+              ],
+              "domainTables": [
+                {
+                  "isSelected": true,
+                  "label": "Կենդանի ծնվածների թվաքանակը/  Number of live births "
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page_12",
+      "state_id": "initial",
+      "worksheet_index": 3,
+      "worksheet_name": "Mohers mortality",
+      "row_count": 16,
+      "column_count": 6,
+      "columns": [
+        "թ․-value",
+        "թ․-alias",
+        "ՀՀ ԱՎԾ տվյալներ-value",
+        "ՀՀ ԱՎԾ տվյալներ-alias",
+        "SUM(թ․)-alias",
+        "SUM(ՀՀ ԱՎԾ տվյալներ)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_12/states/initial/worksheets/003_Mohers_mortality.json",
+      "sha256": "811ba3e683c5e3f74f96f230c27fe8a7c9f5e158e2bfbd3d37e3ff93bd1ab020",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_12",
+      "state_id": "filter_initial_01_000",
+      "worksheet_index": 0,
+      "worksheet_name": "Bnakan ach",
+      "row_count": 0,
+      "column_count": 0,
+      "columns": [],
+      "local_path": "data/raw/tableau/blog-page_12/states/filter_initial_01_000/worksheets/000_Bnakan_ach.json",
+      "sha256": "9018be350c4515e424be2376c5fb0360eb0e038801bfb0ce491f877864be3ff5",
+      "filters": [
+        {
+          "column": "Ընդ",
+          "ordinal": 25,
+          "values": [
+            "բ.ա.",
+            "հ.ա."
+          ],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[F3]",
+          "selection": [
+            "հ.ա."
+          ],
+          "selectionAlt": []
+        },
+        {
+          "column": "Տեսակ",
+          "ordinal": 88,
+          "values": [],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+          "selection": [
+            "all"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+              "columnFullNames": [
+                "[Տեսակ]"
+              ],
+              "domainTables": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

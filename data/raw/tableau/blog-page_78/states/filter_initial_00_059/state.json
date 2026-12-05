@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_00_059",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "commands": [
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Կոտայք/Kotayk",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_059/filter_commands/000.json",
+      "sha256": "03472a6b2c6a4bd3010623d49693d9ad82e1e1c97fc63bd1b14c514826b8477c"
+    },
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Շագանակագեղձի/ Prostate",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_059/filter_commands/001.json",
+      "sha256": "a716a0232b34b7e159261e12972ee06945b60f35bdf45007a43e497ddbee278f"
+    }
+  ],
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Կոտայք/Kotayk"
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Շագանակագեղձի/ Prostate"
+    }
+  ]
+}

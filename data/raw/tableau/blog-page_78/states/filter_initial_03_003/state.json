@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_initial_03_003",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 22,
+  "commands": [
+    {
+      "worksheet_name": "ըստ մարզի եւ տեսակի",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Հաստ աղիքի/  Colon",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_03_003/filter_commands/000.json",
+      "sha256": "b19dfd6b153fde2deba1f7bb2ba63011dce03a903a12ee349577a7e94ebb8478"
+    }
+  ],
+  "target_worksheet_name": "ըստ մարզի եւ տեսակի",
+  "selection": [
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Հաստ աղիքի/  Colon"
+    }
+  ]
+}

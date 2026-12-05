@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_06_003",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 11,
+  "commands": [
+    {
+      "worksheet_name": "քարտեզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+      "column": "Արժեք",
+      "selected_value": "բ. ա/ a. v.",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_06_003/filter_commands/000.json",
+      "sha256": "6b060d632d066ba06850334548c85e969581ba4090a5a61b3111ca93b400a3c1"
+    },
+    {
+      "worksheet_name": "քարտեզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Հաստ աղիքի/  Colon",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_06_003/filter_commands/001.json",
+      "sha256": "22a88027dcc218b51a55d5a82d990dd68f199db66423e0253482c432f448f84a"
+    }
+  ],
+  "target_worksheet_name": "քարտեզ",
+  "selection": [
+    {
+      "column": "Արժեք",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+      "value": "բ. ա/ a. v."
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Հաստ աղիքի/  Colon"
+    }
+  ]
+}

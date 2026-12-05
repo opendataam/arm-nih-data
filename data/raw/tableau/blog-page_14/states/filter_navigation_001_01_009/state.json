@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_navigation_001_01_009",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Մարզ",
+  "parent_state_id": "navigation_001",
+  "worksheet_count": 1,
+  "row_count": 1,
+  "commands": [
+    {
+      "worksheet_name": "marz",
+      "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+      "column": "Մարզ (Kadrer)",
+      "selected_value": "Վայոց Ձոր",
+      "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_009/filter_commands/000.json",
+      "sha256": "6a6d03d51bd38fb5eb8306de9f12fdd931e82368638b03dab46b38e4945e1b99"
+    }
+  ],
+  "target_worksheet_name": "marz",
+  "selection": [
+    {
+      "column": "Մարզ (Kadrer)",
+      "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+      "value": "Վայոց Ձոր"
+    }
+  ]
+}

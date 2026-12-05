@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_01_006",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 9,
+  "commands": [
+    {
+      "worksheet_name": "2021 (2)",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+      "column": "Արժեք",
+      "selected_value": "բ. ա/ a. v.",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_01_006/filter_commands/000.json",
+      "sha256": "c7848aea2f8317f3a9b508fc2966a8a16c7ac60710c1ff7cbc044ac7b82863aa"
+    },
+    {
+      "worksheet_name": "2021 (2)",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Կոտայք/Kotayk",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_01_006/filter_commands/001.json",
+      "sha256": "1ff32f7f0aa09d558376a58320f34275c5cb74361d3d102e6219eab8de898be9"
+    }
+  ],
+  "target_worksheet_name": "2021 (2)",
+  "selection": [
+    {
+      "column": "Արժեք",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+      "value": "բ. ա/ a. v."
+    },
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Կոտայք/Kotayk"
+    }
+  ]
+}

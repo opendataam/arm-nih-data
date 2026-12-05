@@ -1,0 +1,9 @@
+{
+  "state_id": "initial",
+  "extraction_method": "initial",
+  "dashboard_name": "Dashboard 1",
+  "parent_state_id": null,
+  "worksheet_count": 9,
+  "row_count": 99,
+  "commands": []
+}

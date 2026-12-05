@@ -1,0 +1,951 @@
+{
+  "source_id": "0-2",
+  "fetched_at": "2026-12-05T08:41:56.521187+00:00",
+  "tableau_url": "https://public.tableau.com/views/Snucum2024/Dashboard2",
+  "config_path": "data/raw/tableau/0-2/config.json",
+  "config_sha256": "83e8437b8eb64779dd099323501edf03333950396c3976b63b2c405be9ab1c06",
+  "bootstrap_path": "data/raw/tableau/0-2/bootstrap.txt",
+  "bootstrap_sha256": "58ef20881aac45e8402ac10e575d890c85b88971bff6ee2ebb78c33941b572f1",
+  "response_headers": {
+    "x-tsi-request-id": "d43ce98b88021f55b19eec86856f1a5f, axPOTM2VzC9OkUI-yCZNEwAAAHY",
+    "x-b3-traceid": "75d611cbb3a04850b82dddf1c7cd23f7"
+  },
+  "state_count": 11,
+  "worksheet_count": 16,
+  "row_count": 174,
+  "states": [
+    {
+      "state_id": "initial",
+      "extraction_method": "initial",
+      "dashboard_name": "Dashboard 2",
+      "parent_state_id": null,
+      "worksheet_count": 6,
+      "row_count": 134,
+      "commands": []
+    },
+    {
+      "state_id": "filter_initial_05_000",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 2",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 4,
+      "commands": [
+        {
+          "worksheet_name": "սակ մարզեր",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "selected_value": "Արագածոտն",
+          "local_path": "data/raw/tableau/0-2/states/filter_initial_05_000/filter_commands/000.json",
+          "sha256": "3fe89af5cb2a6db05525343605c029790e829fa002df31d461363c957dc4b048"
+        }
+      ],
+      "target_worksheet_name": "սակ մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "value": "Արագածոտն"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_initial_05_001",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 2",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 4,
+      "commands": [
+        {
+          "worksheet_name": "սակ մարզեր",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "selected_value": "Արարատ",
+          "local_path": "data/raw/tableau/0-2/states/filter_initial_05_001/filter_commands/000.json",
+          "sha256": "bd6ed5c473ddc574ccbcc24c3692207fce26376d5e732a9f599a548d7f9434ab"
+        }
+      ],
+      "target_worksheet_name": "սակ մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "value": "Արարատ"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_initial_05_002",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 2",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 4,
+      "commands": [
+        {
+          "worksheet_name": "սակ մարզեր",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "selected_value": "Արմավիր",
+          "local_path": "data/raw/tableau/0-2/states/filter_initial_05_002/filter_commands/000.json",
+          "sha256": "539a4e312cf3709cd682c66b4ad83aca0a32a18cb4c365349783fbededd81454"
+        }
+      ],
+      "target_worksheet_name": "սակ մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "value": "Արմավիր"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_initial_05_003",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 2",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 4,
+      "commands": [
+        {
+          "worksheet_name": "սակ մարզեր",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "selected_value": "Գեղարքունիք",
+          "local_path": "data/raw/tableau/0-2/states/filter_initial_05_003/filter_commands/000.json",
+          "sha256": "35d3e02a034f414e90d8e8628faf264b5a7bcae9f7cf314dd23e12c7691cba26"
+        }
+      ],
+      "target_worksheet_name": "սակ մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "value": "Գեղարքունիք"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_initial_05_005",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 2",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 4,
+      "commands": [
+        {
+          "worksheet_name": "սակ մարզեր",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "selected_value": "Լոռի",
+          "local_path": "data/raw/tableau/0-2/states/filter_initial_05_005/filter_commands/000.json",
+          "sha256": "439d853d98769a1b78357f227456c639a7965d35cb5474bab645805d9b3dc7b4"
+        }
+      ],
+      "target_worksheet_name": "սակ մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "value": "Լոռի"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_initial_05_006",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 2",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 4,
+      "commands": [
+        {
+          "worksheet_name": "սակ մարզեր",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "selected_value": "Կոտայք",
+          "local_path": "data/raw/tableau/0-2/states/filter_initial_05_006/filter_commands/000.json",
+          "sha256": "f835365cdbc63d64ffb10fb7143711c4a80a7742dd3153c6903dc300b1e5a1fb"
+        }
+      ],
+      "target_worksheet_name": "սակ մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "value": "Կոտայք"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_initial_05_007",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 2",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 4,
+      "commands": [
+        {
+          "worksheet_name": "սակ մարզեր",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "selected_value": "Շիրակ",
+          "local_path": "data/raw/tableau/0-2/states/filter_initial_05_007/filter_commands/000.json",
+          "sha256": "853dcb14d9fad68f2be1435f4c9de93d3481a4e535f4721e93df38984e6fdea7"
+        }
+      ],
+      "target_worksheet_name": "սակ մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "value": "Շիրակ"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_initial_05_008",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 2",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 4,
+      "commands": [
+        {
+          "worksheet_name": "սակ մարզեր",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "selected_value": "Սյունիք",
+          "local_path": "data/raw/tableau/0-2/states/filter_initial_05_008/filter_commands/000.json",
+          "sha256": "ac8ae2bdd03804be3d034529a5197c9a0dc1d173b81c0fe23c400e6a891ad272"
+        }
+      ],
+      "target_worksheet_name": "սակ մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "value": "Սյունիք"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_initial_05_009",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 2",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 4,
+      "commands": [
+        {
+          "worksheet_name": "սակ մարզեր",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "selected_value": "Վայոց ձոր",
+          "local_path": "data/raw/tableau/0-2/states/filter_initial_05_009/filter_commands/000.json",
+          "sha256": "f3c03c1ccc5723b4f602ad92327a1425ffeacaf936d7a445ff404f4226e89743"
+        }
+      ],
+      "target_worksheet_name": "սակ մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "value": "Վայոց ձոր"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_initial_05_010",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 2",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 4,
+      "commands": [
+        {
+          "worksheet_name": "սակ մարզեր",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "selected_value": "Տավուշ",
+          "local_path": "data/raw/tableau/0-2/states/filter_initial_05_010/filter_commands/000.json",
+          "sha256": "78beff89b5ffd61efdf085c7e76a5ad197350e46962265f3a7fca8f8cadafc67"
+        }
+      ],
+      "target_worksheet_name": "սակ մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "value": "Տավուշ"
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "source_id": "0-2",
+      "state_id": "initial",
+      "worksheet_index": 0,
+      "worksheet_name": "hem gr",
+      "row_count": 100,
+      "column_count": 5,
+      "columns": [
+        "Ամիս-value",
+        "Ամիս-alias",
+        "Measure Names-alias",
+        "Measure Values-value",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/0-2/states/initial/worksheets/000_hem_gr.json",
+      "sha256": "55eb2306e94acf754b70b6f1c81de102cfe09d5ae41c24dd247f479fb4b48220",
+      "filters": []
+    },
+    {
+      "source_id": "0-2",
+      "state_id": "initial",
+      "worksheet_index": 1,
+      "worksheet_name": "hh anemia %",
+      "row_count": 11,
+      "column_count": 3,
+      "columns": [
+        "0-2 Տարեկան (Սակավարյունություն Մարզեր)-alias",
+        "SUM(Սուր Անեմիա (Սակավարյունություն Մարզեր))-alias",
+        "SUM(Սուր Անեմիա (Սակավարյունություն Մարզեր))-[federated.0pncvda121fxf91f0chzg1tys7b1].[pcto:sum:Սուր անեմիա (Սակավարյունություն մարզեր):qk:3]-alias"
+      ],
+      "local_path": "data/raw/tableau/0-2/states/initial/worksheets/001_hh_anemia.json",
+      "sha256": "88e4979ee07ebda81380b219d2a892357124bd3c3c3b58ff2eab1afcc43282b7",
+      "filters": []
+    },
+    {
+      "source_id": "0-2",
+      "state_id": "initial",
+      "worksheet_index": 2,
+      "worksheet_name": "անեմիա  տոկոս (2)",
+      "row_count": 4,
+      "column_count": 3,
+      "columns": [
+        "տեսակ տ-alias",
+        "SUM(արժեք ատ)-alias",
+        "SUM(տոկոս ատ)-alias"
+      ],
+      "local_path": "data/raw/tableau/0-2/states/initial/worksheets/002_անեմիա_տոկոս_2.json",
+      "sha256": "25cb41ab751afc824ddf892e49394608dba03f65bd8743328256e3f0f41cdf99",
+      "filters": []
+    },
+    {
+      "source_id": "0-2",
+      "state_id": "initial",
+      "worksheet_index": 3,
+      "worksheet_name": "անեմիա քարտեզ",
+      "row_count": 11,
+      "column_count": 6,
+      "columns": [
+        "0-2 Տարեկան (Սակավարյունություն Մարզեր)-alias",
+        "SUM(Սուր Անեմիա (Սակավարյունություն Մարզեր))-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias"
+      ],
+      "local_path": "data/raw/tableau/0-2/states/initial/worksheets/003_անեմիա_քարտեզ.json",
+      "sha256": "042afcdb33261089f850194b42389925ed48ae29932ce3efa69aaf39ccd10f58",
+      "filters": []
+    },
+    {
+      "source_id": "0-2",
+      "state_id": "initial",
+      "worksheet_index": 4,
+      "worksheet_name": "սակ ՀՀ",
+      "row_count": 4,
+      "column_count": 7,
+      "columns": [
+        "0-2 Տարեկան-value",
+        "0-2 Տարեկան-alias",
+        "SUM(Թեթև Անեմիա)-alias",
+        "Measure Names-value",
+        "Measure Names-alias",
+        "Measure Values-value",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/0-2/states/initial/worksheets/004_սակ_ՀՀ.json",
+      "sha256": "a86e718391ef54c44003bab11f4eeb68d2f92848ac6e11aceba2d9358a6f605c",
+      "filters": []
+    },
+    {
+      "source_id": "0-2",
+      "state_id": "initial",
+      "worksheet_index": 5,
+      "worksheet_name": "սակ մարզեր",
+      "row_count": 4,
+      "column_count": 4,
+      "columns": [
+        "Մարզ (Սակավարյունություն Մարզեր 2)-value",
+        "Մարզ (Սակավարյունություն Մարզեր 2)-alias",
+        "Տեսակ (Սակավարյունություն Մարզեր 2)-alias",
+        "SUM(Արժեք (Սակավարյունություն Մարզեր 2))-alias"
+      ],
+      "local_path": "data/raw/tableau/0-2/states/initial/worksheets/005_սակ_մարզեր.json",
+      "sha256": "6545f2649a0624f95e9f463d9a4f3b35902d96c5d1e4cc9b57370340d56202bb",
+      "filters": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երեւան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "selection": [
+            "Երեւան"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+              "columnFullNames": [
+                "[Մարզ (Սակավարյունություն Մարզեր 2)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "0-2",
+      "state_id": "filter_initial_05_000",
+      "worksheet_index": 0,
+      "worksheet_name": "սակ մարզեր",
+      "row_count": 4,
+      "column_count": 4,
+      "columns": [
+        "Մարզ (Սակավարյունություն Մարզեր 2)-value",
+        "Մարզ (Սակավարյունություն Մարզեր 2)-alias",
+        "Տեսակ (Սակավարյունություն Մարզեր 2)-alias",
+        "SUM(Արժեք (Սակավարյունություն Մարզեր 2))-alias"
+      ],
+      "local_path": "data/raw/tableau/0-2/states/filter_initial_05_000/worksheets/000_սակ_մարզեր.json",
+      "sha256": "44b85d8b00d0d63c62f3795f5cd08625d47d499acb2b7949b5a6b1934533d120",
+      "filters": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երեւան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "selection": [
+            "Արագածոտն"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+              "columnFullNames": [
+                "[Մարզ (Սակավարյունություն Մարզեր 2)]"
+              ],
+              "domainTables": [
+                {
+                  "isSelected": true,
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "0-2",
+      "state_id": "filter_initial_05_001",
+      "worksheet_index": 0,
+      "worksheet_name": "սակ մարզեր",
+      "row_count": 4,
+      "column_count": 4,
+      "columns": [
+        "Մարզ (Սակավարյունություն Մարզեր 2)-value",
+        "Մարզ (Սակավարյունություն Մարզեր 2)-alias",
+        "Տեսակ (Սակավարյունություն Մարզեր 2)-alias",
+        "SUM(Արժեք (Սակավարյունություն Մարզեր 2))-alias"
+      ],
+      "local_path": "data/raw/tableau/0-2/states/filter_initial_05_001/worksheets/000_սակ_մարզեր.json",
+      "sha256": "a2e7fc04340c02db3074228a7b7af5414d1f7869b18a141ea367ff72b6290ed1",
+      "filters": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երեւան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "selection": [
+            "Արարատ"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+              "columnFullNames": [
+                "[Մարզ (Սակավարյունություն Մարզեր 2)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "0-2",
+      "state_id": "filter_initial_05_002",
+      "worksheet_index": 0,
+      "worksheet_name": "սակ մարզեր",
+      "row_count": 4,
+      "column_count": 4,
+      "columns": [
+        "Մարզ (Սակավարյունություն Մարզեր 2)-value",
+        "Մարզ (Սակավարյունություն Մարզեր 2)-alias",
+        "Տեսակ (Սակավարյունություն Մարզեր 2)-alias",
+        "SUM(Արժեք (Սակավարյունություն Մարզեր 2))-alias"
+      ],
+      "local_path": "data/raw/tableau/0-2/states/filter_initial_05_002/worksheets/000_սակ_մարզեր.json",
+      "sha256": "f5682bb4e87c32014f533ecfbc77dbe7e67878185f2e4476f5ba0158eee8535f",
+      "filters": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երեւան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "selection": [
+            "Արմավիր"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+              "columnFullNames": [
+                "[Մարզ (Սակավարյունություն Մարզեր 2)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "0-2",
+      "state_id": "filter_initial_05_003",
+      "worksheet_index": 0,
+      "worksheet_name": "սակ մարզեր",
+      "row_count": 4,
+      "column_count": 4,
+      "columns": [
+        "Մարզ (Սակավարյունություն Մարզեր 2)-value",
+        "Մարզ (Սակավարյունություն Մարզեր 2)-alias",
+        "Տեսակ (Սակավարյունություն Մարզեր 2)-alias",
+        "SUM(Արժեք (Սակավարյունություն Մարզեր 2))-alias"
+      ],
+      "local_path": "data/raw/tableau/0-2/states/filter_initial_05_003/worksheets/000_սակ_մարզեր.json",
+      "sha256": "54e32ee79958605e953f8720a2c4ad8b734cee3df01544d1d2e2d6414cc70c74",
+      "filters": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երեւան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "selection": [
+            "Գեղարքունիք"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+              "columnFullNames": [
+                "[Մարզ (Սակավարյունություն Մարզեր 2)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "0-2",
+      "state_id": "filter_initial_05_005",
+      "worksheet_index": 0,
+      "worksheet_name": "սակ մարզեր",
+      "row_count": 4,
+      "column_count": 4,
+      "columns": [
+        "Մարզ (Սակավարյունություն Մարզեր 2)-value",
+        "Մարզ (Սակավարյունություն Մարզեր 2)-alias",
+        "Տեսակ (Սակավարյունություն Մարզեր 2)-alias",
+        "SUM(Արժեք (Սակավարյունություն Մարզեր 2))-alias"
+      ],
+      "local_path": "data/raw/tableau/0-2/states/filter_initial_05_005/worksheets/000_սակ_մարզեր.json",
+      "sha256": "1f2d5a907335f528002fee3d9ee829e6dc399db6bbac2fbc89a2fe0904055c82",
+      "filters": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երեւան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "selection": [
+            "Լոռի"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+              "columnFullNames": [
+                "[Մարզ (Սակավարյունություն Մարզեր 2)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "0-2",
+      "state_id": "filter_initial_05_006",
+      "worksheet_index": 0,
+      "worksheet_name": "սակ մարզեր",
+      "row_count": 4,
+      "column_count": 4,
+      "columns": [
+        "Մարզ (Սակավարյունություն Մարզեր 2)-value",
+        "Մարզ (Սակավարյունություն Մարզեր 2)-alias",
+        "Տեսակ (Սակավարյունություն Մարզեր 2)-alias",
+        "SUM(Արժեք (Սակավարյունություն Մարզեր 2))-alias"
+      ],
+      "local_path": "data/raw/tableau/0-2/states/filter_initial_05_006/worksheets/000_սակ_մարզեր.json",
+      "sha256": "3ce2e9eb8c3a0e85347ba07633d845e2a16fcfceb0acba41d131ed38c870118d",
+      "filters": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երեւան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "selection": [
+            "Կոտայք"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+              "columnFullNames": [
+                "[Մարզ (Սակավարյունություն Մարզեր 2)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "0-2",
+      "state_id": "filter_initial_05_007",
+      "worksheet_index": 0,
+      "worksheet_name": "սակ մարզեր",
+      "row_count": 4,
+      "column_count": 4,
+      "columns": [
+        "Մարզ (Սակավարյունություն Մարզեր 2)-value",
+        "Մարզ (Սակավարյունություն Մարզեր 2)-alias",
+        "Տեսակ (Սակավարյունություն Մարզեր 2)-alias",
+        "SUM(Արժեք (Սակավարյունություն Մարզեր 2))-alias"
+      ],
+      "local_path": "data/raw/tableau/0-2/states/filter_initial_05_007/worksheets/000_սակ_մարզեր.json",
+      "sha256": "28a8bcd7e3c46128aa8a8b3279ad4fa99fa92150ea6f082c4009a75a25c2f5f3",
+      "filters": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երեւան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "selection": [
+            "Շիրակ"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+              "columnFullNames": [
+                "[Մարզ (Սակավարյունություն Մարզեր 2)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "0-2",
+      "state_id": "filter_initial_05_008",
+      "worksheet_index": 0,
+      "worksheet_name": "սակ մարզեր",
+      "row_count": 4,
+      "column_count": 4,
+      "columns": [
+        "Մարզ (Սակավարյունություն Մարզեր 2)-value",
+        "Մարզ (Սակավարյունություն Մարզեր 2)-alias",
+        "Տեսակ (Սակավարյունություն Մարզեր 2)-alias",
+        "SUM(Արժեք (Սակավարյունություն Մարզեր 2))-alias"
+      ],
+      "local_path": "data/raw/tableau/0-2/states/filter_initial_05_008/worksheets/000_սակ_մարզեր.json",
+      "sha256": "9f80198db8a604c0f5826d907b036ad16f4662abafb462b75b9ab2f31ecb6bf8",
+      "filters": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երեւան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "selection": [
+            "Սյունիք"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+              "columnFullNames": [
+                "[Մարզ (Սակավարյունություն Մարզեր 2)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "0-2",
+      "state_id": "filter_initial_05_009",
+      "worksheet_index": 0,
+      "worksheet_name": "սակ մարզեր",
+      "row_count": 4,
+      "column_count": 4,
+      "columns": [
+        "Մարզ (Սակավարյունություն Մարզեր 2)-value",
+        "Մարզ (Սակավարյունություն Մարզեր 2)-alias",
+        "Տեսակ (Սակավարյունություն Մարզեր 2)-alias",
+        "SUM(Արժեք (Սակավարյունություն Մարզեր 2))-alias"
+      ],
+      "local_path": "data/raw/tableau/0-2/states/filter_initial_05_009/worksheets/000_սակ_մարզեր.json",
+      "sha256": "0121d7d569a283cfef9f1617e2262af145d927c596c7ae7277f394bfa21567fc",
+      "filters": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երեւան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "selection": [
+            "Վայոց ձոր"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+              "columnFullNames": [
+                "[Մարզ (Սակավարյունություն Մարզեր 2)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "0-2",
+      "state_id": "filter_initial_05_010",
+      "worksheet_index": 0,
+      "worksheet_name": "սակ մարզեր",
+      "row_count": 4,
+      "column_count": 4,
+      "columns": [
+        "Մարզ (Սակավարյունություն Մարզեր 2)-value",
+        "Մարզ (Սակավարյունություն Մարզեր 2)-alias",
+        "Տեսակ (Սակավարյունություն Մարզեր 2)-alias",
+        "SUM(Արժեք (Սակավարյունություն Մարզեր 2))-alias"
+      ],
+      "local_path": "data/raw/tableau/0-2/states/filter_initial_05_010/worksheets/000_սակ_մարզեր.json",
+      "sha256": "423b4b515c3d67dc27399fad5b33047afe166bf6cd8956899aa070d68bf0f370",
+      "filters": [
+        {
+          "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երեւան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+          "selection": [
+            "Տավուշ"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+              "columnFullNames": [
+                "[Մարզ (Սակավարյունություն Մարզեր 2)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

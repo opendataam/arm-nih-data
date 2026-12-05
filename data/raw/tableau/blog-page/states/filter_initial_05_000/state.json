@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_initial_05_000",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Cardiovascular diseases",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 11,
+  "commands": [
+    {
+      "worksheet_name": "sex mortlity",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+      "column": "Պատճառներ",
+      "selected_value": "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
+      "local_path": "data/raw/tableau/blog-page/states/filter_initial_05_000/filter_commands/000.json",
+      "sha256": "262687db70b9a2c398dbb7b3f2acb161285b42bd589a1249668bbfc503c5122c"
+    }
+  ],
+  "target_worksheet_name": "sex mortlity",
+  "selection": [
+    {
+      "column": "Պատճառներ",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+      "value": "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system"
+    }
+  ]
+}

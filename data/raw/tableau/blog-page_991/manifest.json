@@ -1,0 +1,850 @@
+{
+  "source_id": "blog-page_991",
+  "fetched_at": "2026-12-05T08:37:08.021015+00:00",
+  "tableau_url": "https://public.tableau.com/views/CVD_17873013912550/sheet0",
+  "config_path": "data/raw/tableau/blog-page_991/config.json",
+  "config_sha256": "8294e19459a6e3195394192f1958b19e8206fb6c76e2df7e91a98ae0a9745df6",
+  "bootstrap_path": "data/raw/tableau/blog-page_991/bootstrap.txt",
+  "bootstrap_sha256": "593ee09c49008c00ff2fca85659111065c833ec50787998e9d7834023aab153b",
+  "response_headers": {
+    "x-tsi-request-id": "4444d8ea0207b3f9b2bdfa47bdc622ae, axPNKNvPyZdrzK-HSRrQAAAAAK0",
+    "x-b3-traceid": "07dd638af9ff4c89a78c2cbe306d4fe4"
+  },
+  "state_count": 10,
+  "worksheet_count": 28,
+  "row_count": 1582,
+  "states": [
+    {
+      "state_id": "initial",
+      "extraction_method": "initial",
+      "dashboard_name": "Սրտանոթային համակարգի հիվանդությունների վերլուծություն",
+      "parent_state_id": null,
+      "worksheet_count": 0,
+      "row_count": 0,
+      "commands": []
+    },
+    {
+      "state_id": "navigation_001",
+      "extraction_method": "navigation",
+      "dashboard_name": "Ծանոթագրություն",
+      "parent_state_id": null,
+      "worksheet_count": 0,
+      "row_count": 0,
+      "commands": [],
+      "command": {
+        "local_path": "data/raw/tableau/blog-page_991/states/navigation_001/command.json",
+        "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
+      }
+    },
+    {
+      "state_id": "navigation_002",
+      "extraction_method": "navigation",
+      "dashboard_name": "Կյանքում առաջին անգամ ախտորոշումներ",
+      "parent_state_id": null,
+      "worksheet_count": 1,
+      "row_count": 26,
+      "commands": [],
+      "command": {
+        "local_path": "data/raw/tableau/blog-page_991/states/navigation_002/command.json",
+        "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
+      }
+    },
+    {
+      "state_id": "navigation_003",
+      "extraction_method": "navigation",
+      "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+      "parent_state_id": null,
+      "worksheet_count": 3,
+      "row_count": 39,
+      "commands": [],
+      "command": {
+        "local_path": "data/raw/tableau/blog-page_991/states/navigation_003/command.json",
+        "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
+      }
+    },
+    {
+      "state_id": "navigation_004",
+      "extraction_method": "navigation",
+      "dashboard_name": "Բուժում ստացող պացիենտներ",
+      "parent_state_id": null,
+      "worksheet_count": 1,
+      "row_count": 14,
+      "commands": [],
+      "command": {
+        "local_path": "data/raw/tableau/blog-page_991/states/navigation_004/command.json",
+        "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
+      }
+    },
+    {
+      "state_id": "navigation_005",
+      "extraction_method": "navigation",
+      "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+      "parent_state_id": null,
+      "worksheet_count": 14,
+      "row_count": 71,
+      "commands": [],
+      "command": {
+        "local_path": "data/raw/tableau/blog-page_991/states/navigation_005/command.json",
+        "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
+      }
+    },
+    {
+      "state_id": "navigation_006",
+      "extraction_method": "navigation",
+      "dashboard_name": "Մահացություններ",
+      "parent_state_id": null,
+      "worksheet_count": 1,
+      "row_count": 120,
+      "commands": [],
+      "command": {
+        "local_path": "data/raw/tableau/blog-page_991/states/navigation_006/command.json",
+        "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
+      }
+    },
+    {
+      "state_id": "navigation_007",
+      "extraction_method": "navigation",
+      "dashboard_name": "Մահացությունների վերլուծություն",
+      "parent_state_id": null,
+      "worksheet_count": 3,
+      "row_count": 1247,
+      "commands": [],
+      "command": {
+        "local_path": "data/raw/tableau/blog-page_991/states/navigation_007/command.json",
+        "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
+      }
+    },
+    {
+      "state_id": "navigation_008",
+      "extraction_method": "navigation",
+      "dashboard_name": "Հոսպիտալացումներ",
+      "parent_state_id": null,
+      "worksheet_count": 1,
+      "row_count": 16,
+      "commands": [],
+      "command": {
+        "local_path": "data/raw/tableau/blog-page_991/states/navigation_008/command.json",
+        "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
+      }
+    },
+    {
+      "state_id": "navigation_009",
+      "extraction_method": "navigation",
+      "dashboard_name": "Հոսպիտալացման վերլուծություն",
+      "parent_state_id": null,
+      "worksheet_count": 4,
+      "row_count": 49,
+      "commands": [],
+      "command": {
+        "local_path": "data/raw/tableau/blog-page_991/states/navigation_009/command.json",
+        "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
+      }
+    }
+  ],
+  "worksheets": [
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_002",
+      "worksheet_index": 0,
+      "worksheet_name": "Firsttime_Main table",
+      "row_count": 26,
+      "column_count": 22,
+      "columns": [
+        "MAX(1)-alias",
+        "Հմդ 10-value",
+        "Հմդ 10-alias",
+        "Հիվանդություն-value",
+        "Հիվանդություն-alias",
+        "AGG(MAX(1))-alias",
+        "AGG(Պացիենտ տարի)-alias",
+        "AGG(Պացիենտ տարի)-[federated.083dxr80authxk13danut07wkm9k].[pcto:usr:Calculation_0885383573504008:qk]-alias",
+        "Calculation1-alias",
+        "ATTR(Սեռը)-alias",
+        "AGG(Պացիենտ տարի)-[federated.083dxr80authxk13danut07wkm9k].[pcto:usr:Calculation_0885383573504008:qk:2]-alias",
+        "[Top 1 Մարզ]-alias",
+        "SUM(patientper100k)-alias",
+        "AGG(MAX(1))-[federated.083dxr80authxk13danut07wkm9k].[usr:Calculation_0885383625916446:qk]-alias",
+        "[Buttom1 Մարզ] -alias",
+        "SUM(minpatientper100k (copy))-alias",
+        "AGG(MAX(1))-[federated.083dxr80authxk13danut07wkm9k].[usr:Calculation_0885383651868715:qk]-alias",
+        "[Top 1 Տարիքային խումբ] -alias",
+        "SUM(maxpatientperage)-alias",
+        "SUM(patientperage)-alias",
+        "AGG(MAX(1))-value",
+        "AGG(MAX(1))-[federated.083dxr80authxk13danut07wkm9k].[usr:Calculation_0885383634411558:qk]-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_002/worksheets/000_Firsttime_Main_table.json",
+      "sha256": "34b805820bdcc265f5210dae038b56694564444acc6201f5ddd3c904dbce127f",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_003",
+      "worksheet_index": 0,
+      "worksheet_name": "marz",
+      "row_count": 11,
+      "column_count": 7,
+      "columns": [
+        "Մարզ-value",
+        "Մարզ-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias",
+        "AGG(մեկ շնչին բաժին հասնող)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_003/worksheets/000_marz.json",
+      "sha256": "322132b22de57e9ee6be9c8fd4e8e356536e09727aa0f9be67773a4709b4f220",
+      "filters": [
+        {
+          "column": "Հմդ 10",
+          "ordinal": 0,
+          "values": [
+            "-",
+            "I00-I02",
+            "I05-I09",
+            "I10-I13",
+            "I20",
+            "I21",
+            "I22",
+            "I47",
+            "I48",
+            "I49",
+            "I60-I62",
+            "I63",
+            "I64",
+            "I65-I66"
+          ],
+          "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:ՀՄԴ 10:nk]",
+          "selection": [
+            "-",
+            "I00-I02",
+            "I05-I09",
+            "I10-I13",
+            "I20",
+            "I21",
+            "I22",
+            "I47",
+            "I48",
+            "I49",
+            "I60-I62",
+            "I63",
+            "I64",
+            "I65-I66",
+            "all"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.083dxr80authxk13danut07wkm9k].[none:ՀՄԴ 10:nk]",
+              "columnFullNames": [
+                "[Հմդ 10]"
+              ],
+              "domainTables": [
+                {
+                  "isSelected": true,
+                  "label": "-"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "column": "Հիվանդություն",
+          "ordinal": 0,
+          "values": [
+            "Գերճնշումային հիվանդություններ",
+            "Դասի այլ հիվանդություններ",
+            "Ընդամենը",
+            "Ինսուլտ` չճշտված, որպես արյունազեղում կամ ինֆարկտ՝ արյունազեղում կամ ինֆարկտ",
+            "Կրծքահեղձուկ (ստենոկարդիա)",
+            "Նախասրտի շողացում (ֆիբրիլացիա)և նախասրտերի թրթռում",
+            "Նոպայաձև հաճպարոքսիզմալ տախիկարդիա)",
+            "Ուղեղի արյունազեղում",
+            "Ուղեղի ինֆարկտ",
+            "Ուղեղի ինֆարկտ չառաջացնող` նախաուղեղայյին և ուղեղային զարկերակների խցանում և նեղացում",
+            "Սուր ռևմատիկ տենդ",
+            "Սրտամկանի կրկնակի ինֆարկտ",
+            "Սրտամկանի սուր ինֆարկտ",
+            "Սրտային ռիթմի այլ խանգարումներ",
+            "Սրտի քրոնիկ ռևմատիկ հիվանդություններ"
+          ],
+          "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+          "selection": [
+            "Գերճնշումային հիվանդություններ",
+            "Դասի այլ հիվանդություններ",
+            "Ընդամենը",
+            "Ինսուլտ` չճշտված, որպես արյունազեղում կամ ինֆարկտ՝ արյունազեղում կամ ինֆարկտ",
+            "Կրծքահեղձուկ (ստենոկարդիա)",
+            "Նախասրտի շողացում (ֆիբրիլացիա)և նախասրտերի թրթռում",
+            "Նոպայաձև հաճպարոքսիզմալ տախիկարդիա)",
+            "Ուղեղի արյունազեղում",
+            "Ուղեղի ինֆարկտ",
+            "Ուղեղի ինֆարկտ չառաջացնող` նախաուղեղայյին և ուղեղային զարկերակների խցանում և նեղացում",
+            "Սուր ռևմատիկ տենդ",
+            "Սրտամկանի կրկնակի ինֆարկտ",
+            "Սրտամկանի սուր ինֆարկտ",
+            "Սրտային ռիթմի այլ խանգարումներ",
+            "Սրտի քրոնիկ ռևմատիկ հիվանդություններ",
+            "all"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+              "columnFullNames": [
+                "[Հիվանդություն]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Գերճնշումային հիվանդություններ"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "column": "Սեռը",
+          "ordinal": 0,
+          "values": [
+            "-",
+            "արական",
+            "իգական"
+          ],
+          "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Սեռը:nk]",
+          "selection": [
+            "-",
+            "արական",
+            "իգական",
+            "all"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.083dxr80authxk13danut07wkm9k].[none:Սեռը:nk]",
+              "columnFullNames": [
+                "[Սեռը]"
+              ],
+              "domainTables": [
+                {
+                  "isSelected": true,
+                  "label": "-"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "column": "Տարիքային Խումբ",
+          "ordinal": 0,
+          "values": [
+            "0-14",
+            "15-17",
+            "18-24",
+            "25-39",
+            "40-49",
+            "50-59",
+            "60-65",
+            "65 +"
+          ],
+          "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Տարիքային խումբ:nk]",
+          "selection": [
+            "0-14",
+            "15-17",
+            "18-24",
+            "25-39",
+            "40-49",
+            "50-59",
+            "60-65",
+            "65 +",
+            "all"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.083dxr80authxk13danut07wkm9k].[none:Տարիքային խումբ:nk]",
+              "columnFullNames": [
+                "[Տարիքային Խումբ]"
+              ],
+              "domainTables": [
+                {
+                  "isSelected": true,
+                  "label": "0-14"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_003",
+      "worksheet_index": 1,
+      "worksheet_name": "year_sex",
+      "row_count": 16,
+      "column_count": 6,
+      "columns": [
+        "Սեռը-value",
+        "Սեռը-alias",
+        "Տարիքային Խումբ-value",
+        "Տարիքային Խումբ-alias",
+        "SUM(Պացիենտ)-value",
+        "SUM(Պացիենտ)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_003/worksheets/001_year_sex.json",
+      "sha256": "6c8d9cd5911c3978d259e6f524709a836e18d7eaa3b8a31eb86b352f2c2453df",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_003",
+      "worksheet_index": 2,
+      "worksheet_name": "pie",
+      "row_count": 12,
+      "column_count": 8,
+      "columns": [
+        "Calculation1-alias",
+        "Սեռը-alias",
+        "SUM(Պացիենտ)-alias",
+        "AGG(MAX(1))-value",
+        "AGG(MAX(1))-alias",
+        "YEAR(Տարեթիվ)-value",
+        "YEAR(Տարեթիվ)-alias",
+        "SUM(Պացիենտ)-[federated.083dxr80authxk13danut07wkm9k].[pcto:sum:Պացիենտ:qk]-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_003/worksheets/002_pie.json",
+      "sha256": "7d009bba01cfa47dd22e72a3e3afa73f91aa7ffc49b0319b44570638168bc9c2",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_004",
+      "worksheet_index": 0,
+      "worksheet_name": "TOtal_CVD",
+      "row_count": 14,
+      "column_count": 15,
+      "columns": [
+        "Հմդ 10-value",
+        "Հմդ 10-alias",
+        "Հիվանդություն-value",
+        "Հիվանդություն-alias",
+        "AGG(MAX(1))-alias",
+        "AGG(Պացիենտ տարի)-alias",
+        "AGG(Պացիենտ տարի)-[federated.1cz3ojr1hte7lk17yw4b4008rawm].[pcto:usr:Calculation_0885383573504008:qk]-alias",
+        "[Top 1 Մարզ]-alias",
+        "SUM(maxpatientper100k)-alias",
+        "AGG(MAX(1))-[federated.1cz3ojr1hte7lk17yw4b4008rawm].[usr:Calculation_2101169610297351:qk]-alias",
+        "ATTR([Top 1 Մարզ])-alias",
+        "[Buttom1 Մարզ] -alias",
+        "SUM(patientper100k)-alias",
+        "AGG(MAX(1))-value",
+        "AGG(MAX(1))-[federated.1cz3ojr1hte7lk17yw4b4008rawm].[usr:Calculation_2101169611145225:qk]-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_004/worksheets/000_TOtal_CVD.json",
+      "sha256": "69657f8a73716930c8f34305b51e2308476296fd02cba85f3cd64164ae4dc41d",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_005",
+      "worksheet_index": 0,
+      "worksheet_name": "cure_patients",
+      "row_count": 1,
+      "column_count": 1,
+      "columns": [
+        "SUM(Պացիենտ)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_005/worksheets/000_cure_patients.json",
+      "sha256": "6ba4c761609b0f51bdb55db3c75450d9da1b3fd839d9b034468a72bee2c3b8bb",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_005",
+      "worksheet_index": 1,
+      "worksheet_name": "cure_diff",
+      "row_count": 1,
+      "column_count": 2,
+      "columns": [
+        "AGG(Difference)-alias",
+        "AGG(Difference indicator)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_005/worksheets/001_cure_diff.json",
+      "sha256": "39a0cbd4456725d069177b341ab17dd2abde35e0ef063e0c5cbcc4594ec57fa7",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_005",
+      "worksheet_index": 2,
+      "worksheet_name": "cure icon",
+      "row_count": 1,
+      "column_count": 2,
+      "columns": [
+        "Icons-value",
+        "Icons-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_005/worksheets/002_cure_icon.json",
+      "sha256": "ee36e597c8f6f1029a3c87ade32b13e0078e49d8fc3773c0247e585cdc0ae328",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_005",
+      "worksheet_index": 3,
+      "worksheet_name": "cure_date -1",
+      "row_count": 1,
+      "column_count": 2,
+      "columns": [
+        "YEAR(Տարեթիվ)-value",
+        "YEAR(Տարեթիվ)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_005/worksheets/003_cure_date_-1.json",
+      "sha256": "74bdf33ca0f0a69a93089137fe2c5375f132fa7e6f70bafe757e88126c2363ed",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_005",
+      "worksheet_index": 4,
+      "worksheet_name": "cure icon (2)",
+      "row_count": 1,
+      "column_count": 2,
+      "columns": [
+        "Icons-value",
+        "Icons-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_005/worksheets/004_cure_icon_2.json",
+      "sha256": "ee36e597c8f6f1029a3c87ade32b13e0078e49d8fc3773c0247e585cdc0ae328",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_005",
+      "worksheet_index": 5,
+      "worksheet_name": "cure_patients -1",
+      "row_count": 1,
+      "column_count": 1,
+      "columns": [
+        "SUM(Պացիենտ)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_005/worksheets/005_cure_patients_-1.json",
+      "sha256": "bb6664277dbe2b7f693821dc44dbd1598d630fbae262d0338d62e615358e8fea",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_005",
+      "worksheet_index": 6,
+      "worksheet_name": "cure_diff -1",
+      "row_count": 1,
+      "column_count": 2,
+      "columns": [
+        "AGG(Difference -1)-alias",
+        "AGG(Difference indicator -1)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_005/worksheets/006_cure_diff_-1.json",
+      "sha256": "b49e67be2e50ab6c57ec8300b9c03fbcef8bea3585c5f4e442180627473059cb",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_005",
+      "worksheet_index": 7,
+      "worksheet_name": "cure_date -2",
+      "row_count": 1,
+      "column_count": 2,
+      "columns": [
+        "YEAR(Տարեթիվ)-value",
+        "YEAR(Տարեթիվ)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_005/worksheets/007_cure_date_-2.json",
+      "sha256": "4dce4abba78d438ff3589e3ed6f4c74dcccd0a68b41f0c2b16b7668e00400a7e",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_005",
+      "worksheet_index": 8,
+      "worksheet_name": "cure icon (3)",
+      "row_count": 1,
+      "column_count": 2,
+      "columns": [
+        "Icons-value",
+        "Icons-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_005/worksheets/008_cure_icon_3.json",
+      "sha256": "ee36e597c8f6f1029a3c87ade32b13e0078e49d8fc3773c0247e585cdc0ae328",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_005",
+      "worksheet_index": 9,
+      "worksheet_name": "cure_patients -2",
+      "row_count": 1,
+      "column_count": 1,
+      "columns": [
+        "SUM(Պացիենտ)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_005/worksheets/009_cure_patients_-2.json",
+      "sha256": "9f3bd71b72ba6f2be6f67c6a3586a7547cb9062653cc6fd68349d166165b0307",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_005",
+      "worksheet_index": 10,
+      "worksheet_name": "cure_diff -2",
+      "row_count": 1,
+      "column_count": 2,
+      "columns": [
+        "AGG(Difference -2)-alias",
+        "AGG(Difference indicator -2)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_005/worksheets/010_cure_diff_-2.json",
+      "sha256": "960a5c59db8e68c694a7dcf0606a801123b8625309dcf136acb572e7e7d3d2d9",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_005",
+      "worksheet_index": 11,
+      "worksheet_name": "cure_map",
+      "row_count": 11,
+      "column_count": 7,
+      "columns": [
+        "Մարզ-value",
+        "Մարզ-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias",
+        "AGG(մեկ շնչին բաժին հասնող)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_005/worksheets/011_cure_map.json",
+      "sha256": "78d7d1091b889f6de78048d6b18e7de13039cd60bd730b49dbb91828c0bfee06",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_005",
+      "worksheet_index": 12,
+      "worksheet_name": "agexdisease",
+      "row_count": 48,
+      "column_count": 6,
+      "columns": [
+        "Հիվանդություն-value",
+        "Հիվանդություն-alias",
+        "Տարիքային Խումբ-value",
+        "Տարիքային Խումբ-alias",
+        "SUM(Պացիենտ)-alias",
+        "SUM(Պացիենտ)-[federated.1cz3ojr1hte7lk17yw4b4008rawm].[pcto:sum:Պացիենտ:vtnone:qk]-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_005/worksheets/012_agexdisease.json",
+      "sha256": "ed0d80ce0dec7d563afc8722ec77ab2b740b874adc024aa8be56bb558855eed4",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_005",
+      "worksheet_index": 13,
+      "worksheet_name": "cure_date",
+      "row_count": 1,
+      "column_count": 2,
+      "columns": [
+        "YEAR(Տարեթիվ)-value",
+        "YEAR(Տարեթիվ)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_005/worksheets/013_cure_date.json",
+      "sha256": "1c8b63a03e268561cae084645c8665322a8c4602d00bb4815e1764726d0f4595",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_006",
+      "worksheet_index": 0,
+      "worksheet_name": "deathstotal",
+      "row_count": 120,
+      "column_count": 13,
+      "columns": [
+        "Հիվանդություն-value",
+        "Հիվանդություն-alias",
+        "Հմդ 10-value",
+        "Հմդ 10-alias",
+        "AGG(MAX(1))-alias",
+        "AGG(MAX(1))-[federated.1owjved1vzpt7b14zg0xa0hyc7i0].[usr:Calculation_2101169654734865:qk]-alias",
+        "AGG(Պացիենտ տարի)-alias",
+        "AGG(Պացիենտ տարի)-[federated.1owjved1vzpt7b14zg0xa0hyc7i0].[pcto:usr:Calculation_0885383573504008:qk]-alias",
+        "Սեռ-alias",
+        "AGG(Պացիենտ տարի)-[federated.1owjved1vzpt7b14zg0xa0hyc7i0].[pcto:usr:Calculation_0885383573504008:qk:2]-alias",
+        "[Top 1 Տարիքային խումբ] -alias",
+        "AGG(MAX(1))-value",
+        "AGG(MAX(1))-[federated.1owjved1vzpt7b14zg0xa0hyc7i0].[usr:Calculation_2101169655635987:qk]-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_006/worksheets/000_deathstotal.json",
+      "sha256": "91b384a5fadf3eb8fbdac04f857d779d81ba21f1b3e3c565b4f3acdae5190377",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_007",
+      "worksheet_index": 0,
+      "worksheet_name": "deaths_years",
+      "row_count": 12,
+      "column_count": 6,
+      "columns": [
+        "Սեռ-alias",
+        "SUM(Պացիենտ)-value",
+        "SUM(Պացիենտ)-alias",
+        "YEAR(Տարեթիվ)-value",
+        "YEAR(Տարեթիվ)-alias",
+        "SUM(Պացիենտ)-[federated.1owjved1vzpt7b14zg0xa0hyc7i0].[pcdf:sum:Պացիենտ:qk]-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_007/worksheets/000_deaths_years.json",
+      "sha256": "7038affc04512ac3c766a05f52f44d4c84a22b14a9a54c774bfd507b405bd7a3",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_007",
+      "worksheet_index": 1,
+      "worksheet_name": "deathage",
+      "row_count": 38,
+      "column_count": 5,
+      "columns": [
+        "Սեռ-alias",
+        "Տարիքային Խումբ-value",
+        "Տարիքային Խումբ-alias",
+        "SUM(Պացիենտ)-value",
+        "SUM(Պացիենտ)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_007/worksheets/001_deathage.json",
+      "sha256": "370497c35e7a1cd1ea071542d049bdc78613f9cfb9a653a61a12892db57ab683",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_007",
+      "worksheet_index": 2,
+      "worksheet_name": "deathstable",
+      "row_count": 1197,
+      "column_count": 5,
+      "columns": [
+        "Հիվանդություն-value",
+        "Հիվանդություն-alias",
+        "Տարիքային Խումբ-value",
+        "Տարիքային Խումբ-alias",
+        "AGG(Պացիենտ տարի)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_007/worksheets/002_deathstable.json",
+      "sha256": "3166b43bcd2e21c186b6eb5722207b461add5949f64caab457de7afd361afd28",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_008",
+      "worksheet_index": 0,
+      "worksheet_name": "Hospit_maintable",
+      "row_count": 16,
+      "column_count": 14,
+      "columns": [
+        "Հմդ 10-value",
+        "Հմդ 10-alias",
+        "Հիվանդություն-value",
+        "Հիվանդություն-alias",
+        "AGG(MAX(1))-value",
+        "AGG(MAX(1))-alias",
+        "AGG(Պացիենտ տարի)-alias",
+        "AGG(Մահացածներ տարի  )-alias",
+        "AGG(Դուրսգրվածներ տարի )-alias",
+        "AGG(Պացիենտ տարի)-[federated.125g33u1g6sefp1fyrsp61jnn2gw].[pcto:usr:Calculation_0501668823453701:qk]-alias",
+        "[Top 1 Մարզ]-alias",
+        "SUM(maxpatientper100k)-alias",
+        "[Buttom1 Մարզ] -alias",
+        "SUM(minpatientper100k (copy))-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_008/worksheets/000_Hospit_maintable.json",
+      "sha256": "e8cb7c8bb2b64c5a1d0db264644dcbf7059a755c1877364c09862661907e925c",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_009",
+      "worksheet_index": 0,
+      "worksheet_name": "hospit_by year",
+      "row_count": 6,
+      "column_count": 4,
+      "columns": [
+        "SUM(Պացիենտ)-value",
+        "SUM(Պացիենտ)-alias",
+        "YEAR(Տարեթիվ)-value",
+        "YEAR(Տարեթիվ)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_009/worksheets/000_hospit_by_year.json",
+      "sha256": "d9f3d4f1e9737e2fc57dc4be613568e4c3716b21a3d805d5c9d7307ef8ef5f00",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_009",
+      "worksheet_index": 1,
+      "worksheet_name": "Hospit_maintable",
+      "row_count": 16,
+      "column_count": 14,
+      "columns": [
+        "Հմդ 10-value",
+        "Հմդ 10-alias",
+        "Հիվանդություն-value",
+        "Հիվանդություն-alias",
+        "AGG(MAX(1))-value",
+        "AGG(MAX(1))-alias",
+        "AGG(Պացիենտ տարի)-alias",
+        "AGG(Մահացածներ տարի  )-alias",
+        "AGG(Դուրսգրվածներ տարի )-alias",
+        "AGG(Պացիենտ տարի)-[federated.125g33u1g6sefp1fyrsp61jnn2gw].[pcto:usr:Calculation_0501668823453701:qk]-alias",
+        "[Top 1 Մարզ]-alias",
+        "SUM(maxpatientper100k)-alias",
+        "[Buttom1 Մարզ] -alias",
+        "SUM(minpatientper100k (copy))-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_009/worksheets/001_Hospit_maintable.json",
+      "sha256": "daaacc460aec2a10e3f16dbcece43548a6344d631c4ba569a3ac20e2c1257997",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_009",
+      "worksheet_index": 2,
+      "worksheet_name": "hospit_map",
+      "row_count": 11,
+      "column_count": 6,
+      "columns": [
+        "Մարզ-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias",
+        "AGG(մեկ շնչին բաժին հասնող)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_009/worksheets/002_hospit_map.json",
+      "sha256": "057ef4e2ccc84262511a23ef35e61b7976106929e50ec6c525da420d96cd34c2",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_991",
+      "state_id": "navigation_009",
+      "worksheet_index": 3,
+      "worksheet_name": "hospit_deathvscure",
+      "row_count": 16,
+      "column_count": 5,
+      "columns": [
+        "Հիվանդություն-value",
+        "Հիվանդություն-alias",
+        "SUM(Դուրս Գրվածներ)-alias",
+        "SUM(Մահացածներ)-value",
+        "SUM(Մահացածներ)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_991/states/navigation_009/worksheets/003_hospit_deathvscure.json",
+      "sha256": "bff99b5f3d7deb00c3598445c5c530268a1dc1d0a6c3076cbade75ef591ee5a0",
+      "filters": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "sheet_name": "ՆՅ–դ",
+  "sheets": [
+    {
+      "sheet": "ՆՅ",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{F4AEC803-A611-4549-900B-1A710DCE00F5}"
+    },
+    {
+      "sheet": "ՆՅ մահ",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{D876AB85-E3BE-41F8-84B0-513314CF3322}"
+    },
+    {
+      "sheet": "ՆՅ մարզեր",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{3F24B1EE-5DCF-4F9A-BE95-A6C77F2DD75F}"
+    },
+    {
+      "sheet": "ՆՅ–դ",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "ՆՅ",
+        "ՆՅ մարզեր",
+        "ՆՅ մահ"
+      ],
+      "windowId": "{29C1BBE9-798D-47B4-BD1F-5262BA8388A4}"
+    }
+  ],
+  "parameters": [],
+  "filters": {
+    "ՆՅ": [],
+    "ՆՅ մահ": [],
+    "ՆՅ մարզեր": [
+      {
+        "column": "ընդ․",
+        "ordinal": 0,
+        "values": [
+          "բ․ա․",
+          "հ․ա․"
+        ],
+        "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:F3:nk]",
+        "selection": [
+          "բ․ա․",
+          "հ․ա․",
+          "all"
+        ],
+        "selectionAlt": []
+      }
+    ]
+  },
+  "visible_sheets": [
+    "ՆՅ–դ",
+    "ՇԴ",
+    "ՇԴ մահեր",
+    "մարզեր (2)",
+    "մարզեր (3)",
+    "ՇԴ-Դ",
+    "ՆՅ",
+    "ՆՅ մահ",
+    "ՆՅ մարզեր"
+  ],
+  "workbook_last_published_at": "2026-08-13T08:33:02.976Z"
+}

@@ -1,0 +1,110 @@
+{
+  "sheet_name": "Dashboard 1",
+  "sheets": [
+    {
+      "sheet": "ԹՔՕՀ ",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{004F424B-467F-4178-947C-4A663FA6864C}"
+    },
+    {
+      "sheet": "դիաբետ",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{5FB3056E-CE44-425E-AB2C-A7C48E8CCF93}"
+    },
+    {
+      "sheet": "նորագոյ․",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{382575C7-5E2A-4471-9FDC-4F387EDB8F28}"
+    },
+    {
+      "sheet": "սրտանոթային",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{16C90474-3C02-43FB-AEE1-3D3534A9296E}"
+    },
+    {
+      "sheet": "Ընտանեկ(2)",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{73944394-8FD3-4301-9F88-592AE25088D7}"
+    },
+    {
+      "sheet": "հոսպ",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{31C8AD1E-02E2-4605-95EE-2F3A540810B3}"
+    },
+    {
+      "sheet": "ԱԿԴՖ,Տուբ․ԿԿԽ",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{943F8BCA-9E04-44FD-B75B-C7B0699ED7D2}"
+    },
+    {
+      "sheet": "Pnev,rota,hep b",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{29F81B97-5DC1-44FA-AF65-DC8E50DE9E36}"
+    },
+    {
+      "sheet": "mortality",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{8D954A01-6368-4E54-A987-CA0F6552E6C7}"
+    },
+    {
+      "sheet": "Dashboard 1",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "ԹՔՕՀ ",
+        "դիաբետ",
+        "նորագոյ․",
+        "սրտանոթային",
+        "հոսպ",
+        "ԱԿԴՖ,Տուբ․ԿԿԽ",
+        "Pnev,rota,hep b",
+        "mortality",
+        "Ընտանեկ(2)"
+      ],
+      "windowId": "{F22DD488-A9E6-4E62-BC34-1BD72C47B581}"
+    }
+  ],
+  "parameters": [],
+  "filters": {
+    "Pnev,rota,hep b": [],
+    "mortality": [],
+    "ԱԿԴՖ,Տուբ․ԿԿԽ": [],
+    "Ընտանեկ(2)": [],
+    "ԹՔՕՀ ": [],
+    "դիաբետ": [],
+    "հոսպ": [],
+    "նորագոյ․": [],
+    "սրտանոթային": []
+  },
+  "visible_sheets": [
+    "Dashboard 1",
+    "ԹՔՕՀ ",
+    "դիաբետ",
+    "նորագոյ․",
+    "սրտանոթային",
+    "Ընտանեկ(2)",
+    "հոսպ",
+    "ԱԿԴՖ,Տուբ․ԿԿԽ",
+    "Pnev,rota,hep b",
+    "mortality"
+  ],
+  "workbook_last_published_at": "2026-08-11T08:49:50.506Z"
+}

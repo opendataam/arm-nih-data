@@ -1,0 +1,102 @@
+{
+  "source_id": "blog-page_3",
+  "fetched_at": "2026-12-05T08:41:33.317567+00:00",
+  "tableau_url": "https://public.tableau.com/views/aah/Dashboard3_1",
+  "config_path": "data/raw/tableau/blog-page_3/config.json",
+  "config_sha256": "5bd28ad7946cad385f413f196322169897a699d787de77d556042ba9947f2fee",
+  "bootstrap_path": "data/raw/tableau/blog-page_3/bootstrap.txt",
+  "bootstrap_sha256": "7a03b4e0290c91becc83587b8df08e9e6d904ecf8b022a617538b668020a6766",
+  "response_headers": {
+    "x-tsi-request-id": "068b35758c773e759a1144c45e77f40f, axPOPWdzgHBaKhhAkVnhLAAAAK4",
+    "x-b3-traceid": "b1668865566240139432adb24c5ffceb"
+  },
+  "state_count": 1,
+  "worksheet_count": 2,
+  "row_count": 44,
+  "states": [
+    {
+      "state_id": "initial",
+      "extraction_method": "initial",
+      "dashboard_name": "Dashboard 3)",
+      "parent_state_id": null,
+      "worksheet_count": 2,
+      "row_count": 44,
+      "commands": []
+    }
+  ],
+  "worksheets": [
+    {
+      "source_id": "blog-page_3",
+      "state_id": "initial",
+      "worksheet_index": 0,
+      "worksheet_name": "kesaryan",
+      "row_count": 22,
+      "column_count": 5,
+      "columns": [
+        "մարզ-value",
+        "մարզ-alias",
+        "Measure Names-alias",
+        "Measure Values-value",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_3/states/initial/worksheets/000_kesaryan.json",
+      "sha256": "df24353060ce1324e52edddeed4026597df187755b0b74523639d9d6bf0cb122",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_3",
+      "state_id": "initial",
+      "worksheet_index": 1,
+      "worksheet_name": "Տոկոս",
+      "row_count": 22,
+      "column_count": 8,
+      "columns": [
+        "Բնական Ճանապարհով Ծնունդներ-alias",
+        "Կեսարյան Վիրահատություններ-alias",
+        "Մարզ1-value",
+        "Մարզ1-alias",
+        "SUM(kapik)-alias",
+        "SUM(Ընդհանուր Ծնունդների Թիվը)-alias",
+        "Measure Names-alias",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_3/states/initial/worksheets/001_Տոկոս.json",
+      "sha256": "8f377fc50a55424c1536971e780093ee33391aebed78698d5dd84d51f8bd3733",
+      "filters": [
+        {
+          "column": "Մարզ1",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Մարզ:nk]",
+          "selection": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush",
+            "all"
+          ],
+          "selectionAlt": []
+        }
+      ]
+    }
+  ]
+}

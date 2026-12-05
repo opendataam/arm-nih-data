@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_00_053",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "commands": [
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Լոռի/ Lori",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_053/filter_commands/000.json",
+      "sha256": "c31591916ae5244c65402a70f386bcc586eab6eb627db3cf05cef4cb55a304e0"
+    },
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Վահանագեղձի/  Thyroid gland",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_053/filter_commands/001.json",
+      "sha256": "82f24664dd4588ee3570ee88fc3297ce8970bd7ddbffb629d8e63719a20e9b45"
+    }
+  ],
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Լոռի/ Lori"
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Վահանագեղձի/  Thyroid gland"
+    }
+  ]
+}

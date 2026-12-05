@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_00_030",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "commands": [
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Գեղարքունիք/ Gegharqunik",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_030/filter_commands/000.json",
+      "sha256": "c76f49b937c15fce6b3ec242aad1fc9e371fc461c8ecb007b8b4e918799954e3"
+    },
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Հաստ աղիքի/  Colon",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_030/filter_commands/001.json",
+      "sha256": "a08b2fe318d7c262cbb66e6dd555db00c1e7676e9b3d4fcb72db380ade4647b3"
+    }
+  ],
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Գեղարքունիք/ Gegharqunik"
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Հաստ աղիքի/  Colon"
+    }
+  ]
+}

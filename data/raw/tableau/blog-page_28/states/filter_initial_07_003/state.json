@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_initial_07_003",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Dashboard 1",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 8,
+  "commands": [
+    {
+      "worksheet_name": "սնւցւմը ",
+      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Գեղարքունիք",
+      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_003/filter_commands/000.json",
+      "sha256": "c9a467ee9e4fbb9d33a769961b08679f29b05e4994d66cbde33df9ad00d6be19"
+    }
+  ],
+  "target_worksheet_name": "սնւցւմը ",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+      "value": "Գեղարքունիք"
+    }
+  ]
+}

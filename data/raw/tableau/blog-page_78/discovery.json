@@ -1,0 +1,343 @@
+{
+  "sheet_name": "ՉՆ-դ (2)",
+  "sheets": [
+    {
+      "sheet": "years",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{69BA746F-4C2C-47B8-8466-AA6A43843ABA}"
+    },
+    {
+      "sheet": "կրծքագեղձ",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{A2AB9714-24BF-4A81-B11F-227843CD8778}"
+    },
+    {
+      "sheet": "2021",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{F26E488C-93F5-4098-9801-D107A0D85EAD}"
+    },
+    {
+      "sheet": "2021 (2)",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{26DF4B14-941C-4BA9-AFB1-DE7D28B202DF}"
+    },
+    {
+      "sheet": "ըստ մարզի եւ տեսակի",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{B44B0958-0985-4D84-B268-58CB16CD20DC}"
+    },
+    {
+      "sheet": "քարտեզ",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{9C03077C-9342-4508-B776-C1B52C3755BC}"
+    },
+    {
+      "sheet": "մահ",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{67E0D99F-921E-4BEF-BADD-45EC51BBA026}"
+    },
+    {
+      "sheet": "ՉՆ-դ (2)",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "years",
+        "մահ",
+        "2021 (2)",
+        "2021",
+        "կրծքագեղձ",
+        "ըստ մարզի եւ տեսակի",
+        "քարտեզ"
+      ],
+      "windowId": "{42E2F25D-7EA8-4E2E-84E1-4E9317AFA2E3}"
+    }
+  ],
+  "parameters": [],
+  "filters": {
+    "2021": [
+      {
+        "column": "Արժեք",
+        "ordinal": 0,
+        "values": [
+          "բ. ա/ a. v.",
+          "հ. ա/ r. v."
+        ],
+        "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+        "selection": [
+          "բ. ա/ a. v.",
+          "հ. ա/ r. v.",
+          "all"
+        ],
+        "selectionAlt": []
+      },
+      {
+        "column": "Մարզ",
+        "ordinal": 0,
+        "values": [
+          "Արագածոտն/ Aragatsotn",
+          "Արարատ/ Ararat",
+          "Արմավիր/ Armavir",
+          "Գեղարքունիք/ Gegharqunik",
+          "Երևան/ Yerevan",
+          "Լոռի/ Lori",
+          "Կոտայք/Kotayk",
+          "Շիրակ/ Shirak",
+          "Սյունիք/ Syunik",
+          "Վայոց Ձոր/Vayots Dzor",
+          "Տավուշ/ Tavush"
+        ],
+        "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+        "selection": [
+          "Տավուշ/ Tavush"
+        ],
+        "selectionAlt": []
+      },
+      {
+        "column": "Տեսակ",
+        "ordinal": 0,
+        "values": [
+          "Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues",
+          "Արգանդի վզիկի/ Cervix",
+          "Կրծքագեղձի/ Breast",
+          "Հաստ աղիքի/  Colon",
+          "Միզապարկի/ Bladder",
+          "Շագանակագեղձի/ Prostate",
+          "Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",
+          "Ստամոքսի/ Stomach",
+          "Վահանագեղձի/  Thyroid gland"
+        ],
+        "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+        "selection": [
+          "Վահանագեղձի/  Thyroid gland"
+        ],
+        "selectionAlt": []
+      }
+    ],
+    "2021 (2)": [
+      {
+        "column": "Արժեք",
+        "ordinal": 0,
+        "values": [
+          "Կյանքում առաջին անգամ/Incidence of diseases",
+          "Ընդամենը/Prevalence of diseases"
+        ],
+        "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F1:nk]",
+        "selection": [
+          "Կյանքում առաջին անգամ/Incidence of diseases",
+          "Ընդամենը/Prevalence of diseases",
+          "all"
+        ],
+        "selectionAlt": []
+      },
+      {
+        "column": "Արժեք",
+        "ordinal": 0,
+        "values": [
+          "բ. ա/ a. v.",
+          "հ. ա/ r. v."
+        ],
+        "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+        "selection": [
+          "հ. ա/ r. v."
+        ],
+        "selectionAlt": []
+      },
+      {
+        "column": "Մարզ",
+        "ordinal": 0,
+        "values": [
+          "Արագածոտն/ Aragatsotn",
+          "Արարատ/ Ararat",
+          "Արմավիր/ Armavir",
+          "Գեղարքունիք/ Gegharqunik",
+          "Երևան/ Yerevan",
+          "Լոռի/ Lori",
+          "Կոտայք/Kotayk",
+          "Շիրակ/ Shirak",
+          "Սյունիք/ Syunik",
+          "Վայոց Ձոր/Vayots Dzor",
+          "Տավուշ/ Tavush"
+        ],
+        "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+        "selection": [
+          "Տավուշ/ Tavush"
+        ],
+        "selectionAlt": []
+      }
+    ],
+    "years": [
+      {
+        "column": "Արժեք",
+        "ordinal": 0,
+        "values": [
+          "Կյանքում առաջին անգամ/Incidence of diseases",
+          "Ընդամենը/Prevalence of diseases"
+        ],
+        "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F1:nk]",
+        "selection": [
+          "Կյանքում առաջին անգամ/Incidence of diseases",
+          "Ընդամենը/Prevalence of diseases",
+          "all"
+        ],
+        "selectionAlt": []
+      },
+      {
+        "column": "արժեք",
+        "ordinal": 0,
+        "values": [
+          "բ. ա/ a. v.",
+          "հ. ա/ r. v."
+        ],
+        "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
+        "selection": [
+          "հ. ա/ r. v."
+        ],
+        "selectionAlt": []
+      },
+      {
+        "column": "Հիվանդություններ",
+        "ordinal": 0,
+        "values": [
+          "Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues",
+          "Արգանդի վզիկի/ Cervix",
+          "Կրծքագեղձի/ Breast",
+          "Հաստ աղիքի/  Colon",
+          "Միզապարկի/ bladder",
+          "Շագանակագեղձի/ Prostate",
+          "Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",
+          "Ստամոքսի/ Stomach",
+          "Վահանագեղձի/  Thyroid gland"
+        ],
+        "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
+        "selection": [
+          "Վահանագեղձի/  Thyroid gland"
+        ],
+        "selectionAlt": [
+          {
+            "fn": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
+            "columnFullNames": [
+              "[Հիվանդություններ]"
+            ],
+            "domainTables": [
+              {
+                "label": "Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "ըստ մարզի եւ տեսակի": [
+      {
+        "column": "Արժեք",
+        "ordinal": 0,
+        "values": [
+          "բ. ա/ a. v.",
+          "հ. ա/ r. v."
+        ],
+        "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+        "selection": [
+          "բ. ա/ a. v.",
+          "հ. ա/ r. v.",
+          "all"
+        ],
+        "selectionAlt": []
+      },
+      {
+        "column": "Տեսակ",
+        "ordinal": 0,
+        "values": [
+          "Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues",
+          "Արգանդի վզիկի/ Cervix",
+          "Կրծքագեղձի/ Breast",
+          "Հաստ աղիքի/  Colon",
+          "Միզապարկի/ Bladder",
+          "Շագանակագեղձի/ Prostate",
+          "Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",
+          "Ստամոքսի/ Stomach",
+          "Վահանագեղձի/  Thyroid gland"
+        ],
+        "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+        "selection": [
+          "Ստամոքսի/ Stomach"
+        ],
+        "selectionAlt": []
+      }
+    ],
+    "կրծքագեղձ": [],
+    "մահ": [],
+    "քարտեզ": [
+      {
+        "column": "Արժեք",
+        "ordinal": 0,
+        "values": [
+          "բ. ա/ a. v.",
+          "հ. ա/ r. v."
+        ],
+        "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+        "selection": [
+          "հ. ա/ r. v."
+        ],
+        "selectionAlt": []
+      },
+      {
+        "column": "Տեսակ",
+        "ordinal": 0,
+        "values": [
+          "Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues",
+          "Արգանդի վզիկի/ Cervix",
+          "Կրծքագեղձի/ Breast",
+          "Հաստ աղիքի/  Colon",
+          "Միզապարկի/ Bladder",
+          "Շագանակագեղձի/ Prostate",
+          "Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",
+          "Ստամոքսի/ Stomach",
+          "Վահանագեղձի/  Thyroid gland"
+        ],
+        "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+        "selection": [
+          "Վահանագեղձի/  Thyroid gland"
+        ],
+        "selectionAlt": [
+          {
+            "fn": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+            "columnFullNames": [
+              "[Տեսակ]"
+            ],
+            "domainTables": [
+              {
+                "label": "Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "visible_sheets": [
+    "ՉՆ-դ (2)",
+    "years",
+    "կրծքագեղձ",
+    "2021",
+    "2021 (2)",
+    "ըստ մարզի եւ տեսակի",
+    "քարտեզ",
+    "մահ",
+    "ՉՆ-դ"
+  ],
+  "workbook_last_published_at": "2026-08-17T08:33:30.232Z"
+}

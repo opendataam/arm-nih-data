@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_initial_05_005",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Dashboard 2",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 4,
+  "commands": [
+    {
+      "worksheet_name": "սակ մարզեր",
+      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+      "selected_value": "Լոռի",
+      "local_path": "data/raw/tableau/0-2/states/filter_initial_05_005/filter_commands/000.json",
+      "sha256": "439d853d98769a1b78357f227456c639a7965d35cb5474bab645805d9b3dc7b4"
+    }
+  ],
+  "target_worksheet_name": "սակ մարզեր",
+  "selection": [
+    {
+      "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "value": "Լոռի"
+    }
+  ]
+}

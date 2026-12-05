@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_02_015",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 4,
+  "commands": [
+    {
+      "worksheet_name": "years",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
+      "column": "արժեք",
+      "selected_value": "հ. ա/ r. v.",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_015/filter_commands/000.json",
+      "sha256": "f741e8cf108ebf4509752852ff7cae4e5b0d3904e672f0ac9f948a6566c2ce0b"
+    },
+    {
+      "worksheet_name": "years",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
+      "column": "Հիվանդություններ",
+      "selected_value": "Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_015/filter_commands/001.json",
+      "sha256": "d6e43cd576aeb64de13264bfb78c8599c2a1f5c33427bfc6898afbb3bb9f2114"
+    }
+  ],
+  "target_worksheet_name": "years",
+  "selection": [
+    {
+      "column": "արժեք",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
+      "value": "հ. ա/ r. v."
+    },
+    {
+      "column": "Հիվանդություններ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
+      "value": "Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung"
+    }
+  ]
+}

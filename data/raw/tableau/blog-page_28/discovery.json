@@ -1,0 +1,209 @@
+{
+  "sheet_name": "Dashboard 1",
+  "sheets": [
+    {
+      "sheet": "ՀՀ սնուցում",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{A4506DBF-4631-4BDD-AD25-6A219B1DE1E7}"
+    },
+    {
+      "sheet": "ՀՀ ընտ",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{B90920C6-7775-432C-870D-27DD83E301D5}"
+    },
+    {
+      "sheet": "marzes",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{EA437AC5-73C1-4EB7-82C9-CAE29BDD4A49}"
+    },
+    {
+      "sheet": "marzes  arancq",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{C021191A-B038-422A-9080-FAF98E65B70A}"
+    },
+    {
+      "sheet": "hh iravicjhak",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{FF510540-08DF-44B7-A4F2-E95555C90735}"
+    },
+    {
+      "sheet": "հասակ տոկոս(2)",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{CEBE9114-DE14-462D-A1F8-9C1A4421CD94}"
+    },
+    {
+      "sheet": "քաշ տոկոս",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{EA7AE13A-6DF4-49C4-BEE7-5B25D9E632E8}"
+    },
+    {
+      "sheet": "սնւցւմը ",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{D0E97BA2-966D-4464-BCC3-2E534B79F85D}"
+    },
+    {
+      "sheet": "sn gr",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{B5179049-7A00-4972-9258-78B127004D99}"
+    },
+    {
+      "sheet": "Dashboard 1",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "ՀՀ սնուցում",
+        "սնւցւմը ",
+        "hh iravicjhak",
+        "marzes",
+        "marzes  arancq",
+        "ՀՀ ընտ",
+        "հասակ տոկոս(2)",
+        "քաշ տոկոս",
+        "sn gr"
+      ],
+      "windowId": "{4A1614DF-EEED-487F-BC6D-6539F3EE2E25}"
+    }
+  ],
+  "parameters": [],
+  "filters": {
+    "hh iravicjhak": [],
+    "marzes": [],
+    "marzes  arancq": [],
+    "sn gr": [],
+    "ՀՀ ընտ": [
+      {
+        "column": "ա/ի",
+        "ordinal": 0,
+        "values": [
+          "աղջիկ",
+          "տղա"
+        ],
+        "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
+        "selection": [
+          "աղջիկ"
+        ],
+        "selectionAlt": [
+          {
+            "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
+            "columnFullNames": [
+              "[ա/ի]"
+            ],
+            "domainTables": [
+              {
+                "isSelected": true,
+                "label": "աղջիկ"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "ՀՀ սնուցում": [
+      {
+        "column": "սեռ",
+        "ordinal": 0,
+        "values": [
+          "աղջիկ",
+          "տղա"
+        ],
+        "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]",
+        "selection": [
+          "աղջիկ",
+          "տղա",
+          "all"
+        ],
+        "selectionAlt": [
+          {
+            "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]",
+            "columnFullNames": [
+              "[սեռ]"
+            ],
+            "domainTables": [
+              {
+                "isSelected": true,
+                "label": "աղջիկներ"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "հասակ տոկոս(2)": [],
+    "սնւցւմը ": [
+      {
+        "column": "Մարզ",
+        "ordinal": 0,
+        "values": [
+          "Արագածոտն",
+          "Արարատ",
+          "Արմավիր",
+          "Գեղարքունիք",
+          "Երեւան",
+          "Լոռի",
+          "Կոտայք",
+          "Շիրակ",
+          "Սյունիք",
+          "Վայոց ձոր",
+          "Տավուշ"
+        ],
+        "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+        "selection": [
+          "Վայոց ձոր"
+        ],
+        "selectionAlt": [
+          {
+            "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+            "columnFullNames": [
+              "[Մարզ]"
+            ],
+            "domainTables": [
+              {
+                "label": "Արագածոտն"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "քաշ տոկոս": []
+  },
+  "visible_sheets": [
+    "Dashboard 1",
+    "ՀՀ սնուցում",
+    "ՀՀ ընտ",
+    "marzes",
+    "marzes  arancq",
+    "hh iravicjhak",
+    "հասակ տոկոս(2)",
+    "քաշ տոկոս",
+    "սնւցւմը ",
+    "անեմիա քարտեզ",
+    "սակ ՀՀ",
+    "սակ մարզեր",
+    "hh anemia %",
+    "անեմիա  տոկոս (2)",
+    "hem gr",
+    "sn gr",
+    "Dashboard 2",
+    "Story 1"
+  ],
+  "workbook_last_published_at": "2025-08-27T08:29:39.933Z"
+}

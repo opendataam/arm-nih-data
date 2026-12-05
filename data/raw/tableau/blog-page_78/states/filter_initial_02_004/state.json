@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_02_004",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 4,
+  "commands": [
+    {
+      "worksheet_name": "years",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
+      "column": "արժեք",
+      "selected_value": "բ. ա/ a. v.",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_004/filter_commands/000.json",
+      "sha256": "b78b5e63163c9d30840607dbc89833bf65c17d7fe221b81a332d6f70c5bebdc9"
+    },
+    {
+      "worksheet_name": "years",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
+      "column": "Հիվանդություններ",
+      "selected_value": "Միզապարկի/ bladder",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_004/filter_commands/001.json",
+      "sha256": "6e85d35d363fbb7e712ed5a733cc9ef9814742d4bc38ecdaf7760b7550d7543f"
+    }
+  ],
+  "target_worksheet_name": "years",
+  "selection": [
+    {
+      "column": "արժեք",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
+      "value": "բ. ա/ a. v."
+    },
+    {
+      "column": "Հիվանդություններ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
+      "value": "Միզապարկի/ bladder"
+    }
+  ]
+}

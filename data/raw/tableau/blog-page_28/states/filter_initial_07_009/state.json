@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_initial_07_009",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Dashboard 1",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 8,
+  "commands": [
+    {
+      "worksheet_name": "սնւցւմը ",
+      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Վայոց ձոր",
+      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_009/filter_commands/000.json",
+      "sha256": "e9570a2bc8b5c8b6f1055e38a54a21f358771a2826678caf9f433eecee69f2ad"
+    }
+  ],
+  "target_worksheet_name": "սնւցւմը ",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+      "value": "Վայոց ձոր"
+    }
+  ]
+}

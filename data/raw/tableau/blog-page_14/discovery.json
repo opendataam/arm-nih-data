@@ -1,0 +1,184 @@
+{
+  "sheet_name": "Մարզ",
+  "sheets": [
+    {
+      "sheet": "main",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{87C16C22-E2D1-4E4E-BB2E-1F08D0EB3949}"
+    },
+    {
+      "sheet": "marz",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{FF341BEE-47B0-4054-AC1E-1E1CF1464FC3}"
+    },
+    {
+      "sheet": "հոսպ (մարզ)",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{595800EC-CE6C-402E-BF7D-AC276EC30EA1}"
+    },
+    {
+      "sheet": "հոսպ (hh)",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{FD12A0CF-4697-4A57-978B-C6F7DFB56704}"
+    },
+    {
+      "sheet": "hr",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{E523F8B3-48D5-4AEC-8361-00F1A69C30F7}"
+    },
+    {
+      "sheet": "hr (hh)",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{BE44FF3F-C7CD-40F1-AF19-8F71E921DC86}"
+    },
+    {
+      "sheet": "hr (hh) (sex)",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{8D0D4ED4-1733-4F88-A56D-0B8702F522DE}"
+    },
+    {
+      "sheet": "hr (մաՐԶ) (sex) (2)",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{27120547-0722-423B-970C-33A32D102CA5}"
+    },
+    {
+      "sheet": "նեղ մասնագ",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{802074C1-7FC9-42A8-8148-7C1849E638D6}"
+    },
+    {
+      "sheet": "նեղ մասնագ (hh)",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{5FFCA934-728C-40AA-BE3B-3CBD9FBFFF3C}"
+    },
+    {
+      "sheet": "bads and hosp",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{41CBB0A1-438F-4FD8-ADAA-2B8638474676}"
+    },
+    {
+      "sheet": "bads and hosp (hh)",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{55517F90-C3AB-441E-8128-F2B747C82E9B}"
+    },
+    {
+      "sheet": "ՀՀ",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "main",
+        "bads and hosp (hh)",
+        "հոսպ (hh)",
+        "hr (hh)",
+        "նեղ մասնագ (hh)",
+        "hr (hh) (sex)"
+      ],
+      "windowId": "{BFB5FDBD-4F9E-412D-9370-767EFE21A4D9}"
+    },
+    {
+      "sheet": "Մարզ",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "marz",
+        "հոսպ (մարզ)",
+        "hr",
+        "bads and hosp",
+        "նեղ մասնագ",
+        "hr (մաՐԶ) (sex) (2)"
+      ],
+      "windowId": "{A1CB72B7-EAE3-413A-8DC2-5878F6B35A7E}"
+    }
+  ],
+  "parameters": [],
+  "filters": {
+    "bads and hosp (hh)": [],
+    "hr (hh)": [],
+    "hr (hh) (sex)": [],
+    "main": [],
+    "հոսպ (hh)": [],
+    "նեղ մասնագ (hh)": [],
+    "bads and hosp": [],
+    "marz": [
+      {
+        "column": "Մարզ (Kadrer)",
+        "ordinal": 0,
+        "values": [
+          "Արագածոտն",
+          "Արարատ",
+          "Արմավիր",
+          "Գեղարքունիք",
+          "Երևան",
+          "Լոռի",
+          "Կոտայք",
+          "Շիրակ",
+          "Սյունիք",
+          "Վայոց Ձոր",
+          "Տավուշ"
+        ],
+        "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+        "selection": [
+          "Տավուշ"
+        ],
+        "selectionAlt": [
+          {
+            "fn": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+            "columnFullNames": [
+              "[Մարզ (Kadrer)]"
+            ],
+            "domainTables": [
+              {
+                "label": "Արագածոտն"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "նեղ մասնագ": [],
+    "hr (մաՐԶ) (sex) (2)": [],
+    "հոսպ (մարզ)": [],
+    "hr": []
+  },
+  "visible_sheets": [
+    "ՀՀ",
+    "main",
+    "marz",
+    "հոսպ (մարզ)",
+    "հոսպ (hh)",
+    "hr",
+    "hr (hh)",
+    "hr (hh) (sex)",
+    "hr (մաՐԶ) (sex) (2)",
+    "նեղ մասնագ",
+    "նեղ մասնագ (hh)",
+    "bads and hosp",
+    "bads and hosp (hh)",
+    "Մարզ"
+  ],
+  "workbook_last_published_at": "2026-10-30T08:07:18.641Z"
+}

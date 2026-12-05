@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_initial_04_003",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Cardiovascular diseases",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 11,
+  "commands": [
+    {
+      "worksheet_name": "mah map",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+      "column": "Պատճառներ",
+      "selected_value": "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases",
+      "local_path": "data/raw/tableau/blog-page/states/filter_initial_04_003/filter_commands/000.json",
+      "sha256": "249c1f89774154f95319aae1a6def0368c2c0656e7ecc571cad84bce60b9e13f"
+    }
+  ],
+  "target_worksheet_name": "mah map",
+  "selection": [
+    {
+      "column": "Պատճառներ",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+      "value": "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
+    }
+  ]
+}

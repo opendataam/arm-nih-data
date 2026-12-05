@@ -1,0 +1,156 @@
+{
+  "source_id": "blog-page_20",
+  "fetched_at": "2026-12-05T08:37:24.706072+00:00",
+  "tableau_url": "https://public.tableau.com/shared/PTW4ZY6K4",
+  "config_path": "data/raw/tableau/blog-page_20/config.json",
+  "config_sha256": "31a74058d5ada80922a9b9e4b83a4fcee997eeb41fef0a3168b9c6c2b80ffeae",
+  "bootstrap_path": "data/raw/tableau/blog-page_20/bootstrap.txt",
+  "bootstrap_sha256": "e72bc0c1ad87f98d2fde7620138a76645ac6f11f5ce312ac9ba51a4e1ae96184",
+  "response_headers": {
+    "x-tsi-request-id": "6bafe33fab9840a648150e6c6b59d455, axPNQ2dzgHBaKhhAkVnZ2AAAAKE",
+    "x-b3-traceid": "b992375706ba4dac920b3b2ec5cfc29b"
+  },
+  "state_count": 1,
+  "worksheet_count": 3,
+  "row_count": 59,
+  "states": [
+    {
+      "state_id": "initial",
+      "extraction_method": "initial",
+      "dashboard_name": "Dashboard 1",
+      "parent_state_id": null,
+      "worksheet_count": 3,
+      "row_count": 59,
+      "commands": []
+    }
+  ],
+  "worksheets": [
+    {
+      "source_id": "blog-page_20",
+      "state_id": "initial",
+      "worksheet_index": 0,
+      "worksheet_name": "2021",
+      "row_count": 11,
+      "column_count": 7,
+      "columns": [
+        "Հիվանդություն-alias",
+        "Մարզ-alias",
+        "ը․ բ. ա-alias",
+        "ը․ հ. ա-alias",
+        "կ․ա․ա․ բ. ա-alias",
+        "կ․ա․ա․ հ. ա-alias",
+        "SUM(ը․ բ. ա)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_20/states/initial/worksheets/000_2021.json",
+      "sha256": "652999ae7b71df0c23da92e704bbbd774f9f98820e9aedf4903104475d65ef4b",
+      "filters": [
+        {
+          "column": "Մարզ",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "globalFieldName": "[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Մարզ:nk]",
+          "selection": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush",
+            "all"
+          ],
+          "selectionAlt": []
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page_20",
+      "state_id": "initial",
+      "worksheet_index": 1,
+      "worksheet_name": "deads",
+      "row_count": 16,
+      "column_count": 7,
+      "columns": [
+        "Թվ-value",
+        "Թվ-alias",
+        "Թվ-[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Թվ:qk]-value",
+        "Թվ-[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Թվ:qk]-alias",
+        "բ․ա-alias",
+        "հ․ա-value",
+        "հ․ա-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_20/states/initial/worksheets/001_deads.json",
+      "sha256": "2fa0bfa8ad0a59947f4322a6838880058c3c2a4cc8b5ee5e39e37eb15a4ad4b8",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_20",
+      "state_id": "initial",
+      "worksheet_index": 2,
+      "worksheet_name": "ըստ թվականների",
+      "row_count": 32,
+      "column_count": 11,
+      "columns": [
+        "Արժեքը/Value-value",
+        "Արժեքը/Value-alias",
+        "Արժեքը/Value-[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Արժեքը:nk]-value",
+        "Արժեքը/Value-[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Արժեքը:nk]-alias",
+        "Թվական-value",
+        "Թվական-alias",
+        "Թվական-[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Թվական:qk]-value",
+        "Թվական-[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Թվական:qk]-alias",
+        "բ. ա-alias",
+        "հ. ա-value",
+        "հ. ա-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_20/states/initial/worksheets/002_ըստ_թվականների.json",
+      "sha256": "a57140d986d0d15b3222c15f6e263853812c8efcdf1aba05b3d950b86ab5dc14",
+      "filters": [
+        {
+          "column": "Արժեքը/Value",
+          "ordinal": 0,
+          "values": [
+            "Ընդամենը/ Prevalence of diseases",
+            "Կյանքում առաջին անգամ/Incidence of diseases"
+          ],
+          "globalFieldName": "[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Արժեքը:nk]",
+          "selection": [
+            "Ընդամենը/ Prevalence of diseases",
+            "Կյանքում առաջին անգամ/Incidence of diseases",
+            "all"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Արժեքը:nk]",
+              "columnFullNames": [
+                "[Արժեքը/Value]"
+              ],
+              "domainTables": [
+                {
+                  "isSelected": true,
+                  "label": "Ընդամենը/ Prevalence of diseases"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

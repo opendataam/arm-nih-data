@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_00_073",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "commands": [
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Սյունիք/ Syunik",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_073/filter_commands/000.json",
+      "sha256": "2d8dbfba7a5790c3ae1d5956b41f039d2015e733bd65ce99dfa79455f9bd888d"
+    },
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Արգանդի վզիկի/ Cervix",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_073/filter_commands/001.json",
+      "sha256": "9f8d4c05cebca75813db7ebca0a1ea663e0b93c904bf890c3c26a89ee69a68ea"
+    }
+  ],
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Սյունիք/ Syunik"
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Արգանդի վզիկի/ Cervix"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "sheet_name": "Dashboard 1",
+  "sheets": [
+    {
+      "sheet": "ըստ թվականների",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{A410AC49-D53D-49CB-8932-3A773417D502}"
+    },
+    {
+      "sheet": "2021",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{F493B9FE-CE49-4A59-BEF5-E42AF32D7497}"
+    },
+    {
+      "sheet": "deads",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{F20E6EE1-211A-4B73-8D24-D39E598177BD}"
+    },
+    {
+      "sheet": "Dashboard 1",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "ըստ թվականների",
+        "2021",
+        "deads"
+      ],
+      "windowId": "{5BE3CDD9-F919-4AEC-9B71-038D21819185}"
+    }
+  ],
+  "parameters": [],
+  "filters": {
+    "2021": [
+      {
+        "column": "Մարզ",
+        "ordinal": 0,
+        "values": [
+          "Արագածոտն/Aragatsotn",
+          "Արարատ/Ararat",
+          "Արմավիր/Armavir",
+          "Գեղարքունիք/Gegharqunik",
+          "Երևան/Yerevan",
+          "Լոռի/Lori",
+          "Կոտայք/Kotayk",
+          "Շիրակ/Shirak",
+          "Սյունիք/Syunik",
+          "Վայոց Ձոր/Vayots Dzor",
+          "Տավուշ/Tavush"
+        ],
+        "globalFieldName": "[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Մարզ:nk]",
+        "selection": [
+          "Արագածոտն/Aragatsotn",
+          "Արարատ/Ararat",
+          "Արմավիր/Armavir",
+          "Գեղարքունիք/Gegharqunik",
+          "Երևան/Yerevan",
+          "Լոռի/Lori",
+          "Կոտայք/Kotayk",
+          "Շիրակ/Shirak",
+          "Սյունիք/Syunik",
+          "Վայոց Ձոր/Vayots Dzor",
+          "Տավուշ/Tavush",
+          "all"
+        ],
+        "selectionAlt": []
+      }
+    ],
+    "deads": [],
+    "ըստ թվականների": [
+      {
+        "column": "Արժեքը/Value",
+        "ordinal": 0,
+        "values": [
+          "Ընդամենը/ Prevalence of diseases",
+          "Կյանքում առաջին անգամ/Incidence of diseases"
+        ],
+        "globalFieldName": "[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Արժեքը:nk]",
+        "selection": [
+          "Ընդամենը/ Prevalence of diseases",
+          "Կյանքում առաջին անգամ/Incidence of diseases",
+          "all"
+        ],
+        "selectionAlt": [
+          {
+            "fn": "[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Արժեքը:nk]",
+            "columnFullNames": [
+              "[Արժեքը/Value]"
+            ],
+            "domainTables": [
+              {
+                "isSelected": true,
+                "label": "Ընդամենը/ Prevalence of diseases"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "visible_sheets": [
+    "Dashboard 1",
+    "ըստ թվականների",
+    "2021",
+    "deads"
+  ],
+  "workbook_last_published_at": "2026-08-12T07:04:50.719Z"
+}

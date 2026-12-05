@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_initial_03_001",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 22,
+  "commands": [
+    {
+      "worksheet_name": "ըստ մարզի եւ տեսակի",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Արգանդի վզիկի/ Cervix",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_03_001/filter_commands/000.json",
+      "sha256": "5a724731301b1066f1087f8d47fbdd234dca7e9eebf6fe2ba908f19a20c24961"
+    }
+  ],
+  "target_worksheet_name": "ըստ մարզի եւ տեսակի",
+  "selection": [
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Արգանդի վզիկի/ Cervix"
+    }
+  ]
+}

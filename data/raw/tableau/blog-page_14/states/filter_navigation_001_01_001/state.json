@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_navigation_001_01_001",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Մարզ",
+  "parent_state_id": "navigation_001",
+  "worksheet_count": 1,
+  "row_count": 1,
+  "commands": [
+    {
+      "worksheet_name": "marz",
+      "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+      "column": "Մարզ (Kadrer)",
+      "selected_value": "Արարատ",
+      "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_001/filter_commands/000.json",
+      "sha256": "101c0755959074ba9dd3f91be767d3e3080441578c7d6fbfa7a91f3c15e93d7f"
+    }
+  ],
+  "target_worksheet_name": "marz",
+  "selection": [
+    {
+      "column": "Մարզ (Kadrer)",
+      "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+      "value": "Արարատ"
+    }
+  ]
+}

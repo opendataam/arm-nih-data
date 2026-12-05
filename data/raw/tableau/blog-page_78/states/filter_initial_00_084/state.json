@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_00_084",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "commands": [
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Վայոց Ձոր/Vayots Dzor",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_084/filter_commands/000.json",
+      "sha256": "3f660bfe1e66a39e0e6ee08d54c0d9ff78f86a6310ecf088f0d1ec475708d594"
+    },
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Հաստ աղիքի/  Colon",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_084/filter_commands/001.json",
+      "sha256": "215b7b47660acf1d190c90aa12368aee8c86f54574750c090caeb5c9042f0a92"
+    }
+  ],
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Վայոց Ձոր/Vayots Dzor"
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Հաստ աղիքի/  Colon"
+    }
+  ]
+}

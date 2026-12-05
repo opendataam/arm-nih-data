@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_initial_05_008",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Dashboard 2",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 4,
+  "commands": [
+    {
+      "worksheet_name": "սակ մարզեր",
+      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+      "selected_value": "Սյունիք",
+      "local_path": "data/raw/tableau/0-2/states/filter_initial_05_008/filter_commands/000.json",
+      "sha256": "ac8ae2bdd03804be3d034529a5197c9a0dc1d173b81c0fe23c400e6a891ad272"
+    }
+  ],
+  "target_worksheet_name": "սակ մարզեր",
+  "selection": [
+    {
+      "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "value": "Սյունիք"
+    }
+  ]
+}

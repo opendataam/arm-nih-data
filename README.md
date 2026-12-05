@@ -1,0 +1,144 @@
+# Armenia NIH health analytics data
+
+**English** | [Հայերեն](README.hy.md) | [Русский](README.ru.md)
+
+A reproducible collector, trilingual [DuckDB](https://duckdb.org/) database and documentation for the Tableau Public dashboards linked from the National Institute of Health of Armenia's [Health Analytics Center](https://nih.am/am/subdivisions/health_analytical_center?block=cucahartak).
+
+The current snapshot covers **15 NIH-linked Blogger pages and 11 canonical Tableau workbooks**. It contains **237 dashboard states**, **389 worksheet snapshots**, **8,224 worksheet rows**, **68,292 lossless source cells** and **41,751 normalized observations**. Annual series cover 2010–2025 or 2020–2025; cross-sectional dashboards retain their published form.
+
+## Deliverables
+
+- `data/arm_nih_data.duckdb` — consolidated database with trilingual labels, normalized observations, exact filter states and source lineage;
+- `data/raw/` — NIH/Blogger HTML, Blogger feed, Tableau configuration/bootstrap responses and normalized worksheet JSON;
+- `data/catalog/` — source and collection manifests with row counts, paths and SHA-256 checksums;
+- `data/translations/` — persistent Armenian–English–Russian translation memory and manually curated terminology;
+- `docs/` — documentation and executable Jupyter notebooks in English, Armenian and Russian.
+
+## Build and query
+
+Python 3.10+ is required. `make install` uses `uv` when available and otherwise creates a standard virtual environment.
+
+```bash
+make install
+make build      # local rebuild from the collected snapshot; no network access
+make qc
+make docs
+make notebook   # execute all three notebooks and save their outputs
+```
+
+For a complete refresh from NIH, Blogger and Tableau:
+
+```bash
+make all        # catalog → fetch → build → translate → build → docs → notebook → snapshot
+```
+
+The fetch stage visits every visible dashboard tab and every published value of partially selected filters, including within-worksheet filter combinations. It does not infer access to the original patient-level data: the database contains the aggregates exposed by the dashboard models.
+
+The committed snapshot combines official English aliases, curated overrides and offline model translations (`model_translations.csv`). For newly discovered missing strings, `make translate` can use the public Google Translate endpoint without credentials. Merged results are stored in `data/translations/labels.csv`. Machine translations are marked in `translation.method` and are not represented as human-reviewed. To refresh the manifest without translating online:
+
+```bash
+PYTHONPATH=src .venv/bin/python -m arm_nih_data translate --offline
+make build
+```
+
+Example query:
+
+```bash
+duckdb data/arm_nih_data.duckdb -readonly -c "
+SELECT period_year, region_en, field_label_en, value_number, alias_text
+FROM v_observation
+WHERE source_id = 'blog-page_21'
+  AND period_year = 2025
+  AND value_number IS NOT NULL
+LIMIT 20"
+```
+
+## Portable snapshots
+
+```bash
+make snapshot
+```
+
+This creates `data/parquet/<object>.parquet` for every table and view, `data/parquet/manifest.json` with schemas, row counts and SHA-256, and `data/arm_nih_data.duckdb.zst` using ZStandard level 19. It also packages `data/release/arm_nih_data-parquet.zip` and `data/release/arm_nih_data-raw.zip`; the raw package includes catalogs and translation memories for offline rebuilding. Every Parquet object passes an exact two-way `EXCEPT ALL` comparison; the compressed stream is decompressed and checked against the DuckDB SHA-256. The `zstd` command-line tool is required (`brew install zstd` on macOS or `apt install zstd` on Debian/Ubuntu).
+
+To restore the working database without a source rebuild:
+
+```bash
+make clean
+make decompress
+make qc
+```
+
+## Main tables and views
+
+| object | contents |
+|---|---|
+| `raw_tableau_cell` | every normalized source cell, with typed value and zero-based row/column coordinates |
+| `observation` | value/alias pairs in long format, with year, region and Armenian source label |
+| `v_observation` | all observations with trilingual labels, filter JSON and source links |
+| `v_default_observation` | initial and directly navigated states only, excluding filter expansions |
+| `v_filter_observation` | additional states collected for individual filter values and combinations |
+| `v_source_inventory` | coverage and row/cell counts for each of the 15 pages |
+| `v_workbook_inventory` | coverage for the 11 canonical workbooks |
+| `meta_state`, `state_filter` | exact dashboard state and selected filter values |
+| `meta_worksheet_snapshot` | worksheet schema, JSON path, row counts and SHA-256 |
+| `dim_field`, `dim_region` | translated Tableau fields and canonical Armenian regions |
+| `translation` | translation method and review flag for every collected Armenian label |
+| `qc_summary` | source cardinality, lossless-cell, filter, year and translation checks |
+
+See the [database guide](docs/en/database.md), [source inventory](docs/en/inventory.md) and [data dictionary](docs/data_dictionary.md).
+
+## Jupyter notebooks
+
+- [English notebook](docs/en/examples.ipynb)
+- [Հայերեն notebook](docs/hy/examples.ipynb)
+- [Русская тетрадь](docs/ru/examples.ipynb)
+
+Each notebook inventories all 15 topics, demonstrates default and filter-state queries, uses numeric observations, years and regions, visualizes selected series, and traces a value to its raw worksheet snapshot. Outputs are stored so the notebooks can be read without running them.
+
+```bash
+make notebook
+make lab           # English notebook (default)
+make lab LANG=ru   # Russian notebook
+make lab LANG=hy   # Armenian notebook
+make lab LANG=all  # all three notebooks in the JupyterLab file browser
+```
+
+## Repository layout
+
+```text
+├── Makefile
+├── pyproject.toml
+├── src/arm_nih_data/
+│   ├── catalog.py       NIH/Blogger discovery and source manifests
+│   ├── tableau.py       current Tableau startSession/bootstrap protocol
+│   ├── fetch.py         atomic snapshots, dashboard tabs and filter combinations
+│   ├── build.py         checksums, normalization and atomic DuckDB rebuild
+│   ├── translations.py  persistent trilingual translation memory
+│   └── docs.py          generated inventories and data dictionary
+├── sql/
+│   ├── schema.sql       tables and catalog comments
+│   └── views.sql        analytical views and quality checks
+├── scripts/
+│   ├── generate_notebooks.py
+│   └── run_notebook.py
+├── data/
+│   ├── catalog/
+│   ├── translations/
+│   ├── raw/
+│   ├── parquet/
+│   ├── arm_nih_data.duckdb
+│   └── arm_nih_data.duckdb.zst
+└── docs/{en,hy,ru}/
+```
+
+## Important caveats
+
+- **Aggregates, not patient records.** The collector preserves measures exposed in Tableau visualizations. It does not claim to reconstruct the original databases behind Tableau.
+- **States are deliberate, not duplicates to discard blindly.** Initial, navigation and filter-value states can repeat a worksheet with different selections. Use `v_default_observation` for the published default view; use `v_filter_observation` and `filter_json` for expanded coverage.
+- **Values retain published conventions.** No unit conversion, percent scaling or recalculation is applied. Numeric strings are parsed only when the entire string is numeric, optionally with comma grouping; ranges and percent-formatted strings remain text.
+- **Year and region are contextual.** A year is derived only from explicit year fields/filters. A single unambiguous year or region in a source row is propagated to its other fields; ambiguous multi-region rows are left unassigned.
+- **Translations are traceable.** `manual_override` is curated, `source_alias_en` comes from Tableau, `model_translation` is the committed offline translation, and `google_en`/`google_ru` would indicate endpoint-generated additions. Verify terminology before official or clinical use.
+- Empty navigation screens are intentional. The new Oncology and CVD workbooks open on navigation pages; their analytical tabs are collected separately.
+
+Data source: National Institute of Health of Armenia and its National Center for Health Statistics and Research, <https://nih.am> and <https://nhiac-armenia.blogspot.com>. Source-data rights remain with the original publisher; no repository code licence has been selected.

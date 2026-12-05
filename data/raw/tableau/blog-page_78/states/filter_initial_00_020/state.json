@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_00_020",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "commands": [
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Արմավիր/ Armavir",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_020/filter_commands/000.json",
+      "sha256": "6ae89befb20e591d175e550a7e804f15f0af51c3be7205f2a2ebfdbfa793d706"
+    },
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Կրծքագեղձի/ Breast",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_020/filter_commands/001.json",
+      "sha256": "b8f3adc76bc3d608fcc3bca8b18bd2a55d7b0417e070d886f6f6aa5ec502de0a"
+    }
+  ],
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Արմավիր/ Armavir"
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Կրծքագեղձի/ Breast"
+    }
+  ]
+}

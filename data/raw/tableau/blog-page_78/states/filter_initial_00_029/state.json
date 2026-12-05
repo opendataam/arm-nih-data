@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_00_029",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "commands": [
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Գեղարքունիք/ Gegharqunik",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_029/filter_commands/000.json",
+      "sha256": "a389158d7329f17ef9036ccf9a7da71a08d9d939beca5b478affaea743569950"
+    },
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Կրծքագեղձի/ Breast",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_029/filter_commands/001.json",
+      "sha256": "eff8c73c97c223777e1d857e14c361b81cc03f4a7383f113cd41d9366a074962"
+    }
+  ],
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Գեղարքունիք/ Gegharqunik"
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Կրծքագեղձի/ Breast"
+    }
+  ]
+}

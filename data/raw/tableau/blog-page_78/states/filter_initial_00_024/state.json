@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_00_024",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "commands": [
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Արմավիր/ Armavir",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_024/filter_commands/000.json",
+      "sha256": "06fd3423bc251b71dd12413c3f1e226f2e02eacad04dee121035451ff8b61ce2"
+    },
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_024/filter_commands/001.json",
+      "sha256": "6e88b334343d2d18984ad000a36a342a100afe49a2db02b0cd82e3e791bb501d"
+    }
+  ],
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Արմավիր/ Armavir"
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung"
+    }
+  ]
+}

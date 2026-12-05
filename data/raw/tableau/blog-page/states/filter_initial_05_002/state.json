@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_initial_05_002",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Cardiovascular diseases",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 11,
+  "commands": [
+    {
+      "worksheet_name": "sex mortlity",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+      "column": "Պատճառներ",
+      "selected_value": "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases",
+      "local_path": "data/raw/tableau/blog-page/states/filter_initial_05_002/filter_commands/000.json",
+      "sha256": "e2aff9da2165ab1354318d8a4a36c9c5114540f6c7e174f45c883f9cfeb2d662"
+    }
+  ],
+  "target_worksheet_name": "sex mortlity",
+  "selection": [
+    {
+      "column": "Պատճառներ",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+      "value": "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases"
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "sheet_name": "Հոսպիտալացման վերլուծություն",
+  "sheets": [
+    {
+      "sheet": "Սրտանոթային համակարգի հիվանդությունների վերլուծություն",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{043A4584-7360-46C3-AD6E-0F22E3D09A5A}"
+    },
+    {
+      "sheet": "Ծանոթագրություն",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{980E02EF-6526-470A-897B-2E1F8C2D31BC}"
+    },
+    {
+      "sheet": "Կյանքում առաջին անգամ ախտորոշումներ",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "Firsttime_Main table"
+      ],
+      "windowId": "{E288948E-7935-48B4-A9C7-6D57608A9AB7}"
+    },
+    {
+      "sheet": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "marz",
+        "year_sex",
+        "pie"
+      ],
+      "windowId": "{40C2476C-41C6-4CDF-BF14-CB4D9A41DDDB}"
+    },
+    {
+      "sheet": "Բուժում ստացող պացիենտներ",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "TOtal_CVD"
+      ],
+      "windowId": "{C4B4A9FD-8D4E-416D-A126-63B38024702B}"
+    },
+    {
+      "sheet": "Բուժում ստացող պացիենտների վերլուծություն",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "cure_date",
+        "cure icon",
+        "cure_patients",
+        "cure_diff",
+        "cure_date -1",
+        "cure icon (2)",
+        "cure_patients -1",
+        "cure_diff -1",
+        "cure_date -2",
+        "cure icon (3)",
+        "cure_patients -2",
+        "cure_diff -2",
+        "cure_map",
+        "agexdisease"
+      ],
+      "windowId": "{3B65E908-D6BF-436C-9C1D-42EC3B2C09DD}"
+    },
+    {
+      "sheet": "Մահացություններ",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "deathstotal"
+      ],
+      "windowId": "{255B095A-57F4-4161-948A-DA0C6342FE00}"
+    },
+    {
+      "sheet": "Մահացությունների վերլուծություն",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "deaths_years",
+        "deathage",
+        "deathstable"
+      ],
+      "windowId": "{B8E6C13A-0A03-4647-B8A9-B046687C95B3}"
+    },
+    {
+      "sheet": "Հոսպիտալացումներ",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "Hospit_maintable"
+      ],
+      "windowId": "{E39B7A6F-A0F5-4F50-8939-1B5E263645F2}"
+    },
+    {
+      "sheet": "Հոսպիտալացման վերլուծություն",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "hospit_map",
+        "hospit_deathvscure",
+        "hospit_by year"
+      ],
+      "windowId": "{E5B2096B-D033-4246-90CC-3B8E7FFF4E1E}"
+    },
+    {
+      "sheet": "Firsttime_Main table",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{2637F6E8-4C0A-4EF9-8B8D-23A5A5B90A18}"
+    },
+    {
+      "sheet": "Hospit_maintable",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{C693D4DF-A290-4E13-9C3D-254418D6B7BF}"
+    },
+    {
+      "sheet": "TOtal_CVD",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{B114F14F-6050-4F11-9712-D3253DE4EEAC}"
+    },
+    {
+      "sheet": "agexdisease",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{EE34A9C5-9C02-4C30-AF49-110691B7541F}"
+    },
+    {
+      "sheet": "cure icon",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{ACCD3882-4C11-404D-9643-445C4C3DE59B}"
+    },
+    {
+      "sheet": "cure icon (2)",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{EC531F6F-12F9-4D9B-B976-6EF419CE1C80}"
+    },
+    {
+      "sheet": "cure icon (3)",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{123707F5-03CB-4E65-90BF-A5155A5654CA}"
+    },
+    {
+      "sheet": "cure_date",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{CD9C2B4C-147A-4368-8FA4-F5D96E0DBFE2}"
+    },
+    {
+      "sheet": "cure_date -1",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{C1CDFC7F-5276-455F-BC8A-F244CCC08DC8}"
+    },
+    {
+      "sheet": "cure_date -2",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{E9BE1F2A-60A1-4E2F-A4AB-FA112EC5C2E8}"
+    },
+    {
+      "sheet": "cure_diff",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{E7A55AE5-F866-4874-B0D6-326C64698992}"
+    },
+    {
+      "sheet": "cure_diff -1",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{CDAE92B8-4944-4599-9E40-7BF6BD737416}"
+    },
+    {
+      "sheet": "cure_diff -2",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{8AEB2072-278F-46D4-B314-71CB3128BBB5}"
+    },
+    {
+      "sheet": "cure_map",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{3E3F93EF-F361-46A7-B53D-F1F181E9367B}"
+    },
+    {
+      "sheet": "cure_marz bac",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{C3A805D9-5B8C-4025-8EF8-CC1B5E731E13}"
+    },
+    {
+      "sheet": "cure_patients",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{40AB7B1A-F255-4C01-9AA7-DD2D5FC983F8}"
+    },
+    {
+      "sheet": "cure_patients -1",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{893121FC-3607-42F5-B449-D60D34A1B1BC}"
+    },
+    {
+      "sheet": "cure_patients -2",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{0FE11F45-6249-4698-BB7D-832EBCF5F7AB}"
+    },
+    {
+      "sheet": "deathage",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{945B4F2D-DC67-452F-AC6E-7FD92236CC71}"
+    },
+    {
+      "sheet": "deaths_years",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{92218A21-BD47-4C4C-AC81-7A674CAA31A3}"
+    },
+    {
+      "sheet": "deathstable",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{62AAAD6C-7F27-41F6-9903-E049519B6AB6}"
+    },
+    {
+      "sheet": "deathstotal",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{A68007D2-108A-46E4-943F-A85AE414DF21}"
+    },
+    {
+      "sheet": "hospit_by year",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{3FED9811-A4C8-404B-A4A1-0F09476ADF9D}"
+    },
+    {
+      "sheet": "hospit_deathvscure",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{C77E9B65-B82E-470C-B806-6CB55393D0A6}"
+    },
+    {
+      "sheet": "hospit_map",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{4F50B848-9419-4CAA-A717-4500A760D265}"
+    },
+    {
+      "sheet": "marz",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{5C07D83B-72A1-425C-BBB6-87F2F2B357A7}"
+    },
+    {
+      "sheet": "pie",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{F62D9750-258A-489C-81AA-BE052728FC81}"
+    },
+    {
+      "sheet": "year_sex",
+      "isDashboard": false,
+      "isVisible": false,
+      "namesOfSubsheets": [],
+      "windowId": "{61B25DBC-497C-4B5B-99F0-3C4E6A1F85E5}"
+    }
+  ],
+  "parameters": [
+    {
+      "column": "Ընտրել տարին",
+      "values": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "parameterName": "[Parameters].[Parameter 1]"
+    }
+  ],
+  "filters": {
+    "Firsttime_Main table": [],
+    "marz": [
+      {
+        "column": "Հմդ 10",
+        "ordinal": 0,
+        "values": [
+          "-",
+          "I00-I02",
+          "I05-I09",
+          "I10-I13",
+          "I20",
+          "I21",
+          "I22",
+          "I47",
+          "I48",
+          "I49",
+          "I60-I62",
+          "I63",
+          "I64",
+          "I65-I66"
+        ],
+        "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:ՀՄԴ 10:nk]",
+        "selection": [
+          "-",
+          "I00-I02",
+          "I05-I09",
+          "I10-I13",
+          "I20",
+          "I21",
+          "I22",
+          "I47",
+          "I48",
+          "I49",
+          "I60-I62",
+          "I63",
+          "I64",
+          "I65-I66",
+          "all"
+        ],
+        "selectionAlt": [
+          {
+            "fn": "[federated.083dxr80authxk13danut07wkm9k].[none:ՀՄԴ 10:nk]",
+            "columnFullNames": [
+              "[Հմդ 10]"
+            ],
+            "domainTables": [
+              {
+                "isSelected": true,
+                "label": "-"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "column": "Հիվանդություն",
+        "ordinal": 0,
+        "values": [
+          "Գերճնշումային հիվանդություններ",
+          "Դասի այլ հիվանդություններ",
+          "Ընդամենը",
+          "Ինսուլտ` չճշտված, որպես արյունազեղում կամ ինֆարկտ՝ արյունազեղում կամ ինֆարկտ",
+          "Կրծքահեղձուկ (ստենոկարդիա)",
+          "Նախասրտի շողացում (ֆիբրիլացիա)և նախասրտերի թրթռում",
+          "Նոպայաձև հաճպարոքսիզմալ տախիկարդիա)",
+          "Ուղեղի արյունազեղում",
+          "Ուղեղի ինֆարկտ",
+          "Ուղեղի ինֆարկտ չառաջացնող` նախաուղեղայյին և ուղեղային զարկերակների խցանում և նեղացում",
+          "Սուր ռևմատիկ տենդ",
+          "Սրտամկանի կրկնակի ինֆարկտ",
+          "Սրտամկանի սուր ինֆարկտ",
+          "Սրտային ռիթմի այլ խանգարումներ",
+          "Սրտի քրոնիկ ռևմատիկ հիվանդություններ"
+        ],
+        "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+        "selection": [
+          "Գերճնշումային հիվանդություններ",
+          "Դասի այլ հիվանդություններ",
+          "Ընդամենը",
+          "Ինսուլտ` չճշտված, որպես արյունազեղում կամ ինֆարկտ՝ արյունազեղում կամ ինֆարկտ",
+          "Կրծքահեղձուկ (ստենոկարդիա)",
+          "Նախասրտի շողացում (ֆիբրիլացիա)և նախասրտերի թրթռում",
+          "Նոպայաձև հաճպարոքսիզմալ տախիկարդիա)",
+          "Ուղեղի արյունազեղում",
+          "Ուղեղի ինֆարկտ",
+          "Ուղեղի ինֆարկտ չառաջացնող` նախաուղեղայյին և ուղեղային զարկերակների խցանում և նեղացում",
+          "Սուր ռևմատիկ տենդ",
+          "Սրտամկանի կրկնակի ինֆարկտ",
+          "Սրտամկանի սուր ինֆարկտ",
+          "Սրտային ռիթմի այլ խանգարումներ",
+          "Սրտի քրոնիկ ռևմատիկ հիվանդություններ",
+          "all"
+        ],
+        "selectionAlt": [
+          {
+            "fn": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+            "columnFullNames": [
+              "[Հիվանդություն]"
+            ],
+            "domainTables": [
+              {
+                "label": "Գերճնշումային հիվանդություններ"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "column": "Սեռը",
+        "ordinal": 0,
+        "values": [
+          "-",
+          "արական",
+          "իգական"
+        ],
+        "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Սեռը:nk]",
+        "selection": [
+          "-",
+          "արական",
+          "իգական",
+          "all"
+        ],
+        "selectionAlt": [
+          {
+            "fn": "[federated.083dxr80authxk13danut07wkm9k].[none:Սեռը:nk]",
+            "columnFullNames": [
+              "[Սեռը]"
+            ],
+            "domainTables": [
+              {
+                "isSelected": true,
+                "label": "-"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "column": "Տարիքային Խումբ",
+        "ordinal": 0,
+        "values": [
+          "0-14",
+          "15-17",
+          "18-24",
+          "25-39",
+          "40-49",
+          "50-59",
+          "60-65",
+          "65 +"
+        ],
+        "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Տարիքային խումբ:nk]",
+        "selection": [
+          "0-14",
+          "15-17",
+          "18-24",
+          "25-39",
+          "40-49",
+          "50-59",
+          "60-65",
+          "65 +",
+          "all"
+        ],
+        "selectionAlt": [
+          {
+            "fn": "[federated.083dxr80authxk13danut07wkm9k].[none:Տարիքային խումբ:nk]",
+            "columnFullNames": [
+              "[Տարիքային Խումբ]"
+            ],
+            "domainTables": [
+              {
+                "isSelected": true,
+                "label": "0-14"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "year_sex": [],
+    "pie": [],
+    "TOtal_CVD": [],
+    "cure_patients": [],
+    "cure_diff": [],
+    "cure icon": [],
+    "cure_date -1": [],
+    "cure icon (2)": [],
+    "cure_patients -1": [],
+    "cure_diff -1": [],
+    "cure_date -2": [],
+    "cure icon (3)": [],
+    "cure_patients -2": [],
+    "cure_diff -2": [],
+    "cure_map": [],
+    "agexdisease": [],
+    "cure_date": [],
+    "deathstotal": [],
+    "deaths_years": [],
+    "deathage": [],
+    "deathstable": [],
+    "Hospit_maintable": [],
+    "hospit_by year": [],
+    "hospit_map": [],
+    "hospit_deathvscure": []
+  },
+  "visible_sheets": [
+    "Սրտանոթային համակարգի հիվանդությունների վերլուծություն",
+    "Ծանոթագրություն",
+    "Կյանքում առաջին անգամ ախտորոշումներ",
+    "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "Բուժում ստացող պացիենտներ",
+    "Բուժում ստացող պացիենտների վերլուծություն",
+    "Մահացություններ",
+    "Մահացությունների վերլուծություն",
+    "Հոսպիտալացումներ",
+    "Հոսպիտալացման վերլուծություն"
+  ],
+  "workbook_last_published_at": "2026-09-09T09:10:26.012Z"
+}

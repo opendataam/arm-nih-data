@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_01_020",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 9,
+  "commands": [
+    {
+      "worksheet_name": "2021 (2)",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+      "column": "Արժեք",
+      "selected_value": "հ. ա/ r. v.",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_01_020/filter_commands/000.json",
+      "sha256": "8840a9c1daa9f77e45e3465816c11f2984726c6d044ffed98263dd7aa81f3234"
+    },
+    {
+      "worksheet_name": "2021 (2)",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Վայոց Ձոր/Vayots Dzor",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_01_020/filter_commands/001.json",
+      "sha256": "ff193036edae24adb5ebabe3b2f3069ec17d2d442177dfba463197c8f1f6d3ea"
+    }
+  ],
+  "target_worksheet_name": "2021 (2)",
+  "selection": [
+    {
+      "column": "Արժեք",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+      "value": "հ. ա/ r. v."
+    },
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Վայոց Ձոր/Vayots Dzor"
+    }
+  ]
+}

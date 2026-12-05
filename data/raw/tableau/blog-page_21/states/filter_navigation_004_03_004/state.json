@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_navigation_004_03_004",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
+  "parent_state_id": "navigation_004",
+  "worksheet_count": 1,
+  "row_count": 390,
+  "commands": [
+    {
+      "worksheet_name": "types and cures",
+      "global_field_name": "[federated.1biy45s1baduz11259ep91npvafi].[yr:Տարեթիվ:ok]",
+      "column": "YEAR(Տարեթիվ)",
+      "selected_value": 2024,
+      "local_path": "data/raw/tableau/blog-page_21/states/filter_navigation_004_03_004/filter_commands/000.json",
+      "sha256": "f7432d1dbd3cfaf5818f6e48fb485cdd73bf16e1d450269e32791dc120fa1750"
+    }
+  ],
+  "target_worksheet_name": "types and cures",
+  "selection": [
+    {
+      "column": "YEAR(Տարեթիվ)",
+      "global_field_name": "[federated.1biy45s1baduz11259ep91npvafi].[yr:Տարեթիվ:ok]",
+      "value": 2024
+    }
+  ]
+}

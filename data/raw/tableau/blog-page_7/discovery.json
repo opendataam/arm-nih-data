@@ -1,0 +1,162 @@
+{
+  "sheet_name": "ՇԴ-Դ",
+  "sheets": [
+    {
+      "sheet": "ՇԴ",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{002519B0-7103-45D9-8CFF-E5C4367F4BED}"
+    },
+    {
+      "sheet": "ՇԴ մահեր",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{55CDF4B1-E7C7-4454-9126-8E935EC5F969}"
+    },
+    {
+      "sheet": "մարզեր (2)",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{D582856B-1BEF-4DA7-8B60-7E94E3F2931C}"
+    },
+    {
+      "sheet": "մարզեր (3)",
+      "isDashboard": false,
+      "isVisible": true,
+      "namesOfSubsheets": [],
+      "windowId": "{48259D1E-1282-480B-8D2B-2EEA82959D71}"
+    },
+    {
+      "sheet": "ՇԴ-Դ",
+      "isDashboard": true,
+      "isVisible": true,
+      "namesOfSubsheets": [
+        "ՇԴ",
+        "ՇԴ մահեր",
+        "մարզեր (2)",
+        "մարզեր (3)"
+      ],
+      "windowId": "{CB2AFCFB-ABE1-4B41-9E7D-EA913F2E7C76}"
+    }
+  ],
+  "parameters": [],
+  "filters": {
+    "ՇԴ": [],
+    "ՇԴ մահեր": [],
+    "մարզեր (2)": [
+      {
+        "column": "Արժեք (ՇԴ մարզեր)",
+        "ordinal": 169,
+        "values": [
+          "Ընդամենը",
+          "Կյանքում առաջին անգամ"
+        ],
+        "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+        "selection": [
+          "Ընդամենը",
+          "Կյանքում առաջին անգամ",
+          "all"
+        ],
+        "selectionAlt": []
+      },
+      {
+        "column": "Ընդ․",
+        "ordinal": 167,
+        "values": [
+          "բ․ա․",
+          "հ․ա․"
+        ],
+        "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+        "selection": [
+          "հ․ա․"
+        ],
+        "selectionAlt": [
+          {
+            "fn": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+            "columnFullNames": [
+              "[Ընդ․]"
+            ],
+            "domainTables": [
+              {
+                "label": "բ․ա․"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "մարզեր (3)": [
+      {
+        "column": "Արժեք (ՇԴ մարզեր)",
+        "ordinal": 0,
+        "values": [
+          "Ընդամենը",
+          "Կյանքում առաջին անգամ"
+        ],
+        "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+        "selection": [
+          "Ընդամենը",
+          "Կյանքում առաջին անգամ",
+          "all"
+        ],
+        "selectionAlt": [
+          {
+            "fn": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+            "columnFullNames": [
+              "[Արժեք (ՇԴ մարզեր)]"
+            ],
+            "domainTables": [
+              {
+                "isSelected": true,
+                "label": "Ընդամենը"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "column": "Ընդ․",
+        "ordinal": 0,
+        "values": [
+          "բ․ա․",
+          "հ․ա․"
+        ],
+        "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+        "selection": [
+          "բ․ա․",
+          "հ․ա․",
+          "all"
+        ],
+        "selectionAlt": [
+          {
+            "fn": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+            "columnFullNames": [
+              "[Ընդ․]"
+            ],
+            "domainTables": [
+              {
+                "isSelected": true,
+                "label": "բ․ա․"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "visible_sheets": [
+    "ՇԴ-Դ",
+    "ՇԴ",
+    "ՇԴ մահեր",
+    "մարզեր (2)",
+    "մարզեր (3)",
+    "ՆՅ",
+    "ՆՅ մահ",
+    "ՆՅ մարզեր",
+    "ՆՅ–դ"
+  ],
+  "workbook_last_published_at": "2026-08-13T08:33:02.976Z"
+}

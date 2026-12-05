@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_00_002",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "commands": [
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Արագածոտն/ Aragatsotn",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_002/filter_commands/000.json",
+      "sha256": "edcc6ff2dd30b1aed2fdfb38c297babb824d7311548733df85a073e4538092f1"
+    },
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Կրծքագեղձի/ Breast",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_002/filter_commands/001.json",
+      "sha256": "5b79396f4a6039f19b75295cedcc60fd657115b8e219a49db697f42f5ab4127e"
+    }
+  ],
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Արագածոտն/ Aragatsotn"
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Կրծքագեղձի/ Breast"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_00_091",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "commands": [
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Տավուշ/ Tavush",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_091/filter_commands/000.json",
+      "sha256": "ed05da96b50d804026f5ceeaa1ee9fb1e44b7fcc5cbea82260edf382a8a98a65"
+    },
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Արգանդի վզիկի/ Cervix",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_091/filter_commands/001.json",
+      "sha256": "0178f887fae87db9bac3dc0f1581c81bfdaced305ac9a62028bf56ad48c46a65"
+    }
+  ],
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Տավուշ/ Tavush"
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Արգանդի վզիկի/ Cervix"
+    }
+  ]
+}

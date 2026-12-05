@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_initial_07_006",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Dashboard 1",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 8,
+  "commands": [
+    {
+      "worksheet_name": "սնւցւմը ",
+      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Կոտայք",
+      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_006/filter_commands/000.json",
+      "sha256": "ff4dd21c0f155f2c2752dc08bd5698dcc877fc01bbc36cfc248bfc5c5f2fecbd"
+    }
+  ],
+  "target_worksheet_name": "սնւցւմը ",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+      "value": "Կոտայք"
+    }
+  ]
+}

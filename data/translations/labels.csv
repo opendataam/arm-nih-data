@@ -1,0 +1,616 @@
+text_id,hy,en,ru,method,reviewed
+translation_114f6f431e797a31,% of Total Պացիենտ along Table (Across),% of total patients along table (across),% от общего числа пациентов по таблице (поперёк),manual_override,true
+translation_7fc9853d97415d2b,(էսենցիալ) առաջնային զարկերակային գերճնշում,Essential (primary) arterial hypertension,Эссенциальная (первичная) артериальная гипертензия,model_translation,false
+translation_95f1ae2bdc3ebc9b,0 – 14 տարեկան ներառյալ/ From 0 to 14 years old inclusive,From 0 to 14 years old inclusive,В возрасте 0-14 лет включительно,model_translation+source_alias_en,false
+translation_ef7a1945cc904b51,0-14 տարեկան երեխաներ,Children aged 0-14 years,Дети в возрасте 0-14 лет,model_translation,false
+translation_71a8ade4094429cf,0-2 Տ (Մարզեր),0-2 years (regions),0-2 года (регионы),model_translation,false
+translation_95c8e17e8f19d969,0-2 Տարեկան,0-2 years,0-2 года,model_translation,false
+translation_bb22f05535695988,0-2 Տարեկան (Սակավարյունություն Մարզեր),"0-2 years (anemia, regions)","0-2 года (анемия, регионы)",model_translation,false
+translation_0c7244361b5d7a2a,0-2 տարեկան երեխաների հեմոգլոբինի հետազոտության արդյունքները Hemoglobin testing results among children aged 0-2 years,Hemoglobin testing results in children aged 0-2 years,Результаты исследования гемоглобина у детей в возрасте 0-2 лет,manual_override,true
+translation_91557dbc37d65559,0-2 տարեկան երեխաների սնուցման կարգավիճակը Nutritional status among children aged 0-2 years,Nutritional status of children aged 0-2 years,Состояние питания детей в возрасте 0-2 лет,manual_override,true
+translation_981a4e4ea76bcf63,1-ին եռմս.,1st trimester,1-й триместр,manual_override,true
+translation_3afacb6034449adb,15 տարեկան և բարձր/ 15 years and older,15 years and older,15 лет и старше,model_translation+source_alias_en,false
+translation_ac5803c905171b39,15-17 տարեկան երեխաներ,Children aged 15-17 years,Дети в возрасте 15-17 лет,model_translation,false
+translation_cc9e4523daaa3b15,2010թ,2010,2010,model_translation,false
+translation_411759787d7c16bc,2011թ,2011,2011,model_translation,false
+translation_8a826e8520bba4bd,2012թ,2012,2012,model_translation,false
+translation_fc84d358bba3892a,2013թ,2013,2013,model_translation,false
+translation_406ef744309d386a,2014թ,2014,2014,model_translation,false
+translation_18b57a0cdeeb3172,2015թ,2015,2015,model_translation,false
+translation_79406f450c4199ef,2016թ,2016,2016,model_translation,false
+translation_a6ba4b5b454e7d62,2017թ,2017,2017,model_translation,false
+translation_fb30226da48c94d0,2018թ,2018,2018,model_translation,false
+translation_918a49d18a0fc32b,2019թ,2019,2019,model_translation,false
+translation_f8081e0300954f83,2020թ,2020,2020,model_translation,false
+translation_5e1993e3686e5a45,2021թ,2021,2021,model_translation,false
+translation_2f57f46620b7cb02,2022թ,2022,2022,model_translation,false
+translation_9712116f06090fa8,2023թ,2023,2023,model_translation,false
+translation_2dee04324a1a90a7,2024թ,2024,2024,model_translation,false
+translation_e72a1010a2a6685e,2025թ,2025,2025,model_translation,false
+translation_90f86f4bf2398438,3 ամյա,3-year,3-летний,model_translation,false
+translation_0c993be6468b675d,85 և բարձր,85 and older,85 лет и старше,model_translation,false
+translation_bdfe30a43359d6fa,AGG(Դուրսգրվածներ տարի ),AGG(Discharged per year),AGG(Выписанные за год),model_translation,false
+translation_8f680ec8dad6dde9,AGG(Մահացածներ տարի ),AGG(Deaths per year),AGG(Смерти за год),model_translation,false
+translation_8cec0bb325c47a3e,AGG(Պացիենտ տարի),AGG(Patients per year),AGG(Пациенты за год),model_translation,false
+translation_cc7ea23ddc8f0e9b,AGG(մեկ շնչին բաժին ընկնող),AGG(Per capita),AGG(На душу населения),model_translation,false
+translation_13ce7e864b7b5e25,AGG(մեկ շնչին բաժին հասնող),AGG(Per capita),AGG(На душу населения),model_translation,false
+translation_bdd61b34d6390af1,ATTR([Top 1 Մարզ]),ATTR([Top 1 region]),ATTR([Лидирующий регион]),model_translation,false
+translation_2ca71d5452c8fa41,ATTR(Մարզ (Kadrer)),ATTR(Region (Kadrer)),ATTR(Регион (Kadrer)),model_translation,false
+translation_f0351080bb7e12da,ATTR(Սեռը),ATTR(Sex),ATTR(Пол),model_translation,false
+translation_b88eda3c7a1d083d,IN/OUT(Հիվանդություն Set),IN/OUT(Disease set),IN/OUT(Набор заболеваний),model_translation,false
+translation_5f4245e739ccc301,QUARTER(Տարեթիվ),QUARTER(Date),QUARTER(Дата),model_translation,false
+translation_f496b978ed3609f5,SUM(([Մահճակալների Թիվը (Hh)])),SUM([Number of beds (Hh)]),SUM([Число коек (Hh)]),model_translation,false
+translation_6d9b7063bbcc0f50,SUM(ԱԿԴՓ/ՎՀԲ/ՀԻԲ/ԻՊՊ-3 /Կապույտ հազ. դիֆթերիա. փայտացում. վիրուսային հեպատիտ Բ. հեմոֆիլիուս ինֆլուենզա Բ. ինակտիվացված պոլիոմիելիտ/),"SUM(DPT/HepB/Hib/IPV-3: diphtheria, pertussis, tetanus, viral hepatitis B, Haemophilus influenzae type B, inactivated polio vaccine)","SUM(АКДС/HepB/Hib/IPV-3: дифтерия, коклюш, столбняк, вирусный гепатит B, Haemophilus influenzae тип B, инактивированная полиомиелитная вакцина)",model_translation,false
+translation_28c991c389055dc1,SUM(Ակնաբան (hh)),SUM(Ophthalmologists (hh)),SUM(Офтальмологи (hh)),model_translation,false
+translation_9b1484de8362961a,SUM(Ակնաբան),SUM(Ophthalmologists),SUM(Офтальмологи),model_translation,false
+translation_68dc19b903d298b7,"SUM(Անեսթեզիոլոգ, ինտենսիվ թերապևտ)","SUM(Anaesthesiologists, intensivists)","SUM(Анестезиологи, реаниматологи)",model_translation,false
+translation_47992862e57831da,SUM(Անեսթեզիոլոգ-ռեանիմատոլոգ (hh)),SUM(Anaesthesiologists-resuscitators (hh)),SUM(Анестезиологи-реаниматологи (hh)),model_translation,false
+translation_881afa174729038c,SUM(Արժեք (Սակավարյունություն Մարզեր 2)),"SUM(Value (anemia, regions 2))","SUM(Значение (анемия, регионы 2))",model_translation,false
+translation_e5fead9cc2fe0320,SUM(Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15),"SUM(Diseases characterised by elevated blood pressure, I10-I15)","SUM(Болезни, характеризующиеся повышенным артериальным давлением, I10-I15)",model_translation,false
+translation_ec7a931979582b92,SUM(Արյան շրջանառության համակարգի հիվան.-ների տարածվածություն` (Kadrer)),SUM(Prevalence of circulatory system diseases (Kadrer)),SUM(Распространённость болезней системы кровообращения (Kadrer)),model_translation,false
+translation_bbd0014080d2a0ed,SUM(ԲԱ (Kadrer)),SUM(BA (Kadrer)),SUM(BA (Kadrer)),model_translation,false
+translation_f2475fd7fd758893,SUM(ԲԱ),SUM(BA),SUM(BA),model_translation,false
+translation_2763eb09cae409ac,SUM(ԲՑԺ /Տուբերկուլյոզ/),SUM(Tuberculosis),SUM(Туберкулёз),model_translation,false
+translation_661f86a2e220e58f,SUM(Բժիշկների Թիվը (Hh)),SUM(Number of physicians (Hh)),SUM(Число врачей (Hh)),model_translation,false
+translation_f43529dfa57e06a7,SUM(Բժիշկների թիվը),SUM(Number of physicians),SUM(Число врачей),model_translation,false
+translation_f9e87aa3b5d086ab,SUM(Գրանցված բնակչության հաճախումների թիվն),SUM(Number of visits by the registered population),SUM(Число посещений зарегистрированным населением),model_translation,false
+translation_f7be2264600625ee,SUM(Դուրս Գրվածներ),SUM(Discharged patients),SUM(Выписанные пациенты),model_translation,false
+translation_2381c13c7a2d23be,SUM(Եռամյա միջին ցուցանիշ),SUM(Three-year average indicator),SUM(Средний показатель за три года),model_translation,false
+translation_bf5035d588295326,SUM(Ընդամենը(հ․ա․)),SUM(Total (relative value)),SUM(Всего (относительное значение)),model_translation,false
+translation_b83a458646106731,SUM(Ընդամենը),SUM(Total),SUM(Всего),model_translation,false
+translation_bff3e8513cfb945b,SUM(Ընդհանուր Ծնունդների Թիվը),SUM(Total number of births),SUM(Общее число рождений),model_translation,false
+translation_2a94c29e8e303658,SUM(Ընդ․),SUM(Total),SUM(Всего),model_translation,false
+translation_e11f3830c84ccf18,SUM(Ընտանեկան բժիշկներ (hh)),SUM(Family physicians (hh)),SUM(Семейные врачи (hh)),model_translation,false
+translation_62c790dd0d7c4170,"SUM(Ընտանեկան բժիշկներ , թերապևտներ)","SUM(Family physicians, general practitioners)","SUM(Семейные врачи, терапевты)",model_translation,false
+translation_a8acade5c0f8bd2c,SUM(Ընտանեկան բժիշկներ),SUM(Family physicians),SUM(Семейные врачи),model_translation,false
+translation_8dc1ea9a6b4744ae,SUM(ԹՔՕՀ հիվան.-ների տարածվածություն),SUM(Prevalence of chronic obstructive pulmonary disease),SUM(Распространённость хронической обструктивной болезни лёгких),model_translation,false
+translation_6d60a7354029a425,SUM(Թեթև Անեմիա),SUM(Mild anemia),SUM(Лёгкая анемия),model_translation,false
+translation_aacb7f9b51ea54f7,SUM(Թերաճություն (Մարզեր)),SUM(Stunting (regions)),SUM(Задержка роста (регионы)),model_translation,false
+translation_4de06def8db0b8f4,SUM(Թերքաշություն (Մարզեր)),SUM(Underweight (regions)),SUM(Недостаточный вес (регионы)),model_translation,false
+translation_ac9ca63b18b0d5e2,SUM(Թոքաբան (hh)),SUM(Pulmonologists (hh)),SUM(Пульмонологи (hh)),model_translation,false
+translation_4529a9f0caa06d1d,SUM(Թոքաբան),SUM(Pulmonologists),SUM(Пульмонологи),model_translation,false
+translation_0c3f86f25ae94ab1,SUM(Թոքաբաններ),SUM(Pulmonologists),SUM(Пульмонологи),model_translation,false
+translation_d9f71bd66a0d3b89,SUM(ԿԿԽ-1 /Կարմրուկ. կարմրախտ. խոզուկ/),"SUM(MMR-1: measles, rubella, mumps)","SUM(MMR-1: корь, краснуха, паротит)",model_translation,false
+translation_3dd4ca1125352ee3,SUM(Կանայք (Kadrer)),SUM(Women (Kadrer)),SUM(Женщины (Kadrer)),model_translation,false
+translation_215d224ce609e80c,SUM(Կանայք (մ/բ) (Kadrer)),SUM(Women (մ/բ) (Kadrer)),SUM(Женщины (մ/բ) (Kadrer)),model_translation,false
+translation_6b6bcfb4d0067009,SUM(Կանայք (մ/բ)),SUM(Women (մ/բ)),SUM(Женщины (մ/բ)),model_translation,false
+translation_2c8305f9693c6ed4,SUM(Կանայք),SUM(Women),SUM(Женщины),model_translation,false
+translation_ac590691cac29b8d,SUM(Կյանքում Առաջին Անգամ (հ․ա․)),SUM(First-time diagnosis (relative value)),SUM(Впервые диагностированные случаи (относительное значение)),model_translation,false
+translation_dda638e741a623cc,SUM(Կցագրված Բնակչության թիվը),SUM(Attached population),SUM(Прикреплённое население),model_translation,false
+translation_8b94ffd6496558a1,SUM(ՀՀ ԱՎԾ տվյալներ),SUM(RA National Statistical Service data),SUM(Данные Национальной статистической службы РА),model_translation,false
+translation_9471ab7492eb6592,SUM(ՀՀ\RA),SUM(Armenia\RA),SUM(Армения\РА),model_translation,false
+translation_4f5be3401b6bcece,SUM(Հիվանդանոց (Kadrer)),SUM(Hospitals (Kadrer)),SUM(Больницы (Kadrer)),model_translation,false
+translation_2e1017b442fe6df0,SUM(Հիվանդանոց),SUM(Hospitals),SUM(Больницы),model_translation,false
+translation_04a3b2cbe6d92f63,SUM(Հոգեբույժ (hh)),SUM(Psychiatrists (hh)),SUM(Психиатры (hh)),model_translation,false
+translation_9b97b97573f0e8d8,SUM(Հոգեբույժ),SUM(Psychiatrists),SUM(Психиатры),model_translation,false
+translation_f50db21922d57257,SUM(Հոսպիտալացում (Hh)),SUM(Hospitalizations (Hh)),SUM(Госпитализации (Hh)),model_translation,false
+translation_3d809965082ed280,SUM(Հոսպիտալացում),SUM(Hospitalizations),SUM(Госпитализации),model_translation,false
+translation_e096b350335bcf74,SUM(Մահացածներ),SUM(Deaths),SUM(Случаи смерти),model_translation,false
+translation_4f3ec5fd8295059f,SUM(Մահացություն բոլոր պատճառներից),SUM(Deaths from all causes),SUM(Смертность от всех причин),model_translation,false
+translation_e4fbb07ce31d7aaf,SUM(Մահճակալների Թիվը (Hh)),SUM(Number of beds (Hh)),SUM(Число коек (Hh)),model_translation,false
+translation_8769331ef3fa6f5b,SUM(Մահճակալների Թիվը),SUM(Number of beds),SUM(Число коек),model_translation,false
+translation_2faa490366dfe6b7,SUM(Մահճակալների թիվը),SUM(Number of beds),SUM(Число коек),model_translation,false
+translation_c5310e6b2651daed,SUM(Մանկաբույժներ (hh)),SUM(Paediatricians (hh)),SUM(Педиатры (hh)),model_translation,false
+translation_b82c7e226b38af29,SUM(Մանկաբույժներ),SUM(Paediatricians),SUM(Педиатры),model_translation,false
+translation_38b03e3b03ded93a,SUM(Միջին Բուժանձնակազմի Թիվը (Hh)),SUM(Mid-level medical personnel (Hh)),SUM(Средний медицинский персонал (Hh)),model_translation,false
+translation_225e0c36ad4defc9,SUM(Միջին բուժանձնակազմի թիվը),SUM(Mid-level medical personnel),SUM(Средний медицинский персонал),model_translation,false
+translation_71395d84cf43afa4,SUM(Ներզատաբան (Hh)),SUM(Endocrinologists (Hh)),SUM(Эндокринологи (Hh)),model_translation,false
+translation_6b5c7834f1a3f772,SUM(Ներզատաբան),SUM(Endocrinologists),SUM(Эндокринологи),model_translation,false
+translation_15cf175f07be3e78,SUM(Նյարդաբան (hh)),SUM(Neurologists (hh)),SUM(Неврологи (hh)),model_translation,false
+translation_c3e4e7f2dfda33e2,SUM(Նյարդաբան),SUM(Neurologists),SUM(Неврологи),model_translation,false
+translation_76538478d8f1671c,SUM(Նորագոյացություններ հիվան.-ների տարածվածություն` (Kadrer)),SUM(Prevalence of neoplasms (Kadrer)),SUM(Распространённость новообразований (Kadrer)),model_translation,false
+translation_1a12bd8b328e9bea,SUM(ՇԴ տիպ 1+2),SUM(Diabetes mellitus types 1 and 2),SUM(Сахарный диабет 1 и 2 типов),model_translation,false
+translation_337a056ecece5147,SUM(Ուռուցքաբան * (Hh)),SUM(Oncologists * (Hh)),SUM(Онкологи * (Hh)),model_translation,false
+translation_6af3bbc23118150c,SUM(Ուռուցքաբան *),SUM(Oncologists *),SUM(Онкологи *),model_translation,false
+translation_18472cd08e4bf227,SUM(Պացիենտ),SUM(Patients),SUM(Пациенты),model_translation,false
+translation_7fa0a085b92a5ac4,SUM(Պնևմո-3 /Պնևմակոկային վարակ/),SUM(Pneumo-3: pneumococcal infection),SUM(Pneumo-3: пневмококковая инфекция),model_translation,false
+translation_0043d7e9ce55b377,SUM(Պոլիկլինիկա (Kadrer)),SUM(Polyclinics (Kadrer)),SUM(Поликлиники (Kadrer)),model_translation,false
+translation_6a49d5c17d5e81cc,SUM(Պոլիկլինիկա),SUM(Polyclinics),SUM(Поликлиники),model_translation,false
+translation_34d47ad1669cb102,SUM(Ռոտա-2 /Ռոտավիրուսային վարակ/),SUM(Rota-2: rotavirus infection),SUM(Rota-2: ротавирусная инфекция),model_translation,false
+translation_48ec2f6b5d8012f0,SUM(Սուր Անեմիա (Սակավարյունություն Մարզեր)),SUM(Severe anemia (regions)),SUM(Тяжёлая анемия (регионы)),model_translation,false
+translation_cc67827d2326bb0c,SUM(Սրտաբան* (Hh)),SUM(Cardiologists * (Hh)),SUM(Кардиологи * (Hh)),model_translation,false
+translation_3d4412ee993a986c,SUM(Սրտաբան*),SUM(Cardiologists *),SUM(Кардиологи *),model_translation,false
+translation_d415d501b7c59087,SUM(ՎՀԲ /Վիրուսային հեպատիտ Բ/),SUM(Viral hepatitis B),SUM(Вирусный гепатит B),model_translation,false
+translation_5a7bf3f2d967cfa7,SUM(Վիրաբույժ (hh)),SUM(Surgeons (hh)),SUM(Хирурги (hh)),model_translation,false
+translation_787e6b6eb0fee474,SUM(Վիրաբույժ),SUM(Surgeons),SUM(Хирурги),model_translation,false
+translation_8aeef7bc56144bb4,SUM(Վնասվածքաբան և օրթոպեդ (hh)),SUM(Traumatologists and orthopaedists (hh)),SUM(Травматологи и ортопеды (hh)),model_translation,false
+translation_87825b870a48ce06,SUM(Վնասվածքաբան և օրթոպեդ),SUM(Traumatologists and orthopaedists),SUM(Травматологи и ортопеды),model_translation,false
+translation_937f66c14d1e27af,SUM(Տարեթիվ),SUM(Date),SUM(Дата),model_translation,false
+translation_751be18ba58362bc,SUM(Տղամարդիկ (Kadrer)),SUM(Men (Kadrer)),SUM(Мужчины (Kadrer)),model_translation,false
+translation_ae7b5d7c2b417a01,SUM(Տղամարդիկ (մ/բ) (Kadrer)),SUM(Men (մ/բ) (Kadrer)),SUM(Мужчины (մ/բ) (Kadrer)),model_translation,false
+translation_a0d93ddf5a4548c7,SUM(Տղամարդիկ (մ/բ)),SUM(Men (մ/բ)),SUM(Мужчины (մ/բ)),model_translation,false
+translation_93204b8c1e2bcdca,SUM(Տղամարդիկ),SUM(Men),SUM(Мужчины),model_translation,false
+translation_059bdfe7e1f25fc2,SUM(արժեք ատ),SUM(Value (at)),SUM(Значение (ат)),model_translation,false
+translation_d9e7ea99b00d7709,SUM(արժեք տ),SUM(Value (t)),SUM(Значение (т)),model_translation,false
+translation_a9c056f83e3e7dcd,SUM(արժեք),SUM(Value),SUM(Значение),model_translation,false
+translation_ad5feb6084fe876d,SUM(ա․),SUM(A.),SUM(А.),model_translation,false
+translation_a84bdf639ad18202,SUM(բ. ա),SUM(Absolute value),SUM(Абсолютное значение),model_translation,false
+translation_2d3cb0f3796dba56,SUM(բ.ա.),SUM(Absolute value),SUM(Абсолютное значение),model_translation,false
+translation_cbe952a3e0d111cb,SUM(բ․ա),SUM(Absolute value),SUM(Абсолютное значение),model_translation,false
+translation_497c02d72e58d746,SUM(ընդամենը),SUM(Total),SUM(Всего),model_translation,false
+translation_410abe8e3dd71a0b,SUM(ընդ․ բ.ա.),"SUM(Total, absolute value)","SUM(Всего, абсолютное значение)",model_translation,false
+translation_76752a515a6ebe26,SUM(ը․ բ. ա),"SUM(Total, absolute value)","SUM(Всего, абсолютное значение)",model_translation,false
+translation_7ef96967e9b1c5bd,SUM(թ․),SUM(Year),SUM(Год),model_translation,false
+translation_412d02410fee8ff6,SUM(հաճախումների թիվը),SUM(Number of visits),SUM(Число посещений),model_translation,false
+translation_1171f6ae08067530,SUM(հոսպիտալացում),SUM(Hospitalizations),SUM(Госпитализации),model_translation,false
+translation_b6b64f40fbee0f0c,SUM(հ․ա),SUM(Relative value),SUM(Относительное значение),model_translation,false
+translation_bfd24a5502aec593,SUM(մինչև 1 տարեկան երեխաների մահացությունը),SUM(Mortality of children under 1 year),SUM(Смертность детей до 1 года),model_translation,false
+translation_bed196bd04884695,SUM(տիպ 1 (ՇԴ մարզեր)),"SUM(Type 1 (diabetes, regions))","SUM(Тип 1 (диабет, регионы))",model_translation,false
+translation_e4f12d1dacecce89,SUM(տոկոս ատ),SUM(Percentage (at)),SUM(Процент (ат)),model_translation,false
+translation_d23083611f816e3a,SUM(տոկոս տ),SUM(Percentage (t)),SUM(Процент (т)),model_translation,false
+translation_2a9d35a45814b60e,YEAR(Տարեթիվ),YEAR(Date),YEAR(Дата),model_translation,false
+translation_22940644a4609c78,[Buttom1 Մարզ],[Bottom 1 region],[Регион с минимальным значением],model_translation,false
+translation_430b86fff9452e3b,[Top 1 Մարզ],[Top 1 region],[Регион с максимальным значением],model_translation,false
+translation_ee26da7b6ce30bb0,[Top 1 Տարիքային խումբ],[Top 1 age group],[Ведущая возрастная группа],model_translation,false
+translation_a2ff10e7b5330b42,hr (մաՐԶ) (sex) (2),hr (region) (sex) (2),hr (регион) (пол) (2),model_translation,false
+translation_d5852fd573693a94,"ԱԿԴՖ,Տուբ․ԿԿԽ","DPT, tuberculosis, MMR","АКДС, туберкулёз, MMR",model_translation,false
+translation_5e7fef8a8ee91129,Աթերոսկլերոզ,Atherosclerosis,Атеросклероз,model_translation,false
+translation_602a9b82d0991a51,Ամիս,Month,Месяц,model_translation,false
+translation_59f5e84c1f3fbb48,Այլ (33),Other (33),Другое (33),model_translation,false
+translation_e0174eb48181c2ba,Այլ (61),Other (61),Другое (61),model_translation,false
+translation_503a1f5c71cbd18d,Այլ (62),Other (62),Другое (62),model_translation,false
+translation_b5de7b7e2c9be7d0,Այլ երակների թրոմբոզ և խցանում,Other venous thrombosis and embolism,Тромбоз и эмболия других вен,model_translation,false
+translation_a2cfa4cb763034bb,Անհանգստացնող Քաշ,Low weight-for-height (wasting),Недостаточный вес по росту (истощение),model_translation,false
+translation_68c3c6af7d75fb35,Անհանգստացնող քաշ,Low weight-for-height (wasting),Недостаточный вес по росту (истощение),model_translation,false
+translation_c3cece6fae05d7a7,Անևրիզմիայի և շերտազատման այլ ձևեր,Other forms of aneurysm and dissection,Другие формы аневризмы и расслоения,model_translation,false
+translation_fe87b1d9ac46880f,Աորտալ փականի ռևմատիկ հիվանդություններ,Rheumatic aortic valve diseases,Ревматические болезни аортального клапана,model_translation,false
+translation_ae513cbeb1dd51e0,Աորտայի անևրիզմա և շերտազատում,Aortic aneurysm and dissection,Аневризма и расслоение аорты,model_translation,false
+translation_b743d8dc1a38a89b,Աորտայի փականի ոչ ռևմատիկ ախտահարումներ,Nonrheumatic aortic valve disorders,Неревматические поражения аортального клапана,model_translation,false
+translation_443729979c4aabb7,Ավշային անոթների և ավշային հանգույցների այլ` ոչ վարակիչ հիվանդություններ,Other noninfective disorders of lymphatic vessels and nodes,Другие неинфекционные болезни лимфатических сосудов и узлов,model_translation,false
+translation_9f4cad38545036d6,Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues,Lymphatic and haematopoietic tissues,Лимфатическая и кроветворная ткань,manual_override,true
+translation_9cb57e25e04c1a6a,Արագածոտն,Aragatsotn,Арагацотн,model_translation,false
+translation_20caec96c96eef9a,Արագածոտն Aragatsotn,Aragatsotn,Арагацотн,model_translation,false
+translation_fd75a2ed99b6e652,Արագածոտն/ Aragatsotn,Aragatsotn,Арагацотн,model_translation+source_alias_en,false
+translation_6cd6255729ebe780,Արագածոտն/Aragatsotn,Aragatsotn,Арагацотн,model_translation+source_alias_en,false
+translation_f4bf311364a56d38,Արարատ,Ararat,Арарат,model_translation,false
+translation_7eec6a33ee39bbe1,Արարատ Ararat,Ararat,Арарат,model_translation,false
+translation_763cfc45a40940f6,Արարատ/ Ararat,Ararat,Арарат,model_translation+source_alias_en,false
+translation_74e3951fc6684498,Արարատ/Ararat,Ararat,Арарат,model_translation+source_alias_en,false
+translation_61a49a9041a64c8c,Արգանդի մարմնի չարորակ նորագոյացություններ,Malignant neoplasms of the body of uterus,Злокачественные новообразования тела матки,model_translation,false
+translation_794cff0f17e1c980,Արգանդի պարանոցի չարորակ նորագոյացություններ,Malignant neoplasms of the cervix uteri,Злокачественные новообразования шейки матки,model_translation,false
+translation_0006d2c912d90aaf,Արգանդի վզիկ/ Cervix,Cervix,Шейка матки,model_translation+source_alias_en,false
+translation_e60e4f126ebe7517,Արգանդի վզիկի/ Cervix,Cervix uteri,Шейка матки,manual_override,true
+translation_bed20d822ffa5267,Արժեք,Value,Значение,model_translation,false
+translation_eea71523abdd6b9f,Արժեք (Նյարդային ),Value (nervous system),Значение (нервная система),model_translation,false
+translation_d784328afc0fa409,Արժեք (ՇԴ մարզեր),"Value (diabetes, regions)","Значение (диабет, регионы)",model_translation,false
+translation_e1818e84c08ddf36,Արժեքը,Value,Значение,model_translation,false
+translation_9eb5911e441109ee,Արժեքը/Value,Value,Значение,model_translation+source_alias_en,false
+translation_2628aaa4fbd1b934,Արմավիր,Armavir,Армавир,model_translation,false
+translation_2664f47a1f819014,Արմավիր Armavir,Armavir,Армавир,model_translation,false
+translation_151710bf0f48367e,Արմավիր/ Armavir,Armavir,Армавир,model_translation+source_alias_en,false
+translation_f7e59b0e702ad9b3,Արմավիր/Armavir,Armavir,Армавир,model_translation+source_alias_en,false
+translation_2830dca48f346b2f,Արյան հետազոտությունները 0-2 տարեկան երեխաների շրջանում,Blood tests in children aged 0-2 years,Анализы крови у детей в возрасте 0-2 лет,manual_override,true
+translation_16ee1a42d61a9dbf,Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ / Hypertensive diseases,Hypertensive diseases,Гипертензивные болезни,model_translation+source_alias_en,false
+translation_891b8681c7c10cbf,Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases,Hypertensive diseases,Гипертензивные болезни (I10-I15),model_translation+source_alias_en,false
+translation_0ae71a2a20bfe462,Արյան շրջանառության համակարգի այլ և չճշտված խանգարումներ,Other and unspecified disorders of the circulatory system,Другие и неуточнённые расстройства системы кровообращения,model_translation,false
+translation_8580ac517cf50629,Արյան շրջանառության համակարգի հիվանդություններ / Diseases of the circulatory system,Diseases of the circulatory system,Болезни системы кровообращения,model_translation+source_alias_en,false
+translation_39d89d2cdadc723e,Արյան շրջանառության համակարգի հիվանդություններ I00-I99,Diseases of the circulatory system (I00-I99),Болезни системы кровообращения (I00-I99),model_translation,false
+translation_45ff22ee017849de,Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system,Diseases of the circulatory system,Болезни системы кровообращения (I00-I99),model_translation+source_alias_en,false
+translation_5485f014df2c42cb,Բարդություններ և ոչ ճիշտ նշված սրտի հիվանդություններ,Complications and ill-defined descriptions of heart disease,Осложнения и неточно обозначенные болезни сердца,model_translation,false
+translation_3a73e342a8f344fd,Բարձրահասակություն,Tall stature,Высокий рост,model_translation,false
+translation_6a9f1e1978334712,Բժշկական միջամտություններից հետո առաջացած` արյան շրջանառության համակարգի խանգարումներ այլ դասերում չդասակարգված,"Disorders of the circulatory system following medical procedures, not elsewhere classified","Расстройства системы кровообращения после медицинских вмешательств, не классифицированные в других рубриках",model_translation,false
+translation_a470dcd8cb71a459,Բնական Ճանապարհով Ծնունդներ,Vaginal births,Роды естественным путём,model_translation,false
+translation_5c67f3f2813f520e,Բնական Ճանապարհով Ծնունդներ/ Natural Births,Natural Births,Роды естественным путём,model_translation+source_alias_en,false
+translation_91a282fb66c75f50,Բնական աճ/ Natural growth,Natural growth,Естественный прирост,model_translation+source_alias_en,false
+translation_cf593d2ad79c1528,Բոլոր տարիքային խմբերում/In all age groups,In all age groups,Во всех возрастных группах,model_translation+source_alias_en,false
+translation_9a87a2551bf75d5b,Բուժման Տեսակ,Treatment type,Вид лечения,model_translation,false
+translation_9d0a354784a09cdb,Բուժում ստացող պացիենտներ,Patients receiving treatment,"Пациенты, получающие лечение",manual_override,true
+translation_c011f8cfeef6b1b5,Բուժում ստացող պացիենտների վերլուծություն,Analysis of patients receiving treatment,"Анализ пациентов, получающих лечение",manual_override,true
+translation_f6135bbf5bcde1e2,Գեղարքունիք,Gegharkunik,Гегаркуник,model_translation,false
+translation_92ae6126ccc603b4,Գեղարքունիք Gegharqunik,Gegharkunik,Гегаркуник,model_translation,false
+translation_1c088d3a64e0cacc,Գեղարքունիք/ Gegharqunik,Gegharqunik,Гегаркуник,model_translation+source_alias_en,false
+translation_770af7f81aebc8c7,Գեղարքունիք/Gegharqunik,Gegharqunik,Гегаркуник,model_translation+source_alias_en,false
+translation_edc853d86575af1c,Գերճնշումային հիվանդություններ,Hypertensive diseases,Гипертензивные болезни,model_translation,false
+translation_c76c06119048059e,Գերճնշումային սրտային և երիկամային հիվանդություն,Hypertensive heart and renal disease,Гипертензивная болезнь сердца и почек,model_translation,false
+translation_2bf859a54c78c595,Գլխուղեղանոթային այլ հիվանդություններ,Other cerebrovascular diseases,Другие цереброваскулярные болезни,model_translation,false
+translation_da1d31d72c31fa80,Գլխուղեղի չարորակ նորագոյացություններ,Malignant neoplasms of the brain,Злокачественные новообразования головного мозга,model_translation,false
+translation_01de7282283f6ac0,Դասի այլ հիվանդություններ,Other diseases of the class,Другие болезни этого класса,model_translation,false
+translation_a31bfaa4474ac485,Դռներակի թրոմբոզ,Portal vein thrombosis,Тромбоз воротной вены,model_translation,false
+translation_788084507933cdb2,Ենթաոստայնային (սուբարախնոիդալ) արյունազեղում,Subarachnoid haemorrhage,Субарахноидальное кровоизлияние,model_translation,false
+translation_f23d31853173868f,Ենթաստամոքսային գեղձի չարորակ նորագոյացություններ,Malignant neoplasms of the pancreas,Злокачественные новообразования поджелудочной железы,model_translation,false
+translation_624a9d19d4a72b17,Ենթարախնոիդալ արյունազեղում,Subarachnoid haemorrhage,Субарахноидальное кровоизлияние,model_translation,false
+translation_42a915f2e8ade54f,Եռամյա միջին ցուցանիշ,Three-year average indicator,Средний показатель за три года,model_translation,false
+translation_51cfda3d1633ee48,Եռփեղկ փականի ոչ ռևմատիկ ախտահարումներ,Nonrheumatic tricuspid valve disorders,Неревматические поражения трёхстворчатого клапана,model_translation,false
+translation_8b442fde2f350f76,Երակների այլ ախտահարումներ,Other disorders of veins,Другие поражения вен,model_translation,false
+translation_938bdc958161367b,Երակների վարիկոզ լայնացում` այլ տեղակայումներով,Varicose veins at other sites,Варикозное расширение вен других локализаций,model_translation,false
+translation_a39a6875fae66a25,Երեւան,Yerevan,Ереван,model_translation,false
+translation_7842716a94a82dfd,Երիկամային տիպի գերճնշումային հիվանդություն,Hypertensive renal disease,Гипертензивная болезнь почек,model_translation,false
+translation_c9822e03a3444fc6,Երկրորդային գերճնշում,Secondary hypertension,Вторичная гипертензия,model_translation,false
+translation_376a4b220438f91f,Երկփեղկ (միտրալ) փականի ռևմատիկ հիվանդություններ,Rheumatic mitral valve diseases,Ревматические болезни митрального клапана,model_translation,false
+translation_8dd4d9038112ea74,Երկփեղկ փականի ոչ ռևմատիկ ախտահարում,Nonrheumatic mitral valve disorders,Неревматическое поражение митрального клапана,model_translation,false
+translation_349ff2fa0d914155,Երևան,Yerevan,Ереван,model_translation,false
+translation_4fadd3e6fa262eff,Երևան Yerevan,Yerevan,Ереван,model_translation,false
+translation_c0bcf63170faa91c,Երևան/ Yerevan,Yerevan,Ереван,model_translation+source_alias_en,false
+translation_ced3c457a9ae399b,Երևան/Yerevan,Yerevan,Ереван,model_translation+source_alias_en,false
+translation_c07a56c5568ac84f,Զարկերակների խցանում (էմբոլիա) և թրոմբոզ,Arterial embolism and thrombosis,Эмболия и тромбоз артерий,model_translation,false
+translation_87e4b6bbf92dbe27,Զարկերակների և զարկերակիկների (արտերիոլներ) այլ հիվանդություններ,Other diseases of arteries and arterioles,Другие болезни артерий и артериол,model_translation,false
+translation_395eb28300e45a1e,Էնդոկարդիտ` չճշտված փականով,"Endocarditis, valve unspecified",Эндокардит с неуточнённым клапаном,model_translation,false
+translation_abd3993a95c005c1,ԸՆԴԱՄԵՆԸ/Total,Total,Всего,model_translation+source_alias_en,false
+translation_8c89a67d4e602159,Ընդ,Total,Всего,model_translation,false
+translation_d5c66899af5ccd14,Ընդամենը,Total,Всего,manual_override,true
+translation_ef2b72c5dfe50103,Ընդամենը(հ․ա․),Total (relative value),Всего (относительное значение),model_translation,false
+translation_85152c96a49add49,Ընդամենը/ Prevalence of diseases,Prevalence of diseases,Распространённость заболеваний,model_translation+source_alias_en,false
+translation_35c418be65677a3e,Ընդամենը/Prevalence of diseases,Prevalence of diseases,Распространённость заболеваний,manual_override,true
+translation_d14698de098a6efa,Ընդամենը/Total,Total,Всего,model_translation+source_alias_en,false
+translation_6340587c73464a64,Ընդհանուր ծնունդների թիվը/Total number of births,Total number of births,Общее число рождений,model_translation+source_alias_en,false
+translation_0140f6502ab7c212,Ընդ․,Total,Всего,model_translation,false
+translation_4ec99b7fd1304a2d,Ընտանեկ(2),Family medicine (2),Семейная медицина (2),model_translation,false
+translation_8b7acec30b7557e4,Ըստ բուժման տեսակների հաշվետվություն,Report by treatment type,Отчёт по видам лечения,manual_override,true
+translation_d08ac4d63eebfdb4,Ըստ մարզերի,By region,По регионам,model_translation,false
+translation_eab8b83d21bdac01,ԹՔՕՀ,Chronic obstructive pulmonary disease,Хроническая обструктивная болезнь лёгких,model_translation,false
+translation_00d5913b853e3069,Թեթև Անեմիա,Mild anemia,Лёгкая анемия,model_translation,false
+translation_2dcfd5098cc1ca78,Թեթև անեմիա,Mild anemia,Лёгкая анемия,model_translation,false
+translation_458e73b083a45d08,Թերաճություն,Stunting,Задержка роста,manual_override,true
+translation_bbdc3b27554f07dd,Թերքաշություն,Underweight,Недостаточный вес,manual_override,true
+translation_afca2394157379f2,Թութք,Mumps,Эпидемический паротит,model_translation,false
+translation_57f54b6a27d6b6bf,Թոքային անոթների այլ հիվանդություններ,Other diseases of pulmonary vessels,Другие болезни лёгочных сосудов,model_translation,false
+translation_68fb9b80c572f1f6,Թոքային զարկերակի փականի ախտահարում,Pulmonary valve disorders,Поражение клапана лёгочной артерии,model_translation,false
+translation_1e226853649abdcd,Թոքային խցանում (էմբոլիա),Pulmonary embolism,Лёгочная эмболия,model_translation,false
+translation_800b704d13f65a6f,Թոքերի և բրոնխների չարորակ նորագոյացություններ,Malignant neoplasms of the lung and bronchi,Злокачественные новообразования лёгких и бронхов,model_translation,false
+translation_2bbedf79304664b7,Թվ,Year,Год,model_translation,false
+translation_303dd5583ea8b431,Թվական,Year,Год,model_translation,false
+translation_dd2444f46560ce0a,Թ․,Year,Год,model_translation,false
+translation_5f225f66113c0642,Ժողովրդագրական ցուցանիշներ Demographics,Demographic indicators,Демографические показатели,manual_override,true
+translation_e66782660c1f21ae,Ժողովրդագրական ցուցանիշներ/ Demographics,Demographic indicators,Демографические показатели,manual_override,true
+translation_a2533926bf5a1d3e,"Ինսուլտ` չճշտված, որպես արյունազեղում կամ ինֆարկտ","Stroke, not specified as haemorrhage or infarction","Инсульт, не уточнённый как кровоизлияние или инфаркт",model_translation,false
+translation_969a7948c4d9bc0c,"Ինսուլտ` չճշտված, որպես արյունազեղում կամ ինֆարկտ՝ արյունազեղում կամ ինֆարկտ","Stroke, not specified as haemorrhage or infarction","Инсульт, не уточнённый как кровоизлияние или инфаркт",model_translation,false
+translation_a4263c40b5270595,Ինսուլտ` չճշտված` որպես արյունազեղում կամ ինֆարկտ,"Stroke, not specified as haemorrhage or infarction","Инсульт, не уточнённый как кровоизлияние или инфаркт",model_translation,false
+translation_6971b72060b7921c,Լյարդի և ներլյարդային լեղածորանների չարորակ նորագոյացություններ,Malignant neoplasms of the liver and intrahepatic bile ducts,Злокачественные новообразования печени и внутрипечёночных желчных протоков,model_translation,false
+translation_f34d918144d57949,Լոռի,Lori,Лори,model_translation,false
+translation_80bb1f3f8eb20719,Լոռի Lori,Lori,Лори,model_translation,false
+translation_657eca955cb2b7e6,Լոռի/ Lori,Lori,Лори,model_translation+source_alias_en,false
+translation_00c1dfbb427f5844,Լոռի/Lori,Lori,Лори,model_translation+source_alias_en,false
+translation_72a08e6292305b5b,Ծայրահեղ Անհանգստացնող Քաշ,Severe wasting,Выраженное истощение,model_translation,false
+translation_52ccf8696ba95642,Ծայրահեղ Բարձրահասակություն,Severe tall stature,Выраженно высокий рост,model_translation,false
+translation_012c41d020bd4f1a,Ծայրահեղ Թերաճություն,Severe stunting,Выраженная задержка роста,model_translation,false
+translation_d77a45170098cf23,Ծայրահեղ Թերքաշություն,Severe underweight,Выраженный недостаток веса,model_translation,false
+translation_3ee443c191ed875b,Ծայրահեղ անհանգստացնող քաշ,Severe wasting,Выраженное истощение,model_translation,false
+translation_e81f0e2a6efbe0d4,Ծայրահեղ թերաճություն,Severe stunting,Выраженная задержка роста,model_translation,false
+translation_80da6dd57042c975,Ծայրահեղ թերքաշություն,Severe underweight,Выраженный недостаток веса,model_translation,false
+translation_b44147387b61d9f3,Ծայրամասային անոթների այլ հիվանդություններ,Other diseases of peripheral vessels,Другие болезни периферических сосудов,model_translation,false
+translation_56f469a23e921b0a,Ծանոթագրություն,Notes,Примечания,manual_override,true
+translation_67d92bc304319cee,Ծննդօգնություն Childbirth assistance,Childbirth assistance,Акушерская помощь,manual_override,true
+translation_55de90ebbed8a36f,Ծննդօգնություն Obstetrics,Obstetrics,Акушерство,manual_override,true
+translation_2c31c4d0b53e89a5,Կարդիոմիոպաթիա,Cardiomyopathy,Кардиомиопатия,model_translation,false
+translation_13d0965968bf44cc,Կենդանի ծնվածների թվաքանակը/ Number of live births,Number of live births,Число живорождённых,model_translation+source_alias_en,false
+translation_092666229bf89f04,Կեսարյան Վիրահատություններ,Caesarean sections,Кесаревы сечения,model_translation,false
+translation_2e9e860990305f24,Կեսարյան Վիրահատություններ/ Caesarean sections,Caesarean sections,Кесаревы сечения,model_translation+source_alias_en,false
+translation_818c269cbd3dd93f,Կեսարյան վիրահատությունների թիվը/Number of caesarean section,Number of caesarean section,Число кесаревых сечений,model_translation+source_alias_en,false
+translation_01c247ad89ca8046,Կերակրափողի երակների վարիկոզ լայնացում,Varicose veins of the oesophagus,Варикозное расширение вен пищевода,model_translation,false
+translation_73f8fb53aa44320b,Կյանքում Առաջին Անգամ (հ․ա․),First-time diagnosis (relative value),Впервые диагностированные случаи (относительное значение),model_translation,false
+translation_8c8a297df52222b2,Կյանքում առաջին անգամ,First-time diagnosis,Впервые диагностированный случай,manual_override,true
+translation_49d5dd55d9073127,Կյանքում առաջին անգամ ախտորոշումներ,First-time diagnoses,Впервые диагностированные случаи,manual_override,true
+translation_e93f49f3b394dfb1,Կյանքում առաջին անգամ ախտորոշումների վերլուծություն,Analysis of first-time diagnoses,Анализ впервые диагностированных случаев,manual_override,true
+translation_343b745c1e22df3f,Կյանքում առաջին անգամ գրանցված վնասվածքների և թունավորումների թիվը/ The number of injuries and poisoning reported for the first time in life,The number of injuries and poisoning reported for the first time in life,"Число травм и отравлений, зарегистрированных впервые в жизни",model_translation+source_alias_en,false
+translation_b5955be5aff9cf2f,Կյանքում առաջին անգամ/Incidence of diseases,Incidence of diseases,Заболеваемость (впервые диагностированные случаи),manual_override,true
+translation_9cc13686c486ded0,Կյանքում առաջ․ անգամ,First time in life,Впервые в жизни,model_translation,false
+translation_34ffa9508e0cf937,Կյանքում արաջին անգամ,First time in life,Впервые в жизни,model_translation,false
+translation_b4f44cbfabcf9b85,Կոկորդի չարորակ նորագոյացություններ,Malignant neoplasms of the larynx,Злокачественные новообразования гортани,model_translation,false
+translation_04a5e6d3804cfbaa,Կոտայք,Kotayk,Котайк,model_translation,false
+translation_145078c681288862,Կոտայք Kotayk,Kotayk,Котайк,model_translation,false
+translation_83d9e3bf6a43fce9,Կոտայք/ Kotayk,Kotayk,Котайк,model_translation+source_alias_en,false
+translation_25716e23660a67aa,Կոտայք/ Kotayq,Kotayq,Котайк,model_translation+source_alias_en,false
+translation_8718e3d48e1158b9,Կոտայք/Kotayk,Kotayk,Котайк,model_translation+source_alias_en,false
+translation_2c8baeb9c4f906dc,Կրծքագեղձ/ Breast,Breast,Молочная железа,model_translation+source_alias_en,false
+translation_6a323a0b69153aa1,Կրծքագեղձի չարորակ նորագոյացություններ,Malignant neoplasms of the breast,Злокачественные новообразования молочной железы,model_translation,false
+translation_126d480f3aaf3a5c,Կրծքագեղձի/ Breast,Breast,Молочная железа,manual_override,true
+translation_6073e27c07d5fe89,Կրծքահեղձուկ (ստենոկարդիա),Angina pectoris,Стенокардия,model_translation,false
+translation_347140eb7f6075ff,ՀՀ,Armenia,Армения,manual_override,true
+translation_0452c58ec90a3671,ՀՀ ԱՎԾ տվյալներ,RA National Statistical Service data,Данные Национальной статистической службы РА,model_translation,false
+translation_ea6e52335d12746d,ՀՀ ընտ,"Armenia, selected","Армения, выбранное",model_translation,false
+translation_91b4667bae494680,ՀՀ սնուցում,Nutrition in Armenia,Питание в Армении,model_translation,false
+translation_04251e992a1af868,ՀՀ\RA,Armenia\RA,Армения\РА,model_translation,false
+translation_35244a63266f306c,ՀՄԴ-10,ICD-10,МКБ-10,model_translation,false
+translation_eb21d8ef6fe1c22c,ՀՄԴ-10-Մ,ICD-10-M,МКБ-10-М,model_translation,false
+translation_69d217869e187e84,ՀՄԴ10,ICD-10,МКБ-10,model_translation,false
+translation_0b50a775419d0f76,Հասակ,Height,Рост,model_translation,false
+translation_f57c869c806b5391,Հաստ աղիք/ Colon,Colon,Толстая кишка,model_translation+source_alias_en,false
+translation_fe0cb79a5dcd7b2a,Հաստ աղիքի չարորակ նորագոյացություններ,Malignant neoplasms of the colon,Злокачественные новообразования толстой кишки,model_translation,false
+translation_705021c1545c3266,Հաստ աղիքի/ Colon,Colon,Толстая кишка,manual_override,true
+translation_d484b40f9ef22f75,Հավասարակշռված Անեմիա,Compensated anemia,Компенсированная анемия,model_translation,false
+translation_90c2fc76447d63c5,Հավասարակշռված անեմիա,Compensated anemia,Компенсированная анемия,model_translation,false
+translation_3a09f5aeb5627604,Հեմոգլոբինի մակարդակի որոշում,Determination of haemoglobin level,Определение уровня гемоглобина,model_translation,false
+translation_752864134387ae48,Հիվանդացություն/ Incidence,Incidence,Заболеваемость,model_translation+source_alias_en,false
+translation_1e4cd963d92859c6,Հիվանդություն,Disease,Заболевание,model_translation,false
+translation_5d513f4226b81005,Հիվանդություններ,Diseases,Заболевания,model_translation,false
+translation_3d6c449ddb832eeb,Հմդ 10,ICD-10,МКБ-10,model_translation,false
+translation_cb6d01d33ddd7510,Հոգեկան խանգարումներ Mental disorders,Mental disorders,Психические расстройства,manual_override,true
+translation_72ced09f6f32132d,Հոգեկան խանգարումներ/ Mental disorders,Mental disorders,Психические расстройства,manual_override,true
+translation_8497313a04ae0bb6,Հոգեկան և վարքի խանգարումներ,Mental and behavioural disorders,Психические расстройства и расстройства поведения,model_translation,false
+translation_8da71249a7765ebd,Հոսպիտալացման վերլուծություն,Analysis of hospitalizations,Анализ госпитализаций,manual_override,true
+translation_a300f996e80037db,Հոսպիտալացումներ,Hospitalizations,Госпитализации,manual_override,true
+translation_9a96dd6d776c186d,Ձվարանների չարորակ նորագոյացություններ,Malignant neoplasms of the ovaries,Злокачественные новообразования яичников,model_translation,false
+translation_763769cc28875188,Մազանոթների հիվանդություններ,Diseases of capillaries,Болезни капилляров,model_translation,false
+translation_8b25f3b4e97fc2e3,Մահացածների թվաքանակը/ Number of deaths,Number of deaths,Число умерших,model_translation+source_alias_en,false
+translation_972907520bc4819c,Մահացություններ,Deaths,Случаи смерти,manual_override,true
+translation_e4ef98b71ace3e89,Մահացությունների վերլուծություն,Analysis of deaths,Анализ смертности,manual_override,true
+translation_eb7296e7cf3163f8,Մահեր,Deaths,Случаи смерти,model_translation,false
+translation_69fa168e41f7ee78,Մարզ,Region,Регион,manual_override,true
+translation_9997159263f1d68c,Մարզ (Hh),Region (Hh),Регион (Hh),model_translation,false
+translation_e4f5600180276608,Մարզ (Kadrer),Region (Kadrer),Регион (Kadrer),model_translation,false
+translation_51f47e9911304cfc,Մարզ (Սակավարյունություն Մարզեր 2),"Region (anemia, regions 2)","Регион (анемия, регионы 2)",model_translation,false
+translation_5ee93d4d547d005e,Մարզ1,Region 1,Регион 1,model_translation,false
+translation_47494b4540c0a57e,Մարզային առանցքային ցուցանիշներ Regional key indicators,Regional key indicators,Ключевые показатели по регионам,manual_override,true
+translation_8f5117b96b894c28,Մարզային քարտեզագրում (2025թ․),Regional mapping (2025),Региональное картографирование (2025),manual_override,true
+translation_e2f70927aa38fb72,Մարզեր,Regions,Регионы,model_translation,false
+translation_f5f841dc7a815d3b,Մեծահասակներ,Adults,Взрослые,model_translation,false
+translation_e5ae8f648943af16,Մի քանի փականների ախտահարում,Multiple valve disorders,Поражение нескольких клапанов,model_translation,false
+translation_82333ec613aee779,Միզապարկ/ bladder,bladder,Мочевой пузырь,model_translation+source_alias_en,false
+translation_056f62235b0e108a,Միզապարկի չարորակ նորագոյացություններ,Malignant neoplasms of the bladder,Злокачественные новообразования мочевого пузыря,model_translation,false
+translation_09fd27e5b47386f9,Միզապարկի/ Bladder,Bladder,Мочевой пузырь,manual_override,true
+translation_989bd8aeaccdb14f,Միզապարկի/ bladder,bladder,Мочевой пузырь,model_translation+source_alias_en,false
+translation_224b5004d96b0fca,ՆՅ,Nervous system,Нервная система,model_translation,false
+translation_4001c731a48340b9,ՆՅ մահ,Deaths from nervous system diseases,Смерти от болезней нервной системы,model_translation,false
+translation_75a6bd5db1da4596,ՆՅ մարզեր,"Nervous system, regions","Нервная система, регионы",model_translation,false
+translation_ebd0dd4a5d730e4d,ՆՅ–դ,Nervous system diseases,Заболевания нервной системы,manual_override,true
+translation_469770fe5a426a94,Նախասիրտ-փորոքային (ատրիովենթրիկուլյար) և Հիսի խրձի ձախ ոտիկի պաշարում,Atrioventricular and left bundle-branch block,Атриовентрикулярная блокада и блокада левой ножки пучка Гиса,model_translation,false
+translation_2e26f4ff6b5ced5f,Նախասրտերի շողացում (ֆիբրիլացիա) և նախասրտերի թրթռում,Atrial fibrillation and flutter,Фибрилляция и трепетание предсердий,model_translation,false
+translation_2d3be1981e55e9bf,Նախասրտերի շողացում (‎ֆիբրիլացիա) և նախասրտերի թրթռում,Atrial fibrillation and flutter,Фибрилляция и трепетание предсердий,model_translation,false
+translation_b0d81f32a173ea6d,Նախասրտի շողացում (ֆիբրիլացիա) և նախասրտերի թրթռում,Atrial fibrillation and flutter,Фибрилляция и трепетание предсердий,model_translation,false
+translation_1c12f1924c3b12e0,Նախասրտի շողացում (ֆիբրիլացիա)և նախասրտերի թրթռում,Atrial fibrillation and flutter,Фибрилляция и трепетание предсердий,model_translation,false
+translation_e3cd860677bc514c,Ներուղեղային արյունազեղում,Intracerebral haemorrhage,Внутримозговое кровоизлияние,model_translation,false
+translation_8391a06b6229b208,Նյարդային համակարգի հիվ.,Nervous system diseases,Болезни нервной системы,model_translation,false
+translation_2aa4de2d0dc634d4,Նյարդային համակարգի հիվանդություններ Diseases of the nervous system,Diseases of the nervous system,Заболевания нервной системы,manual_override,true
+translation_2703c3e1b1adf449,Նյարդային համակարգի հիվանդություններ/ Diseases of the nervous system,Diseases of the nervous system,Заболевания нервной системы,manual_override,true
+translation_7f100f3903948c1a,Նոպայաձև հաճախասրտության (պարոքսիզմալ տախիկարդիա),Paroxysmal tachycardia,Пароксизмальная тахикардия,model_translation,false
+translation_7b268624207ea6df,Նոպայաձև հաճախասրտություն,Paroxysmal tachycardia,Пароксизмальная тахикардия,model_translation,false
+translation_d1f7031d03011070,Նոպայաձև հաճպարոքսիզմալ տախիկարդիա),Paroxysmal tachycardia,Пароксизмальная тахикардия,model_translation,false
+translation_901f219c807b3afd,Նորմա,Normal,Норма,model_translation,false
+translation_0d8399f9f7807ebb,Նորմալ հասակ,Normal height,Нормальный рост,model_translation,false
+translation_4caa8dfa68a9b1ef,Նորմալ քաշ,Normal weight,Нормальный вес,model_translation,false
+translation_98d59481b66ac83a,ՇԴ,Diabetes mellitus,Сахарный диабет,model_translation,false
+translation_d237d9fd9f49be49,ՇԴ մահեր,Deaths from diabetes mellitus,Смерти от сахарного диабета,model_translation,false
+translation_3108b71cc2bb3d83,ՇԴ-Դ,Diabetes mellitus,Сахарный диабет,manual_override,true
+translation_fd74c6f3affe11e9,Շագանակագեղձ/ Prostate,Prostate,Предстательная железа,model_translation+source_alias_en,false
+translation_5e4d382e68341cc8,Շագանակագեղձի չարորակ նորագոյացություններ,Malignant neoplasms of the prostate,Злокачественные новообразования предстательной железы,model_translation,false
+translation_d909eeeafe77d424,Շագանակագեղձի/ Prostate,Prostate gland,Предстательная железа,manual_override,true
+translation_4056fb60f8b47561,Շաքարային Դիաբետ Diabetes,Diabetes mellitus,Сахарный диабет,manual_override,true
+translation_7369dc5a116018ec,Շաքարային դիաբետ Diabetes,Diabetes mellitus,Сахарный диабет,manual_override,true
+translation_8b0429910e8c28e5,Շիրակ,Shirak,Ширак,model_translation,false
+translation_ea238ce75cd98d9b,Շիրակ Shirak,Shirak,Ширак,model_translation,false
+translation_a2fe8a04d80365fe,Շիրակ/ Shirak,Shirak,Ширак,model_translation+source_alias_en,false
+translation_acd15656f22ab3c9,Շիրակ/Shirak,Shirak,Ширак,model_translation+source_alias_en,false
+translation_c97006438d9ac9d0,Շնչառական օրգանների հիվանդություններ,Diseases of the respiratory system,Болезни органов дыхания,model_translation,false
+translation_fda2bb14fb6d642f,Շնչառական օրգանների հիվանդություններ Diseases of respiratory organs,Diseases of the respiratory system,Заболевания органов дыхания,manual_override,true
+translation_33aefac0b3b1ee7c,Շնչառական օրգանների հիվանդություններ/ Diseases of respiratory organs,Diseases of the respiratory system,Заболевания органов дыхания,manual_override,true
+translation_84e117edaf7609b6,Շնչառական և մարսողական օրգանների երկրորդային (մետաստատիկ) չարորակ նորագոյացություններ,Secondary (metastatic) malignant neoplasms of the respiratory and digestive organs,Вторичные (метастатические) злокачественные новообразования органов дыхания и пищеварения,model_translation,false
+translation_341247ec62cc61cf,"Շնչափող, բրոնխներ, թոք/ Trachea, bronchi, lung","Trachea, bronchi, lung","Трахея, бронхи и лёгкие",model_translation+source_alias_en,false
+translation_6d28870148dd8a51,"Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung","Trachea, bronchi and lung","Трахея, бронхи и лёгкие",manual_override,true
+translation_49d6df575d4885c8,Ոչ առանձնահատուկ լիմֆադենիտ,Nonspecific lymphadenitis,Неспецифический лимфаденит,model_translation,false
+translation_0c5fe2f00b6e4177,Ոչ վնասվածքային ներգանգային այլ արյունազեղումներ,Other nontraumatic intracranial haemorrhages,Другие нетравматические внутричерепные кровоизлияния,model_translation,false
+translation_f994081e9374a8f9,Ուղեղանոթային հիվանդությունների հետևանքներ,Sequelae of cerebrovascular diseases,Последствия цереброваскулярных болезней,model_translation,false
+translation_628be6f3964c9bdd,Ուղեղի անոթային հիվանդություններ / Cerebrovascular diseases,Cerebrovascular diseases,Цереброваскулярные болезни,model_translation+source_alias_en,false
+translation_38020c1140dac167,Ուղեղի անոթային հիվանդություններ I60-I69,Cerebrovascular diseases (I60-I69),Цереброваскулярные болезни (I60-I69),model_translation,false
+translation_4837593e17f3f47c,Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases,Cerebrovascular diseases,Цереброваскулярные болезни (I60-I69),model_translation+source_alias_en,false
+translation_fafc84042b6ae6c8,Ուղեղի արյունազեղում,Cerebral haemorrhage,Кровоизлияние в головной мозг,model_translation,false
+translation_c8aaef5dd0cf5d04,Ուղեղի ինֆարկտ,Cerebral infarction,Инфаркт головного мозга,model_translation,false
+translation_3feb7f4b722893a1,Ուղեղի ինֆարկտ չառաջացնող նախաուղեղային զարկերակների խցանում,Occlusion of precerebral arteries without cerebral infarction,Окклюзия прецеребральных артерий без инфаркта головного мозга,model_translation,false
+translation_3c90644a52a634b8,Ուղեղի ինֆարկտ չառաջացնող` նախաուղեղայյին և ուղեղային զարկերակների խցանում և նեղացում,Occlusion and stenosis of precerebral and cerebral arteries without cerebral infarction,Окклюзия и стеноз прецеребральных и церебральных артерий без инфаркта головного мозга,model_translation,false
+translation_8468a04c0eea13c4,ՉՆ-դ (2),Malignant neoplasms (2),Злокачественные новообразования (2),manual_override,true
+translation_61ab79e27f09908b,Չարորակ նորագոյացությույնների վիճակագրական վերլուծություն,Statistical analysis of malignant neoplasms,Статистический анализ злокачественных новообразований,manual_override,true
+translation_fccf4d039587fd1d,Չարորակ նորագոյացություններ Malignant neoplasms,Malignant neoplasms,Злокачественные новообразования,manual_override,true
+translation_ff6bd142c5129722,Չարորակ նորագոյացությունների հիվանդության փուլերը,Stages of malignant neoplasms,Стадии злокачественных новообразований,manual_override,true
+translation_21a13f51bb908c23,Չարորակ նորագոյացությունների վիճակագրական վերլուծություն,Statistical analysis of malignant neoplasms,Статистический анализ злокачественных новообразований,manual_override,true
+translation_6eb3e69440731493,Չարորակ նորագոյացություններից մահացությունների վերլուծություն,Analysis of deaths from malignant neoplasms,Анализ смертности от злокачественных новообразований,manual_override,true
+translation_278b5c608f9e4a7c,Պատճառներ,Causes,Причины,model_translation,false
+translation_5388b5fc0097bcc3,Պացիենտ,Patient,Пациент,manual_override,true
+translation_96fe5d4ff7e2494f,Պերիկարդի այլ հիվանդություններ,Other diseases of the pericardium,Другие болезни перикарда,model_translation,false
+translation_c2a6a9893fb2bf3d,Ռևմատիկ տենդ` սրտի ներգրավմամբ,Rheumatic fever with heart involvement,Ревматическая лихорадка с вовлечением сердца,model_translation,false
+translation_71322f5a2959a3b5,Սեռ,Sex,Пол,model_translation,false
+translation_07863e92a4307c49,Սեռը,Sex,Пол,model_translation,false
+translation_856622a5fc242264,Սյունիք,Syunik,Сюник,model_translation,false
+translation_3933833a0231013b,Սյունիք Syunik,Syunik,Сюник,model_translation,false
+translation_20788672623e0077,Սյունիք/ Syunik,Syunik,Сюник,model_translation+source_alias_en,false
+translation_6fde87e80b0c18ad,Սյունիք/Syunik,Syunik,Сюник,model_translation+source_alias_en,false
+translation_82c871929f6c92e1,Սնուցման կարգավիճակը 0-2 տարեկան երեխաների շրջանում,Nutritional status of children aged 0-2 years,Состояние питания детей в возрасте 0-2 лет,manual_override,true
+translation_bfc812dad3c62463,Սուր Անեմիա,Severe anemia,Тяжёлая анемия,model_translation,false
+translation_5da44be2f2cf252d,Սուր անեմիա,Severe anemia,Тяжёлая анемия,model_translation,false
+translation_62ba18f0c03a1f3d,Սուր միոկարդիտ,Acute myocarditis,Острый миокардит,model_translation,false
+translation_cac465e632f2bab6,Սուր պերիկարդիտ (սրտապարկի բորբոքում),Acute pericarditis,Острый перикардит,model_translation,false
+translation_4c4490820a800ac2,Սուր ռևմատիկ տենդ,Acute rheumatic fever,Острая ревматическая лихорадка,model_translation,false
+translation_17963fdc4a87f940,Սուր և ենթասուր վարակային էնդոկարդիտ,Acute and subacute infective endocarditis,Острый и подострый инфекционный эндокардит,model_translation,false
+translation_38e10cb10767ccc3,Ստամոքս/ Stomach,Stomach,Желудок,model_translation+source_alias_en,false
+translation_0e70a3b9acbde830,Ստամոքսի չարորակ նորագոյացություններ,Malignant neoplasms of the stomach,Злокачественные новообразования желудка,model_translation,false
+translation_f08b5b8ac09c1f36,Ստամոքսի/ Stomach,Stomach,Желудок,manual_override,true
+translation_fdc43f5e41b2a194,Ստենոկարդիա (կրծքահեղձուկ)/ Angina pectoris,Angina pectoris,Стенокардия,model_translation+source_alias_en,false
+translation_9bac984ffcf19b46,Ստորին վերջույթների երակների վարիկոզ լայնացում,Varicose veins of the lower extremities,Варикозное расширение вен нижних конечностей,model_translation,false
+translation_310e51b5dee0c7d2,Սրտաթոքային այլ հիվանդություններ,Other cardiopulmonary diseases,Другие кардиопульмональные болезни,model_translation,false
+translation_a92af962d4011989,Սրտամկանի (միոկարդի) սուր ինֆարկտ,Acute myocardial infarction,Острый инфаркт миокарда,model_translation,false
+translation_10214853c59be202,Սրտամկանի կրկնակի ինֆարկտ,Subsequent myocardial infarction,Повторный инфаркт миокарда,model_translation,false
+translation_82fcc047644df09f,Սրտամկանի կրկնակի ինֆարկտ/ Subsequent myocardial infarction,Subsequent myocardial infarction,Повторный инфаркт миокарда,model_translation+source_alias_en,false
+translation_10598041076d6cb9,Սրտամկանի սուր ինֆարկտ,Acute myocardial infarction,Острый инфаркт миокарда,model_translation,false
+translation_e5cd751472ef4fe0,Սրտամկանի սուր ինֆարկտ/ Acute myocardial infarction,Acute myocardial infarction,Острый инфаркт миокарда,model_translation+source_alias_en,false
+translation_1aa7ecb40b2c36af,Սրտամկանի սուր ինֆարկտի ընթացիկ որոշ բարդություններ,Certain current complications following acute myocardial infarction,Некоторые текущие осложнения острого инфаркта миокарда,model_translation,false
+translation_f9e91a72d5ed3f3f,Սրտային անբավարարություն,Heart failure,Сердечная недостаточность,model_translation,false
+translation_34a8a0552e41cde0,Սրտային ռիթմի այլ խագարումներ,Other cardiac arrhythmias,Другие нарушения сердечного ритма,model_translation,false
+translation_a418236a60579260,Սրտային ռիթմի այլ խանգարումներ,Other cardiac arrhythmias,Другие нарушения сердечного ритма,model_translation,false
+translation_720d4530e77cc609,Սրտային տիպի գերճնշումային հիվանդություն,Hypertensive heart disease,Гипертензивная болезнь сердца,model_translation,false
+translation_978c7829d95deaf9,Սրտանոթային Հիվանդություններ/ Cardiovascular Diseases,Cardiovascular diseases,Заболевания сердечно-сосудистой системы,manual_override,true
+translation_6404f738df17fe78,Սրտանոթային համակարգի հիվանդությունների վերլուծություն,Analysis of cardiovascular diseases,Анализ заболеваний сердечно-сосудистой системы,manual_override,true
+translation_18db80443c499b06,Սրտանոթային հիվանդություններ Cardiovascular Diseases,Cardiovascular diseases,Заболевания сердечно-сосудистой системы,manual_override,true
+translation_48506e35c6ab600e,"Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր / Ischaemic heart diseases",Ischaemic heart diseases,Ишемические болезни сердца,model_translation+source_alias_en,false
+translation_d75175a6ffc7bb5d,"Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25",Ischaemic heart diseases (I20-I25),Ишемические болезни сердца (I20-I25),model_translation,false
+translation_50b1540d22eed54c,"Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 / Ischaemic heart diseases",Ischaemic heart diseases,Ишемические болезни сердца (I20-I25),model_translation+source_alias_en,false
+translation_ba9d068c2f844776,Սրտի կանգ,Cardiac arrest,Остановка сердца,model_translation,false
+translation_7747e44c6a45166e,Սրտի ռևմատիկ այլ հիվանդություններ,Other rheumatic heart diseases,Другие ревматические болезни сердца,model_translation,false
+translation_908145a6f3cb7448,Սրտի սուր իշեմիկ հիվանդությունների այլ ձևեր,Other acute ischaemic heart diseases,Другие острые ишемические болезни сердца,model_translation,false
+translation_c45dc4fa76ecffaf,Սրտի քրոնիկ իշեմիկ հիվանդություն,Chronic ischaemic heart disease,Хроническая ишемическая болезнь сердца,model_translation,false
+translation_3385764ae40462a1,Սրտի քրոնիկ ռևմատիկ հիվանդություններ,Chronic rheumatic heart diseases,Хронические ревматические болезни сердца,model_translation,false
+translation_f7cee8223046b119,Վահանագեղձ/ Thyroid gland,Thyroid gland,Щитовидная железа,model_translation+source_alias_en,false
+translation_d4a45561367b316a,Վահանագեղձի/ Thyroid gland,Thyroid gland,Щитовидная железа,manual_override,true
+translation_d826da4258a2c37a,Վայոց Ձոր,Vayots Dzor,Вайоц Дзор,model_translation,false
+translation_03e49f8321a6e1df,Վայոց Ձոր/Vayots Dzor,Vayots Dzor,Вайоц Дзор,model_translation+source_alias_en,false
+translation_79457936f50b3f54,Վայոց ձոր,Vayots Dzor,Вайоц Дзор,model_translation,false
+translation_84088284f3d52c1c,Վայոց ձոր Vayots Dzor,Vayots Dzor,Вайоц Дзор,model_translation,false
+translation_71fd09f83a3ac820,Վայոց ձոր/ Vayots Dzor,Vayots Dzor,Вайоц Дзор,model_translation+source_alias_en,false
+translation_9ba683d578e420a0,Վնասվ,Injuries,Травмы,model_translation,false
+translation_0af895ed29770a91,"Վնասվածքներ, թունավորումներ և արտաքին պատճառների ազդեցություն Injuries, poisoning and external causes","Injuries, poisoning and external causes","Травмы, отравления и воздействие внешних причин",manual_override,true
+translation_076e2faaa072f365,"Վնասվածքներ, թունավորումներ և արտաքին պատճառների ներգործության որոշ այլ հետևանքներ","Injuries, poisoning and certain other consequences of external causes","Травмы, отравления и некоторые другие последствия воздействия внешних причин",model_translation,false
+translation_cd51456cbdee33b8,"Վնասվածքներ, թունավորումներ և արտաքին պատճառների ներգործության որոշ այլ հետևանքներ/ Injuries, poisoning and some other effects of external causes","Injuries, poisoning and certain other consequences of external causes","Травмы, отравления и некоторые другие последствия воздействия внешних причин",manual_override,true
+translation_4cdc0ea37ca09416,Տ/թ,Year,Год,model_translation,false
+translation_76f099145e32c080,Տավուշ,Tavush,Тавуш,model_translation,false
+translation_4334ae855b374da9,Տավուշ Tavush,Tavush,Тавуш,model_translation,false
+translation_9476686b263984a7,Տավուշ/ Tavush,Tavush,Тавуш,model_translation+source_alias_en,false
+translation_0cb786eeee640b08,Տավուշ/Tavush,Tavush,Тавуш,model_translation+source_alias_en,false
+translation_9a7447f1c0589107,Տարածվածություն/ Prevalence,Prevalence,Распространённость,model_translation+source_alias_en,false
+translation_1b5427fbd06ef3f6,Տարեթիվ,Date,Дата,model_translation,false
+translation_cf715df529ab498f,Տարեթիվ (Մահ),Date (deaths),Дата (смерти),model_translation,false
+translation_407a8136638809bd,Տարեթվեր,Years,Годы,model_translation,false
+translation_aeaebc9ad2e1741c,Տարիք/ Age,Age,Возраст,model_translation+source_alias_en,false
+translation_f8b94bffaa26417d,Տարիքային Խումբ,Age group,Возрастная группа,model_translation,false
+translation_e504a24c5e495011,Տեսակ,Type,Тип,model_translation,false
+translation_46fd2c5765437031,Տեսակ (Սակավարյունություն Մարզեր 2),"Type (anemia, regions 2)","Тип (анемия, регионы 2)",model_translation,false
+translation_0950e440bbc103de,Տոկոս,Percentage,Процент,model_translation,false
+translation_cfc6c55078733309,Փուլ,Stage,Стадия,model_translation,false
+translation_3ba48183f80c35a1,Քանակ,Quantity,Количество,model_translation,false
+translation_29f378a8e46cf8aa,Քարտեզներ,Maps,Карты,manual_override,true
+translation_ab481deb75d10e18,Քարտեզներ Maps,Maps,Карты,manual_override,true
+translation_77c6f7610c91d9b7,Ֆլեբիտ և թրոմբո‎ֆլեբիտ,Phlebitis and thrombophlebitis,Флебит и тромбофлебит,model_translation,false
+translation_bf1332064598b3e4,ա/ի,Sex,Пол,model_translation,false
+translation_acdd913e9185b89b,աղջիկ,Girl,Девочка,manual_override,true
+translation_f8feabec7be33a31,աղջիկ/տղա,Girl/boy,Девочка/мальчик,model_translation,false
+translation_831697ec615e9be2,աղջիկներ,Girls,Девочки,model_translation,false
+translation_ed9728e567285e4a,ամորձի,Testis,Яичко,manual_override,true
+translation_39e2febc2f79debd,"այդ թվում՝ /including,","including,","В том числе,",model_translation+source_alias_en,false
+translation_9b12f739a49eddf8,այդ թվում՝ մինչև 1 տարեկան երեխաներ/ infant mortality,infant mortality,В том числе дети до 1 года (младенческая смертность),model_translation+source_alias_en,false
+translation_0a458086d5da3034,"այլ լեյկոզներ (խրոնիկական, ենթասուր և այլն)","Other leukaemias (chronic, subacute and others)","Другие лейкозы (хронические, подострые и другие)",model_translation,false
+translation_11a719ecf1318781,"այլ լեյկոզներ (քրոնիկական, ենթասուր և այլն)","Other leukaemias (chronic, subacute and others)","Другие лейкозы (хронические, подострые и другие)",model_translation,false
+translation_4a65392ff12edcb0,այլ լիմֆոլեյկոզներ (խրոնիկ ենթասուր և այլ),"Other lymphoid leukaemias (chronic, subacute and others)","Другие лимфоидные лейкозы (хронические, подострые и другие)",model_translation,false
+translation_953e75cd3530816e,"այլ միելոլեյկոզներ (խրոնիկ,ենթասուր, սուր միելոսարկոմա և այլն)","Other myeloid leukaemias (chronic, subacute, acute myelosarcoma and others)","Другие миелоидные лейкозы (хронические, подострые, острая миелосаркома и другие)",model_translation,false
+translation_741dc6f43e162eeb,"այլ միելոլեյկոզներ (քրոնիկ,ենթասուր, սուր միելոսարկոմա և այլն)","Other myeloid leukaemias (chronic, subacute, acute myelosarcoma and others)","Другие миелоидные лейкозы (хронические, подострые, острая миелосаркома и другие)",model_translation,false
+translation_500eac505cd178a7,այլ չարորակ հիվանդություններ,Other malignant diseases,Другие злокачественные заболевания,manual_override,true
+translation_c2fe1bcac0bc0000,այլ սուր լեյկոզներ (մոնոցիտային և այլն),Other acute leukaemias (monocytic and others),Другие острые лейкозы (моноцитарные и другие),model_translation,false
+translation_f462c2880ead979c,այլ և չճշտված տեղակայումներով բջջի սահմաններից չտարածված (ներբջջային) կարցինոմա (in situ),"Carcinoma in situ, other and unspecified sites",Карцинома in situ других и неуточнённых локализаций,model_translation,false
+translation_a85c84938edb6326,անեմիա տոկոս (2),Anemia percentage (2),Процент анемии (2),model_translation,false
+translation_59a90d0cf004595a,անեմիա քարտեզ,Anemia map,Карта анемии,model_translation,false
+translation_8a5a781b70f95b51,առնանդամ,Penis,Пенис,manual_override,true
+translation_d7e248c97a5bb832,ար/m,m,Мужской/м,model_translation+source_alias_en,false
+translation_52f752426c1fb264,արական,Male,Мужской пол,manual_override,true
+translation_1963a571bca45c39,արգանդի մարմին,Body of uterus,Тело матки,manual_override,true
+translation_66c2e6a8152ebd85,արգանդի պարանոցի բջջի սահմաններից չտարածված (ներբջջային) կարցինոմա (in situ),Carcinoma in situ of the cervix uteri,Карцинома in situ шейки матки,model_translation,false
+translation_edd7625dbab58866,արգանդի վզիկ,Cervix uteri,Шейка матки,manual_override,true
+translation_3a301a23276f6e23,արժեք,Value,Значение,model_translation,false
+translation_1db285eb7dbaf0cf,"բ,ա․",Absolute value,Абсолютное значение,model_translation,false
+translation_41ee6eff75f99dad,բ. ա,Absolute value,Абсолютное значение,model_translation,false
+translation_fc453c4b492b14f6,բ. ա/ a. v.,Absolute value,Абсолютное значение,manual_override,true
+translation_4af65379fcf1a878,բ.ա.,Absolute value,Абсолютное значение,manual_override,true
+translation_6c93a66ec8292cd3,բ.ա./ a. v.,a. v.,Абсолютное значение,model_translation+source_alias_en,false
+translation_54b30f6d455d2ce2,բ.ա./a.v.,a.v.,Абсолютное значение,model_translation+source_alias_en,false
+translation_d502b7b0b9b26afd,բազմակի միելոմա և իմունոպրոլիֆերատիվ նորագոյացություններ,Multiple myeloma and immunoproliferative neoplasms,Множественная миелома и иммунопролиферативные новообразования,manual_override,true
+translation_f58d30bb855a5b9a,բերանի խոռոչ,Oral cavity,Полость рта,manual_override,true
+translation_aadc615d1b118e67,"բերանի խոռոչի, կերակրափողի և ստամոքսի բջջի սահմաններից չտարածված (ներբջջային) կարցինոմաներ (in situ)","Carcinoma in situ of the oral cavity, oesophagus and stomach","Карцинома in situ полости рта, пищевода и желудка",model_translation,false
+translation_111f526da90ff6bb,բջջի սահմաններից չտարածված (ներբջջային) մելանոմա (in situ),Melanoma in situ,Меланома in situ,model_translation,false
+translation_cbcf7467d46fac71,բ․ա,Absolute value,Абсолютное значение,model_translation,false
+translation_b006ff24ff5ec862,բ․ա․,Absolute value,Абсолютное значение,manual_override,true
+translation_52a87f0ef2d51e9f,"գլխուղեղ, նյարդային hամակարգ այլ և չճշգրտված հատվածներ","Brain, other and unspecified parts of the nervous system","Головной мозг, другие и неуточнённые части нервной системы",model_translation,false
+translation_d4b68c645c222699,"գլխուղեղ,նյարդային hամակարգի այլ և չճշգրտված հատվածներ","Brain, other and unspecified parts of the nervous system","Головной мозг, другие и неуточнённые части нервной системы",model_translation,false
+translation_20981142e31fd2e2,դասի այլ հիվանդություններ,Other diseases of the class,Другие болезни этого класса,model_translation,false
+translation_58939a52a39980ec,դեղորայքային,Drug therapy,Медикаментозная терапия,manual_override,true
+translation_ee50345b727e2ab1,դիաբետ,Diabetes,Диабет,model_translation,false
+translation_af1b2af7d155080a,ենթաստամոքսային գեղձ,Pancreas,Поджелудочная железа,manual_override,true
+translation_e45047d9d960a933,երիկամ,Kidney,Почка,manual_override,true
+translation_a41e7f7d31104b0f,ըմպան,Pharynx,Глотка,manual_override,true
+translation_47783f9b0d0ad82f,ընդամենը,Total,Всего,model_translation,false
+translation_3ca8acabf67dd4c5,ընդ․,Total,Всего,model_translation,false
+translation_d409a0d1ca045479,ընդ․ բ.ա.,"Total, absolute value","Всего, абсолютное значение",model_translation,false
+translation_8246f614cb5bac61,ընդ․ հ.ա.,"Total, relative value","Всего, относительное значение",model_translation,false
+translation_37f629be88898293,ընկերք,Placenta,Плацента,manual_override,true
+translation_ef98d8dcac6722b4,ըստ թվականների,By year,По годам,model_translation,false
+translation_5f627a8983015e72,ըստ մարզի եւ տեսակի,By region and type,По региону и типу,model_translation,false
+translation_6841345fa1068e2f,ը․ բ. ա,"Total, absolute value","Всего, абсолютное значение",model_translation,false
+translation_e56be5b055c7f207,ը․ հ. ա,"Total, relative value","Всего, относительное значение",model_translation,false
+translation_22f138483e9bb512,թվականներ,Years,Годы,model_translation,false
+translation_398c4428146cb5a0,թվաքանակ,Quantity,Количество,model_translation,false
+translation_99d549d894453881,թ․,Year,Год,model_translation,false
+translation_e1e4a1dbb009d958,իգ/f,f,Женский/ж,model_translation+source_alias_en,false
+translation_684a4939cf8e5a2d,իգական,Female,Женский пол,manual_override,true
+translation_5e1436f2d9a4468e,"ինսուլտ, չճշտված որպես արյունազեղում կամ ինֆարկտ","Stroke, not specified as haemorrhage or infarction","Инсульт, не уточнённый как кровоизлияние или инфаркт",model_translation,false
+translation_d23480e66f499ba1,լիմֆոգրանուլոմատոզ,Lymphogranulomatosis (Hodgkin lymphoma),Лимфогранулематоз (лимфома Ходжкина),manual_override,true
+translation_38ddf9fe18822521,"լիմֆոսարկոմա,ռետիկուլո-սարկոմա և լիմֆոիդ հյուսվածքի այլ չարորակ ուռուցք.","Lymphosarcoma, reticulosarcoma and other malignant tumours of lymphoid tissue","Лимфосаркома, ретикулосаркома и другие злокачественные опухоли лимфоидной ткани",model_translation,false
+translation_47d7458db036e945,լյարդ և ներլյարդային լեղուղիներ,Liver and intrahepatic bile ducts,Печень и внутрипечёночные желчные протоки,manual_override,true
+translation_e04ef090321944df,կաա հ․ա,KAA (relative value),KAA (относительное значение),model_translation,false
+translation_6236ccbc7080a5f6,կաա հ․ա․,KAA (relative value),KAA (относительное значение),model_translation,false
+translation_ae632b417d134dab,կերակրափող,Oesophagus,Пищевод,manual_override,true
+translation_3f0c089f7768fc23,կոկորդ,Larynx,Гортань,manual_override,true
+translation_a75dca6184da99fd,կրծքագեղձ,Breast,Молочная железа,manual_override,true
+translation_a80eb1e8e7b06582,կրծքագեղձի բջջի սահմաններից չտարածված (ներբջջային) կարցինոմա,Carcinoma in situ of the breast,Карцинома in situ молочной железы,model_translation,false
+translation_1f03e2e63b26dc11,կ․ա․ա բ.ա.,KAA (absolute value),KAA (абсолютное значение),model_translation,false
+translation_2c04d088d224bf8d,կ․ա․ա հ.ա.,KAA (relative value),KAA (относительное значение),model_translation,false
+translation_ae33eeb3d618c6d4,կ․ա․ա․ բ. ա,KAA (absolute value),KAA (абсолютное значение),model_translation,false
+translation_176de067410c96d1,կ․ա․ա․ հ. ա,KAA (relative value),KAA (относительное значение),model_translation,false
+translation_94ca094639f67903,հ. ա,Relative value,Относительное значение,model_translation,false
+translation_ab7968b2889fbfd1,հ. ա/ r. v.,Relative value,Относительное значение,manual_override,true
+translation_75b9f96f87d32308,հ.ա.,Relative value,Относительное значение,manual_override,true
+translation_717219fcc860ae34,հ.ա./ r. v.,r. v.,Относительное значение,model_translation+source_alias_en,false
+translation_ad2355f06d18eb53,հ.ա./r.v.,r.v.,Относительное значение,model_translation+source_alias_en,false
+translation_b37f57bb81e5cde1,համակցված,Combined therapy,Комбинированная терапия,manual_override,true
+translation_7df60f241edf6cc9,համակցված կամ համալիր (բացի քիմիա-ճառա-գայթայինից),Combined or complex therapy (other than chemoradiotherapy),Комбинированная или комплексная терапия (кроме химиолучевой),model_translation,false
+translation_b31711b05cec4fee,հասակ տոկոս(2),Height percentage (2),Процент по росту (2),model_translation,false
+translation_29e86d98015b2537,հաստ աղիք,Colon,Толстая кишка,manual_override,true
+translation_9c90c406c41839ff,հիվանդություն,Disease,Заболевание,model_translation,false
+translation_7575871f13703972,հխ,Mental disorders,Психические расстройства,model_translation,false
+translation_9e663baaf3e3889c,հխ տ,Mental disorders (t),Психические расстройства (т),model_translation,false
+translation_0961f860f4b50b1b,հոգեկան խանգ,Mental disorders,Психические расстройства,manual_override,true
+translation_67ea0b4ee8b0a5f8,հոսպ,Hospital,Больница,model_translation,false
+translation_a4d0d87b434a1649,հոսպ (hh),Hospital (hh),Больница (hh),model_translation,false
+translation_1ee748db4e51d238,հոսպ (մարզ),Hospital (region),Больница (регион),model_translation,false
+translation_0ac025c70487c280,հ․ա,Relative value,Относительное значение,model_translation,false
+translation_f1d1ebba3a854f74,հ․ա․,Relative value,Относительное значение,manual_override,true
+translation_2197c90c343d5546,ձվարան,Ovary,Яичник,manual_override,true
+translation_fe8f851f4258fee5,ճառագայթային,Radiotherapy,Лучевая терапия,manual_override,true
+translation_7dd19a4f435f6203,մահ,Death,Смерть,model_translation,false
+translation_8e4b764b5d6d1a1c,մահ հխ,Deaths from mental disorders,Смерти от психических расстройств,model_translation,false
+translation_c941bb489ebe4672,մաշկի այլ չարորակ նորագոյացություներ,Other malignant neoplasms of skin,Другие злокачественные новообразования кожи,manual_override,true
+translation_744f7789aa878d91,մաշկի բջջի սահմաններից չտարածված (ներբջջային) կարցինոմա (in situ),Carcinoma in situ of the skin,Карцинома in situ кожи,model_translation,false
+translation_45c10fbae43d6ac6,մաշկի մելանոմա,Melanoma of skin,Меланома кожи,manual_override,true
+translation_8d13401dab0bd776,մարզ,Region,Регион,model_translation,false
+translation_79adafd7c9001350,մարզեր,Regions,Регионы,model_translation,false
+translation_5627fc5fb3bb594f,մարզեր (2),Regions (2),Регионы (2),model_translation,false
+translation_80851f9c4cd14904,մարզեր (3),Regions (3),Регионы (3),model_translation,false
+translation_db077942f49498b3,մարսողական այլ և չճշտված օրգանների բջջի սահմաններից չտարածված (ներբջջային) կարցինոմա (in situ),Carcinoma in situ of other and unspecified digestive organs,Карцинома in situ других и неуточнённых органов пищеварения,model_translation,false
+translation_d0c8c18a4641f9b4,միզապարկ,Bladder,Мочевой пузырь,manual_override,true
+translation_e30f38ec07796d50,նեղ մասնագ,Narrow specialties,Узкие специальности,model_translation,false
+translation_21f8232977c2c259,նեղ մասնագ (hh),Narrow specialties (hh),Узкие специальности (hh),model_translation,false
+translation_0b067545204170b6,ներուղեղային և ոչ վնասվածքային ներգանգային այլ արյունազեղումներ,Intracerebral and other nontraumatic intracranial haemorrhages,Внутримозговые и другие нетравматические внутричерепные кровоизлияния,model_translation,false
+translation_beab8f4a9e1051a4,նորագոյ․,Neoplasms,Новообразования,model_translation,false
+translation_c9f133cbe967f2a6,շագանակագեղձ,Prostate gland,Предстательная железа,manual_override,true
+translation_b7a0fe7b64eadf4f,շարակցական և այլ փափուկ հյուսվածքներ,Connective and other soft tissue,Соединительная и другие мягкие ткани,manual_override,true
+translation_5ce5fbc1c5efaded,շնչառական օրգանների և միջին ականջի բջջի սահմաններից չտարածված (ներբջջային) կարցինոմա (in situ),Carcinoma in situ of the respiratory organs and middle ear,Карцинома in situ органов дыхания и среднего уха,model_translation,false
+translation_826be04216bdcd45,"շնչափող, բրոնխներ, թոք","Trachea, bronchi and lung","Трахея, бронхи и лёгкие",manual_override,true
+translation_48ff49170db2b093,շրթունք,Lip,Губа,manual_override,true
+translation_bf1568d3503d9a3a,ոսկրեր և հոդային աճառներ,Bones and articular cartilage,Кости и суставные хрящи,manual_override,true
+translation_ddd26257ceeaf264,ուղեղային աթերոսկլերոզ,Cerebral atherosclerosis,Церебральный атеросклероз,model_translation,false
+translation_55b75a1c48726430,ուղեղի ինֆարկտ,Cerebral infarction,Инфаркт головного мозга,model_translation,false
+translation_d917ba86f94c3934,ուղեղի ինֆարկտ չառաջացնող ուղեղային և նախաուղեղային զարկերակների խցանում կամ նեղացում,Occlusion or stenosis of cerebral and precerebral arteries without cerebral infarction,Окклюзия или стеноз церебральных и прецеребральных артерий без инфаркта головного мозга,model_translation,false
+translation_b79e8e36a6557839,"ուղիղ աղիք, ուղիղ աղիք սիգմայաձև միացության, հետանցք","Rectum, rectosigmoid junction and anus","Прямая кишка, ректосигмоидное соединение и задний проход",manual_override,true
+translation_a5d838e6f7e1998e,սակ ՀՀ,"Anemia, Armenia","Анемия, Армения",model_translation,false
+translation_265c965a023a4545,սակ մարզեր,"Anemia, regions","Анемия, регионы",model_translation,false
+translation_32df44b310de4a01,սեռ,Sex,Пол,model_translation,false
+translation_4de7645205f54236,սեռ տ,Sex (t),Пол (т),model_translation,false
+translation_68de907fdeabb91c,սեռական այլ և չճշտված օրգանների բջջի սահմաններից չտարածված (ներբջջային) կարցինոմա (in situ),Carcinoma in situ of other and unspecified genital organs,Карцинома in situ других и неуточнённых половых органов,model_translation,false
+translation_5c3fb7484bd884b6,սնւցւմը,Nutrition,Питание,model_translation,false
+translation_1c2062ae7fb373f8,սուր լիմֆոլեյկոզ,Acute lymphoblastic leukaemia,Острый лимфобластный лейкоз,manual_override,true
+translation_6de6fd93f8a6e1ff,սուր միելոլեյկոզ,Acute myeloid leukaemia,Острый миелоидный лейкоз,manual_override,true
+translation_fbec948f5f9bf746,ստամոքս,Stomach,Желудок,manual_override,true
+translation_4e650776ac49d0ec,սրտանոթային,Cardiovascular,Сердечно-сосудистые,model_translation,false
+translation_1cf88612bc328aab,սրտի սուր իշեմիկ հիվանդության այլ ձևեր,Other forms of acute ischaemic heart disease,Другие формы острой ишемической болезни сердца,model_translation,false
+translation_608ea713b6ed98b0,սրտի քրոնիկ ռևմատիկ հիվանդություններ,Chronic rheumatic heart diseases,Хронические ревматические болезни сердца,model_translation,false
+translation_d9a9dbf7471c0960,վահանագեղձ,Thyroid gland,Щитовидная железа,manual_override,true
+translation_fc24beef88e7166f,վիրաբուժական,Surgical treatment,Хирургическое лечение,manual_override,true
+translation_a5562bb76e909aa2,տար,Year,Год,model_translation,false
+translation_7002d5d00ca44959,տարիք (ամիս),Age (months),Возраст (месяцы),model_translation,false
+translation_b8b66e1274e1c863,տեսակ,Type,Тип,model_translation,false
+translation_b49aab06c7d2fc1b,տեսակ տ,Type (t),Тип (т),model_translation,false
+translation_bd8cd3d4ae501e0b,տիպ 1,Type 1,Тип 1,model_translation,false
+translation_17f9c53a81f73922,տիպ 1 (ՇԴ մարզեր),"Type 1 (diabetes, regions)","Тип 1 (диабет, регионы)",model_translation,false
+translation_8da9ef64facd51b1,տիպ 2,Type 2,Тип 2,model_translation,false
+translation_09855a946e7ca03b,տիպ 2 (ՇԴ մարզեր),"Type 2 (diabetes, regions)","Тип 2 (диабет, регионы)",model_translation,false
+translation_5955cfea6cbb4136,տղա,Boy,Мальчик,manual_override,true
+translation_5936721c5e880ccf,տղաներ,Boys,Мальчики,model_translation,false
+translation_ca0307138b651336,տոկոս,Percentage,Процент,model_translation,false
+translation_a074f6eb5529cb60,քաշ տ,Weight (t),Вес (т),model_translation,false
+translation_e6d04eb780efa14e,քաշ տոկոս,Weight percentage,Процент по весу,model_translation,false
+translation_6ba30d25d3b9d130,քարտեզ,Map,Карта,model_translation,false
+translation_4e010d1b8466b58d,"քթի խոռոչներ, միջին ականջի հավելյալ ծոցեր",Nasal cavities and accessory sinuses of the middle ear,Полости носа и придаточные пазухи среднего уха,model_translation,false
+translation_e9e9cad04a4a6798,քիմիա-ճառագայ-թային,Chemoradiotherapy,Химиолучевая терапия,model_translation,false
+translation_ec83c5d1386f40e8,քիմիա-ճառագայթային,Chemoradiotherapy,Химиолучевая терапия,manual_override,true

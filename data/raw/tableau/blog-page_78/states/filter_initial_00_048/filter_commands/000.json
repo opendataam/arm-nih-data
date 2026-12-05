@@ -1,0 +1,403 @@
+{
+  "vqlCmdResponse": {
+    "layoutStatus": {
+      "active_tab": "ՉՆ-դ (2)",
+      "isViewModified": false,
+      "undoPosition": 52,
+      "urlActionList": [],
+      "vizStateList": [],
+      "applicationPresModel": {
+        "renderMode": "render-mode-client",
+        "workbookPresModel": {
+          "dashboardPresModel": {
+            "zones": {
+              "52": {
+                "zoneId": 52,
+                "zoneZOrder": 11,
+                "worksheet": "2021",
+                "presModelHolder": {
+                  "visual": {
+                    "hasVizExtension": false,
+                    "selectionList": [
+                      {
+                        "selectionType": "tuples",
+                        "objectIds": [],
+                        "selectedNodes": [],
+                        "orientedNodeReferences": [],
+                        "webClientShouldUpdateLabelInfo": false
+                      }
+                    ],
+                    "brushingSelectionList": [
+                      {
+                        "selectionType": "tuples",
+                        "objectIds": [],
+                        "selectedNodes": [],
+                        "orientedNodeReferences": [],
+                        "webClientShouldUpdateLabelInfo": false
+                      }
+                    ],
+                    "annotationList": [],
+                    "filtersJson": "[{\"all\":true,\"caption\":\"Արժեք/ Value\",\"domainType\":\"database\",\"domains\":[\"all\",\"relevant\"],\"exclude\":false,\"fieldCaption\":\"Արժեք\",\"isTiled\":false,\"is_searchable\":true,\"mode\":\"radiolist\",\"modified\":false,\"name\":[\"federated.08phusu0xksw2g1570hyo0cpwufe\",\"none:Արժեք:nk\"],\"rangeType\":\"all\",\"role\":\"d\",\"summary\":\"(All)\",\"table\":{\"actual_size\":2,\"schema\":[{\"caption\":\"Արժեք\",\"collation\":{\"f\":1,\"l\":1033},\"column_class\":4,\"dataType\":\"s\",\"family_name\":\"\",\"fieldType\":\"N\",\"hidden\":false,\"name\":[\"federated.08phusu0xksw2g1570hyo0cpwufe\",\"none:Արժեք:nk\"],\"ordinal\":0,\"role\":\"d\"}],\"tuples\":[{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"բ. ա/ a. v.\"}]},{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"հ. ա/ r. v.\"}]}]},\"targetSheets\":[\"2021\"],\"type\":\"C\"},{\"allChecked\":false,\"allNotChecked\":false,\"caption\":\"Մարզ/ Region\",\"domainType\":\"database\",\"domains\":[\"all\",\"relevant\"],\"exclude\":false,\"fieldCaption\":\"Մարզ\",\"isTiled\":false,\"is_searchable\":true,\"mode\":\"radiolist\",\"modified\":true,\"name\":[\"federated.08phusu0xksw2g1570hyo0cpwufe\",\"none:Մարզ:nk\"],\"rangeType\":\"selected\",\"role\":\"d\",\"summary\":\"Լոռի/ Lori\",\"table\":{\"actual_size\":11,\"schema\":[{\"caption\":\"Մարզ\",\"collation\":{\"f\":1,\"l\":1033},\"column_class\":4,\"dataType\":\"s\",\"family_name\":\"\",\"fieldType\":\"N\",\"hidden\":false,\"name\":[\"federated.08phusu0xksw2g1570hyo0cpwufe\",\"none:Մարզ:nk\"],\"ordinal\":0,\"role\":\"d\"}],\"tuples\":[{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Արագածոտն/ Aragatsotn\"}]},{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Արարատ/ Ararat\"}]},{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Արմավիր/ Armavir\"}]},{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Գեղարքունիք/ Gegharqunik\"}]},{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Երևան/ Yerevan\"}]},{\"s\":true,\"t\":[{\"t\":\"s\",\"v\":\"Լոռի/ Lori\"}]},{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Կոտայք/Kotayk\"}]},{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Շիրակ/ Shirak\"}]},{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Սյունիք/ Syunik\"}]},{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Վայոց Ձոր/Vayots Dzor\"}]},{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Տավուշ/ Tavush\"}]}]},\"targetSheets\":[\"2021\"],\"type\":\"C\"},{\"allChecked\":false,\"allNotChecked\":false,\"caption\":\"Տեսակ/ Types\",\"domainType\":\"database\",\"domains\":[\"all\",\"relevant\"],\"exclude\":false,\"fieldCaption\":\"Տեսակ\",\"isTiled\":false,\"is_searchable\":true,\"mode\":\"radiolist\",\"modified\":true,\"name\":[\"federated.08phusu0xksw2g1570hyo0cpwufe\",\"none:Տեսակ:nk\"],\"rangeType\":\"selected\",\"role\":\"d\",\"summary\":\"Կրծքագեղձի/ Breast\",\"table\":{\"actual_size\":9,\"schema\":[{\"caption\":\"Տեսակ\",\"collation\":{\"f\":1,\"l\":1033},\"column_class\":4,\"dataType\":\"s\",\"family_name\":\"\",\"fieldType\":\"N\",\"hidden\":false,\"name\":[\"federated.08phusu0xksw2g1570hyo0cpwufe\",\"none:Տեսակ:nk\"],\"ordinal\":0,\"role\":\"d\"}],\"tuples\":[{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues\"}]},{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Արգանդի վզիկի/ Cervix\"}]},{\"s\":true,\"t\":[{\"t\":\"s\",\"v\":\"Կրծքագեղձի/ Breast\"}]},{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Հաստ աղիքի/  Colon\"}]},{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Միզապարկի/ Bladder\"}]},{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Շագանակագեղձի/ Prostate\"}]},{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung\"}]},{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Ստամոքսի/ Stomach\"}]},{\"s\":false,\"t\":[{\"t\":\"s\",\"v\":\"Վահանագեղձի/  Thyroid gland\"}]}]},\"targetSheets\":[\"2021\"],\"type\":\"C\"}]",
+                    "vizAltText": "Shape chart of Ընդամենը Կյանքում առաջին անգամ Արժեք, Color applied to Տեսակ",
+                    "useTooltipForMarkAltText": false,
+                    "geometryJson": "{\"di\":{\"xs\":20,\"xy\":[[20,0],[53,0]],\"ys\":0,\"yx\":[[156,0],[104,0]]},\"pi\":{\"hasXQAxis\":true,\"hasYQAxis\":false,\"layerCount\":1,\"xWidths\":[156,156],\"yHeights\":[192]},\"ri\":[{\"h\":192,\"r\":\"viz\",\"w\":313,\"x\":260,\"y\":110},{\"h\":192,\"r\":\"yheader\",\"w\":260,\"x\":0,\"y\":110},{\"h\":40,\"r\":\"xheader\",\"w\":313,\"x\":260,\"y\":70},{\"h\":54,\"r\":\"bottomaxis\",\"w\":313,\"x\":260,\"y\":302},{\"h\":40,\"r\":\"uleft\",\"w\":260,\"x\":0,\"y\":70},{\"h\":54,\"r\":\"lleft\",\"w\":260,\"x\":0,\"y\":302},{\"h\":67,\"r\":\"title\",\"w\":574,\"x\":0,\"y\":0}],\"ts\":{\"h\":604,\"w\":1082}}",
+                    "cacheUrlInfoJson": "{\"url\":\"-1\",\"useUrl\":false}",
+                    "axisRegions": [
+                      {
+                        "r": "bottomaxis",
+                        "itemRect": {
+                          "x": 260,
+                          "y": 302,
+                          "w": 156,
+                          "h": 53
+                        },
+                        "regionRect": {
+                          "x": 260,
+                          "y": 302,
+                          "w": 312,
+                          "h": 53
+                        }
+                      },
+                      {
+                        "r": "bottomaxis",
+                        "itemRect": {
+                          "x": 416,
+                          "y": 302,
+                          "w": 156,
+                          "h": 53
+                        },
+                        "regionRect": {
+                          "x": 260,
+                          "y": 302,
+                          "w": 312,
+                          "h": 53
+                        }
+                      }
+                    ],
+                    "isMap": false,
+                    "hasBackgroundImage": false,
+                    "floatingToolbarVisibility": "hide",
+                    "geographicSearchVisibility": "off",
+                    "vizNavigationSetting": "auto",
+                    "isLayerControlButtonAllowed": false,
+                    "isLayerControlButtonEnabled": true,
+                    "wholeVizScrollThreshold": 156,
+                    "defaultMapToolEnum": "rectangular-selection",
+                    "hasModifiedAxes": false,
+                    "valid": true,
+                    "tooltipMode": "smooth",
+                    "bgColor": "rgb(255,255,255)",
+                    "paneColor": "rgb(255,255,255)",
+                    "headerColor": "rgb(255,255,255)",
+                    "emptyHighlightFogAll": false,
+                    "totalMarks": 4,
+                    "shouldShowStats": false,
+                    "showImageLimitToast": false,
+                    "selectedMarks": 0,
+                    "numberOfColumns": 0,
+                    "numberOfRows": 0,
+                    "lastComputedCalculation": "",
+                    "blockMarkAnimationForNextCommand": false
+                  }
+                },
+                "hasCaption": false,
+                "isVisible": true,
+                "sheet": "2021",
+                "bgColor": "rgba(255,255,255,0)",
+                "blendedZoneContentColor": "rgb(255,255,255)"
+              }
+            },
+            "activeZoneId": 0,
+            "activeZoneIds": [],
+            "userActions": [
+              {
+                "name": "",
+                "activation": "on-select",
+                "sourceWorksheets": [
+                  "մահ"
+                ],
+                "targetWorksheets": [
+                  "մահ"
+                ],
+                "simpleCommandModel": {
+                  "simpleCommand": "tabdoc:highlight brush-legends=\"false\" field-captions=[\"Տարեթիվ\",\"բ․ա․\",\"հ․ա․\"] target-exclude=[\"years\",\"2021 (2)\",\"2021\",\"կրծքագեղձ\",\"ըստ մարզի եւ տեսակի\",\"քարտեզ\"] target-sheet=\"ՉՆ-դ (2)\""
+                }
+              },
+              {
+                "name": "",
+                "activation": "on-select",
+                "sourceWorksheets": [
+                  "years"
+                ],
+                "targetWorksheets": [
+                  "years"
+                ],
+                "simpleCommandModel": {
+                  "simpleCommand": "tabdoc:highlight brush-legends=\"false\" field-captions=[\"2010թ\",\"2011թ\",\"2012թ\",\"2013թ\",\"2014թ\",\"2015թ\",\"2016թ\",\"2017թ\",\"2018թ\",\"2019թ\",\"2020թ\",\"2021թ\",\"2022թ\",\"2023թ\",\"2024թ\",\"2025\",\"Արժեք\",\"Հիվանդություններ\",\"արժեք\"] target-exclude=[\"մահ\",\"2021 (2)\",\"2021\",\"կրծքագեղձ\",\"ըստ մարզի եւ տեսակի\",\"քարտեզ\"] target-sheet=\"ՉՆ-դ (2)\""
+                }
+              },
+              {
+                "name": "",
+                "activation": "on-select",
+                "sourceWorksheets": [
+                  "2021"
+                ],
+                "targetWorksheets": [
+                  "2021"
+                ],
+                "simpleCommandModel": {
+                  "simpleCommand": "tabdoc:highlight brush-legends=\"false\" field-captions=[\"Արժեք\",\"Ընդամենը\",\"Կյանքում առաջին անգամ\",\"Մարզ\",\"Տեսակ\"] target-exclude=[\"years\",\"մահ\",\"2021 (2)\",\"կրծքագեղձ\",\"ըստ մարզի եւ տեսակի\",\"քարտեզ\"] target-sheet=\"ՉՆ-դ (2)\""
+                }
+              },
+              {
+                "name": "",
+                "activation": "on-select",
+                "sourceWorksheets": [
+                  "կրծքագեղձ"
+                ],
+                "targetWorksheets": [
+                  "կրծքագեղձ"
+                ],
+                "simpleCommandModel": {
+                  "simpleCommand": "tabdoc:highlight brush-legends=\"false\" field-captions=[\"Ընդամենը(հ․ա․)\",\"Թվական\",\"Կյանքում Առաջին Անգամ (հ․ա․)\"] target-exclude=[\"years\",\"մահ\",\"2021 (2)\",\"2021\",\"ըստ մարզի եւ տեսակի\",\"քարտեզ\"] target-sheet=\"ՉՆ-դ (2)\""
+                }
+              }
+            ],
+            "cssAttrs": {
+              "backgroundColor": "#ffffff",
+              "color": "#000000"
+            },
+            "autoUpdate": true,
+            "hasSelection": false,
+            "visualIds": [
+              {
+                "worksheet": "years",
+                "dashboard": "ՉՆ-դ (2)"
+              },
+              {
+                "worksheet": "մահ",
+                "dashboard": "ՉՆ-դ (2)"
+              },
+              {
+                "worksheet": "2021 (2)",
+                "dashboard": "ՉՆ-դ (2)"
+              },
+              {
+                "worksheet": "2021",
+                "dashboard": "ՉՆ-դ (2)"
+              },
+              {
+                "worksheet": "կրծքագեղձ",
+                "dashboard": "ՉՆ-դ (2)"
+              },
+              {
+                "worksheet": "ըստ մարզի եւ տեսակի",
+                "dashboard": "ՉՆ-դ (2)"
+              },
+              {
+                "worksheet": "քարտեզ",
+                "dashboard": "ՉՆ-դ (2)"
+              }
+            ],
+            "invalidSheets": [],
+            "viewIds": {
+              "2021": "14593172495034788986_18179322489786364576",
+              "2021 (2)": "14593172495034788986_16691721175241180968",
+              "years": "14593172495034788986_15037046099533699420",
+              "ըստ մարզի եւ տեսակի": "14593172495034788986_6961553987463880043",
+              "կրծքագեղձ": "14593172495034788986_16362990950816485130",
+              "մահ": "14593172495034788986_6701324651995178869",
+              "քարտեզ": "14593172495034788986_5395112864987556295"
+            },
+            "modifiedSheets": [
+              {
+                "sheetName": "ՉՆ-դ (2)",
+                "isDashboard": true
+              }
+            ],
+            "isSortZoneTabOrderEnabled": true,
+            "dashboardDeviceLayouts": [
+              "phone"
+            ],
+            "autogeneratedDeviceLayouts": [
+              "phone"
+            ],
+            "previewBarIsVisible": false,
+            "sizeMode": "size-mode-fixed",
+            "isCopiableZoneSelected": false,
+            "dynamicDashboardFormattingFeatureFlagIsEnabled": false,
+            "singleValueFields": [],
+            "availableZonePositionFields": [],
+            "availableZoneColorFields": []
+          },
+          "sheetsInfo": [
+            {
+              "sheet": "years",
+              "isDashboard": false,
+              "isFlexibleLayout": false,
+              "isVisible": true,
+              "isPublished": true,
+              "tabColor": "rgba(240,240,240,0)",
+              "namesOfSubsheets": [],
+              "minWidth": 0,
+              "minHeight": 0,
+              "maxWidth": 0,
+              "maxHeight": 0,
+              "windowId": "{69BA746F-4C2C-47B8-8466-AA6A43843ABA}"
+            },
+            {
+              "sheet": "կրծքագեղձ",
+              "isDashboard": false,
+              "isFlexibleLayout": false,
+              "isVisible": true,
+              "isPublished": true,
+              "tabColor": "rgba(240,240,240,0)",
+              "namesOfSubsheets": [],
+              "minWidth": 0,
+              "minHeight": 0,
+              "maxWidth": 0,
+              "maxHeight": 0,
+              "windowId": "{A2AB9714-24BF-4A81-B11F-227843CD8778}"
+            },
+            {
+              "sheet": "2021",
+              "isDashboard": false,
+              "isFlexibleLayout": false,
+              "isVisible": true,
+              "isPublished": true,
+              "tabColor": "rgba(240,240,240,0)",
+              "namesOfSubsheets": [],
+              "minWidth": 0,
+              "minHeight": 0,
+              "maxWidth": 0,
+              "maxHeight": 0,
+              "windowId": "{F26E488C-93F5-4098-9801-D107A0D85EAD}"
+            },
+            {
+              "sheet": "2021 (2)",
+              "isDashboard": false,
+              "isFlexibleLayout": false,
+              "isVisible": true,
+              "isPublished": true,
+              "tabColor": "rgba(240,240,240,0)",
+              "namesOfSubsheets": [],
+              "minWidth": 0,
+              "minHeight": 0,
+              "maxWidth": 0,
+              "maxHeight": 0,
+              "windowId": "{26DF4B14-941C-4BA9-AFB1-DE7D28B202DF}"
+            },
+            {
+              "sheet": "ըստ մարզի եւ տեսակի",
+              "isDashboard": false,
+              "isFlexibleLayout": false,
+              "isVisible": true,
+              "isPublished": true,
+              "tabColor": "rgba(240,240,240,0)",
+              "namesOfSubsheets": [],
+              "minWidth": 0,
+              "minHeight": 0,
+              "maxWidth": 0,
+              "maxHeight": 0,
+              "windowId": "{B44B0958-0985-4D84-B268-58CB16CD20DC}"
+            },
+            {
+              "sheet": "քարտեզ",
+              "isDashboard": false,
+              "isFlexibleLayout": false,
+              "isVisible": true,
+              "isPublished": true,
+              "tabColor": "rgba(240,240,240,0)",
+              "namesOfSubsheets": [],
+              "minWidth": 0,
+              "minHeight": 0,
+              "maxWidth": 0,
+              "maxHeight": 0,
+              "windowId": "{9C03077C-9342-4508-B776-C1B52C3755BC}"
+            },
+            {
+              "sheet": "մահ",
+              "isDashboard": false,
+              "isFlexibleLayout": false,
+              "isVisible": true,
+              "isPublished": true,
+              "tabColor": "rgba(240,240,240,0)",
+              "namesOfSubsheets": [],
+              "minWidth": 0,
+              "minHeight": 0,
+              "maxWidth": 0,
+              "maxHeight": 0,
+              "windowId": "{67E0D99F-921E-4BEF-BADD-45EC51BBA026}"
+            },
+            {
+              "sheet": "ՉՆ-դ (2)",
+              "isDashboard": true,
+              "isFlexibleLayout": false,
+              "isVisible": true,
+              "isPublished": true,
+              "tabColor": "rgba(240,240,240,0)",
+              "namesOfSubsheets": [
+                "years",
+                "մահ",
+                "2021 (2)",
+                "2021",
+                "կրծքագեղձ",
+                "ըստ մարզի եւ տեսակի",
+                "քարտեզ"
+              ],
+              "minWidth": 1120,
+              "minHeight": 5560,
+              "maxWidth": 1120,
+              "maxHeight": 5560,
+              "windowId": "{42E2F25D-7EA8-4E2E-84E1-4E9317AFA2E3}"
+            }
+          ],
+          "removedSheetCount": 1,
+          "workbookModified": true,
+          "editingPublishedDatasource": false,
+          "workbookDraftSwitchToDataTabFailed": false
+        },
+        "dateFormat": "M/d/yyyy",
+        "timeFormat": "h:mm tt",
+        "numberFormats": [
+          "",
+          "-1",
+          "t",
+          "",
+          "",
+          "",
+          "0",
+          ".",
+          ",",
+          "3;0"
+        ],
+        "presentationLayerNotification": [
+          {
+            "keyId": "doc:workbook-changed-event",
+            "presModelHolder": {}
+          },
+          {
+            "keyId": "doc:editor-commit-ended-event",
+            "presModelHolder": {
+              "genModifiedDataSourcesPresModel": {
+                "dataSourceNames": [],
+                "updateDataQualityWarnings": false
+              }
+            }
+          }
+        ]
+      },
+      "isWorldNew": false,
+      "guid": ""
+    },
+    "cmdResultList": [
+      {
+        "commandName": "tabdoc:categorical-filter-by-index",
+        "commandReturn": {
+          "fieldCaption": "Մարզ",
+          "fn": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]"
+        }
+      }
+    ]
+  }
+}

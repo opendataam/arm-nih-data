@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_00_058",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "commands": [
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Կոտայք/Kotayk",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_058/filter_commands/000.json",
+      "sha256": "2c7ed07e6a26ffb2377c95b7d2dd3aaf6d6b8903edf9a3ef48b3a2e6ba29bbea"
+    },
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Միզապարկի/ Bladder",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_058/filter_commands/001.json",
+      "sha256": "fb150277253268389fff3a63c6ea6ba81a39f2ca6b8ba43b6e9f28ec098876a5"
+    }
+  ],
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Կոտայք/Kotayk"
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Միզապարկի/ Bladder"
+    }
+  ]
+}

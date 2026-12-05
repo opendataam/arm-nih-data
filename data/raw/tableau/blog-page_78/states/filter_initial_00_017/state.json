@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_00_017",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "commands": [
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Արարատ/ Ararat",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_017/filter_commands/000.json",
+      "sha256": "2680cef3cf3386c13f72f21fa7bfa0188131005a91f1bdd5d789f23fd95ae051"
+    },
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Վահանագեղձի/  Thyroid gland",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_017/filter_commands/001.json",
+      "sha256": "4a0fe13c47a3b5e0bc51a545f4d5378003573da221114a608032d8f6eeba3baf"
+    }
+  ],
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Արարատ/ Ararat"
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Վահանագեղձի/  Thyroid gland"
+    }
+  ]
+}

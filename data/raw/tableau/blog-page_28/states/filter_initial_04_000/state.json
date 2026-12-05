@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_initial_04_000",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Dashboard 1",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 7,
+  "commands": [
+    {
+      "worksheet_name": "ՀՀ ընտ",
+      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
+      "column": "ա/ի",
+      "selected_value": "աղջիկ",
+      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_04_000/filter_commands/000.json",
+      "sha256": "4363e157611812eed0f9cd8d170ede3d1f8dbd51970503f18239d40e1c14bd75"
+    }
+  ],
+  "target_worksheet_name": "ՀՀ ընտ",
+  "selection": [
+    {
+      "column": "ա/ի",
+      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
+      "value": "աղջիկ"
+    }
+  ]
+}

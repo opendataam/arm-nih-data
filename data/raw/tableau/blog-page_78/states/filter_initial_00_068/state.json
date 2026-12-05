@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_00_068",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "commands": [
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Շիրակ/ Shirak",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_068/filter_commands/000.json",
+      "sha256": "83a467a6d584b45476a8750c1a0fb3cb038a5c3f6c4a840e1a79bd99755dd5e8"
+    },
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Շագանակագեղձի/ Prostate",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_068/filter_commands/001.json",
+      "sha256": "fc6e902e2e83d871fbfc1ac0ea523ae5e920b0f7b6f833751aa8a725b33679f3"
+    }
+  ],
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Շիրակ/ Shirak"
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Շագանակագեղձի/ Prostate"
+    }
+  ]
+}

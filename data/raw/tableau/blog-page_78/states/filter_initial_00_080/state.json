@@ -1,0 +1,39 @@
+{
+  "state_id": "filter_initial_00_080",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "commands": [
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "column": "Մարզ",
+      "selected_value": "Սյունիք/ Syunik",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_080/filter_commands/000.json",
+      "sha256": "9822ca87f2df56bccff917581fe1fc4d1fd60973b6b0d731d4d5fb0e51b67114"
+    },
+    {
+      "worksheet_name": "2021",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "column": "Տեսակ",
+      "selected_value": "Վահանագեղձի/  Thyroid gland",
+      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_080/filter_commands/001.json",
+      "sha256": "de2a968fc8cbd6e085a3465c60b0963e27d9c435fc00a9da0e7e7a64282693aa"
+    }
+  ],
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
+      "value": "Սյունիք/ Syunik"
+    },
+    {
+      "column": "Տեսակ",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
+      "value": "Վահանագեղձի/  Thyroid gland"
+    }
+  ]
+}

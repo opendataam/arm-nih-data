@@ -1,0 +1,1118 @@
+{
+  "source_id": "blog-page_14",
+  "fetched_at": "2026-12-05T08:36:37.568107+00:00",
+  "tableau_url": "https://public.tableau.com/views/3_17434515973210/sheet8",
+  "config_path": "data/raw/tableau/blog-page_14/config.json",
+  "config_sha256": "9880d82999db8d25fb2e49dacc432b14958e97dfbcc88320991bdd8a254faa9d",
+  "bootstrap_path": "data/raw/tableau/blog-page_14/bootstrap.txt",
+  "bootstrap_sha256": "b7dfea2fc6cc6a87e6b70416bcfb7149f73fe5dbe1064e416a7c9880a910cc6d",
+  "response_headers": {
+    "x-tsi-request-id": "647c5277f434f7ff7fe14a0e9d517357, axPNBT_Gx06QnnTc5UXB5AAAALk",
+    "x-b3-traceid": "7413018bf30a40a09e4de49ca08e4a92"
+  },
+  "state_count": 12,
+  "worksheet_count": 22,
+  "row_count": 22,
+  "states": [
+    {
+      "state_id": "initial",
+      "extraction_method": "initial",
+      "dashboard_name": "ՀՀ",
+      "parent_state_id": null,
+      "worksheet_count": 6,
+      "row_count": 6,
+      "commands": []
+    },
+    {
+      "state_id": "navigation_001",
+      "extraction_method": "navigation",
+      "dashboard_name": "Մարզ",
+      "parent_state_id": null,
+      "worksheet_count": 6,
+      "row_count": 6,
+      "commands": [],
+      "command": {
+        "local_path": "data/raw/tableau/blog-page_14/states/navigation_001/command.json",
+        "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
+      }
+    },
+    {
+      "state_id": "filter_navigation_001_01_000",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Մարզ",
+      "parent_state_id": "navigation_001",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "commands": [
+        {
+          "worksheet_name": "marz",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "column": "Մարզ (Kadrer)",
+          "selected_value": "Արագածոտն",
+          "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_000/filter_commands/000.json",
+          "sha256": "7d960b9c435d6423005cd108df86b53575f5170e7e930dea484a6e7d3ede1736"
+        }
+      ],
+      "target_worksheet_name": "marz",
+      "selection": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "value": "Արագածոտն"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_navigation_001_01_001",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Մարզ",
+      "parent_state_id": "navigation_001",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "commands": [
+        {
+          "worksheet_name": "marz",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "column": "Մարզ (Kadrer)",
+          "selected_value": "Արարատ",
+          "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_001/filter_commands/000.json",
+          "sha256": "101c0755959074ba9dd3f91be767d3e3080441578c7d6fbfa7a91f3c15e93d7f"
+        }
+      ],
+      "target_worksheet_name": "marz",
+      "selection": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "value": "Արարատ"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_navigation_001_01_002",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Մարզ",
+      "parent_state_id": "navigation_001",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "commands": [
+        {
+          "worksheet_name": "marz",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "column": "Մարզ (Kadrer)",
+          "selected_value": "Արմավիր",
+          "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_002/filter_commands/000.json",
+          "sha256": "3d0499c4d23378535afabeeba4e3ab94a11b292e9570a7ef4b916ed7f41219f0"
+        }
+      ],
+      "target_worksheet_name": "marz",
+      "selection": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "value": "Արմավիր"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_navigation_001_01_004",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Մարզ",
+      "parent_state_id": "navigation_001",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "commands": [
+        {
+          "worksheet_name": "marz",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "column": "Մարզ (Kadrer)",
+          "selected_value": "Երևան",
+          "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_004/filter_commands/000.json",
+          "sha256": "8a08d65cda41f5d55d4dd00478c9784d97e37f47baebf4e25467005d75ec20f2"
+        }
+      ],
+      "target_worksheet_name": "marz",
+      "selection": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "value": "Երևան"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_navigation_001_01_005",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Մարզ",
+      "parent_state_id": "navigation_001",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "commands": [
+        {
+          "worksheet_name": "marz",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "column": "Մարզ (Kadrer)",
+          "selected_value": "Լոռի",
+          "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_005/filter_commands/000.json",
+          "sha256": "1665f30e1bb79ea29171b77b2b613e9d7e8429ba34afb6ad59948d3ea3de3ce7"
+        }
+      ],
+      "target_worksheet_name": "marz",
+      "selection": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "value": "Լոռի"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_navigation_001_01_006",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Մարզ",
+      "parent_state_id": "navigation_001",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "commands": [
+        {
+          "worksheet_name": "marz",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "column": "Մարզ (Kadrer)",
+          "selected_value": "Կոտայք",
+          "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_006/filter_commands/000.json",
+          "sha256": "18a4ced4c79dc7c33f0c847527b19274aed0279875da6aad6aa3c872d20a4058"
+        }
+      ],
+      "target_worksheet_name": "marz",
+      "selection": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "value": "Կոտայք"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_navigation_001_01_007",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Մարզ",
+      "parent_state_id": "navigation_001",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "commands": [
+        {
+          "worksheet_name": "marz",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "column": "Մարզ (Kadrer)",
+          "selected_value": "Շիրակ",
+          "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_007/filter_commands/000.json",
+          "sha256": "5583915506cd0837391acd4c11140f11a99054559208bbbc89072d67a2121f8f"
+        }
+      ],
+      "target_worksheet_name": "marz",
+      "selection": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "value": "Շիրակ"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_navigation_001_01_008",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Մարզ",
+      "parent_state_id": "navigation_001",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "commands": [
+        {
+          "worksheet_name": "marz",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "column": "Մարզ (Kadrer)",
+          "selected_value": "Սյունիք",
+          "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_008/filter_commands/000.json",
+          "sha256": "773635f6fe347c1a899eb8c387e2db68d9417249eac22e75c58670e18ec1a5a9"
+        }
+      ],
+      "target_worksheet_name": "marz",
+      "selection": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "value": "Սյունիք"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_navigation_001_01_009",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Մարզ",
+      "parent_state_id": "navigation_001",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "commands": [
+        {
+          "worksheet_name": "marz",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "column": "Մարզ (Kadrer)",
+          "selected_value": "Վայոց Ձոր",
+          "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_009/filter_commands/000.json",
+          "sha256": "6a6d03d51bd38fb5eb8306de9f12fdd931e82368638b03dab46b38e4945e1b99"
+        }
+      ],
+      "target_worksheet_name": "marz",
+      "selection": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "value": "Վայոց Ձոր"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_navigation_001_01_010",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Մարզ",
+      "parent_state_id": "navigation_001",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "commands": [
+        {
+          "worksheet_name": "marz",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "column": "Մարզ (Kadrer)",
+          "selected_value": "Տավուշ",
+          "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_010/filter_commands/000.json",
+          "sha256": "444688aa6ece54cd1ab735ec8aba3c4e2a5539a261d63ce7734a3348161b5333"
+        }
+      ],
+      "target_worksheet_name": "marz",
+      "selection": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "value": "Տավուշ"
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "source_id": "blog-page_14",
+      "state_id": "initial",
+      "worksheet_index": 0,
+      "worksheet_name": "bads and hosp (hh)",
+      "row_count": 1,
+      "column_count": 5,
+      "columns": [
+        "SUM(([Մահճակալների Թիվը (Hh)]))-alias",
+        "SUM(Մահճակալների Թիվը (Hh))-alias",
+        "SUM(Հոսպիտալացում (Hh))-alias",
+        "SUM(հաճախումների թիվը)-value",
+        "SUM(հաճախումների թիվը)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/initial/worksheets/000_bads_and_hosp_hh.json",
+      "sha256": "d07cbfb6f9492a1d79a1a56f43945237ff4ed65658e7ba1be9083868f6cac2c5",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "initial",
+      "worksheet_index": 1,
+      "worksheet_name": "hr (hh)",
+      "row_count": 1,
+      "column_count": 3,
+      "columns": [
+        "SUM(Բժիշկների Թիվը (Hh))-alias",
+        "SUM(Միջին Բուժանձնակազմի Թիվը (Hh))-value",
+        "SUM(Միջին Բուժանձնակազմի Թիվը (Hh))-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/initial/worksheets/001_hr_hh.json",
+      "sha256": "c345026b68ef2baf7f3255298f39e033f99f596315b4c2b112e7e77cc8068bb6",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "initial",
+      "worksheet_index": 2,
+      "worksheet_name": "hr (hh) (sex)",
+      "row_count": 1,
+      "column_count": 5,
+      "columns": [
+        "SUM(Տղամարդիկ)-alias",
+        "SUM(Տղամարդիկ (մ/բ))-alias",
+        "SUM(Կանայք)-alias",
+        "SUM(Կանայք (մ/բ))-value",
+        "SUM(Կանայք (մ/բ))-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/initial/worksheets/002_hr_hh_sex.json",
+      "sha256": "a7479fd2d62784c6b7ed11a0d1114bd1160c506e73fed61f9b27e29e501f9fa0",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "initial",
+      "worksheet_index": 3,
+      "worksheet_name": "main",
+      "row_count": 1,
+      "column_count": 4,
+      "columns": [
+        "Longitude (hh)-value",
+        "Longitude (hh)-alias",
+        "Մարզ (Hh)-alias",
+        "SUM(հաճախումների թիվը)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/initial/worksheets/003_main.json",
+      "sha256": "fdc1d799d6e5bf6d391a4b15dc181245373820381cccd3e4f87f5d73abe761dd",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "initial",
+      "worksheet_index": 4,
+      "worksheet_name": "հոսպ (hh)",
+      "row_count": 1,
+      "column_count": 4,
+      "columns": [
+        "SUM(Պոլիկլինիկա)-alias",
+        "SUM(Հիվանդանոց)-alias",
+        "SUM(ԲԱ)-value",
+        "SUM(ԲԱ)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/initial/worksheets/004_հոսպ_hh.json",
+      "sha256": "130da7a64a4c7cae34a33ba550227238bde0487ae97a145c012fbf7fde11ea64",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "initial",
+      "worksheet_index": 5,
+      "worksheet_name": "նեղ մասնագ (hh)",
+      "row_count": 1,
+      "column_count": 13,
+      "columns": [
+        "SUM(Ընտանեկան բժիշկներ (hh))-alias",
+        "SUM(Մանկաբույժներ (hh))-alias",
+        "SUM(Ուռուցքաբան * (Hh))-alias",
+        "SUM(Սրտաբան* (Hh))-alias",
+        "SUM(Ներզատաբան (Hh))-alias",
+        "SUM(Թոքաբան (hh))-alias",
+        "SUM(Վիրաբույժ (hh))-alias",
+        "SUM(Նյարդաբան (hh))-alias",
+        "SUM(Ակնաբան (hh))-alias",
+        "SUM(Հոգեբույժ (hh))-alias",
+        "SUM(Անեսթեզիոլոգ-ռեանիմատոլոգ (hh))-alias",
+        "SUM(Վնասվածքաբան և օրթոպեդ (hh))-value",
+        "SUM(Վնասվածքաբան և օրթոպեդ (hh))-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/initial/worksheets/005_նեղ_մասնագ_hh.json",
+      "sha256": "ab2602777423862cd95aecdbcd14f849095c732a49ad02b935b228df552af234",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "navigation_001",
+      "worksheet_index": 0,
+      "worksheet_name": "bads and hosp",
+      "row_count": 1,
+      "column_count": 4,
+      "columns": [
+        "SUM(Մահճակալների թիվը)-alias",
+        "SUM(հոսպիտալացում)-alias",
+        "SUM(Գրանցված բնակչության հաճախումների թիվն)-value",
+        "SUM(Գրանցված բնակչության հաճախումների թիվն)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/navigation_001/worksheets/000_bads_and_hosp.json",
+      "sha256": "10c5611f570088948d492eb179fb01b898bcffe1dd608897e9d87dd2c770e05e",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "navigation_001",
+      "worksheet_index": 1,
+      "worksheet_name": "marz",
+      "row_count": 1,
+      "column_count": 7,
+      "columns": [
+        "Մարզ (Kadrer)-value",
+        "Մարզ (Kadrer)-alias",
+        "SUM(Կցագրված Բնակչության թիվը)-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/navigation_001/worksheets/001_marz.json",
+      "sha256": "3fc8e7f0507e230eea6b70828491f73e42a061359c6f85cf8b9d5b93dc7b2519",
+      "filters": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երևան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց Ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "selection": [
+            "Գեղարքունիք"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+              "columnFullNames": [
+                "[Մարզ (Kadrer)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "navigation_001",
+      "worksheet_index": 2,
+      "worksheet_name": "նեղ մասնագ",
+      "row_count": 1,
+      "column_count": 13,
+      "columns": [
+        "SUM(Ընտանեկան բժիշկներ)-alias",
+        "SUM(Մանկաբույժներ)-alias",
+        "SUM(Ուռուցքաբան *)-alias",
+        "SUM(Սրտաբան*)-alias",
+        "SUM(Ներզատաբան)-alias",
+        "SUM(Թոքաբան)-alias",
+        "SUM(Վիրաբույժ)-alias",
+        "SUM(Նյարդաբան)-alias",
+        "SUM(Ակնաբան)-alias",
+        "SUM(Հոգեբույժ)-alias",
+        "SUM(Անեսթեզիոլոգ, ինտենսիվ թերապևտ)-alias",
+        "SUM(Վնասվածքաբան և օրթոպեդ)-value",
+        "SUM(Վնասվածքաբան և օրթոպեդ)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/navigation_001/worksheets/002_նեղ_մասնագ.json",
+      "sha256": "3a27afd7b497ebcbc0591c21021ddcdf1d62e8151cfd500266623cf48d60c002",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "navigation_001",
+      "worksheet_index": 3,
+      "worksheet_name": "hr (մաՐԶ) (sex) (2)",
+      "row_count": 1,
+      "column_count": 9,
+      "columns": [
+        "SUM(Տղամարդիկ (Kadrer))-alias",
+        "SUM(Տղամարդիկ)-alias",
+        "SUM(Տղամարդիկ (մ/բ) (Kadrer))-alias",
+        "SUM(Տղամարդիկ (մ/բ))-alias",
+        "SUM(Կանայք (Kadrer))-alias",
+        "SUM(Կանայք)-alias",
+        "SUM(Կանայք (մ/բ) (Kadrer))-alias",
+        "SUM(Կանայք (մ/բ))-value",
+        "SUM(Կանայք (մ/բ))-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/navigation_001/worksheets/003_hr_մաՐԶ_sex_2.json",
+      "sha256": "93d0a817c2d91b7446f7d5cbfc673abafdaa435f380446634c18fde135fa5130",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "navigation_001",
+      "worksheet_index": 4,
+      "worksheet_name": "հոսպ (մարզ)",
+      "row_count": 1,
+      "column_count": 4,
+      "columns": [
+        "SUM(Պոլիկլինիկա (Kadrer))-alias",
+        "SUM(Հիվանդանոց (Kadrer))-alias",
+        "SUM(ԲԱ (Kadrer))-value",
+        "SUM(ԲԱ (Kadrer))-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/navigation_001/worksheets/004_հոսպ_մարզ.json",
+      "sha256": "f437bba66bfeff7b134c30b15ef93edfbbdaf7d3463691de051e2f8adb96ba8c",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "navigation_001",
+      "worksheet_index": 5,
+      "worksheet_name": "hr",
+      "row_count": 1,
+      "column_count": 3,
+      "columns": [
+        "SUM(Բժիշկների թիվը)-alias",
+        "SUM(Միջին բուժանձնակազմի թիվը)-value",
+        "SUM(Միջին բուժանձնակազմի թիվը)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/navigation_001/worksheets/005_hr.json",
+      "sha256": "ead6f88340f22cabb0d9645682e97f5b6923f014feb8eac741bdc53d7829636c",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "filter_navigation_001_01_000",
+      "worksheet_index": 0,
+      "worksheet_name": "marz",
+      "row_count": 1,
+      "column_count": 7,
+      "columns": [
+        "Մարզ (Kadrer)-value",
+        "Մարզ (Kadrer)-alias",
+        "SUM(Կցագրված Բնակչության թիվը)-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_000/worksheets/000_marz.json",
+      "sha256": "6a057ccf0bb760afbd5922917c6b4393f7c98af5c3981933cd5815ed6060d40a",
+      "filters": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երևան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց Ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "selection": [
+            "Արագածոտն"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+              "columnFullNames": [
+                "[Մարզ (Kadrer)]"
+              ],
+              "domainTables": [
+                {
+                  "isSelected": true,
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "filter_navigation_001_01_001",
+      "worksheet_index": 0,
+      "worksheet_name": "marz",
+      "row_count": 1,
+      "column_count": 7,
+      "columns": [
+        "Մարզ (Kadrer)-value",
+        "Մարզ (Kadrer)-alias",
+        "SUM(Կցագրված Բնակչության թիվը)-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_001/worksheets/000_marz.json",
+      "sha256": "8cb1dbbf0be7bb0c4f484e565e955a6204ae59866d1ee8bcc4c6940dc9d18fe6",
+      "filters": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երևան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց Ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "selection": [
+            "Արարատ"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+              "columnFullNames": [
+                "[Մարզ (Kadrer)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "filter_navigation_001_01_002",
+      "worksheet_index": 0,
+      "worksheet_name": "marz",
+      "row_count": 1,
+      "column_count": 7,
+      "columns": [
+        "Մարզ (Kadrer)-value",
+        "Մարզ (Kadrer)-alias",
+        "SUM(Կցագրված Բնակչության թիվը)-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_002/worksheets/000_marz.json",
+      "sha256": "c1b3f36457ce3e21387777e48fc23f479d7c7f2a304853d26a743db0b60ba4d2",
+      "filters": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երևան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց Ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "selection": [
+            "Արմավիր"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+              "columnFullNames": [
+                "[Մարզ (Kadrer)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "filter_navigation_001_01_004",
+      "worksheet_index": 0,
+      "worksheet_name": "marz",
+      "row_count": 1,
+      "column_count": 7,
+      "columns": [
+        "Մարզ (Kadrer)-value",
+        "Մարզ (Kadrer)-alias",
+        "SUM(Կցագրված Բնակչության թիվը)-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_004/worksheets/000_marz.json",
+      "sha256": "97e7018b3a645c0187f1a8b2d1eab0850360e632620fac6ea5dd2687737a78fb",
+      "filters": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երևան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց Ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "selection": [
+            "Երևան"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+              "columnFullNames": [
+                "[Մարզ (Kadrer)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "filter_navigation_001_01_005",
+      "worksheet_index": 0,
+      "worksheet_name": "marz",
+      "row_count": 1,
+      "column_count": 7,
+      "columns": [
+        "Մարզ (Kadrer)-value",
+        "Մարզ (Kadrer)-alias",
+        "SUM(Կցագրված Բնակչության թիվը)-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_005/worksheets/000_marz.json",
+      "sha256": "4b018dd5f6f6dc64f4ac5da757d7287d831ed568f23dc849b008def680d289a9",
+      "filters": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երևան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց Ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "selection": [
+            "Լոռի"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+              "columnFullNames": [
+                "[Մարզ (Kadrer)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "filter_navigation_001_01_006",
+      "worksheet_index": 0,
+      "worksheet_name": "marz",
+      "row_count": 1,
+      "column_count": 7,
+      "columns": [
+        "Մարզ (Kadrer)-value",
+        "Մարզ (Kadrer)-alias",
+        "SUM(Կցագրված Բնակչության թիվը)-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_006/worksheets/000_marz.json",
+      "sha256": "e6a513716821d04f1e0c7c030bf0123507d3177818099b18a278c4ef4e9dad90",
+      "filters": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երևան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց Ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "selection": [
+            "Կոտայք"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+              "columnFullNames": [
+                "[Մարզ (Kadrer)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "filter_navigation_001_01_007",
+      "worksheet_index": 0,
+      "worksheet_name": "marz",
+      "row_count": 1,
+      "column_count": 7,
+      "columns": [
+        "Մարզ (Kadrer)-value",
+        "Մարզ (Kadrer)-alias",
+        "SUM(Կցագրված Բնակչության թիվը)-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_007/worksheets/000_marz.json",
+      "sha256": "d726c9ed2d6098f3053e56f6cda09d043bee1d73f3b50d3e9d98eac88bb99658",
+      "filters": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երևան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց Ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "selection": [
+            "Շիրակ"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+              "columnFullNames": [
+                "[Մարզ (Kadrer)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "filter_navigation_001_01_008",
+      "worksheet_index": 0,
+      "worksheet_name": "marz",
+      "row_count": 1,
+      "column_count": 7,
+      "columns": [
+        "Մարզ (Kadrer)-value",
+        "Մարզ (Kadrer)-alias",
+        "SUM(Կցագրված Բնակչության թիվը)-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_008/worksheets/000_marz.json",
+      "sha256": "7a516b3489de4581530e360bdf1e70e7c3d962e62b5075482a7019cab8596dbe",
+      "filters": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երևան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց Ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "selection": [
+            "Սյունիք"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+              "columnFullNames": [
+                "[Մարզ (Kadrer)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "filter_navigation_001_01_009",
+      "worksheet_index": 0,
+      "worksheet_name": "marz",
+      "row_count": 1,
+      "column_count": 7,
+      "columns": [
+        "Մարզ (Kadrer)-value",
+        "Մարզ (Kadrer)-alias",
+        "SUM(Կցագրված Բնակչության թիվը)-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_009/worksheets/000_marz.json",
+      "sha256": "fa4503eaa1526038b01fa0047b82ed06bc02e07d64f739291b8487e3759e1990",
+      "filters": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երևան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց Ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "selection": [
+            "Վայոց Ձոր"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+              "columnFullNames": [
+                "[Մարզ (Kadrer)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page_14",
+      "state_id": "filter_navigation_001_01_010",
+      "worksheet_index": 0,
+      "worksheet_name": "marz",
+      "row_count": 1,
+      "column_count": 7,
+      "columns": [
+        "Մարզ (Kadrer)-value",
+        "Մարզ (Kadrer)-alias",
+        "SUM(Կցագրված Բնակչության թիվը)-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_01_010/worksheets/000_marz.json",
+      "sha256": "4ad1d545f8146efc04c17364c1cc257f735f83ffa096ad58d63b4b27a0cee1ab",
+      "filters": [
+        {
+          "column": "Մարզ (Kadrer)",
+          "ordinal": 0,
+          "values": [
+            "Արագածոտն",
+            "Արարատ",
+            "Արմավիր",
+            "Գեղարքունիք",
+            "Երևան",
+            "Լոռի",
+            "Կոտայք",
+            "Շիրակ",
+            "Սյունիք",
+            "Վայոց Ձոր",
+            "Տավուշ"
+          ],
+          "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+          "selection": [
+            "Տավուշ"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+              "columnFullNames": [
+                "[Մարզ (Kadrer)]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արագածոտն"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

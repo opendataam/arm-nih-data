@@ -1,0 +1,26 @@
+{
+  "state_id": "filter_initial_05_010",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Dashboard 2",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 4,
+  "commands": [
+    {
+      "worksheet_name": "սակ մարզեր",
+      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+      "selected_value": "Տավուշ",
+      "local_path": "data/raw/tableau/0-2/states/filter_initial_05_010/filter_commands/000.json",
+      "sha256": "78beff89b5ffd61efdf085c7e76a5ad197350e46962265f3a7fca8f8cadafc67"
+    }
+  ],
+  "target_worksheet_name": "սակ մարզեր",
+  "selection": [
+    {
+      "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "value": "Տավուշ"
+    }
+  ]
+}

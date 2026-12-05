@@ -1,0 +1,829 @@
+{
+  "source_id": "blog-page",
+  "fetched_at": "2026-12-05T08:37:18.300021+00:00",
+  "tableau_url": "https://public.tableau.com/views/aah/Cardiovasculardiseases",
+  "config_path": "data/raw/tableau/blog-page/config.json",
+  "config_sha256": "08c285b2bbb52001b339e205e8d09eb402e265a7df00a6dec10e37c7d90bb5d3",
+  "bootstrap_path": "data/raw/tableau/blog-page/bootstrap.txt",
+  "bootstrap_sha256": "417a881d08db15b2b7e00c8bb2c83179bfbede297517c022dd95fed51b98a988",
+  "response_headers": {
+    "x-tsi-request-id": "b1c4bebb69e33399cbf5a96be6649594, axPNOD4nb9d3mrgZB5IvbQAAAKE",
+    "x-b3-traceid": "6e5034ba0fd448aca62c9ab0c7025339"
+  },
+  "state_count": 7,
+  "worksheet_count": 12,
+  "row_count": 342,
+  "states": [
+    {
+      "state_id": "initial",
+      "extraction_method": "initial",
+      "dashboard_name": "Cardiovascular diseases",
+      "parent_state_id": null,
+      "worksheet_count": 6,
+      "row_count": 276,
+      "commands": []
+    },
+    {
+      "state_id": "filter_initial_04_001",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Cardiovascular diseases",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 11,
+      "commands": [
+        {
+          "worksheet_name": "mah map",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "column": "Պատճառներ",
+          "selected_value": "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases",
+          "local_path": "data/raw/tableau/blog-page/states/filter_initial_04_001/filter_commands/000.json",
+          "sha256": "7ac641c2a861573cb3431b1cdf62db2bae73371d181ce3b43b0572373204e3da"
+        }
+      ],
+      "target_worksheet_name": "mah map",
+      "selection": [
+        {
+          "column": "Պատճառներ",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "value": "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_initial_04_002",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Cardiovascular diseases",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 11,
+      "commands": [
+        {
+          "worksheet_name": "mah map",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "column": "Պատճառներ",
+          "selected_value": "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases",
+          "local_path": "data/raw/tableau/blog-page/states/filter_initial_04_002/filter_commands/000.json",
+          "sha256": "63a1f3769e4df51a9cbe856d7f97d09222076e365e85cd21feaf5632abfbbb00"
+        }
+      ],
+      "target_worksheet_name": "mah map",
+      "selection": [
+        {
+          "column": "Պատճառներ",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "value": "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_initial_04_003",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Cardiovascular diseases",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 11,
+      "commands": [
+        {
+          "worksheet_name": "mah map",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "column": "Պատճառներ",
+          "selected_value": "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases",
+          "local_path": "data/raw/tableau/blog-page/states/filter_initial_04_003/filter_commands/000.json",
+          "sha256": "249c1f89774154f95319aae1a6def0368c2c0656e7ecc571cad84bce60b9e13f"
+        }
+      ],
+      "target_worksheet_name": "mah map",
+      "selection": [
+        {
+          "column": "Պատճառներ",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "value": "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_initial_05_000",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Cardiovascular diseases",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 11,
+      "commands": [
+        {
+          "worksheet_name": "sex mortlity",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "column": "Պատճառներ",
+          "selected_value": "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
+          "local_path": "data/raw/tableau/blog-page/states/filter_initial_05_000/filter_commands/000.json",
+          "sha256": "262687db70b9a2c398dbb7b3f2acb161285b42bd589a1249668bbfc503c5122c"
+        }
+      ],
+      "target_worksheet_name": "sex mortlity",
+      "selection": [
+        {
+          "column": "Պատճառներ",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "value": "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_initial_05_001",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Cardiovascular diseases",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 11,
+      "commands": [
+        {
+          "worksheet_name": "sex mortlity",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "column": "Պատճառներ",
+          "selected_value": "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases",
+          "local_path": "data/raw/tableau/blog-page/states/filter_initial_05_001/filter_commands/000.json",
+          "sha256": "df8b2e89e4c5cef2c19b40b32d2dde7a2eae2b66c3d60a8edc2b4659ef163f7c"
+        }
+      ],
+      "target_worksheet_name": "sex mortlity",
+      "selection": [
+        {
+          "column": "Պատճառներ",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "value": "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases"
+        }
+      ]
+    },
+    {
+      "state_id": "filter_initial_05_002",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Cardiovascular diseases",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 11,
+      "commands": [
+        {
+          "worksheet_name": "sex mortlity",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "column": "Պատճառներ",
+          "selected_value": "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases",
+          "local_path": "data/raw/tableau/blog-page/states/filter_initial_05_002/filter_commands/000.json",
+          "sha256": "e2aff9da2165ab1354318d8a4a36c9c5114540f6c7e174f45c883f9cfeb2d662"
+        }
+      ],
+      "target_worksheet_name": "sex mortlity",
+      "selection": [
+        {
+          "column": "Պատճառներ",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "value": "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases"
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "source_id": "blog-page",
+      "state_id": "initial",
+      "worksheet_index": 0,
+      "worksheet_name": "Sheet 1",
+      "row_count": 112,
+      "column_count": 14,
+      "columns": [
+        "հ․ա-alias",
+        "Ընդամենը-alias",
+        "ՀՄԴ-10-alias",
+        "Հիվանդություններ-value",
+        "Հիվանդություններ-alias",
+        "Հիվանդություններ-[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Հիվանդություններ:nk]-value",
+        "Հիվանդություններ-[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Հիվանդություններ:nk]-alias",
+        "թվականներ-value",
+        "թվականներ-alias",
+        "թվականներ-[federated.19yl2to1g1zmo412rha951rp7rb7].[none:թթ:qk]-value",
+        "թվականներ-[federated.19yl2to1g1zmo412rha951rp7rb7].[none:թթ:qk]-alias",
+        "կաա հ․ա-alias",
+        "Կյանքում արաջին անգամ-value",
+        "Կյանքում արաջին անգամ-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page/states/initial/worksheets/000_Sheet_1.json",
+      "sha256": "45c22df4be7cc367f74875f20c0425743a6fc06c74a02a88be2717560794e205",
+      "filters": [
+        {
+          "column": "Հիվանդություններ",
+          "ordinal": 2,
+          "values": [
+            "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
+            " սրտամկանի սուր ինֆարկտ/ \nAcute myocardial infarction",
+            "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ / Hypertensive diseases",
+            "Ուղեղի անոթային հիվանդություններ / Cerebrovascular diseases",
+            "ստենոկարդիա (կրծքահեղձուկ)/  Angina pectoris",
+            "սրտամկանի կրկնակի ինֆարկտ/ Subsequent myocardial infarction",
+            "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր /  Ischaemic heart diseases"
+          ],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[Հիվանդություններ]",
+          "selection": [
+            "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
+            " սրտամկանի սուր ինֆարկտ/ \nAcute myocardial infarction",
+            "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ / Hypertensive diseases",
+            "Ուղեղի անոթային հիվանդություններ / Cerebrovascular diseases",
+            "ստենոկարդիա (կրծքահեղձուկ)/  Angina pectoris",
+            "սրտամկանի կրկնակի ինֆարկտ/ Subsequent myocardial infarction",
+            "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր /  Ischaemic heart diseases",
+            "all"
+          ],
+          "selectionAlt": []
+        },
+        {
+          "column": "թվականներ (group)",
+          "ordinal": 79,
+          "values": [
+            "2010",
+            "2011",
+            "2012",
+            "2013",
+            "2014",
+            "2015",
+            "2016",
+            "2017",
+            "2018",
+            "2019",
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[թվականներ (group)]",
+          "selection": [
+            "2010",
+            "2011",
+            "2012",
+            "2013",
+            "2014",
+            "2015",
+            "2016",
+            "2017",
+            "2018",
+            "2019",
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025",
+            "all"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[թվականներ (group)]",
+              "columnFullNames": [
+                "[թվականներ (group)]"
+              ],
+              "domainTables": [
+                {
+                  "isSelected": true,
+                  "label": "2010"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page",
+      "state_id": "initial",
+      "worksheet_index": 1,
+      "worksheet_name": "Sheet 2",
+      "row_count": 77,
+      "column_count": 9,
+      "columns": [
+        "Մարզ-value",
+        "Մարզ-alias",
+        "հիվանդություն-alias",
+        "ՀՄԴ10-alias",
+        "Ընդ․-alias",
+        "հ․ա․-alias",
+        "Կյանքում առաջ․  անգամ-alias",
+        "կաա հ․ա․-alias",
+        "SUM(Ընդ․)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page/states/initial/worksheets/001_Sheet_2.json",
+      "sha256": "a2ba89e47ab23aa797fa037c41e02aebe831cceb9a9d1906749c155dd0444792",
+      "filters": [
+        {
+          "column": "Մարզ",
+          "ordinal": 16,
+          "values": [
+            "Արագածոտն/ Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/ Armavir",
+            "Գեղարքունիք/ Gegharqunik",
+            "Երևան/ Yerevan",
+            "Լոռի/ Lori",
+            "Կոտայք/ Kotayk",
+            "Շիրակ/ Shirak",
+            "Սյունիք/ Syunik",
+            "Վայոց ձոր/ Vayots Dzor",
+            "Տավուշ/ Tavush"
+          ],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[F2 (2021)]",
+          "selection": [
+            "Արագածոտն/ Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/ Armavir",
+            "Գեղարքունիք/ Gegharqunik",
+            "Երևան/ Yerevan",
+            "Լոռի/ Lori",
+            "Կոտայք/ Kotayk",
+            "Շիրակ/ Shirak",
+            "Սյունիք/ Syunik",
+            "Վայոց ձոր/ Vayots Dzor",
+            "Տավուշ/ Tavush",
+            "all"
+          ],
+          "selectionAlt": []
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page",
+      "state_id": "initial",
+      "worksheet_index": 2,
+      "worksheet_name": "Sheet 3",
+      "row_count": 32,
+      "column_count": 15,
+      "columns": [
+        "Տարեթիվ-value",
+        "Տարեթիվ-alias",
+        "Տարեթիվ-[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1:qk]-value",
+        "Տարեթիվ-[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1:qk]-alias",
+        "ընդամենը-value",
+        "ընդամենը-alias",
+        "ընդամենը-[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2:nk]-value",
+        "ընդամենը-[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2:nk]-alias",
+        "Արյան շրջանառության համակարգի հիվանդություններ I00-I99-alias",
+        "SUM(Calculation1)-alias",
+        "SUM(Calculation1)-[federated.19yl2to1g1zmo412rha951rp7rb7].[sum:Calculation_256423739226537984:qk]-alias",
+        "SUM(Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15)-alias",
+        "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25-alias",
+        "Ուղեղի անոթային հիվանդություններ I60-I69-value",
+        "Ուղեղի անոթային հիվանդություններ I60-I69-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page/states/initial/worksheets/002_Sheet_3.json",
+      "sha256": "d516153bc3867cbe5e34117612c84b5a341a8f1d265fba3af4d63b2b4e6824c1",
+      "filters": [
+        {
+          "column": "ընդամենը",
+          "ordinal": 0,
+          "values": [
+            "բ.ա./ a. v.",
+            "հ.ա./ r. v."
+          ],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2:nk]",
+          "selection": [
+            "բ.ա./ a. v.",
+            "հ.ա./ r. v.",
+            "all"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2:nk]",
+              "columnFullNames": [
+                "[ընդամենը]"
+              ],
+              "domainTables": [
+                {
+                  "isSelected": true,
+                  "label": "բ.ա./ a. v."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page",
+      "state_id": "initial",
+      "worksheet_index": 3,
+      "worksheet_name": "Sheet 4",
+      "row_count": 33,
+      "column_count": 10,
+      "columns": [
+        "Մարզեր-value",
+        "Մարզեր-alias",
+        "Պատճառներ-alias",
+        "ՀՄԴ-10-Մ-alias",
+        "բ.ա.-alias",
+        "հ.ա.-alias",
+        "SUM(բ.ա.)-alias",
+        "Measure Names-value",
+        "Measure Names-alias",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page/states/initial/worksheets/003_Sheet_4.json",
+      "sha256": "3f65a5b17d3de55e1e856b6148a2fee25801d24ccca04932bc33ed018024bb6f",
+      "filters": []
+    },
+    {
+      "source_id": "blog-page",
+      "state_id": "initial",
+      "worksheet_index": 4,
+      "worksheet_name": "mah map",
+      "row_count": 11,
+      "column_count": 8,
+      "columns": [
+        "Մարզեր-alias",
+        "Պատճառներ-value",
+        "Պատճառներ-alias",
+        "SUM(ընդամենը)-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page/states/initial/worksheets/004_mah_map.json",
+      "sha256": "8bed5823c91bd14e718e07ab71106d617768ef5d7bb25b9f8add301f27ae5c4b",
+      "filters": [
+        {
+          "column": "Պատճառներ",
+          "ordinal": 0,
+          "values": [
+            "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
+            "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases",
+            "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases",
+            "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
+          ],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "selection": [
+            "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+              "columnFullNames": [
+                "[Պատճառներ]"
+              ],
+              "domainTables": [
+                {
+                  "isSelected": true,
+                  "label": "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page",
+      "state_id": "initial",
+      "worksheet_index": 5,
+      "worksheet_name": "sex mortlity",
+      "row_count": 11,
+      "column_count": 13,
+      "columns": [
+        "Մարզեր-value",
+        "Մարզեր-alias",
+        "Մարզեր-[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (2020 ս․թ մահեր):nk]-value",
+        "Մարզեր-[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (2020 ս․թ մահեր):nk]-alias",
+        "Պատճառներ-value",
+        "Պատճառներ-alias",
+        "Պատճառներ-[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]-value",
+        "Պատճառներ-[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]-alias",
+        "ար/m-alias",
+        "SUM(ընդամենը)-alias",
+        "SUM(ընդամենը)-[federated.19yl2to1g1zmo412rha951rp7rb7].[sum:ընդամենը:qk]-alias",
+        "իգ/f-value",
+        "իգ/f-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page/states/initial/worksheets/005_sex_mortlity.json",
+      "sha256": "c3b87372dc2b7a5fa3115033460dc180410133551ecb20696b239a64da76a1eb",
+      "filters": [
+        {
+          "column": "Պատճառներ",
+          "ordinal": 0,
+          "values": [
+            "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
+            "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases",
+            "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases",
+            "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
+          ],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "selection": [
+            "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+              "columnFullNames": [
+                "[Պատճառներ]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page",
+      "state_id": "filter_initial_04_001",
+      "worksheet_index": 0,
+      "worksheet_name": "mah map",
+      "row_count": 11,
+      "column_count": 8,
+      "columns": [
+        "Մարզեր-alias",
+        "Պատճառներ-value",
+        "Պատճառներ-alias",
+        "SUM(ընդամենը)-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page/states/filter_initial_04_001/worksheets/000_mah_map.json",
+      "sha256": "1151fd9753b41a8d75efe5b39f0e82617a81ef26afd6274ac990954a6548ba36",
+      "filters": [
+        {
+          "column": "Պատճառներ",
+          "ordinal": 0,
+          "values": [
+            "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
+            "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases",
+            "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases",
+            "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
+          ],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "selection": [
+            "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+              "columnFullNames": [
+                "[Պատճառներ]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page",
+      "state_id": "filter_initial_04_002",
+      "worksheet_index": 0,
+      "worksheet_name": "mah map",
+      "row_count": 11,
+      "column_count": 8,
+      "columns": [
+        "Մարզեր-alias",
+        "Պատճառներ-value",
+        "Պատճառներ-alias",
+        "SUM(ընդամենը)-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page/states/filter_initial_04_002/worksheets/000_mah_map.json",
+      "sha256": "c4bbe3123a2ba3461d4f3118f7d600c727bf6259d270980ec7df681e0dd1e2f4",
+      "filters": [
+        {
+          "column": "Պատճառներ",
+          "ordinal": 0,
+          "values": [
+            "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
+            "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases",
+            "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases",
+            "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
+          ],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "selection": [
+            "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+              "columnFullNames": [
+                "[Պատճառներ]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page",
+      "state_id": "filter_initial_04_003",
+      "worksheet_index": 0,
+      "worksheet_name": "mah map",
+      "row_count": 11,
+      "column_count": 8,
+      "columns": [
+        "Մարզեր-alias",
+        "Պատճառներ-value",
+        "Պատճառներ-alias",
+        "SUM(ընդամենը)-alias",
+        "Latitude (generated)-value",
+        "Latitude (generated)-alias",
+        "Longitude (generated)-value",
+        "Longitude (generated)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page/states/filter_initial_04_003/worksheets/000_mah_map.json",
+      "sha256": "60e4d3678b46f1557eabb7f2ece4d911ebedc1dec60279791db8fd8b656aa852",
+      "filters": [
+        {
+          "column": "Պատճառներ",
+          "ordinal": 0,
+          "values": [
+            "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
+            "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases",
+            "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases",
+            "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
+          ],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "selection": [
+            "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+              "columnFullNames": [
+                "[Պատճառներ]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page",
+      "state_id": "filter_initial_05_000",
+      "worksheet_index": 0,
+      "worksheet_name": "sex mortlity",
+      "row_count": 11,
+      "column_count": 8,
+      "columns": [
+        "Մարզեր-value",
+        "Մարզեր-alias",
+        "Պատճառներ-value",
+        "Պատճառներ-alias",
+        "ար/m-alias",
+        "SUM(ընդամենը)-alias",
+        "իգ/f-value",
+        "իգ/f-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page/states/filter_initial_05_000/worksheets/000_sex_mortlity.json",
+      "sha256": "04495feb717062f073d99e143ef728b24691511b47b147691a82145f12af5a67",
+      "filters": [
+        {
+          "column": "Պատճառներ",
+          "ordinal": 0,
+          "values": [
+            "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
+            "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases",
+            "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases",
+            "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
+          ],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "selection": [
+            "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+              "columnFullNames": [
+                "[Պատճառներ]"
+              ],
+              "domainTables": [
+                {
+                  "isSelected": true,
+                  "label": "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page",
+      "state_id": "filter_initial_05_001",
+      "worksheet_index": 0,
+      "worksheet_name": "sex mortlity",
+      "row_count": 11,
+      "column_count": 8,
+      "columns": [
+        "Մարզեր-value",
+        "Մարզեր-alias",
+        "Պատճառներ-value",
+        "Պատճառներ-alias",
+        "ար/m-alias",
+        "SUM(ընդամենը)-alias",
+        "իգ/f-value",
+        "իգ/f-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page/states/filter_initial_05_001/worksheets/000_sex_mortlity.json",
+      "sha256": "f9cc0742551547a9b15296f2dc6bb9de7bd6e23339c7babc43b65ccfe4a76a0a",
+      "filters": [
+        {
+          "column": "Պատճառներ",
+          "ordinal": 0,
+          "values": [
+            "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
+            "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases",
+            "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases",
+            "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
+          ],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "selection": [
+            "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+              "columnFullNames": [
+                "[Պատճառներ]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "blog-page",
+      "state_id": "filter_initial_05_002",
+      "worksheet_index": 0,
+      "worksheet_name": "sex mortlity",
+      "row_count": 11,
+      "column_count": 8,
+      "columns": [
+        "Մարզեր-value",
+        "Մարզեր-alias",
+        "Պատճառներ-value",
+        "Պատճառներ-alias",
+        "ար/m-alias",
+        "SUM(ընդամենը)-alias",
+        "իգ/f-value",
+        "իգ/f-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page/states/filter_initial_05_002/worksheets/000_sex_mortlity.json",
+      "sha256": "307c7596048940c4cf6c3f02ea47cc4979a7477e1d4de370d8aab8725f3db981",
+      "filters": [
+        {
+          "column": "Պատճառներ",
+          "ordinal": 0,
+          "values": [
+            "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
+            "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases",
+            "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases",
+            "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
+          ],
+          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+          "selection": [
+            "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases"
+          ],
+          "selectionAlt": [
+            {
+              "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+              "columnFullNames": [
+                "[Պատճառներ]"
+              ],
+              "domainTables": [
+                {
+                  "label": "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
