@@ -4,6 +4,26 @@ Generated from DuckDB catalog comments by `make docs`; do not edit manually. Loc
 
 ## Metadata and provenance
 
+### `meta_control` (table, 71 rows)
+
+Quick filters and parameters of every collected dashboard as published in its default state, and how far each one was expanded into additional states.
+
+| column | type | description |
+|---|---|---|
+| `source_id` | VARCHAR |  |
+| `state_id` | VARCHAR | Default state of the dashboard that shows the control: initial or navigation_NNN. |
+| `control_seq` | INTEGER |  |
+| `control` | VARCHAR | filter \| parameter. |
+| `worksheet_name` | VARCHAR | Worksheet that lists the quick filter; a filter applied to several worksheets has one row per worksheet. NULL for a parameter, which belongs to the dashboard. |
+| `column_name` | VARCHAR | Caption of the filter field or parameter exactly as published. |
+| `global_field_name` | VARCHAR |  |
+| `domain_count` | INTEGER | Values that the control offers. |
+| `selected_count` | INTEGER | Values selected in the default state. |
+| `default_value` | VARCHAR | The selected value when exactly one value is selected in the default state; NULL otherwise. |
+| `expansion` | VARCHAR | expanded: every value was requested and has its own state unless it changes nothing \| all_selected: the filter publishes all values selected and is kept in that state \| not_expandable: an exclude or multi-column filter, a filter without a published domain, or a parameter that is not a list. |
+| `collected_value_count` | INTEGER | Values of an expanded control that are the default selection or select an additional state; NULL for other controls. It is lower than domain_count when a value changes no worksheet or the server did not accept it. |
+| `affected_worksheet_count` | INTEGER | Worksheets that Tableau declares as targets of the filter, or worksheets that changed with at least one value of the parameter. |
+
 ### `meta_language` (table, 3 rows)
 
 Languages of the consolidated database.
@@ -35,10 +55,11 @@ Collection metadata and checksums for the raw Tableau responses of each source: 
 | `cell_count` | INTEGER |  |
 | `command_count` | INTEGER |  |
 | `skipped_combination_count` | INTEGER | Filter combinations that the server did not accept as requested; they are listed in discovery.json and have no state. |
+| `number_format` | VARCHAR | Convention of the numbers that the source publishes only as formatted text, detected from all of its worksheets: dot (decimal point, comma grouping) \| comma (decimal comma, space grouping) \| mixed (both occur, so only plain integers are parsed). |
 
 ### `meta_source` (table, 15 rows)
 
-The 15 Blogger pages linked from the NIH Health Analytics Center section, with trilingual titles and source checksums.
+The Blogger pages linked from the NIH Health Analytics Center section, with trilingual titles and source checksums.
 
 | column | type | description |
 |---|---|---|
@@ -192,7 +213,7 @@ Long-format field observations with Tableau value and formatted alias combined. 
 | `region_id` | VARCHAR | Canonical region for exact recognized region labels; NULL for every other value. |
 | `value_kind` | VARCHAR |  |
 | `value_text` | VARCHAR |  |
-| `value_number` | DOUBLE | Numeric Tableau value or a strictly parsed numeric string with optional comma grouping. Percent-formatted strings and ranges are not parsed; no scaling is applied. |
+| `value_number` | DOUBLE | Numeric Tableau value, or a number published only as formatted text and parsed strictly by the convention of its source, see meta_snapshot.number_format. Percent-formatted strings and ranges are not parsed; no scaling is applied. |
 | `value_bool` | BOOLEAN |  |
 | `alias_text` | VARCHAR |  |
 | `text_raw` | VARCHAR |  |
@@ -233,6 +254,20 @@ Persistent Armenian-English-Russian translation memory. Machine translations are
 
 ## Data quality
 
+### `qc_collection_issue` (table, 0 rows)
+
+Findings of the semantic checks of the stored collection, one row per finding; empty when every state holds the worksheets, selections and values that its dashboard publishes.
+
+| column | type | description |
+|---|---|---|
+| `source_id` | VARCHAR |  |
+| `issue_seq` | INTEGER |  |
+| `check_name` | VARCHAR | worksheet_composition: a state holds a worksheet outside its dashboard or misses one \| selection_applied: a stored worksheet reports another filter or parameter value than its state \| state_effect: an additional state does not differ from the default state \| value_coverage: a published filter combination or parameter value has neither a state nor a recorded reason. |
+| `severity` | VARCHAR | ERROR fails the build \| WARN is reported by qc_summary. |
+| `state_id` | VARCHAR |  |
+| `worksheet_name` | VARCHAR |  |
+| `details` | VARCHAR |  |
+
 ### `qc_missing_translation` (table, 0 rows)
 
 Armenian strings still lacking an English or Russian translation in the current build.
@@ -243,9 +278,9 @@ Armenian strings still lacking an English or Russian translation in the current 
 | `missing_en` | BOOLEAN |  |
 | `missing_ru` | BOOLEAN |  |
 
-### `qc_summary` (view, 12 rows)
+### `qc_summary` (view, 17 rows)
 
-Source cardinality, lossless-cell, pane-alignment, filter-target, translation and observation checks.
+Source coverage, lossless-cell, pane-alignment, worksheet-composition, selection, value-coverage, translation and observation checks.
 
 | column | type | description |
 |---|---|---|
@@ -449,7 +484,7 @@ Additional observations collected for every other value of a dashboard list para
 
 ### `v_source_inventory` (view, 15 rows)
 
-Coverage and collection counts for each of the 15 NIH-linked dashboard pages.
+Coverage and collection counts for each NIH-linked dashboard page.
 
 | column | type | description |
 |---|---|---|

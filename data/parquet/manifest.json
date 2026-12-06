@@ -1,21 +1,21 @@
 {
   "format_version": 1,
-  "created_at": "2026-12-06T08:10:55.279139+00:00",
+  "created_at": "2026-12-06T08:53:24.008512+00:00",
   "source_database": {
     "file": "arm_nih_data.duckdb",
-    "size_bytes": 31207424,
-    "sha256": "2bd215e5bac18ccfbdfbb99a80c1a8bee0a97b219dbbbb0a68deac5cb5ac09f8"
+    "size_bytes": 32780288,
+    "sha256": "7cf7c5931cf8850ed59f03a00bdd843f8f182fc73ad929c5e7eab20e54c7c660"
   },
   "compressed_database": {
     "file": "arm_nih_data.duckdb.zst",
     "compression": "ZStandard",
     "level": 19,
-    "size_bytes": 1254909,
-    "sha256": "297566e5e3a2ad1bffe71fb5778d57f06c1af341533e0eb3345e094f0367859f"
+    "size_bytes": 1341935,
+    "sha256": "2ba9f2e395590c24801dea9288d046321bcd05e82d747b27989ae710de0245bc"
   },
   "parquet_compression": "ZStandard",
   "verification": "Exact two-way EXCEPT ALL comparison for every table and view",
-  "compression_ratio": 24.868,
+  "compression_ratio": 24.428,
   "objects": [
     {
       "name": "dim_field",
@@ -93,6 +93,69 @@
       ],
       "size_bytes": 1360,
       "sha256": "db8c93c5ccf26941ddc71fcb37e23a93d9320f02e11df5aa694464277d00704c",
+      "verified": true
+    },
+    {
+      "name": "meta_control",
+      "kind": "table",
+      "file": "meta_control.parquet",
+      "rows": 71,
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "control_seq",
+          "type": "INTEGER"
+        },
+        {
+          "name": "control",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "column_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "global_field_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "domain_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "selected_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "default_value",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "expansion",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "collected_value_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "affected_worksheet_count",
+          "type": "INTEGER"
+        }
+      ],
+      "size_bytes": 5688,
+      "sha256": "1352f5b46fe68c8d54418f1948602094b46d408d6700a609ff6e885d2c058f5d",
       "verified": true
     },
     {
@@ -183,10 +246,14 @@
         {
           "name": "skipped_combination_count",
           "type": "INTEGER"
+        },
+        {
+          "name": "number_format",
+          "type": "VARCHAR"
         }
       ],
-      "size_bytes": 7193,
-      "sha256": "a6e0ffd37b8795a7bb8315ac2ee64bcd1ff8310463d3e06306f596ffb0b26482",
+      "size_bytes": 7435,
+      "sha256": "7ace3e7474a15f811bfe54cea3f7cae4a976a56ffb4367fe4313622ba1db94fa",
       "verified": true
     },
     {
@@ -519,8 +586,47 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 407020,
-      "sha256": "a11159ee21f3002345b4bd1cda03488205b4977e2c0a294648d17e49c5841b28",
+      "size_bytes": 407092,
+      "sha256": "03444198c802cf7d41d7b84c1dd4d1d064d0148e797f70ad5b4b92511b1564ae",
+      "verified": true
+    },
+    {
+      "name": "qc_collection_issue",
+      "kind": "table",
+      "file": "qc_collection_issue.parquet",
+      "rows": 0,
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "issue_seq",
+          "type": "INTEGER"
+        },
+        {
+          "name": "check_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "severity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "details",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 234,
+      "sha256": "10425de09c127caaf0ec098172335065d3e9ee1f6cc8c4e4a8ac2b942e9ba8a4",
       "verified": true
     },
     {
@@ -691,7 +797,7 @@
       "name": "qc_summary",
       "kind": "view",
       "file": "qc_summary.parquet",
-      "rows": 12,
+      "rows": 17,
       "columns": [
         {
           "name": "check_name",
@@ -706,8 +812,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 1378,
-      "sha256": "a8ee27489c9729d30f006be81274ea7fec69a691b03f8cc3e8f7ddb162f7c61c",
+      "size_bytes": 1668,
+      "sha256": "4ac6c56aa59dd554a98b9a43a3722b28264ba2b6425ca028fc83660bde544507",
       "verified": true
     },
     {
@@ -881,8 +987,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 230498,
-      "sha256": "32bba01e9f14f43861b8f4005f8527f911f791da7c339e0f47e6fe3ae03ef2f9",
+      "size_bytes": 230480,
+      "sha256": "3ec544c7e62b12e64236ac412c63de1731f58be2090c3c3077049b8a6c986f87",
       "verified": true
     },
     {
@@ -1231,8 +1337,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 501358,
-      "sha256": "f212926a437f8d2c00b4400da6c9cb4e2b3e65b2499eac9ee26e2c05c8acee80",
+      "size_bytes": 501430,
+      "sha256": "708bbd8dfec068830331edf6a626f2b3a930c09292c412f35bc6de19d27bbbf3",
       "verified": true
     },
     {
@@ -1406,8 +1512,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 237605,
-      "sha256": "be451093256daab72591d864c5476fd4522571d359eddd8dda447cdb833c0a55",
+      "size_bytes": 237622,
+      "sha256": "8cae763b58800fa5e146c3b4aa58b01f4df72c015ac5922297de543953a9531d",
       "verified": true
     },
     {
@@ -1485,8 +1591,8 @@
           "type": "INTEGER"
         }
       ],
-      "size_bytes": 6222,
-      "sha256": "4b5dd39bcbcaf240a2efb4fd4487dcfe8b1c96742e33e255e562a02fda62a32f",
+      "size_bytes": 6259,
+      "sha256": "cee29553612533b4029a199ec7bc6eccef55a5aaee2ec871f6f917f5a9f5a9bf",
       "verified": true
     },
     {

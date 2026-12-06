@@ -1,0 +1,231 @@
+import csv
+import unittest
+
+import duckdb
+from fake_tableau import REGIONS, collect, source_record, workspace
+
+from arm_nih_data import config, translations
+from arm_nih_data.build import build, number_format, observation_number, region_id, row_year, state_year
+from arm_nih_data.utils import read_json, sha256_file, write_json
+
+
+class NumberTest(unittest.TestCase):
+    def test_typed_numbers_are_kept_and_other_types_are_not_numbers(self):
+        self.assertEqual(observation_number(7), 7.0)
+        self.assertEqual(observation_number(0.25), 0.25)
+        for value in (True, None, float("nan"), float("inf"), "", "n/a", "10-14", "C50"):
+            self.assertIsNone(observation_number(value), value)
+
+    def test_plain_integers_are_parsed_in_every_convention(self):
+        for convention in ("dot", "comma", "mixed"):
+            self.assertEqual(observation_number(" 2016 ", convention), 2016.0)
+            self.assertEqual(observation_number("-3", convention), -3.0)
+
+    def test_decimal_point_convention(self):
+        self.assertEqual(observation_number("27,754", "dot"), 27754.0)
+        self.assertEqual(observation_number("1,234,567.5", "dot"), 1234567.5)
+        self.assertEqual(observation_number("4.94", "dot"), 4.94)
+        for value in ("1 560", "28,82", "12,3456", "50.00%"):
+            self.assertIsNone(observation_number(value, "dot"), value)
+
+    def test_decimal_comma_convention(self):
+        self.assertEqual(observation_number("1 560", "comma"), 1560.0)
+        self.assertEqual(observation_number("12 345,5", "comma"), 12345.5)
+        self.assertEqual(observation_number("28,82", "comma"), 28.82)
+        # The string that the decimal-point convention reads as 1234.
+        self.assertEqual(observation_number("1,234", "comma"), 1.234)
+        for value in ("4.94", "1,234,567", "28,82%"):
+            self.assertIsNone(observation_number(value, "comma"), value)
+
+    def test_mixed_convention_parses_no_separators(self):
+        for value in ("1,234", "4.94", "1 560", "28,82"):
+            self.assertIsNone(observation_number(value, "mixed"), value)
+
+    def test_convention_is_decided_by_unambiguous_strings(self):
+        self.assertEqual(number_format(["27,754", "4.94", "Lori"]), "dot")
+        self.assertEqual(number_format(["1 560", "x"]), "comma")
+        self.assertEqual(number_format(["28,82%"]), "comma")
+        self.assertEqual(number_format(["0,5", "12.75%"]), "mixed")
+        self.assertEqual(number_format(["1,234,567"]), "dot")
+
+    def test_ambiguous_strings_keep_the_default_convention(self):
+        self.assertEqual(number_format([]), "dot")
+        self.assertEqual(number_format(["1,234", "12.500", "2024", "10-14"]), "dot")
+
+
+class ContextTest(unittest.TestCase):
+    def test_year_is_read_from_year_fields_only(self):
+        self.assertEqual(row_year("Year", "Year", 2024, None, None), 2024)
+        self.assertEqual(row_year("Թվական", "Թվական", "2021", "2021", None), 2021)
+        self.assertEqual(row_year("yr", "SUM(Yr)", 2019.0, None, None), 2019)
+        self.assertEqual(row_year("Cases", "SUM(Cases)", 2024, None, 2020), 2020)
+        self.assertEqual(row_year("Year", "Year", 20245, None, None), None)
+        self.assertEqual(row_year("Year", "Year", "2020-2024", None, 2023), 2023)
+
+    def test_region_is_recognized_from_exact_labels(self):
+        self.assertEqual(region_id("Երևան"), "yerevan")
+        self.assertEqual(region_id(None, "Լոռի / Lori"), "lori")
+        self.assertEqual(region_id("  Վայոց   ձոր "), "vayots_dzor")
+        self.assertIsNone(region_id("Երևանի հիվանդանոց", 12, None))
+
+    def test_only_a_quick_filter_gives_a_state_its_year(self):
+        selection = [{"column": "Year", "value": "2021"}]
+        self.assertEqual(state_year({"extraction_method": "filter_value", "selection": selection}), 2021)
+        self.assertIsNone(state_year({"extraction_method": "parameter_value", "selection": selection}))
+        self.assertIsNone(state_year({"extraction_method": "filter_value", "selection": [{"value": REGIONS[0]}]}))
+        self.assertIsNone(state_year({"extraction_method": "initial"}))
+
+
+class BuildTest(unittest.TestCase):
+    def query(self, sql: str) -> list[tuple]:
+        connection = duckdb.connect(str(config.DUCKDB_PATH), read_only=True)
+        try:
+            return connection.execute(sql).fetchall()
+        finally:
+            connection.close()
+
+    def test_database_holds_every_state_cell_and_mark(self):
+        with workspace():
+            collect()
+            build()
+            self.assertEqual(self.query("SELECT extraction_method, count(*) FROM meta_state GROUP BY ALL ORDER BY 1"),
+                             [("filter_value", 2), ("initial", 1), ("navigation", 1), ("parameter_value", 2)])
+            manifest = read_json(config.CATALOG_DIR / "tableau.json")[0]
+            self.assertEqual(self.query("SELECT count(*) FROM raw_tableau_cell"), [(manifest["cell_count"],)])
+            self.assertEqual(self.query("SELECT count(*) FROM meta_worksheet_snapshot"), [(13,)])
+            self.assertEqual(self.query("SELECT status, count(*) FROM qc_summary WHERE status = 'ERROR' GROUP BY ALL"), [])
+            self.assertEqual(self.query("SELECT count(*) FROM qc_collection_issue"), [(0,)])
+            self.assertEqual(self.query("SELECT control, expansion, count(*) FROM meta_control GROUP BY ALL ORDER BY 1, 2"),
+                             [("filter", "all_selected", 1), ("filter", "expanded", 2), ("parameter", "expanded", 1)])
+            self.assertFalse(list(config.DATA_DIR.glob("*.building.duckdb")))
+
+    def test_marks_of_different_panes_are_never_joined(self):
+        with workspace():
+            collect()
+            build()
+            pairs = self.query("""
+                SELECT region.pane_index, region.region_id, measure.field_key, measure.value_number
+                FROM observation region JOIN observation measure USING (source_id, state_id, worksheet_index, row_num)
+                WHERE region.state_id = 'navigation_001' AND region.field_key = 'Region' AND measure.field_key <> 'Region'
+                ORDER BY region.row_num""")
+            self.assertEqual(pairs, [(0, "yerevan", "Cases", 100.0), (0, "lori", "Cases", 200.0), (0, "shirak", "Cases", 300.0),
+                                     (1, "shirak", "Rate", 3.5), (1, "lori", "Rate", 2.5), (1, "yerevan", "Rate", 1.5)])
+            self.assertEqual(self.query("SELECT pane_count, row_count, cell_count FROM meta_worksheet_snapshot "
+                                        "WHERE state_id = 'navigation_001'"), [(2, 6, 12)])
+
+    def test_filter_and_parameter_states_keep_their_own_values(self):
+        with workspace():
+            collect()
+            build()
+            cases = self.query("""
+                SELECT state_id, period_year, value_number FROM v_observation
+                WHERE worksheet_name = 'trend' AND field_key = 'Cases' AND row_num = 1 ORDER BY state_id""")
+            self.assertEqual(cases, [("filter_initial_01_001", 2025, 225.0), ("filter_initial_01_002", 2025, 325.0),
+                                     ("initial", 2025, 125.0), ("parameter_initial_00_000", 2023, 123.0),
+                                     ("parameter_initial_00_001", 2024, 124.0)])
+            self.assertEqual(self.query("SELECT DISTINCT region_id FROM v_filter_observation WHERE worksheet_name = 'share' "
+                                        "ORDER BY 1"), [("lori",), ("shirak",)])
+            self.assertEqual(self.query("SELECT state_id, control, column_name, value, value_hy FROM state_filter ORDER BY 1"), [
+                ("filter_initial_01_001", "filter", "Region", REGIONS[1], REGIONS[1]),
+                ("filter_initial_01_002", "filter", "Region", REGIONS[2], REGIONS[2]),
+                ("parameter_initial_00_000", "parameter", "Year", "2023", None),
+                ("parameter_initial_00_001", "parameter", "Year", "2024", None)])
+            # The year of a parameter is context of the snapshot, not the year of its observations.
+            self.assertEqual(self.query("SELECT DISTINCT state_year FROM meta_state"), [(None,)])
+            self.assertEqual(self.query("""
+                SELECT DISTINCT json_extract_string(parameter_json, '$[0].value') FROM v_parameter_observation ORDER BY 1"""),
+                             [("2023",), ("2024",)])
+            self.assertEqual(self.query("SELECT count(*) FROM v_default_observation WHERE state_id LIKE 'parameter%'"), [(0,)])
+
+    def test_text_numbers_follow_the_convention_of_the_source(self):
+        with workspace():
+            collect()
+            build()
+            self.assertEqual(self.query("SELECT number_format FROM meta_snapshot"), [("comma",)])
+            self.assertEqual(self.query("""
+                SELECT state_id, value_number, alias_text, value_kind FROM v_observation WHERE worksheet_name = 'total'
+                ORDER BY state_id"""), [("initial", 1025.0, "1 025", "number"), ("parameter_initial_00_000", 1023.0, "1 023", "number"),
+                                        ("parameter_initial_00_001", 1024.0, "1 024", "number")])
+            # A percentage is kept as published: the typed value is the number, the formatted text is never rescaled.
+            self.assertEqual(self.query("SELECT value_number, alias_text FROM v_observation WHERE state_id = 'initial' "
+                                        "AND field_key = 'Share'"), [(0.5, "50,0%")])
+
+    def test_labels_are_translated_and_missing_translations_are_reported(self):
+        with workspace():
+            collect()
+            translations.LABELS_PATH.parent.mkdir(parents=True)
+            with translations.LABELS_PATH.open("w", encoding="utf-8", newline="") as stream:
+                writer = csv.DictWriter(stream, fieldnames=translations.FIELDS)
+                writer.writeheader()
+                writer.writerow({"text_id": "", "hy": REGIONS[0], "en": "Yerevan", "ru": "Ереван", "method": "test", "reviewed": "false"})
+            build()
+            self.assertEqual(self.query(f"SELECT DISTINCT label_en, label_ru FROM v_observation WHERE label_hy = '{REGIONS[0]}'"),
+                             [("Yerevan", "Ереван")])
+            self.assertEqual(self.query("SELECT hy FROM qc_missing_translation ORDER BY 1"),
+                             sorted([(REGIONS[1],), (REGIONS[2],), ("Ցուցանիշներ",)]))
+            self.assertEqual(self.query("SELECT status FROM qc_summary WHERE check_name = 'russian_translation_coverage'"), [("WARN",)])
+
+    def test_pages_of_one_workbook_share_its_fields_and_worksheets(self):
+        with workspace(("first", "second")):
+            collect()
+            build()
+            self.assertEqual(self.query("SELECT count(*) FROM meta_source"), [(2,)])
+            self.assertEqual(self.query("SELECT count(*) FROM meta_workbook"), [(1,)])
+            self.assertEqual(self.query("SELECT count(*), count(DISTINCT field_id) FROM dim_field"), [(7, 7)])
+            self.assertEqual(self.query("SELECT count(*) FROM meta_worksheet"), [(5,)])
+            self.assertEqual(self.query("SELECT status FROM qc_summary WHERE check_name = 'source_pages'"), [("PASS",)])
+
+    def test_changed_snapshot_stops_the_build(self):
+        with workspace():
+            collect()
+            build()
+            checksum = sha256_file(config.DUCKDB_PATH)
+            record = read_json(config.CATALOG_DIR / "tableau.json")[0]["worksheets"][0]
+            path = config.ROOT / record["local_path"]
+            path.write_text(path.read_text(encoding="utf-8").replace("10", "11"), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "SHA-256 changed"):
+                build()
+            self.assertEqual(sha256_file(config.DUCKDB_PATH), checksum)
+            self.assertFalse(list(config.DATA_DIR.glob("*.building.duckdb")))
+
+    def test_changed_raw_response_stops_the_build(self):
+        with workspace():
+            collect()
+            path = next((config.TABLEAU_DIR / "page" / "commands").iterdir())
+            path.write_bytes(path.read_bytes() + b"\0")
+            with self.assertRaisesRegex(ValueError, "SHA-256 changed"):
+                build()
+            self.assertFalse(config.DUCKDB_PATH.exists())
+
+    def test_incomplete_collection_stops_the_build(self):
+        with workspace():
+            collect()
+            build()
+            checksum = sha256_file(config.DUCKDB_PATH)
+            manifests = read_json(config.CATALOG_DIR / "tableau.json")
+            manifests[0]["states"] = [state for state in manifests[0]["states"] if state["state_id"] != "filter_initial_01_002"]
+            manifests[0]["worksheets"] = [record for record in manifests[0]["worksheets"] if record["state_id"] != "filter_initial_01_002"]
+            write_json(config.CATALOG_DIR / "tableau.json", manifests)
+            with self.assertRaisesRegex(RuntimeError, "value_coverage"):
+                build()
+            self.assertEqual(sha256_file(config.DUCKDB_PATH), checksum)
+
+    def test_collection_must_match_the_catalogue(self):
+        with workspace():
+            collect()
+            write_json(config.CATALOG_DIR / "sources.json", [source_record("page"), source_record("new")])
+            with self.assertRaisesRegex(RuntimeError, "does not match the source catalogue"):
+                build()
+
+    def test_snapshot_of_an_older_format_is_refused(self):
+        with workspace():
+            collect()
+            manifests = read_json(config.CATALOG_DIR / "tableau.json")
+            manifests[0]["format"] = 1
+            write_json(config.CATALOG_DIR / "tableau.json", manifests)
+            with self.assertRaisesRegex(RuntimeError, "older snapshot format"):
+                build()
+
+
+if __name__ == "__main__":
+    unittest.main()

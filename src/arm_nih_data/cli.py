@@ -7,6 +7,8 @@ def main() -> None:
     parser.add_argument("command", choices=("catalog", "fetch", "replay", "build", "translate", "docs", "qc", "snapshot", "decompress"))
     parser.add_argument("--source", action="append", metavar="SOURCE_ID",
                         help="Limit fetch or replay to this source; may be repeated")
+    parser.add_argument("--accept-removed", action="store_true",
+                        help="Let catalog drop the sources that the NIH page no longer links")
     parser.add_argument("--offline", action="store_true", help="Refresh the translation manifest without network requests")
     parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()
@@ -14,7 +16,7 @@ def main() -> None:
 
     if args.command == "catalog":
         from .catalog import crawl
-        crawl()
+        crawl(accept_removed=args.accept_removed)
     elif args.command == "fetch":
         from .fetch import download_all
         download_all(args.source)

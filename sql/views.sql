@@ -61,7 +61,7 @@ SELECT src.source_id, src.workbook_id, src.title_hy, src.title_en, src.title_ru,
        (SELECT max(o.period_year) FROM observation o WHERE o.source_id = src.source_id) AS last_year
 FROM meta_source src
 JOIN meta_snapshot snap USING (source_id);
-COMMENT ON VIEW v_source_inventory IS 'Coverage and collection counts for each of the 15 NIH-linked dashboard pages.';
+COMMENT ON VIEW v_source_inventory IS 'Coverage and collection counts for each NIH-linked dashboard page.';
 
 CREATE VIEW v_workbook_inventory AS
 SELECT w.workbook_id, w.tableau_name, w.last_published_at,
@@ -75,12 +75,18 @@ COMMENT ON VIEW v_workbook_inventory IS 'Logical workbook coverage after shared-
 
 CREATE VIEW qc_summary AS
 SELECT 'source_pages' AS check_name,
-       CASE WHEN count(*) = 15 THEN 'PASS' ELSE 'ERROR' END AS status,
-       count(*)::VARCHAR || ' NIH-linked dashboard pages; expected 15' AS details
-FROM meta_source
+       CASE WHEN count(*) > 0 AND count(*) = count(snap.source_id) AND count(*) = count(init.source_id) THEN 'PASS' ELSE 'ERROR' END AS status,
+       count(*)::VARCHAR || ' NIH-linked dashboard pages in the catalogue; ' || count(init.source_id)::VARCHAR ||
+       ' collected with their initial state' AS details
+FROM meta_source src
+LEFT JOIN meta_snapshot snap USING (source_id)
+LEFT JOIN meta_state init ON init.source_id = src.source_id AND init.state_id = 'initial'
 UNION ALL
-SELECT 'canonical_workbooks', CASE WHEN count(*) = 11 THEN 'PASS' ELSE 'ERROR' END,
-       count(*)::VARCHAR || ' canonical workbooks; expected 11' FROM meta_workbook
+SELECT 'canonical_workbooks',
+       CASE WHEN count(*) > 0 AND (SELECT count(*) FROM meta_source WHERE workbook_id NOT IN (SELECT workbook_id FROM meta_workbook)) = 0
+            THEN 'PASS' ELSE 'ERROR' END,
+       count(*)::VARCHAR || ' canonical workbooks behind ' || (SELECT count(*) FROM meta_source)::VARCHAR || ' pages'
+FROM meta_workbook
 UNION ALL
 SELECT 'raw_cell_cardinality',
        CASE WHEN (SELECT count(*) FROM raw_tableau_cell) = (SELECT sum(cell_count) FROM meta_worksheet_snapshot)
@@ -109,6 +115,25 @@ SELECT 'skipped_filter_combinations', CASE WHEN coalesce(sum(skipped_combination
        coalesce(sum(skipped_combination_count), 0)::VARCHAR || ' filter combinations not accepted by the server; listed in discovery.json'
 FROM meta_snapshot
 UNION ALL
+SELECT c.check_name,
+       CASE WHEN count(*) FILTER (WHERE i.severity = 'ERROR') > 0 THEN 'ERROR' WHEN count(i.severity) > 0 THEN 'WARN' ELSE 'PASS' END,
+       count(i.severity)::VARCHAR || ' ' || c.subject
+FROM (VALUES ('worksheet_composition', 'states that hold a worksheet outside their dashboard or miss one of its worksheets'),
+             ('selection_applied', 'worksheets that report another filter or parameter value than their state'),
+             ('state_effect', 'filter or parameter states with a worksheet identical to the default state'),
+             ('value_coverage', 'controls with a published combination or value that has neither a state nor a recorded reason')
+     ) AS c(check_name, subject)
+LEFT JOIN qc_collection_issue i USING (check_name)
+GROUP BY c.check_name, c.subject
+UNION ALL
+SELECT 'expanded_controls',
+       CASE WHEN count(*) FILTER (WHERE expansion = 'expanded' AND collected_value_count = 0) = 0 THEN 'PASS' ELSE 'ERROR' END,
+       count(*) FILTER (WHERE control = 'filter' AND expansion = 'expanded')::VARCHAR || ' quick filters and ' ||
+       count(*) FILTER (WHERE control = 'parameter' AND expansion = 'expanded')::VARCHAR || ' parameters expanded by value; ' ||
+       count(*) FILTER (WHERE expansion = 'all_selected')::VARCHAR || ' filters kept with all values selected; ' ||
+       count(*) FILTER (WHERE expansion = 'not_expandable')::VARCHAR || ' controls not expandable'
+FROM meta_control
+UNION ALL
 SELECT 'english_translation_coverage',
        CASE WHEN count(*) = 0 THEN 'PASS' ELSE 'WARN' END,
        count(*)::VARCHAR || ' Armenian strings missing English translation'
@@ -132,4 +157,4 @@ SELECT 'collection_states', 'PASS',
        ' filter-value, ' || count(*) FILTER (WHERE extraction_method = 'parameter_value')::VARCHAR || ' parameter-value, ' || count(*) FILTER (WHERE extraction_method = 'navigation')::VARCHAR || ' navigation, ' ||
        count(*) FILTER (WHERE extraction_method = 'initial')::VARCHAR || ' initial'
 FROM meta_state;
-COMMENT ON VIEW qc_summary IS 'Source cardinality, lossless-cell, pane-alignment, filter-target, translation and observation checks.';
+COMMENT ON VIEW qc_summary IS 'Source coverage, lossless-cell, pane-alignment, worksheet-composition, selection, value-coverage, translation and observation checks.';

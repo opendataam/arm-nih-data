@@ -19,13 +19,12 @@ from itertools import product
 from pathlib import Path
 
 from . import config
-from .decode import VizState, cell_count, serialize_table, table_signature
+from .decode import FORMAT_VERSION, VizState, cell_count, filter_identity, is_expandable, serialize_table, table_signature
 from .http import Client
 from .tableau import fetch_snapshot, parse_chunks, redact_text, redact_value, run_command
 from .utils import read_json, safe_name, sha256_file, utc_now, write_json
 
 log = logging.getLogger(__name__)
-FORMAT_VERSION = 2
 
 
 class CollectionError(RuntimeError):
@@ -81,12 +80,6 @@ class ReplayTransport:
             raise CollectionError(f"SHA-256 changed for {path}")
         self.position += 1
         return read_gzip_json(path)
-
-
-def is_expandable(definition: dict) -> bool:
-    """A single-column include filter that publishes its domain and does not select all of it."""
-    return (definition["column_count"] == 1 and not definition["exclude"] and not definition["all"]
-            and bool(definition["values"]) and len(definition["selection"]) < len(definition["values"]))
 
 
 def command_reference(entry: dict) -> dict:
@@ -237,8 +230,7 @@ class Collector:
             if not filters:
                 continue
             # A filter applied to several worksheets is listed by each of them; its states are collected once.
-            key = tuple(sorted((item["global_field_name"], tuple(sorted(item["target_sheets"])) if worksheet in item["target_sheets"]
-                                else (worksheet,)) for item in filters))
+            key = tuple(sorted(filter_identity(worksheet, item) for item in filters))
             if key in collected:
                 log.info("%s / %s: filters of %s are shared with a worksheet collected earlier", self.source_id, self.viz.dashboard, worksheet)
                 continue

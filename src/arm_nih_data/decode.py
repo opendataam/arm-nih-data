@@ -197,6 +197,22 @@ def parse_filters(filters_json: str) -> list[dict]:
     return filters
 
 
+def is_expandable(definition: dict) -> bool:
+    """A single-column include filter that publishes its domain and does not select all of it."""
+    return (definition["column_count"] == 1 and not definition["exclude"] and not definition["all"]
+            and bool(definition["values"]) and len(definition["selection"]) < len(definition["values"]))
+
+
+def filter_identity(worksheet: str, definition: dict) -> tuple[str, tuple[str, ...]]:
+    """Identity of a quick filter inside a dashboard.
+
+    A filter applied to several worksheets is listed by each of them and is one control. A filter that does not
+    list its own worksheet among the targets is local to that worksheet.
+    """
+    targets = tuple(sorted(definition["target_sheets"])) if worksheet in definition["target_sheets"] else (worksheet,)
+    return definition["global_field_name"], targets
+
+
 def parse_parameter(control: dict) -> dict:
     return {
         "column": control.get("fieldCaption"),

@@ -1,0 +1,2 @@
+# Raw sources and worksheet snapshots are verified by SHA-256; their bytes must never be converted on checkout.
+data/raw/** -text

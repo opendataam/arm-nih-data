@@ -7,7 +7,7 @@ The snapshot contains **15 NIH-linked pages**, **11 canonical workbooks**, **297
 | source | workbook | states | worksheet rows | raw cells | observations | numeric | years | title |
 |---|---|---|---|---|---|---|---|---|
 | [blog-page_14](https://public.tableau.com/views/3_17434515973210/sheet8) | 3_17434515973210 | 12 | 298 | 470 | 378 | 366 | — | Regional mapping (2025) |
-| [blog-page_21](https://public.tableau.com/views/Oncology_17873023175690/sheet0) | Oncology_17873023175690 | 33 | 6794 | 51918 | 29164 | 9660 | 2020–2025 | Statistical analysis of malignant neoplasms |
+| [blog-page_21](https://public.tableau.com/views/Oncology_17873023175690/sheet0) | Oncology_17873023175690 | 33 | 6794 | 51918 | 29164 | 9678 | 2020–2025 | Statistical analysis of malignant neoplasms |
 | [blog-page_991](https://public.tableau.com/views/CVD_17873013912550/sheet0) | CVD_17873013912550 | 50 | 12042 | 73203 | 47853 | 22491 | 2020–2025 | Analysis of cardiovascular diseases |
 | [blog-page_12](https://public.tableau.com/views/aah/Dashboard2) | aah | 2 | 1509 | 10697 | 7487 | 4522 | 2010–2025 | Demographic indicators |
 | [blog-page](https://public.tableau.com/views/aah/Cardiovasculardiseases) | aah | 7 | 594 | 4315 | 2972 | 1914 | 2010–2025 | Cardiovascular diseases |

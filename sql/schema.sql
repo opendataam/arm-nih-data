@@ -30,7 +30,7 @@ CREATE TABLE meta_source (
     page_sha256 VARCHAR NOT NULL,
     fetched_at TIMESTAMPTZ NOT NULL
 );
-COMMENT ON TABLE meta_source IS 'The 15 Blogger pages linked from the NIH Health Analytics Center section, with trilingual titles and source checksums.';
+COMMENT ON TABLE meta_source IS 'The Blogger pages linked from the NIH Health Analytics Center section, with trilingual titles and source checksums.';
 
 CREATE TABLE meta_snapshot (
     source_id VARCHAR PRIMARY KEY,
@@ -47,11 +47,13 @@ CREATE TABLE meta_snapshot (
     row_count INTEGER NOT NULL,
     cell_count INTEGER NOT NULL,
     command_count INTEGER NOT NULL,
-    skipped_combination_count INTEGER NOT NULL
+    skipped_combination_count INTEGER NOT NULL,
+    number_format VARCHAR NOT NULL
 );
 COMMENT ON TABLE meta_snapshot IS 'Collection metadata and checksums for the raw Tableau responses of each source: the bootstrap response and the ordered log of command responses.';
 COMMENT ON COLUMN meta_snapshot.commands_path IS 'Ordered log of the navigation, filter, parameter and restore commands; every response is stored next to it and checksummed.';
 COMMENT ON COLUMN meta_snapshot.skipped_combination_count IS 'Filter combinations that the server did not accept as requested; they are listed in discovery.json and have no state.';
+COMMENT ON COLUMN meta_snapshot.number_format IS 'Convention of the numbers that the source publishes only as formatted text, detected from all of its worksheets: dot (decimal point, comma grouping) | comma (decimal comma, space grouping) | mixed (both occur, so only plain integers are parsed).';
 
 CREATE TABLE meta_state (
     source_id VARCHAR NOT NULL,
@@ -91,6 +93,34 @@ COMMENT ON COLUMN state_filter.column_name IS 'Caption of the filter field or pa
 COMMENT ON COLUMN state_filter.value IS 'Selected value exactly as published.';
 COMMENT ON COLUMN state_filter.column_hy IS 'column_name with normalized whitespace when it contains Armenian text, the key of its translation; NULL otherwise.';
 COMMENT ON COLUMN state_filter.value_hy IS 'value with normalized whitespace when it contains Armenian text, the key of its translation; NULL otherwise.';
+
+CREATE TABLE meta_control (
+    source_id VARCHAR NOT NULL,
+    state_id VARCHAR NOT NULL,
+    control_seq INTEGER NOT NULL,
+    control VARCHAR NOT NULL,
+    worksheet_name VARCHAR,
+    column_name VARCHAR,
+    global_field_name VARCHAR NOT NULL,
+    domain_count INTEGER NOT NULL,
+    selected_count INTEGER NOT NULL,
+    default_value VARCHAR,
+    expansion VARCHAR NOT NULL,
+    collected_value_count INTEGER,
+    affected_worksheet_count INTEGER NOT NULL,
+    PRIMARY KEY (source_id, state_id, control_seq)
+);
+COMMENT ON TABLE meta_control IS 'Quick filters and parameters of every collected dashboard as published in its default state, and how far each one was expanded into additional states.';
+COMMENT ON COLUMN meta_control.state_id IS 'Default state of the dashboard that shows the control: initial or navigation_NNN.';
+COMMENT ON COLUMN meta_control.control IS 'filter | parameter.';
+COMMENT ON COLUMN meta_control.worksheet_name IS 'Worksheet that lists the quick filter; a filter applied to several worksheets has one row per worksheet. NULL for a parameter, which belongs to the dashboard.';
+COMMENT ON COLUMN meta_control.column_name IS 'Caption of the filter field or parameter exactly as published.';
+COMMENT ON COLUMN meta_control.domain_count IS 'Values that the control offers.';
+COMMENT ON COLUMN meta_control.selected_count IS 'Values selected in the default state.';
+COMMENT ON COLUMN meta_control.default_value IS 'The selected value when exactly one value is selected in the default state; NULL otherwise.';
+COMMENT ON COLUMN meta_control.expansion IS 'expanded: every value was requested and has its own state unless it changes nothing | all_selected: the filter publishes all values selected and is kept in that state | not_expandable: an exclude or multi-column filter, a filter without a published domain, or a parameter that is not a list.';
+COMMENT ON COLUMN meta_control.collected_value_count IS 'Values of an expanded control that are the default selection or select an additional state; NULL for other controls. It is lower than domain_count when a value changes no worksheet or the server did not accept it.';
+COMMENT ON COLUMN meta_control.affected_worksheet_count IS 'Worksheets that Tableau declares as targets of the filter, or worksheets that changed with at least one value of the parameter.';
 
 CREATE TABLE meta_worksheet (
     worksheet_id VARCHAR PRIMARY KEY,
@@ -195,7 +225,7 @@ COMMENT ON COLUMN observation.field_key IS 'Field caption, extended with the ful
 COMMENT ON COLUMN observation.period_year IS 'Year detected in a year field of the mark or inherited from a year selected by a quick filter; NULL when no explicit year is published. A year chosen through a dashboard parameter is not propagated, see meta_worksheet_snapshot.parameters_json.';
 COMMENT ON COLUMN observation.region_id IS 'Canonical region for exact recognized region labels; NULL for every other value.';
 COMMENT ON COLUMN observation.label_hy IS 'Armenian-containing source label selected from value/alias for translation; NULL for numeric or non-Armenian values.';
-COMMENT ON COLUMN observation.value_number IS 'Numeric Tableau value or a strictly parsed numeric string with optional comma grouping. Percent-formatted strings and ranges are not parsed; no scaling is applied.';
+COMMENT ON COLUMN observation.value_number IS 'Numeric Tableau value, or a number published only as formatted text and parsed strictly by the convention of its source, see meta_snapshot.number_format. Percent-formatted strings and ranges are not parsed; no scaling is applied.';
 
 CREATE TABLE translation (
     text_id VARCHAR PRIMARY KEY,
@@ -213,3 +243,17 @@ CREATE TABLE qc_missing_translation (
     missing_ru BOOLEAN NOT NULL
 );
 COMMENT ON TABLE qc_missing_translation IS 'Armenian strings still lacking an English or Russian translation in the current build.';
+
+CREATE TABLE qc_collection_issue (
+    source_id VARCHAR NOT NULL,
+    issue_seq INTEGER NOT NULL,
+    check_name VARCHAR NOT NULL,
+    severity VARCHAR NOT NULL,
+    state_id VARCHAR,
+    worksheet_name VARCHAR,
+    details VARCHAR NOT NULL,
+    PRIMARY KEY (source_id, issue_seq)
+);
+COMMENT ON TABLE qc_collection_issue IS 'Findings of the semantic checks of the stored collection, one row per finding; empty when every state holds the worksheets, selections and values that its dashboard publishes.';
+COMMENT ON COLUMN qc_collection_issue.check_name IS 'worksheet_composition: a state holds a worksheet outside its dashboard or misses one | selection_applied: a stored worksheet reports another filter or parameter value than its state | state_effect: an additional state does not differ from the default state | value_coverage: a published filter combination or parameter value has neither a state nor a recorded reason.';
+COMMENT ON COLUMN qc_collection_issue.severity IS 'ERROR fails the build | WARN is reported by qc_summary.';
