@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Լոռի/ Lori",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_051/filter_commands/000.json",
-      "sha256": "ddef4b6e23e975abb645a698788040268e831694f8c740aa9a1f1991d78b680f"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_051/filter_commands/001.json",
-      "sha256": "3f70ff3ea1fa9d89a079403895177d533c1adae435f54bd82c90893f2cbf0d65"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Լոռի/ Lori"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 55,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0055_categorical-filter-by-index.json.gz",
+      "sha256": "ec301d96aa0c12139186f85a5d0f9b56fb6f905160db5c8eb78d4c305458beb8"
+    }
+  ],
+  "command_index": 55
 }

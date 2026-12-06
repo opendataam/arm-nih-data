@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 4,
-  "commands": [
-    {
-      "worksheet_name": "years",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
-      "column": "արժեք",
-      "selected_value": "հ. ա/ r. v.",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_011/filter_commands/000.json",
-      "sha256": "d84b22786173d4e5f827056333c127f7116488902637b4ef04f2f6397673d886"
-    },
-    {
-      "worksheet_name": "years",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
-      "column": "Հիվանդություններ",
-      "selected_value": "Կրծքագեղձի/ Breast",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_011/filter_commands/001.json",
-      "sha256": "f15054b44a58c41858027504e85a205860d8684723d11eef84b2cdb947622865"
-    }
-  ],
+  "row_count": 64,
   "target_worksheet_name": "years",
   "selection": [
     {
       "column": "արժեք",
+      "caption": null,
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
       "value": "հ. ա/ r. v."
     },
     {
       "column": "Հիվանդություններ",
+      "caption": "Հիվանդություններ/ Diseases",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
       "value": "Կրծքագեղձի/ Breast"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "years"
+  ],
+  "commands": [
+    {
+      "index": 145,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0145_categorical-filter-by-index.json.gz",
+      "sha256": "01a31a9ad02012ee914dc07d8244d72dcd9d91859987d0c79ad77490359094f0"
+    }
+  ],
+  "command_index": 145
 }

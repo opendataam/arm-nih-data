@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 4,
-  "commands": [
-    {
-      "worksheet_name": "years",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
-      "column": "արժեք",
-      "selected_value": "բ. ա/ a. v.",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_001/filter_commands/000.json",
-      "sha256": "61eb91d0d547073548a7df9b117806d5ec9576a3585f18d71a1406f0e45acdd0"
-    },
-    {
-      "worksheet_name": "years",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
-      "column": "Հիվանդություններ",
-      "selected_value": "Արգանդի վզիկի/ Cervix",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_001/filter_commands/001.json",
-      "sha256": "b68e43ffbacfa8da197e152a2ec2970706bb74fffc3403a2c20a04a80ea3004f"
-    }
-  ],
+  "row_count": 64,
   "target_worksheet_name": "years",
   "selection": [
     {
       "column": "արժեք",
+      "caption": null,
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
       "value": "բ. ա/ a. v."
     },
     {
       "column": "Հիվանդություններ",
+      "caption": "Հիվանդություններ/ Diseases",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
       "value": "Արգանդի վզիկի/ Cervix"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "years"
+  ],
+  "commands": [
+    {
+      "index": 135,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0135_categorical-filter-by-index.json.gz",
+      "sha256": "8391e86c2fa65498664d7a1eb24912fa8baf8f76b3baca6e0c074894de89a6e6"
+    }
+  ],
+  "command_index": 135
 }

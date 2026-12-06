@@ -1,0 +1,28 @@
+{
+  "state_id": "parameter_navigation_002_00_001",
+  "extraction_method": "parameter_value",
+  "dashboard_name": "Կյանքում առաջին անգամ ախտորոշումներ",
+  "parent_state_id": "navigation_002",
+  "worksheet_count": 1,
+  "row_count": 104,
+  "selection": [
+    {
+      "column": "Ընտրել տարին",
+      "caption": "Ընտրել տարին",
+      "global_field_name": "[Parameters].[Parameter 1]",
+      "value": "2021"
+    }
+  ],
+  "changed_worksheets": [
+    "Firsttime_Main table"
+  ],
+  "commands": [
+    {
+      "index": 3,
+      "command": "set-parameter-value",
+      "local_path": "data/raw/tableau/blog-page_991/commands/0003_set-parameter-value.json.gz",
+      "sha256": "b15da34cb73dcf9fc2f09d78158640a2900bbc742fff210928be90da2beca702"
+    }
+  ],
+  "command_index": 3
+}

@@ -1,5 +1,5 @@
 {
-  "sheet_name": "Հոսպիտալացման վերլուծություն",
+  "sheet_name": "Սրտանոթային համակարգի հիվանդությունների վերլուծություն",
   "sheets": [
     {
       "sheet": "Սրտանոթային համակարգի հիվանդությունների վերլուծություն",
@@ -303,236 +303,468 @@
       "windowId": "{61B25DBC-497C-4B5B-99F0-3C4E6A1F85E5}"
     }
   ],
-  "parameters": [
+  "dashboards": [
     {
-      "column": "Ընտրել տարին",
-      "values": [
-        "2020",
-        "2021",
-        "2022",
-        "2023",
-        "2024",
-        "2025"
+      "state_id": "initial",
+      "dashboard_name": "Սրտանոթային համակարգի հիվանդությունների վերլուծություն",
+      "worksheets": [],
+      "missing_worksheets": [],
+      "filters": {},
+      "parameters": [],
+      "parameter_worksheets": {}
+    },
+    {
+      "state_id": "navigation_001",
+      "dashboard_name": "Ծանոթագրություն",
+      "worksheets": [],
+      "missing_worksheets": [],
+      "filters": {},
+      "parameters": [],
+      "parameter_worksheets": {}
+    },
+    {
+      "state_id": "navigation_002",
+      "dashboard_name": "Կյանքում առաջին անգամ ախտորոշումներ",
+      "worksheets": [
+        "Firsttime_Main table"
       ],
-      "parameterName": "[Parameters].[Parameter 1]"
-    }
-  ],
-  "filters": {
-    "Firsttime_Main table": [],
-    "marz": [
-      {
-        "column": "Հմդ 10",
-        "ordinal": 0,
-        "values": [
-          "-",
-          "I00-I02",
-          "I05-I09",
-          "I10-I13",
-          "I20",
-          "I21",
-          "I22",
-          "I47",
-          "I48",
-          "I49",
-          "I60-I62",
-          "I63",
-          "I64",
-          "I65-I66"
-        ],
-        "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:ՀՄԴ 10:nk]",
-        "selection": [
-          "-",
-          "I00-I02",
-          "I05-I09",
-          "I10-I13",
-          "I20",
-          "I21",
-          "I22",
-          "I47",
-          "I48",
-          "I49",
-          "I60-I62",
-          "I63",
-          "I64",
-          "I65-I66",
-          "all"
-        ],
-        "selectionAlt": [
-          {
-            "fn": "[federated.083dxr80authxk13danut07wkm9k].[none:ՀՄԴ 10:nk]",
-            "columnFullNames": [
-              "[Հմդ 10]"
-            ],
-            "domainTables": [
-              {
-                "isSelected": true,
-                "label": "-"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "column": "Հիվանդություն",
-        "ordinal": 0,
-        "values": [
-          "Գերճնշումային հիվանդություններ",
-          "Դասի այլ հիվանդություններ",
-          "Ընդամենը",
-          "Ինսուլտ` չճշտված, որպես արյունազեղում կամ ինֆարկտ՝ արյունազեղում կամ ինֆարկտ",
-          "Կրծքահեղձուկ (ստենոկարդիա)",
-          "Նախասրտի շողացում (ֆիբրիլացիա)և նախասրտերի թրթռում",
-          "Նոպայաձև հաճպարոքսիզմալ տախիկարդիա)",
-          "Ուղեղի արյունազեղում",
-          "Ուղեղի ինֆարկտ",
-          "Ուղեղի ինֆարկտ չառաջացնող` նախաուղեղայյին և ուղեղային զարկերակների խցանում և նեղացում",
-          "Սուր ռևմատիկ տենդ",
-          "Սրտամկանի կրկնակի ինֆարկտ",
-          "Սրտամկանի սուր ինֆարկտ",
-          "Սրտային ռիթմի այլ խանգարումներ",
-          "Սրտի քրոնիկ ռևմատիկ հիվանդություններ"
-        ],
-        "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
-        "selection": [
-          "Գերճնշումային հիվանդություններ",
-          "Դասի այլ հիվանդություններ",
-          "Ընդամենը",
-          "Ինսուլտ` չճշտված, որպես արյունազեղում կամ ինֆարկտ՝ արյունազեղում կամ ինֆարկտ",
-          "Կրծքահեղձուկ (ստենոկարդիա)",
-          "Նախասրտի շողացում (ֆիբրիլացիա)և նախասրտերի թրթռում",
-          "Նոպայաձև հաճպարոքսիզմալ տախիկարդիա)",
-          "Ուղեղի արյունազեղում",
-          "Ուղեղի ինֆարկտ",
-          "Ուղեղի ինֆարկտ չառաջացնող` նախաուղեղայյին և ուղեղային զարկերակների խցանում և նեղացում",
-          "Սուր ռևմատիկ տենդ",
-          "Սրտամկանի կրկնակի ինֆարկտ",
-          "Սրտամկանի սուր ինֆարկտ",
-          "Սրտային ռիթմի այլ խանգարումներ",
-          "Սրտի քրոնիկ ռևմատիկ հիվանդություններ",
-          "all"
-        ],
-        "selectionAlt": [
-          {
-            "fn": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
-            "columnFullNames": [
-              "[Հիվանդություն]"
-            ],
-            "domainTables": [
-              {
-                "label": "Գերճնշումային հիվանդություններ"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "column": "Սեռը",
-        "ordinal": 0,
-        "values": [
-          "-",
-          "արական",
-          "իգական"
-        ],
-        "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Սեռը:nk]",
-        "selection": [
-          "-",
-          "արական",
-          "իգական",
-          "all"
-        ],
-        "selectionAlt": [
-          {
-            "fn": "[federated.083dxr80authxk13danut07wkm9k].[none:Սեռը:nk]",
-            "columnFullNames": [
-              "[Սեռը]"
-            ],
-            "domainTables": [
-              {
-                "isSelected": true,
-                "label": "-"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "column": "Տարիքային Խումբ",
-        "ordinal": 0,
-        "values": [
-          "0-14",
-          "15-17",
-          "18-24",
-          "25-39",
-          "40-49",
-          "50-59",
-          "60-65",
-          "65 +"
-        ],
-        "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Տարիքային խումբ:nk]",
-        "selection": [
-          "0-14",
-          "15-17",
-          "18-24",
-          "25-39",
-          "40-49",
-          "50-59",
-          "60-65",
-          "65 +",
-          "all"
-        ],
-        "selectionAlt": [
-          {
-            "fn": "[federated.083dxr80authxk13danut07wkm9k].[none:Տարիքային խումբ:nk]",
-            "columnFullNames": [
-              "[Տարիքային Խումբ]"
-            ],
-            "domainTables": [
-              {
-                "isSelected": true,
-                "label": "0-14"
-              }
-            ]
-          }
+      "missing_worksheets": [],
+      "filters": {},
+      "parameters": [
+        {
+          "column": "Ընտրել տարին",
+          "global_field_name": "[Parameters].[Parameter 1]",
+          "value": "2025",
+          "values": [
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "domain_type": "list",
+          "data_type": "cstring"
+        }
+      ],
+      "parameter_worksheets": {
+        "[Parameters].[Parameter 1]": [
+          "Firsttime_Main table"
         ]
       }
-    ],
-    "year_sex": [],
-    "pie": [],
-    "TOtal_CVD": [],
-    "cure_patients": [],
-    "cure_diff": [],
-    "cure icon": [],
-    "cure_date -1": [],
-    "cure icon (2)": [],
-    "cure_patients -1": [],
-    "cure_diff -1": [],
-    "cure_date -2": [],
-    "cure icon (3)": [],
-    "cure_patients -2": [],
-    "cure_diff -2": [],
-    "cure_map": [],
-    "agexdisease": [],
-    "cure_date": [],
-    "deathstotal": [],
-    "deaths_years": [],
-    "deathage": [],
-    "deathstable": [],
-    "Hospit_maintable": [],
-    "hospit_by year": [],
-    "hospit_map": [],
-    "hospit_deathvscure": []
-  },
-  "visible_sheets": [
-    "Սրտանոթային համակարգի հիվանդությունների վերլուծություն",
-    "Ծանոթագրություն",
-    "Կյանքում առաջին անգամ ախտորոշումներ",
-    "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
-    "Բուժում ստացող պացիենտներ",
-    "Բուժում ստացող պացիենտների վերլուծություն",
-    "Մահացություններ",
-    "Մահացությունների վերլուծություն",
-    "Հոսպիտալացումներ",
-    "Հոսպիտալացման վերլուծություն"
+    },
+    {
+      "state_id": "navigation_003",
+      "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+      "worksheets": [
+        "marz",
+        "pie",
+        "year_sex"
+      ],
+      "missing_worksheets": [],
+      "filters": {
+        "marz": [
+          {
+            "column": "Հմդ 10",
+            "caption": "Հմդ 10",
+            "field_caption": "Հմդ 10",
+            "global_field_name": "[federated.083dxr80authxk13danut07wkm9k].[none:ՀՄԴ 10:nk]",
+            "domain_field_name": "[federated.083dxr80authxk13danut07wkm9k].[none:ՀՄԴ 10:nk]",
+            "column_count": 1,
+            "values": [
+              "-",
+              "I00-I02",
+              "I05-I09",
+              "I10-I13",
+              "I20",
+              "I21",
+              "I22",
+              "I47",
+              "I48",
+              "I49",
+              "I60-I62",
+              "I63",
+              "I64",
+              "I65-I66"
+            ],
+            "selection": [
+              "-",
+              "I00-I02",
+              "I05-I09",
+              "I10-I13",
+              "I20",
+              "I21",
+              "I22",
+              "I47",
+              "I48",
+              "I49",
+              "I60-I62",
+              "I63",
+              "I64",
+              "I65-I66"
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "checkdropdown",
+            "domain_type": "relevant",
+            "target_sheets": [
+              "marz",
+              "year_sex"
+            ]
+          },
+          {
+            "column": "Հիվանդություն",
+            "caption": "Հիվանդություն",
+            "field_caption": "Հիվանդություն",
+            "global_field_name": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+            "domain_field_name": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+            "column_count": 1,
+            "values": [
+              "Գերճնշումային հիվանդություններ",
+              "Դասի այլ հիվանդություններ",
+              "Ընդամենը",
+              "Ինսուլտ` չճշտված, որպես արյունազեղում կամ ինֆարկտ՝ արյունազեղում կամ ինֆարկտ",
+              "Կրծքահեղձուկ (ստենոկարդիա)",
+              "Նախասրտի շողացում (ֆիբրիլացիա)և նախասրտերի թրթռում",
+              "Նոպայաձև հաճպարոքսիզմալ տախիկարդիա)",
+              "Ուղեղի արյունազեղում",
+              "Ուղեղի ինֆարկտ",
+              "Ուղեղի ինֆարկտ չառաջացնող` նախաուղեղայյին և ուղեղային զարկերակների խցանում և նեղացում",
+              "Սուր ռևմատիկ տենդ",
+              "Սրտամկանի կրկնակի ինֆարկտ",
+              "Սրտամկանի սուր ինֆարկտ",
+              "Սրտային ռիթմի այլ խանգարումներ",
+              "Սրտի քրոնիկ ռևմատիկ հիվանդություններ"
+            ],
+            "selection": [
+              "Գերճնշումային հիվանդություններ",
+              "Դասի այլ հիվանդություններ",
+              "Ընդամենը",
+              "Ինսուլտ` չճշտված, որպես արյունազեղում կամ ինֆարկտ՝ արյունազեղում կամ ինֆարկտ",
+              "Կրծքահեղձուկ (ստենոկարդիա)",
+              "Նախասրտի շողացում (ֆիբրիլացիա)և նախասրտերի թրթռում",
+              "Նոպայաձև հաճպարոքսիզմալ տախիկարդիա)",
+              "Ուղեղի արյունազեղում",
+              "Ուղեղի ինֆարկտ",
+              "Ուղեղի ինֆարկտ չառաջացնող` նախաուղեղայյին և ուղեղային զարկերակների խցանում և նեղացում",
+              "Սուր ռևմատիկ տենդ",
+              "Սրտամկանի կրկնակի ինֆարկտ",
+              "Սրտամկանի սուր ինֆարկտ",
+              "Սրտային ռիթմի այլ խանգարումներ",
+              "Սրտի քրոնիկ ռևմատիկ հիվանդություններ"
+            ],
+            "all": true,
+            "exclude": true,
+            "mode": "checkdropdown",
+            "domain_type": "relevant",
+            "target_sheets": [
+              "marz",
+              "year_sex",
+              "pie"
+            ]
+          },
+          {
+            "column": "Սեռը",
+            "caption": "Սեռը",
+            "field_caption": "Սեռը",
+            "global_field_name": "[federated.083dxr80authxk13danut07wkm9k].[none:Սեռը:nk]",
+            "domain_field_name": "[federated.083dxr80authxk13danut07wkm9k].[none:Սեռը:nk]",
+            "column_count": 1,
+            "values": [
+              "-",
+              "արական",
+              "իգական"
+            ],
+            "selection": [
+              "-",
+              "արական",
+              "իգական"
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "checkdropdown",
+            "domain_type": "relevant",
+            "target_sheets": [
+              "marz"
+            ]
+          },
+          {
+            "column": "Տարիքային Խումբ",
+            "caption": "Տարիքային Խումբ",
+            "field_caption": "Տարիքային Խումբ",
+            "global_field_name": "[federated.083dxr80authxk13danut07wkm9k].[none:Տարիքային խումբ:nk]",
+            "domain_field_name": "[federated.083dxr80authxk13danut07wkm9k].[none:Տարիքային խումբ:nk]",
+            "column_count": 1,
+            "values": [
+              "0-14",
+              "15-17",
+              "18-24",
+              "25-39",
+              "40-49",
+              "50-59",
+              "60-65",
+              "65 +"
+            ],
+            "selection": [
+              "0-14",
+              "15-17",
+              "18-24",
+              "25-39",
+              "40-49",
+              "50-59",
+              "60-65",
+              "65 +"
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "checkdropdown",
+            "domain_type": "relevant",
+            "target_sheets": [
+              "marz",
+              "year_sex"
+            ]
+          }
+        ]
+      },
+      "parameters": [
+        {
+          "column": "Ընտրել տարին",
+          "global_field_name": "[Parameters].[Parameter 1]",
+          "value": "2025",
+          "values": [
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "domain_type": "list",
+          "data_type": "cstring"
+        }
+      ],
+      "parameter_worksheets": {
+        "[Parameters].[Parameter 1]": [
+          "marz",
+          "year_sex"
+        ]
+      }
+    },
+    {
+      "state_id": "navigation_004",
+      "dashboard_name": "Բուժում ստացող պացիենտներ",
+      "worksheets": [
+        "TOtal_CVD"
+      ],
+      "missing_worksheets": [],
+      "filters": {},
+      "parameters": [
+        {
+          "column": "Ընտրել տարին",
+          "global_field_name": "[Parameters].[Parameter 1]",
+          "value": "2025",
+          "values": [
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "domain_type": "list",
+          "data_type": "cstring"
+        }
+      ],
+      "parameter_worksheets": {
+        "[Parameters].[Parameter 1]": [
+          "TOtal_CVD"
+        ]
+      }
+    },
+    {
+      "state_id": "navigation_005",
+      "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+      "worksheets": [
+        "agexdisease",
+        "cure icon",
+        "cure icon (2)",
+        "cure icon (3)",
+        "cure_date",
+        "cure_date -1",
+        "cure_date -2",
+        "cure_diff",
+        "cure_diff -1",
+        "cure_diff -2",
+        "cure_map",
+        "cure_patients",
+        "cure_patients -1",
+        "cure_patients -2"
+      ],
+      "missing_worksheets": [],
+      "filters": {},
+      "parameters": [
+        {
+          "column": "Ընտրել տարին",
+          "global_field_name": "[Parameters].[Parameter 1]",
+          "value": "2025",
+          "values": [
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "domain_type": "list",
+          "data_type": "cstring"
+        }
+      ],
+      "parameter_worksheets": {
+        "[Parameters].[Parameter 1]": [
+          "agexdisease",
+          "cure_date",
+          "cure_date -1",
+          "cure_date -2",
+          "cure_diff",
+          "cure_diff -1",
+          "cure_diff -2",
+          "cure_map",
+          "cure_patients",
+          "cure_patients -1",
+          "cure_patients -2"
+        ]
+      }
+    },
+    {
+      "state_id": "navigation_006",
+      "dashboard_name": "Մահացություններ",
+      "worksheets": [
+        "deathstotal"
+      ],
+      "missing_worksheets": [],
+      "filters": {},
+      "parameters": [
+        {
+          "column": "Ընտրել տարին",
+          "global_field_name": "[Parameters].[Parameter 1]",
+          "value": "2025",
+          "values": [
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "domain_type": "list",
+          "data_type": "cstring"
+        }
+      ],
+      "parameter_worksheets": {
+        "[Parameters].[Parameter 1]": [
+          "deathstotal"
+        ]
+      }
+    },
+    {
+      "state_id": "navigation_007",
+      "dashboard_name": "Մահացությունների վերլուծություն",
+      "worksheets": [
+        "deathage",
+        "deaths_years",
+        "deathstable"
+      ],
+      "missing_worksheets": [],
+      "filters": {},
+      "parameters": [
+        {
+          "column": "Ընտրել տարին",
+          "global_field_name": "[Parameters].[Parameter 1]",
+          "value": "2025",
+          "values": [
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "domain_type": "list",
+          "data_type": "cstring"
+        }
+      ],
+      "parameter_worksheets": {
+        "[Parameters].[Parameter 1]": [
+          "deathage",
+          "deathstable"
+        ]
+      }
+    },
+    {
+      "state_id": "navigation_008",
+      "dashboard_name": "Հոսպիտալացումներ",
+      "worksheets": [
+        "Hospit_maintable"
+      ],
+      "missing_worksheets": [],
+      "filters": {},
+      "parameters": [
+        {
+          "column": "Ընտրել տարին",
+          "global_field_name": "[Parameters].[Parameter 1]",
+          "value": "2025",
+          "values": [
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "domain_type": "list",
+          "data_type": "cstring"
+        }
+      ],
+      "parameter_worksheets": {
+        "[Parameters].[Parameter 1]": [
+          "Hospit_maintable"
+        ]
+      }
+    },
+    {
+      "state_id": "navigation_009",
+      "dashboard_name": "Հոսպիտալացման վերլուծություն",
+      "worksheets": [
+        "hospit_by year",
+        "hospit_deathvscure",
+        "hospit_map"
+      ],
+      "missing_worksheets": [],
+      "filters": {},
+      "parameters": [
+        {
+          "column": "Ընտրել տարին",
+          "global_field_name": "[Parameters].[Parameter 1]",
+          "value": "2025",
+          "values": [
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "domain_type": "list",
+          "data_type": "cstring"
+        }
+      ],
+      "parameter_worksheets": {
+        "[Parameters].[Parameter 1]": [
+          "hospit_deathvscure",
+          "hospit_map"
+        ]
+      }
+    }
   ],
-  "workbook_last_published_at": "2026-09-09T09:10:26.012Z"
+  "skipped_combinations": []
 }

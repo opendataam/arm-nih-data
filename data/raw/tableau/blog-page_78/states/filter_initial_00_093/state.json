@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Տավուշ/ Tavush",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_093/filter_commands/000.json",
-      "sha256": "aab84cf841779e4fcbdd8b046518aa5b8f1625c00ca74047bdc6ae6c9b5b68dd"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Հաստ աղիքի/  Colon",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_093/filter_commands/001.json",
-      "sha256": "708e4f642b512ea70fd4b2d495977529cf52d381231a86fed651fd0bed8a6169"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Տավուշ/ Tavush"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Հաստ աղիքի/  Colon"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 102,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0102_categorical-filter-by-index.json.gz",
+      "sha256": "ee11d248f18e17f6390c4d07c247b8e8e1559bbaa8572be9810eb2e976c6b0cb"
+    }
+  ],
+  "command_index": 102
 }

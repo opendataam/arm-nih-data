@@ -1,18 +1,27 @@
 {
   "source_id": "blog-page_18",
-  "fetched_at": "2026-12-05T08:37:26.453503+00:00",
+  "format": 2,
+  "fetched_at": "2026-12-06T07:57:39.081883+00:00",
   "tableau_url": "https://public.tableau.com/views/_16555646323840/Dashboard1",
+  "workbook_last_published_at": "2026-08-18T10:02:32.602Z",
   "config_path": "data/raw/tableau/blog-page_18/config.json",
-  "config_sha256": "879f2309020fb27186688b6ce393ae915e1c501d6bec8f075dc17d313ec8479f",
+  "config_sha256": "40228a1f2ff8ce74aadab4c92dc7bf9d1d815d4bf3e5848908ac359703572d67",
   "bootstrap_path": "data/raw/tableau/blog-page_18/bootstrap.txt",
-  "bootstrap_sha256": "d1cb794ce20c898121075cc4a8b62f47e570899969fb1ac1349587304825febd",
+  "bootstrap_sha256": "dac2bf2d78e7e19389dda4efcccc1d00fffc39f3e9aab385245cbed83b23d8c7",
+  "commands_path": "data/raw/tableau/blog-page_18/commands.json",
+  "commands_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "discovery_path": "data/raw/tableau/blog-page_18/discovery.json",
+  "discovery_sha256": "c92ae3da283e197a78bdb6f0415a9f8692d747eb2c0b6a05086609b040cdf546",
   "response_headers": {
-    "x-tsi-request-id": "8bf6b7dc64d00318892ad609888f8493, axPNRV4LSh9N53ljnlch9QAAAJ4",
-    "x-b3-traceid": "93a9888ab4ba4dc3981dbec0a21c427b"
+    "x-tsi-request-id": "e9aafc67c7a4745f7c9155d96639ff99, axUVcWgIqXCEU63bMIYz_QAAAJI",
+    "x-b3-traceid": "1213b8ff546a41afa6df9533911f0e6d"
   },
   "state_count": 1,
   "worksheet_count": 4,
-  "row_count": 49,
+  "row_count": 81,
+  "cell_count": 391,
+  "command_count": 0,
+  "skipped_combination_count": 0,
   "states": [
     {
       "state_id": "initial",
@@ -20,8 +29,8 @@
       "dashboard_name": "Dashboard 1",
       "parent_state_id": null,
       "worksheet_count": 4,
-      "row_count": 49,
-      "commands": []
+      "row_count": 81,
+      "missing_worksheets": []
     }
   ],
   "worksheets": [
@@ -32,6 +41,8 @@
       "worksheet_name": "Ըստ մարզերի",
       "row_count": 11,
       "column_count": 5,
+      "pane_count": 1,
+      "cell_count": 55,
       "columns": [
         "Հիվանդություն-alias",
         "Մարզ-alias",
@@ -40,52 +51,54 @@
         "SUM(ընդ․ բ.ա.)-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_18/states/initial/worksheets/000_Ըստ_մարզերի.json",
-      "sha256": "aeeb86d1db9886894a0860b56ddfc9b3d767639ca74c7bbe7f27a76d8263bc6c",
-      "filters": []
+      "sha256": "8db057a75ebe4a5085e3af3b2228037a8e669a826e785713697f56ab21837bd1",
+      "filters": [],
+      "parameters": []
     },
     {
       "source_id": "blog-page_18",
       "state_id": "initial",
       "worksheet_index": 1,
       "worksheet_name": "Մահեր",
-      "row_count": 16,
-      "column_count": 9,
+      "row_count": 32,
+      "column_count": 7,
+      "pane_count": 2,
+      "cell_count": 144,
       "columns": [
         "բ․ա-alias",
         "Տարեթիվ (Մահ)-value",
         "Տարեթիվ (Մահ)-alias",
-        "Տարեթիվ (Մահ)-[federated.172frw91281afp1e45ec00fqe78n].[none:Տարեթիվ (Մահ):qk]-value",
-        "Տարեթիվ (Մահ)-[federated.172frw91281afp1e45ec00fqe78n].[none:Տարեթիվ (Մահ):qk]-alias",
         "SUM(բ․ա)-alias",
         "հ․ա-value",
         "հ․ա-alias",
         "SUM(հ․ա)-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_18/states/initial/worksheets/001_Մահեր.json",
-      "sha256": "be1545efda301afb4d593f4d68c2a7efefb52f1d55108ef5eecda849e4576c5c",
-      "filters": []
+      "sha256": "6d6c7bdd4f68ac2505a50b467a1688afd83640345aa21bbe7b7cd8fc0fab819a",
+      "filters": [],
+      "parameters": []
     },
     {
       "source_id": "blog-page_18",
       "state_id": "initial",
       "worksheet_index": 2,
       "worksheet_name": "Վնասվ",
-      "row_count": 16,
-      "column_count": 9,
+      "row_count": 32,
+      "column_count": 6,
+      "pane_count": 2,
+      "cell_count": 144,
       "columns": [
         "Արժեքը-alias",
-        "Արժեքը-[federated.172frw91281afp1e45ec00fqe78n].[none:F2:nk]-alias",
         "Տարեթիվ-value",
         "Տարեթիվ-alias",
-        "Տարեթիվ-[federated.172frw91281afp1e45ec00fqe78n].[none:Տարեթիվ:qk]-value",
-        "Տարեթիվ-[federated.172frw91281afp1e45ec00fqe78n].[none:Տարեթիվ:qk]-alias",
         "բ. ա-alias",
         "հ. ա-value",
         "հ. ա-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_18/states/initial/worksheets/002_Վնասվ.json",
-      "sha256": "2ce760f695e6426aa6ae6ec5a8fddbc9e76b1586b3966820cc990fb010b24e90",
-      "filters": []
+      "sha256": "673e93feba53cdd952b256f0e2ba299e76e032e19e82f45017fee748123555f4",
+      "filters": [],
+      "parameters": []
     },
     {
       "source_id": "blog-page_18",
@@ -94,6 +107,8 @@
       "worksheet_name": "տար",
       "row_count": 6,
       "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 48,
       "columns": [
         "Արժեք-value",
         "Արժեք-alias",
@@ -105,37 +120,33 @@
         "Տարիք/ Age-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_18/states/initial/worksheets/003_տար.json",
-      "sha256": "ab9bd5e9d5f27be4b79204b90eb06d0519207ad6d848a67e7334420527b40f8a",
+      "sha256": "1757377712b70ef74555f8333455cc230946049b84e33adfb3c3d701bccbf4fe",
       "filters": [
         {
           "column": "Ընդ․",
-          "ordinal": 0,
+          "caption": "Total",
+          "field_caption": "Ընդ․",
+          "global_field_name": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+          "domain_field_name": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+          "column_count": 1,
           "values": [
             "բ.ա./a.v.",
             "հ.ա./r.v."
           ],
-          "globalFieldName": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
           "selection": [
             "բ.ա./a.v.",
-            "հ.ա./r.v.",
-            "all"
+            "հ.ա./r.v."
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
-              "columnFullNames": [
-                "[Ընդ․]"
-              ],
-              "domainTables": [
-                {
-                  "isSelected": true,
-                  "label": "բ.ա./a.v."
-                }
-              ]
-            }
+          "all": true,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "տար"
           ]
         }
-      ]
+      ],
+      "parameters": []
     }
   ]
 }

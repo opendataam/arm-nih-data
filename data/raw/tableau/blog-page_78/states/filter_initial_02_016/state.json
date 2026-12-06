@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 4,
-  "commands": [
-    {
-      "worksheet_name": "years",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
-      "column": "արժեք",
-      "selected_value": "հ. ա/ r. v.",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_016/filter_commands/000.json",
-      "sha256": "79180bdbe35dc4da2e5bbfbd6a8733fb00f485c2e1368c3cd3d4b0a4f72c5be4"
-    },
-    {
-      "worksheet_name": "years",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
-      "column": "Հիվանդություններ",
-      "selected_value": "Ստամոքսի/ Stomach",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_016/filter_commands/001.json",
-      "sha256": "058ace1d224232a1dd6f08862b7eda98f9aefde6570a9d27243e09c809acccb8"
-    }
-  ],
+  "row_count": 64,
   "target_worksheet_name": "years",
   "selection": [
     {
       "column": "արժեք",
+      "caption": null,
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
       "value": "հ. ա/ r. v."
     },
     {
       "column": "Հիվանդություններ",
+      "caption": "Հիվանդություններ/ Diseases",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
       "value": "Ստամոքսի/ Stomach"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "years"
+  ],
+  "commands": [
+    {
+      "index": 150,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0150_categorical-filter-by-index.json.gz",
+      "sha256": "6bc8c7a967ba10089080fdb031ffdf53eba52170c5491c914e52f843e98449a7"
+    }
+  ],
+  "command_index": 150
 }

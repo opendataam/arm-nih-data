@@ -34,64 +34,64 @@
       "windowId": "{2F04C999-5BF3-47C4-A84E-139358CBAD41}"
     }
   ],
-  "parameters": [],
-  "filters": {
-    "հխ տ": [],
-    "մահ հխ": [],
-    "մարզեր": [
-      {
-        "column": "Մարզ",
-        "ordinal": 0,
-        "values": [
-          "Արագածոտն/Aragatsotn",
-          "Արարատ/Ararat",
-          "Արմավիր/Armavir",
-          "Գեղարքունիք/Gegharqunik",
-          "Երևան/Yerevan",
-          "Լոռի/Lori",
-          "Կոտայք/Kotayk",
-          "Շիրակ/Shirak",
-          "Սյունիք/Syunik",
-          "Վայոց Ձոր/Vayots Dzor",
-          "Տավուշ/Tavush"
-        ],
-        "globalFieldName": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
-        "selection": [
-          "Արագածոտն/Aragatsotn",
-          "Արարատ/Ararat",
-          "Արմավիր/Armavir",
-          "Գեղարքունիք/Gegharqunik",
-          "Երևան/Yerevan",
-          "Լոռի/Lori",
-          "Կոտայք/Kotayk",
-          "Շիրակ/Shirak",
-          "Սյունիք/Syunik",
-          "Վայոց Ձոր/Vayots Dzor",
-          "Տավուշ/Tavush",
-          "all"
-        ],
-        "selectionAlt": [
+  "dashboards": [
+    {
+      "state_id": "initial",
+      "dashboard_name": "հոգեկան խանգ",
+      "worksheets": [
+        "հխ տ",
+        "մահ հխ",
+        "մարզեր"
+      ],
+      "missing_worksheets": [],
+      "filters": {
+        "մարզեր": [
           {
-            "fn": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
-            "columnFullNames": [
-              "[Մարզ]"
+            "column": "Մարզ",
+            "caption": "Մարզ/Region",
+            "field_caption": "Մարզ",
+            "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+            "domain_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+            "column_count": 1,
+            "values": [
+              "Արագածոտն/Aragatsotn",
+              "Արարատ/Ararat",
+              "Արմավիր/Armavir",
+              "Գեղարքունիք/Gegharqunik",
+              "Երևան/Yerevan",
+              "Լոռի/Lori",
+              "Կոտայք/Kotayk",
+              "Շիրակ/Shirak",
+              "Սյունիք/Syunik",
+              "Վայոց Ձոր/Vayots Dzor",
+              "Տավուշ/Tavush"
             ],
-            "domainTables": [
-              {
-                "isSelected": true,
-                "label": "Արագածոտն/Aragatsotn"
-              }
+            "selection": [
+              "Արագածոտն/Aragatsotn",
+              "Արարատ/Ararat",
+              "Արմավիր/Armavir",
+              "Գեղարքունիք/Gegharqunik",
+              "Երևան/Yerevan",
+              "Լոռի/Lori",
+              "Կոտայք/Kotayk",
+              "Շիրակ/Shirak",
+              "Սյունիք/Syunik",
+              "Վայոց Ձոր/Vayots Dzor",
+              "Տավուշ/Tavush"
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "checklist",
+            "domain_type": "database",
+            "target_sheets": [
+              "մարզեր"
             ]
           }
         ]
-      }
-    ]
-  },
-  "visible_sheets": [
-    "հոգեկան խանգ",
-    "հխ տ",
-    "մահ հխ",
-    "մարզեր"
+      },
+      "parameters": [],
+      "parameter_worksheets": {}
+    }
   ],
-  "workbook_last_published_at": "2026-08-11T07:32:39.360Z"
+  "skipped_combinations": []
 }

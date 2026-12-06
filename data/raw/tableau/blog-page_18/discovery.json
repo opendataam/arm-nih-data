@@ -42,48 +42,47 @@
       "windowId": "{D0291B65-9E41-4173-BDA3-7A5655E3F595}"
     }
   ],
-  "parameters": [],
-  "filters": {
-    "Ըստ մարզերի": [],
-    "Մահեր": [],
-    "Վնասվ": [],
-    "տար": [
-      {
-        "column": "Ընդ․",
-        "ordinal": 0,
-        "values": [
-          "բ.ա./a.v.",
-          "հ.ա./r.v."
-        ],
-        "globalFieldName": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
-        "selection": [
-          "բ.ա./a.v.",
-          "հ.ա./r.v.",
-          "all"
-        ],
-        "selectionAlt": [
+  "dashboards": [
+    {
+      "state_id": "initial",
+      "dashboard_name": "Dashboard 1",
+      "worksheets": [
+        "Ըստ մարզերի",
+        "Մահեր",
+        "Վնասվ",
+        "տար"
+      ],
+      "missing_worksheets": [],
+      "filters": {
+        "տար": [
           {
-            "fn": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
-            "columnFullNames": [
-              "[Ընդ․]"
+            "column": "Ընդ․",
+            "caption": "Total",
+            "field_caption": "Ընդ․",
+            "global_field_name": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+            "domain_field_name": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+            "column_count": 1,
+            "values": [
+              "բ.ա./a.v.",
+              "հ.ա./r.v."
             ],
-            "domainTables": [
-              {
-                "isSelected": true,
-                "label": "բ.ա./a.v."
-              }
+            "selection": [
+              "բ.ա./a.v.",
+              "հ.ա./r.v."
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "checklist",
+            "domain_type": "database",
+            "target_sheets": [
+              "տար"
             ]
           }
         ]
-      }
-    ]
-  },
-  "visible_sheets": [
-    "Dashboard 1",
-    "Վնասվ",
-    "Ըստ մարզերի",
-    "տար",
-    "Մահեր"
+      },
+      "parameters": [],
+      "parameter_worksheets": {}
+    }
   ],
-  "workbook_last_published_at": "2026-08-18T10:02:32.602Z"
+  "skipped_combinations": []
 }

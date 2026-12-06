@@ -4,10 +4,14 @@
   "dashboard_name": "Կյանքում առաջին անգամ ախտորոշումներ",
   "parent_state_id": null,
   "worksheet_count": 1,
-  "row_count": 26,
-  "commands": [],
-  "command": {
-    "local_path": "data/raw/tableau/blog-page_991/states/navigation_002/command.json",
-    "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
-  }
+  "row_count": 104,
+  "missing_worksheets": [],
+  "commands": [
+    {
+      "index": 1,
+      "command": "goto-sheet",
+      "local_path": "data/raw/tableau/blog-page_991/commands/0001_goto-sheet.json.gz",
+      "sha256": "b16afbb343402123f0c91b574fe80e18a8e783e21c8c5d945b6d31f917145436"
+    }
+  ]
 }

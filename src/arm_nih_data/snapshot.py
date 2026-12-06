@@ -127,19 +127,43 @@ def package_raw() -> dict:
             "sha256": sha256_file(config.RAW_ZIP_PATH), "files": len(paths)}
 
 
-def write_release_metadata(manifest: dict, packages: list[dict]) -> None:
+def dataset_summary(connection) -> dict:
+    """Figures of the release notes, read from the database so that they cannot drift from it."""
+    def one(query: str) -> int:
+        return connection.execute(query).fetchone()[0]
+
+    return {
+        "sources": one("SELECT count(*) FROM meta_source"),
+        "workbooks": one("SELECT count(*) FROM meta_workbook"),
+        "states": one("SELECT count(*) FROM meta_state"),
+        "snapshots": one("SELECT count(*) FROM meta_worksheet_snapshot"),
+        "rows": one("SELECT coalesce(sum(row_count), 0) FROM meta_worksheet_snapshot"),
+        "cells": one("SELECT count(*) FROM raw_tableau_cell"),
+        "observations": one("SELECT count(*) FROM observation"),
+        "numeric": one("SELECT count(value_number) FROM observation"),
+        "labels": one("SELECT count(*) FROM translation"),
+        "missing_labels": one("SELECT count(*) FROM qc_missing_translation"),
+        "checks": one("SELECT count(*) FROM qc_summary"),
+        "passed": one("SELECT count(*) FROM qc_summary WHERE status = 'PASS'"),
+    }
+
+
+def write_release_metadata(manifest: dict, packages: list[dict], summary: dict) -> None:
+    coverage = ("complete English and Russian coverage" if summary["missing_labels"] == 0
+                else f"English and Russian coverage with {summary['missing_labels']:,} strings still missing")
     lines = [
         "# arm-nih-data v0.1.0", "",
-        "Initial reproducible release of Armenia NIH Health Analytics Center Tableau dashboards.", "",
+        "Reproducible release of Armenia NIH Health Analytics Center Tableau dashboards.", "",
         "## Dataset", "",
-        "- 15 NIH-linked Blogger pages and 11 canonical Tableau workbooks;",
-        "- 237 dashboard states, 389 worksheet snapshots and 8,224 worksheet rows;",
-        "- 68,292 lossless cells and 41,751 normalized observations, including 20,501 numeric values;",
-        "- complete English and Russian coverage for 615 Armenian labels;",
+        f"- {summary['sources']} NIH-linked Blogger pages and {summary['workbooks']} canonical Tableau workbooks;",
+        f"- {summary['states']:,} dashboard states, {summary['snapshots']:,} worksheet snapshots and {summary['rows']:,} worksheet rows;",
+        (f"- {summary['cells']:,} lossless cells and {summary['observations']:,} normalized observations, "
+         f"including {summary['numeric']:,} numeric values;"),
+        f"- {coverage} for {summary['labels']:,} Armenian labels;",
         "- documentation and executed notebooks in Armenian, English and Russian.", "",
         "## Verification", "",
-        ("All 10 DuckDB quality checks pass. All 21 Parquet objects pass exact two-way EXCEPT ALL comparison. "
-         "The compressed DuckDB stream is verified against the source SHA-256."), "",
+        (f"{summary['passed']} of {summary['checks']} DuckDB quality checks pass. All {len(manifest['objects'])} Parquet objects pass "
+         "exact two-way EXCEPT ALL comparison. The compressed DuckDB stream is verified against the source SHA-256."), "",
         "## Assets", "",
         "- `arm_nih_data.duckdb.zst`: complete compressed DuckDB database;",
         "- `arm_nih_data-parquet.zip`: every table and analytical view as Parquet, with manifest;",
@@ -166,6 +190,7 @@ def create_snapshot() -> dict:
     connection = duckdb.connect(str(source), read_only=True)
     try:
         records = export_parquet(connection, building)
+        summary = dataset_summary(connection)
     finally:
         connection.close()
     database_hash = sha256_file(source)
@@ -187,7 +212,7 @@ def create_snapshot() -> dict:
     compressed_path.replace(config.ZSTD_PATH)
     parquet_package = package_parquet()
     raw_package = package_raw()
-    write_release_metadata(manifest, [parquet_package, raw_package])
+    write_release_metadata(manifest, [parquet_package, raw_package], summary)
     log.info("Parquet ZIP: %d bytes; raw ZIP: %d bytes (%d files)", parquet_package["size_bytes"],
              raw_package["size_bytes"], raw_package["files"])
     log.info("Snapshot complete: %d objects; DuckDB %d -> %d bytes (%.2fx)", len(records), source.stat().st_size,

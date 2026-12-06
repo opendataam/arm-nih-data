@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Արմավիր/ Armavir",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_023/filter_commands/000.json",
-      "sha256": "97af96054cbe5b0a0e578532ca8ad831c46bc762f8ce6d4428c0c84db9d9b0aa"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Շագանակագեղձի/ Prostate",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_023/filter_commands/001.json",
-      "sha256": "d68c89766e18a5b5a421116d8f61d91c067d362c8a7a8aefa827224a99fd27a6"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Արմավիր/ Armavir"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Շագանակագեղձի/ Prostate"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 24,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0024_categorical-filter-by-index.json.gz",
+      "sha256": "0b9ed4e689de776f7093cbb0c27f48f7e76e81138a852974495b5fde936a0658"
+    }
+  ],
+  "command_index": 24
 }

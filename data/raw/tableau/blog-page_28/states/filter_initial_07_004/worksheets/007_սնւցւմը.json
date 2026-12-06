@@ -1,0 +1,10 @@
+{"format":2,"worksheet":"սնւցւմը ","columns":["Մարզ-value","Մարզ-alias","Տեսակ-alias","SUM(արժեք)-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"alias"],[2,"alias"]],"fields":[{"key":"Մարզ","caption":"Մարզ","fn":"[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]","role":"dimension","data_type":"cstring"},{"key":"Տեսակ","caption":"Տեսակ","fn":"[federated.0pncvda121fxf91f0chzg1tys7b1].[none:տեսակ:nk]","role":"dimension","data_type":"cstring"},{"key":"SUM(արժեք)","caption":"SUM(արժեք)","fn":"[federated.0pncvda121fxf91f0chzg1tys7b1].[sum:արժեք:qk]","role":"measure","data_type":"integer"}],"panes":[{"rows":8,"columns":[0,1,2,3],"x_fields":[],"y_fields":[]}],"row_pane":[0,0,0,0,0,0,0,0],"data":[
+["Երեւան","Երեւան","Ծայրահեղ թերքաշություն",258],
+["Երեւան","Երեւան","Ծայրահեղ թերաճություն",2146],
+["Երեւան","Երեւան","Ծայրահեղ Բարձրահասակություն",952],
+["Երեւան","Երեւան","Ծայրահեղ անհանգստացնող քաշ",4855],
+["Երեւան","Երեւան","Թերքաշություն",765],
+["Երեւան","Երեւան","Թերաճություն",1745],
+["Երեւան","Երեւան","Բարձրահասակություն",4502],
+["Երեւան","Երեւան","Անհանգստացնող քաշ",2881]
+]}

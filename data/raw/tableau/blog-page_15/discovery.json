@@ -34,38 +34,46 @@
       "windowId": "{29C1BBE9-798D-47B4-BD1F-5262BA8388A4}"
     }
   ],
-  "parameters": [],
-  "filters": {
-    "ՆՅ": [],
-    "ՆՅ մահ": [],
-    "ՆՅ մարզեր": [
-      {
-        "column": "ընդ․",
-        "ordinal": 0,
-        "values": [
-          "բ․ա․",
-          "հ․ա․"
-        ],
-        "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:F3:nk]",
-        "selection": [
-          "բ․ա․",
-          "հ․ա․",
-          "all"
-        ],
-        "selectionAlt": []
-      }
-    ]
-  },
-  "visible_sheets": [
-    "ՆՅ–դ",
-    "ՇԴ",
-    "ՇԴ մահեր",
-    "մարզեր (2)",
-    "մարզեր (3)",
-    "ՇԴ-Դ",
-    "ՆՅ",
-    "ՆՅ մահ",
-    "ՆՅ մարզեր"
+  "dashboards": [
+    {
+      "state_id": "initial",
+      "dashboard_name": "ՆՅ–դ",
+      "worksheets": [
+        "ՆՅ",
+        "ՆՅ մահ",
+        "ՆՅ մարզեր"
+      ],
+      "missing_worksheets": [],
+      "filters": {
+        "ՆՅ մարզեր": [
+          {
+            "column": "ընդ․",
+            "caption": "արժեք",
+            "field_caption": "ընդ․ Set",
+            "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[ընդ․ Set]",
+            "domain_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:F3:nk]",
+            "column_count": 1,
+            "values": [
+              "բ․ա․",
+              "հ․ա․"
+            ],
+            "selection": [
+              "բ․ա․",
+              "հ․ա․"
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "checklist",
+            "domain_type": "database",
+            "target_sheets": [
+              "ՆՅ մարզեր"
+            ]
+          }
+        ]
+      },
+      "parameters": [],
+      "parameter_worksheets": {}
+    }
   ],
-  "workbook_last_published_at": "2026-08-13T08:33:02.976Z"
+  "skipped_combinations": []
 }

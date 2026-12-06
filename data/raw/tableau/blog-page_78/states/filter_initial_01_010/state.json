@@ -5,35 +5,31 @@
   "parent_state_id": "initial",
   "worksheet_count": 1,
   "row_count": 9,
-  "commands": [
-    {
-      "worksheet_name": "2021 (2)",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
-      "column": "Արժեք",
-      "selected_value": "բ. ա/ a. v.",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_01_010/filter_commands/000.json",
-      "sha256": "00d3cfcdde140ad0bd65f3579c6df14979e210e8cdb1f682f12e55263af82b6c"
-    },
-    {
-      "worksheet_name": "2021 (2)",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Տավուշ/ Tavush",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_01_010/filter_commands/001.json",
-      "sha256": "b16e18049ed786fd5be63ac7014c958d2892e31dba96cd09b96ba6246d0ee50a"
-    }
-  ],
   "target_worksheet_name": "2021 (2)",
   "selection": [
     {
       "column": "Արժեք",
+      "caption": "Արժեք/ Value",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
       "value": "բ. ա/ a. v."
     },
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Տավուշ/ Tavush"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021 (2)"
+  ],
+  "commands": [
+    {
+      "index": 119,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0119_categorical-filter-by-index.json.gz",
+      "sha256": "c8d69635ace79c8cdab9acc06de8a6e4959b73731039610c6a0fa25848d56e77"
+    }
+  ],
+  "command_index": 119
 }

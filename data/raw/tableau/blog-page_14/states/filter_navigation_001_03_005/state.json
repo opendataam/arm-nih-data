@@ -1,0 +1,34 @@
+{
+  "state_id": "filter_navigation_001_03_005",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Մարզ",
+  "parent_state_id": "navigation_001",
+  "worksheet_count": 6,
+  "row_count": 25,
+  "target_worksheet_name": "marz",
+  "selection": [
+    {
+      "column": "Մարզ (Kadrer)",
+      "caption": "Մարզ ",
+      "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+      "value": "Լոռի"
+    }
+  ],
+  "changed_worksheets": [
+    "bads and hosp",
+    "hr",
+    "hr (մաՐԶ) (sex) (2)",
+    "marz",
+    "հոսպ (մարզ)",
+    "նեղ մասնագ"
+  ],
+  "commands": [
+    {
+      "index": 5,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_14/commands/0005_categorical-filter-by-index.json.gz",
+      "sha256": "e252aade7ae45cf571170bb179c8741274a2b820db5510c761cce6449351144a"
+    }
+  ],
+  "command_index": 5
+}

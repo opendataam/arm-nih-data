@@ -5,22 +5,25 @@
   "parent_state_id": "initial",
   "worksheet_count": 1,
   "row_count": 11,
-  "commands": [
-    {
-      "worksheet_name": "mah map",
-      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
-      "column": "Պատճառներ",
-      "selected_value": "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases",
-      "local_path": "data/raw/tableau/blog-page/states/filter_initial_04_001/filter_commands/000.json",
-      "sha256": "7ac641c2a861573cb3431b1cdf62db2bae73371d181ce3b43b0572373204e3da"
-    }
-  ],
   "target_worksheet_name": "mah map",
   "selection": [
     {
       "column": "Պատճառներ",
+      "caption": "Պատճառներ",
       "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
       "value": "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "mah map"
+  ],
+  "commands": [
+    {
+      "index": 0,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page/commands/0000_categorical-filter-by-index.json.gz",
+      "sha256": "0a03209b525ee014f65921afc956de59cea5276fdcbefb1ad7f257ab127745ec"
+    }
+  ],
+  "command_index": 0
 }

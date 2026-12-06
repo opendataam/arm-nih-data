@@ -1,0 +1,29 @@
+{
+  "state_id": "parameter_navigation_007_00_002",
+  "extraction_method": "parameter_value",
+  "dashboard_name": "Մահացությունների վերլուծություն",
+  "parent_state_id": "navigation_007",
+  "worksheet_count": 2,
+  "row_count": 1235,
+  "selection": [
+    {
+      "column": "Ընտրել տարին",
+      "caption": "Ընտրել տարին",
+      "global_field_name": "[Parameters].[Parameter 1]",
+      "value": "2022"
+    }
+  ],
+  "changed_worksheets": [
+    "deathage",
+    "deathstable"
+  ],
+  "commands": [
+    {
+      "index": 39,
+      "command": "set-parameter-value",
+      "local_path": "data/raw/tableau/blog-page_991/commands/0039_set-parameter-value.json.gz",
+      "sha256": "a3759f0100f55ad204971c0cff61621c880730cb8e0afe96be8de56001e6a411"
+    }
+  ],
+  "command_index": 39
+}

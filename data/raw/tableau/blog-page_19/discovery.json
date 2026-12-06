@@ -82,29 +82,26 @@
       "windowId": "{F22DD488-A9E6-4E62-BC34-1BD72C47B581}"
     }
   ],
-  "parameters": [],
-  "filters": {
-    "Pnev,rota,hep b": [],
-    "mortality": [],
-    "ԱԿԴՖ,Տուբ․ԿԿԽ": [],
-    "Ընտանեկ(2)": [],
-    "ԹՔՕՀ ": [],
-    "դիաբետ": [],
-    "հոսպ": [],
-    "նորագոյ․": [],
-    "սրտանոթային": []
-  },
-  "visible_sheets": [
-    "Dashboard 1",
-    "ԹՔՕՀ ",
-    "դիաբետ",
-    "նորագոյ․",
-    "սրտանոթային",
-    "Ընտանեկ(2)",
-    "հոսպ",
-    "ԱԿԴՖ,Տուբ․ԿԿԽ",
-    "Pnev,rota,hep b",
-    "mortality"
+  "dashboards": [
+    {
+      "state_id": "initial",
+      "dashboard_name": "Dashboard 1",
+      "worksheets": [
+        "Pnev,rota,hep b",
+        "mortality",
+        "ԱԿԴՖ,Տուբ․ԿԿԽ",
+        "Ընտանեկ(2)",
+        "ԹՔՕՀ ",
+        "դիաբետ",
+        "հոսպ",
+        "նորագոյ․",
+        "սրտանոթային"
+      ],
+      "missing_worksheets": [],
+      "filters": {},
+      "parameters": [],
+      "parameter_worksheets": {}
+    }
   ],
-  "workbook_last_published_at": "2026-08-11T08:49:50.506Z"
+  "skipped_combinations": []
 }

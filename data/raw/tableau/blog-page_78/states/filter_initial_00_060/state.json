@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Կոտայք/Kotayk",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_060/filter_commands/000.json",
-      "sha256": "b104d3b42ed7978ceec98ffeaccc9c5a3af814b613e44069c7f997ae32c4ee62"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_060/filter_commands/001.json",
-      "sha256": "9ffbc02bddebab3f4cffa38d24289b43e80db5e1a27d3f158b27d4aedbc585b7"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Կոտայք/Kotayk"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 65,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0065_categorical-filter-by-index.json.gz",
+      "sha256": "302fb2e7cccf94e28da38eded7b3a8dd087d0ee48c46b25ee576cde602ca706f"
+    }
+  ],
+  "command_index": 65
 }

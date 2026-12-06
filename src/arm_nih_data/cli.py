@@ -4,7 +4,9 @@ import logging
 
 def main() -> None:
     parser = argparse.ArgumentParser(prog="arm-nih-data")
-    parser.add_argument("command", choices=("catalog", "fetch", "build", "translate", "docs", "qc", "snapshot", "decompress"))
+    parser.add_argument("command", choices=("catalog", "fetch", "replay", "build", "translate", "docs", "qc", "snapshot", "decompress"))
+    parser.add_argument("--source", action="append", metavar="SOURCE_ID",
+                        help="Limit fetch or replay to this source; may be repeated")
     parser.add_argument("--offline", action="store_true", help="Refresh the translation manifest without network requests")
     parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()
@@ -15,7 +17,10 @@ def main() -> None:
         crawl()
     elif args.command == "fetch":
         from .fetch import download_all
-        download_all()
+        download_all(args.source)
+    elif args.command == "replay":
+        from .fetch import replay_all
+        replay_all(args.source)
     elif args.command == "build":
         from .build import build
         build()

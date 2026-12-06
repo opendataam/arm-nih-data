@@ -1,0 +1,14 @@
+{"format":2,"worksheet":"deaths_years","columns":["Սեռ-alias","SUM(Պացիենտ)-value","SUM(Պացիենտ)-alias","YEAR(Տարեթիվ)-value","YEAR(Տարեթիվ)-alias","SUM(Պացիենտ)-[federated.1owjved1vzpt7b14zg0xa0hyc7i0].[pcdf:sum:Պացիենտ:qk]-alias"],"column_fields":[[0,"alias"],[1,"value"],[1,"alias"],[2,"value"],[2,"alias"],[3,"alias"]],"fields":[{"key":"Սեռ","caption":"Սեռ","fn":"[federated.1owjved1vzpt7b14zg0xa0hyc7i0].[none:Սեռ:nk]","role":"dimension","data_type":"cstring"},{"key":"SUM(Պացիենտ)","caption":"SUM(Պացիենտ)","fn":"[federated.1owjved1vzpt7b14zg0xa0hyc7i0].[sum:Պացիենտ:qk]","role":"measure","data_type":"integer"},{"key":"YEAR(Տարեթիվ)","caption":"YEAR(Տարեթիվ)","fn":"[federated.1owjved1vzpt7b14zg0xa0hyc7i0].[yr:Տարեթիվ:ok]","role":"dimension","data_type":"integer"},{"key":"SUM(Պացիենտ)-[federated.1owjved1vzpt7b14zg0xa0hyc7i0].[pcdf:sum:Պացիենտ:qk]","caption":"SUM(Պացիենտ)","fn":"[federated.1owjved1vzpt7b14zg0xa0hyc7i0].[pcdf:sum:Պացիենտ:qk]","role":"measure","data_type":"real"}],"panes":[{"rows":12,"columns":[0,1,2,3,4,5],"x_fields":["[federated.1owjved1vzpt7b14zg0xa0hyc7i0].[yr:Տարեթիվ:ok]"],"y_fields":["[federated.1owjved1vzpt7b14zg0xa0hyc7i0].[sum:Պացիենտ:qk]"]}],"row_pane":[0,0,0,0,0,0,0,0,0,0,0,0],"data":[
+["իգական",8831,8831,2020,"2020",null],
+["իգական",8707,8707,2021,"2021",-0.01404144490997622],
+["իգական",7343,7343,2022,"2022",-0.15665556448834272],
+["իգական",6591,6591,2023,"2023",-0.10241045894048754],
+["իգական",6847,6847,2024,"2024",0.03884084357457138],
+["իգական",6731,6731,2025,"2025",-0.01694172630349058],
+["արական",8283,8283,2020,"2020",null],
+["արական",7882,7882,2021,"2021",-0.04841241096221176],
+["արական",6896,6896,2022,"2022",-0.12509515351433645],
+["արական",6372,6372,2023,"2023",-0.0759860788863109],
+["արական",6646,6646,2024,"2024",0.043000627746390456],
+["արական",6446,6446,2025,"2025",-0.03009328919650918]
+]}

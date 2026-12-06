@@ -3,11 +3,15 @@
   "extraction_method": "navigation",
   "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
   "parent_state_id": null,
-  "worksheet_count": 5,
-  "row_count": 1079,
-  "commands": [],
-  "command": {
-    "local_path": "data/raw/tableau/blog-page_21/states/navigation_004/command.json",
-    "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
-  }
+  "worksheet_count": 1,
+  "row_count": 1065,
+  "missing_worksheets": [],
+  "commands": [
+    {
+      "index": 15,
+      "command": "goto-sheet",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0015_goto-sheet.json.gz",
+      "sha256": "b44c9888435742a6b25520c6668683fcceb019f50e910fabecbdcd8457bd489a"
+    }
+  ]
 }

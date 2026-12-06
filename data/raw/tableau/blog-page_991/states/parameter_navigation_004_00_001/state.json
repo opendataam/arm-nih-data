@@ -1,0 +1,28 @@
+{
+  "state_id": "parameter_navigation_004_00_001",
+  "extraction_method": "parameter_value",
+  "dashboard_name": "Բուժում ստացող պացիենտներ",
+  "parent_state_id": "navigation_004",
+  "worksheet_count": 1,
+  "row_count": 56,
+  "selection": [
+    {
+      "column": "Ընտրել տարին",
+      "caption": "Ընտրել տարին",
+      "global_field_name": "[Parameters].[Parameter 1]",
+      "value": "2021"
+    }
+  ],
+  "changed_worksheets": [
+    "TOtal_CVD"
+  ],
+  "commands": [
+    {
+      "index": 17,
+      "command": "set-parameter-value",
+      "local_path": "data/raw/tableau/blog-page_991/commands/0017_set-parameter-value.json.gz",
+      "sha256": "6067d6ebae1bf69063217839d8f87bf2268911b42b8672aa875a9a3f2e526b05"
+    }
+  ],
+  "command_index": 17
+}

@@ -4,36 +4,38 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Վայոց Ձոր/Vayots Dzor",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_081/filter_commands/000.json",
-      "sha256": "08f2c8142911b930108ccd3fdf11d685bcf716ec2d914e9cc1c2dc0a2ed76a9e"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_081/filter_commands/001.json",
-      "sha256": "2eb2cf7a2bd44c63b1733964416317f191b88b15427ed299b989e049bc795216"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Վայոց Ձոր/Vayots Dzor"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 88,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0088_categorical-filter-by-index.json.gz",
+      "sha256": "091a9d82bf6782831c8e5f2355f59c21a78c6452472a65eda199aaf306152768"
+    },
+    {
+      "index": 89,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0089_categorical-filter-by-index.json.gz",
+      "sha256": "b3aa8947bb83fe031e6405c620e708949a434b2aaabf93d78991d9e022a0fccd"
+    }
+  ],
+  "command_index": 89
 }

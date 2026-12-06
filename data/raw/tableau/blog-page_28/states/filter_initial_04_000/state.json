@@ -5,22 +5,25 @@
   "parent_state_id": "initial",
   "worksheet_count": 1,
   "row_count": 7,
-  "commands": [
-    {
-      "worksheet_name": "ՀՀ ընտ",
-      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
-      "column": "ա/ի",
-      "selected_value": "աղջիկ",
-      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_04_000/filter_commands/000.json",
-      "sha256": "4363e157611812eed0f9cd8d170ede3d1f8dbd51970503f18239d40e1c14bd75"
-    }
-  ],
   "target_worksheet_name": "ՀՀ ընտ",
   "selection": [
     {
       "column": "ա/ի",
+      "caption": "սեռ",
       "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
       "value": "աղջիկ"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "ՀՀ ընտ"
+  ],
+  "commands": [
+    {
+      "index": 0,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_28/commands/0000_categorical-filter-by-index.json.gz",
+      "sha256": "122f783436de48dfa93db22b0998e74c357a146d1e7042a4eaf6e97648940b2b"
+    }
+  ],
+  "command_index": 0
 }

@@ -1,0 +1,13 @@
+{"format":2,"worksheet":"cure_map","columns":["Մարզ-value","Մարզ-alias","Latitude (generated)-value","Latitude (generated)-alias","Longitude (generated)-value","Longitude (generated)-alias","AGG(մեկ շնչին բաժին հասնող)-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"value"],[1,"alias"],[2,"value"],[2,"alias"],[3,"alias"]],"fields":[{"key":"Մարզ","caption":"Մարզ","fn":"[federated.1cz3ojr1hte7lk17yw4b4008rawm].[none:Մարզ:nk]","role":"dimension","data_type":"cstring"},{"key":"Latitude (generated)","caption":"Latitude (generated)","fn":"[federated.1cz3ojr1hte7lk17yw4b4008rawm].[Latitude (generated)]","role":"measure","data_type":"real"},{"key":"Longitude (generated)","caption":"Longitude (generated)","fn":"[federated.1cz3ojr1hte7lk17yw4b4008rawm].[Longitude (generated)]","role":"measure","data_type":"real"},{"key":"AGG(մեկ շնչին բաժին հասնող)","caption":"AGG(մեկ շնչին բաժին հասնող)","fn":"[federated.1cz3ojr1hte7lk17yw4b4008rawm].[usr:Calculation_97108906715799553:qk]","role":"measure","data_type":"real"}],"panes":[{"rows":11,"columns":[0,1,2,3,4,5,6],"x_fields":["[federated.1cz3ojr1hte7lk17yw4b4008rawm].[Longitude (generated)]"],"y_fields":["[federated.1cz3ojr1hte7lk17yw4b4008rawm].[Latitude (generated)]"]}],"row_pane":[0,0,0,0,0,0,0,0,0,0,0],"data":[
+["Տավուշ","Տավուշ",40.9694,"40.969",45.1214,"45.121",20879.680301371955],
+["Վայոց Ձոր","Վայոց Ձոր",39.7481,"39.748",45.4133,"45.413",27655.81886057458],
+["Սյունիք","Սյունիք",39.3517,"39.352",46.1555,"46.156",19757.048488150365],
+["Շիրակ","Շիրակ",40.8004,"40.800",43.8704,"43.870",15378.330197088244],
+["Կոտայք","Կոտայք",40.4104,"40.410",44.6952,"44.695",17279.05440875146],
+["Լոռի","Լոռի",40.9608,"40.961",44.4848,"44.485",20429.51205686129],
+["Երևան","Երևան",40.1665,"40.167",44.5088,"44.509",16369.04449827159],
+["Գեղարքունիք","Գեղարքունիք",40.3069,"40.307",45.4018,"45.402",24823.723350710876],
+["Արմավիր","Արմավիր",40.1503,"40.150",44.0413,"44.041",28542.340133021215],
+["Արարատ","Արարատ",39.9437,"39.944",44.8064,"44.806",17669.287476591064],
+["Արագածոտն","Արագածոտն",40.4617,"40.462",44.3015,"44.302",20589.079930783108]
+]}

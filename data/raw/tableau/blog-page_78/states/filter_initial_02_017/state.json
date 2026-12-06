@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 4,
-  "commands": [
-    {
-      "worksheet_name": "years",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
-      "column": "արժեք",
-      "selected_value": "հ. ա/ r. v.",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_017/filter_commands/000.json",
-      "sha256": "df7a8641d45f88a9d53fdb268715e08b9286f29bf27f51d45349a503bd76558f"
-    },
-    {
-      "worksheet_name": "years",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
-      "column": "Հիվանդություններ",
-      "selected_value": "Վահանագեղձի/  Thyroid gland",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_017/filter_commands/001.json",
-      "sha256": "72ed869958b9102a2f602fedfd2930f78e84d4cbc12d0967c638570045241e9d"
-    }
-  ],
+  "row_count": 64,
   "target_worksheet_name": "years",
   "selection": [
     {
       "column": "արժեք",
+      "caption": null,
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
       "value": "հ. ա/ r. v."
     },
     {
       "column": "Հիվանդություններ",
+      "caption": "Հիվանդություններ/ Diseases",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
       "value": "Վահանագեղձի/  Thyroid gland"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "years"
+  ],
+  "commands": [
+    {
+      "index": 151,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0151_categorical-filter-by-index.json.gz",
+      "sha256": "d99c0ff5de24c6e0b63566392cd12466e6eb297af4ca85ff5cb19af773955199"
+    }
+  ],
+  "command_index": 151
 }

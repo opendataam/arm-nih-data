@@ -4,10 +4,14 @@
   "dashboard_name": "Մարզ",
   "parent_state_id": null,
   "worksheet_count": 6,
-  "row_count": 6,
-  "commands": [],
-  "command": {
-    "local_path": "data/raw/tableau/blog-page_14/states/navigation_001/command.json",
-    "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
-  }
+  "row_count": 25,
+  "missing_worksheets": [],
+  "commands": [
+    {
+      "index": 0,
+      "command": "goto-sheet",
+      "local_path": "data/raw/tableau/blog-page_14/commands/0000_goto-sheet.json.gz",
+      "sha256": "050bdf100d8a7b6df04cac93e5bfd8a2ef4166fb71852aed2dbfbd1e0e3a65de"
+    }
+  ]
 }

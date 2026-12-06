@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Սյունիք/ Syunik",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_074/filter_commands/000.json",
-      "sha256": "214c86be450bbf7543e5e921d362af2f3ddda97aac828edd14f8d20b2a9fdbcb"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Կրծքագեղձի/ Breast",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_074/filter_commands/001.json",
-      "sha256": "0a1134be7988bf6fde17a651f2d5d00442b1e1d05bd53fe602b318cc83f7317f"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Սյունիք/ Syunik"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Կրծքագեղձի/ Breast"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 81,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0081_categorical-filter-by-index.json.gz",
+      "sha256": "de65cf1707c5de965d665365f5b6edcc02621e006c5862851f2af45bad3ed57d"
+    }
+  ],
+  "command_index": 81
 }

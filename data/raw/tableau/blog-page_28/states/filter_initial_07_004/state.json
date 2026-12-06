@@ -5,22 +5,25 @@
   "parent_state_id": "initial",
   "worksheet_count": 1,
   "row_count": 8,
-  "commands": [
-    {
-      "worksheet_name": "սնւցւմը ",
-      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Երեւան",
-      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_004/filter_commands/000.json",
-      "sha256": "965b1e5f0e68732890d61708e93be102f8242b35603cbf91ccc11d1bb39cec31"
-    }
-  ],
   "target_worksheet_name": "սնւցւմը ",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ",
       "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
       "value": "Երեւան"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "սնւցւմը "
+  ],
+  "commands": [
+    {
+      "index": 6,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_28/commands/0006_categorical-filter-by-index.json.gz",
+      "sha256": "69db79d407db0e56f09eac53729cd52fe4b3e396b9661964363c3e2bfa97622c"
+    }
+  ],
+  "command_index": 6
 }

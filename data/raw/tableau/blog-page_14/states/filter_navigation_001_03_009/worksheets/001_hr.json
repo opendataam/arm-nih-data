@@ -1,0 +1,4 @@
+{"format":2,"worksheet":"hr","columns":["SUM(Բժիշկների թիվը)-alias","SUM(Միջին բուժանձնակազմի թիվը)-value","SUM(Միջին բուժանձնակազմի թիվը)-alias"],"column_fields":[[0,"alias"],[1,"value"],[1,"alias"]],"fields":[{"key":"SUM(Բժիշկների թիվը)","caption":"SUM(Բժիշկների թիվը)","fn":"[federated.091z32j02j03ox15d0uie0fdnsoc].[sum:Բժիշկների թիվը:qk]","role":"measure","data_type":"integer"},{"key":"SUM(Միջին բուժանձնակազմի թիվը)","caption":"SUM(Միջին բուժանձնակազմի թիվը)","fn":"[federated.091z32j02j03ox15d0uie0fdnsoc].[sum:Միջին բուժանձնակազմի թիվը:qk]","role":"measure","data_type":"integer"}],"panes":[{"rows":1,"columns":[0],"x_fields":["[federated.091z32j02j03ox15d0uie0fdnsoc].[sum:Բժիշկների թիվը:qk]"],"y_fields":[]},{"rows":1,"columns":[1,2],"x_fields":["[federated.091z32j02j03ox15d0uie0fdnsoc].[sum:Միջին բուժանձնակազմի թիվը:qk]"],"y_fields":[]}],"row_pane":[0,1],"data":[
+[146,null,null],
+[null,197,197]
+]}

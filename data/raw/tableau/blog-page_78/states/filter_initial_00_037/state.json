@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Երևան/ Yerevan",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_037/filter_commands/000.json",
-      "sha256": "ee2f08aa36ccb1c05986da2b09304e06304743cfad0dcc2f45e5bd2a660de2bb"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Արգանդի վզիկի/ Cervix",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_037/filter_commands/001.json",
-      "sha256": "2f67fae4ba22c1aba908049cedc522ee4cbfc70bfa72d2668e471b83c12f5d79"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Երևան/ Yerevan"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Արգանդի վզիկի/ Cervix"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 40,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0040_categorical-filter-by-index.json.gz",
+      "sha256": "8ee46db1916721164cf31bace582e65d46a962bd40b9eaf46fe41340ff5fe124"
+    }
+  ],
+  "command_index": 40
 }

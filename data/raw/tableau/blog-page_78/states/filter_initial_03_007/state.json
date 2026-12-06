@@ -5,22 +5,25 @@
   "parent_state_id": "initial",
   "worksheet_count": 1,
   "row_count": 22,
-  "commands": [
-    {
-      "worksheet_name": "ըստ մարզի եւ տեսակի",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Ստամոքսի/ Stomach",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_03_007/filter_commands/000.json",
-      "sha256": "a70fa0436ecab731f7eb9448a341ca694327da5ec0cdd655346030e8a2bf34c6"
-    }
-  ],
   "target_worksheet_name": "ըստ մարզի եւ տեսակի",
   "selection": [
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Ստամոքսի/ Stomach"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "ըստ մարզի եւ տեսակի"
+  ],
+  "commands": [
+    {
+      "index": 160,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0160_categorical-filter-by-index.json.gz",
+      "sha256": "98f2445a69912592363b9810eb6745f8e726578027b6982dd756a974f4c8ca2e"
+    }
+  ],
+  "command_index": 160
 }

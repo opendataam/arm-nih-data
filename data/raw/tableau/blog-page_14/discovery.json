@@ -1,5 +1,5 @@
 {
-  "sheet_name": "Մարզ",
+  "sheet_name": "ՀՀ",
   "sheets": [
     {
       "sheet": "main",
@@ -114,71 +114,84 @@
       "windowId": "{A1CB72B7-EAE3-413A-8DC2-5878F6B35A7E}"
     }
   ],
-  "parameters": [],
-  "filters": {
-    "bads and hosp (hh)": [],
-    "hr (hh)": [],
-    "hr (hh) (sex)": [],
-    "main": [],
-    "հոսպ (hh)": [],
-    "նեղ մասնագ (hh)": [],
-    "bads and hosp": [],
-    "marz": [
-      {
-        "column": "Մարզ (Kadrer)",
-        "ordinal": 0,
-        "values": [
-          "Արագածոտն",
-          "Արարատ",
-          "Արմավիր",
-          "Գեղարքունիք",
-          "Երևան",
-          "Լոռի",
-          "Կոտայք",
-          "Շիրակ",
-          "Սյունիք",
-          "Վայոց Ձոր",
-          "Տավուշ"
-        ],
-        "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
-        "selection": [
-          "Տավուշ"
-        ],
-        "selectionAlt": [
+  "dashboards": [
+    {
+      "state_id": "initial",
+      "dashboard_name": "ՀՀ",
+      "worksheets": [
+        "bads and hosp (hh)",
+        "hr (hh)",
+        "hr (hh) (sex)",
+        "main",
+        "հոսպ (hh)",
+        "նեղ մասնագ (hh)"
+      ],
+      "missing_worksheets": [],
+      "filters": {},
+      "parameters": [],
+      "parameter_worksheets": {}
+    },
+    {
+      "state_id": "navigation_001",
+      "dashboard_name": "Մարզ",
+      "worksheets": [
+        "bads and hosp",
+        "hr",
+        "hr (մաՐԶ) (sex) (2)",
+        "marz",
+        "հոսպ (մարզ)",
+        "նեղ մասնագ"
+      ],
+      "missing_worksheets": [],
+      "filters": {
+        "marz": [
           {
-            "fn": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
-            "columnFullNames": [
-              "[Մարզ (Kadrer)]"
+            "column": "Մարզ (Kadrer)",
+            "caption": "Մարզ ",
+            "field_caption": "Մարզ (Kadrer)",
+            "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+            "domain_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+            "column_count": 1,
+            "values": [
+              "Արագածոտն",
+              "Արարատ",
+              "Արմավիր",
+              "Գեղարքունիք",
+              "Երևան",
+              "Լոռի",
+              "Կոտայք",
+              "Շիրակ",
+              "Սյունիք",
+              "Վայոց Ձոր",
+              "Տավուշ"
             ],
-            "domainTables": [
-              {
-                "label": "Արագածոտն"
-              }
+            "selection": [
+              "Գեղարքունիք"
+            ],
+            "all": false,
+            "exclude": false,
+            "mode": "radiolist",
+            "domain_type": "database",
+            "target_sheets": [
+              "hr (hh)",
+              "նեղ մասնագ (hh)",
+              "hr",
+              "հոսպ (մարզ)",
+              "bads and hosp",
+              "նեղ մասնագ",
+              "հոսպ (hh)",
+              "main",
+              "hr (hh) (sex)",
+              "marz",
+              "hr (մաՐԶ) (sex) (2)",
+              "bads and hosp (hh)"
             ]
           }
         ]
-      }
-    ],
-    "նեղ մասնագ": [],
-    "hr (մաՐԶ) (sex) (2)": [],
-    "հոսպ (մարզ)": [],
-    "hr": []
-  },
-  "visible_sheets": [
-    "ՀՀ",
-    "main",
-    "marz",
-    "հոսպ (մարզ)",
-    "հոսպ (hh)",
-    "hr",
-    "hr (hh)",
-    "hr (hh) (sex)",
-    "hr (մաՐԶ) (sex) (2)",
-    "նեղ մասնագ",
-    "նեղ մասնագ (hh)",
-    "bads and hosp",
-    "bads and hosp (hh)",
-    "Մարզ"
+      },
+      "parameters": [],
+      "parameter_worksheets": {}
+    }
   ],
-  "workbook_last_published_at": "2026-10-30T08:07:18.641Z"
+  "skipped_combinations": []
 }

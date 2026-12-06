@@ -5,35 +5,31 @@
   "parent_state_id": "initial",
   "worksheet_count": 1,
   "row_count": 9,
-  "commands": [
-    {
-      "worksheet_name": "2021 (2)",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
-      "column": "Արժեք",
-      "selected_value": "հ. ա/ r. v.",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_01_019/filter_commands/000.json",
-      "sha256": "5e58f244bce73d0c189fe5b9b5995725ad43840501da58d43b83e7274df9b74b"
-    },
-    {
-      "worksheet_name": "2021 (2)",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Սյունիք/ Syunik",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_01_019/filter_commands/001.json",
-      "sha256": "304e3cf22b1d8a8dc148b1953ec9e22dca9c63d220d2bc65e35935a289f16e4a"
-    }
-  ],
   "target_worksheet_name": "2021 (2)",
   "selection": [
     {
       "column": "Արժեք",
+      "caption": "Արժեք/ Value",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
       "value": "հ. ա/ r. v."
     },
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Սյունիք/ Syunik"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021 (2)"
+  ],
+  "commands": [
+    {
+      "index": 129,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0129_categorical-filter-by-index.json.gz",
+      "sha256": "58ac053120436688aff4a5608d6f249a27be35853875e920ac29198c76962b65"
+    }
+  ],
+  "command_index": 129
 }

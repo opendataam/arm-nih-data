@@ -39,12 +39,19 @@ CREATE TABLE meta_snapshot (
     config_sha256 VARCHAR NOT NULL,
     bootstrap_path VARCHAR NOT NULL,
     bootstrap_sha256 VARCHAR NOT NULL,
+    commands_path VARCHAR NOT NULL,
+    commands_sha256 VARCHAR NOT NULL,
     response_headers_json VARCHAR,
     state_count INTEGER NOT NULL,
     worksheet_count INTEGER NOT NULL,
-    row_count INTEGER NOT NULL
+    row_count INTEGER NOT NULL,
+    cell_count INTEGER NOT NULL,
+    command_count INTEGER NOT NULL,
+    skipped_combination_count INTEGER NOT NULL
 );
-COMMENT ON TABLE meta_snapshot IS 'Collection metadata and checksums for the raw Tableau bootstrap snapshot of each source.';
+COMMENT ON TABLE meta_snapshot IS 'Collection metadata and checksums for the raw Tableau responses of each source: the bootstrap response and the ordered log of command responses.';
+COMMENT ON COLUMN meta_snapshot.commands_path IS 'Ordered log of the navigation, filter, parameter and restore commands; every response is stored next to it and checksummed.';
+COMMENT ON COLUMN meta_snapshot.skipped_combination_count IS 'Filter combinations that the server did not accept as requested; they are listed in discovery.json and have no state.';
 
 CREATE TABLE meta_state (
     source_id VARCHAR NOT NULL,
@@ -62,19 +69,28 @@ CREATE TABLE meta_state (
     state_year INTEGER,
     PRIMARY KEY (source_id, state_id)
 );
-COMMENT ON TABLE meta_state IS 'Initial, navigated and individual filter-value states. selection_json records the exact filter combination; no state is silently treated as another.';
-COMMENT ON COLUMN meta_state.extraction_method IS 'initial | navigation | filter_value.';
+COMMENT ON TABLE meta_state IS 'Initial, navigated, filter-value and parameter-value states. selection_json records the exact filter combination or parameter value; no state is silently treated as another.';
+COMMENT ON COLUMN meta_state.extraction_method IS 'initial | navigation | filter_value | parameter_value.';
+COMMENT ON COLUMN meta_state.target_worksheet_name IS 'Worksheet whose quick filter was changed. The state keeps every worksheet that the change re-rendered with different data; NULL for other states.';
 
 CREATE TABLE state_filter (
     source_id VARCHAR NOT NULL,
     state_id VARCHAR NOT NULL,
     filter_seq INTEGER NOT NULL,
+    control VARCHAR NOT NULL,
+    column_name VARCHAR,
     column_hy VARCHAR,
     global_field_name VARCHAR,
+    value VARCHAR,
     value_hy VARCHAR,
     PRIMARY KEY (source_id, state_id, filter_seq)
 );
-COMMENT ON TABLE state_filter IS 'One selected value per filter for a filter_value state. The raw value is preserved before translation.';
+COMMENT ON TABLE state_filter IS 'One selected value per quick filter of a filter_value state, or the parameter value of a parameter_value state.';
+COMMENT ON COLUMN state_filter.control IS 'filter | parameter.';
+COMMENT ON COLUMN state_filter.column_name IS 'Caption of the filter field or parameter exactly as published.';
+COMMENT ON COLUMN state_filter.value IS 'Selected value exactly as published.';
+COMMENT ON COLUMN state_filter.column_hy IS 'column_name with normalized whitespace when it contains Armenian text, the key of its translation; NULL otherwise.';
+COMMENT ON COLUMN state_filter.value_hy IS 'value with normalized whitespace when it contains Armenian text, the key of its translation; NULL otherwise.';
 
 CREATE TABLE meta_worksheet (
     worksheet_id VARCHAR PRIMARY KEY,
@@ -93,26 +109,37 @@ CREATE TABLE meta_worksheet_snapshot (
     worksheet_id VARCHAR NOT NULL,
     row_count INTEGER NOT NULL,
     column_count INTEGER NOT NULL,
+    pane_count INTEGER NOT NULL,
+    cell_count INTEGER NOT NULL,
     columns_json VARCHAR NOT NULL,
     local_path VARCHAR NOT NULL,
     sha256 VARCHAR NOT NULL,
     filters_json VARCHAR,
+    parameters_json VARCHAR,
     PRIMARY KEY (source_id, state_id, worksheet_index)
 );
-COMMENT ON TABLE meta_worksheet_snapshot IS 'A worksheet in one dashboard state, with its normalized JSON snapshot, schema, checksum and filter definitions.';
+COMMENT ON TABLE meta_worksheet_snapshot IS 'A worksheet in one dashboard state, with its normalized JSON snapshot, schema, checksum, filter definitions and parameter context.';
+COMMENT ON COLUMN meta_worksheet_snapshot.worksheet_index IS 'Position of the worksheet among the worksheets of its dashboard, ordered by name; the same in every state of that dashboard.';
+COMMENT ON COLUMN meta_worksheet_snapshot.row_count IS 'Marks of the worksheet, summed over its panes.';
+COMMENT ON COLUMN meta_worksheet_snapshot.pane_count IS 'Tableau panes of the worksheet. Each pane has its own marks and its own subset of the columns.';
+COMMENT ON COLUMN meta_worksheet_snapshot.cell_count IS 'Cells that exist in the source: for every pane, its marks times its columns.';
+COMMENT ON COLUMN meta_worksheet_snapshot.parameters_json IS 'Dashboard parameters that this worksheet depends on, with the value in effect for this snapshot; empty when no collected parameter changes the worksheet.';
 
 CREATE TABLE dim_field (
     field_id VARCHAR PRIMARY KEY,
     workbook_id VARCHAR NOT NULL,
-    field_key VARCHAR NOT NULL,
     field_caption VARCHAR NOT NULL,
     full_field_name VARCHAR,
+    field_role VARCHAR,
+    data_type VARCHAR,
     label_hy VARCHAR,
     label_en VARCHAR,
     label_ru VARCHAR,
-    UNIQUE (workbook_id, field_key)
+    UNIQUE (workbook_id, field_caption, full_field_name)
 );
-COMMENT ON TABLE dim_field IS 'Tableau value/alias field pairs. field_key retains duplicate-field disambiguation; captions are translated without discarding the raw identifier.';
+COMMENT ON TABLE dim_field IS 'Tableau fields of a workbook, identified by caption and full field name. Fields that share a caption but differ in data source or aggregation stay separate; captions are translated without discarding the raw identifier.';
+COMMENT ON COLUMN dim_field.field_role IS 'dimension | measure, as declared by Tableau.';
+COMMENT ON COLUMN dim_field.data_type IS 'Tableau data type of the field values: integer | real | cstring | boolean | date | datetime.';
 
 CREATE TABLE dim_region (
     region_id VARCHAR PRIMARY KEY,
@@ -129,6 +156,7 @@ CREATE TABLE raw_tableau_cell (
     worksheet_index INTEGER NOT NULL,
     row_num INTEGER NOT NULL,
     col_num INTEGER NOT NULL,
+    pane_index INTEGER NOT NULL,
     field_id VARCHAR NOT NULL,
     representation VARCHAR NOT NULL,
     value_text VARCHAR,
@@ -137,13 +165,16 @@ CREATE TABLE raw_tableau_cell (
     is_null BOOLEAN NOT NULL,
     PRIMARY KEY (source_id, state_id, worksheet_index, row_num, col_num)
 );
-COMMENT ON TABLE raw_tableau_cell IS 'Lossless typed dump of every normalized Tableau worksheet cell. row_num and col_num are zero-based; raw JSON and source checksums remain available.';
+COMMENT ON TABLE raw_tableau_cell IS 'Lossless typed dump of every Tableau worksheet cell. A row is one mark of one pane; columns that a pane does not have are not cells. row_num and col_num are zero-based positions in the worksheet JSON snapshot.';
+COMMENT ON COLUMN raw_tableau_cell.pane_index IS 'Zero-based Tableau pane of the mark.';
+COMMENT ON COLUMN raw_tableau_cell.is_null IS 'TRUE when Tableau published the null marker for this cell.';
 
 CREATE TABLE observation (
     source_id VARCHAR NOT NULL,
     state_id VARCHAR NOT NULL,
     worksheet_index INTEGER NOT NULL,
     row_num INTEGER NOT NULL,
+    pane_index INTEGER NOT NULL,
     field_key VARCHAR NOT NULL,
     field_id VARCHAR NOT NULL,
     period_year INTEGER,
@@ -158,7 +189,10 @@ CREATE TABLE observation (
     PRIMARY KEY (source_id, state_id, worksheet_index, row_num, field_key)
 );
 COMMENT ON TABLE observation IS 'Long-format field observations with Tableau value and formatted alias combined. Values and aggregations are not rescaled or recalculated.';
-COMMENT ON COLUMN observation.period_year IS 'Year detected in a year field or inherited from the filter state; NULL when no explicit year is published.';
+COMMENT ON COLUMN observation.row_num IS 'Zero-based mark of the worksheet snapshot. Fields with the same row_num belong to the same mark, so they can be joined safely.';
+COMMENT ON COLUMN observation.pane_index IS 'Zero-based Tableau pane of the mark. Different panes of a worksheet hold different measures or layers and are never aligned by position.';
+COMMENT ON COLUMN observation.field_key IS 'Field caption, extended with the full field name when two fields of the worksheet share a caption.';
+COMMENT ON COLUMN observation.period_year IS 'Year detected in a year field of the mark or inherited from a year selected by a quick filter; NULL when no explicit year is published. A year chosen through a dashboard parameter is not propagated, see meta_worksheet_snapshot.parameters_json.';
 COMMENT ON COLUMN observation.region_id IS 'Canonical region for exact recognized region labels; NULL for every other value.';
 COMMENT ON COLUMN observation.label_hy IS 'Armenian-containing source label selected from value/alias for translation; NULL for numeric or non-Armenian values.';
 COMMENT ON COLUMN observation.value_number IS 'Numeric Tableau value or a strictly parsed numeric string with optional comma grouping. Percent-formatted strings and ranges are not parsed; no scaling is applied.';

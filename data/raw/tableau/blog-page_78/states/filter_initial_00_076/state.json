@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Սյունիք/ Syunik",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_076/filter_commands/000.json",
-      "sha256": "4de3a1551ce13d1bcb34ded0aa455fdbc5423935aae364bbdd2e6b5c7d3ba4ef"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Միզապարկի/ Bladder",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_076/filter_commands/001.json",
-      "sha256": "6e5b3ab28c4aec77d2c80da448e59932bc4cbc0d5abda49fb5bbd3c5bfd5edec"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Սյունիք/ Syunik"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Միզապարկի/ Bladder"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 83,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0083_categorical-filter-by-index.json.gz",
+      "sha256": "61524e2db600b65c3e62b670ffe6dc8c459bec76cc2eecb9c462f33bee623a7b"
+    }
+  ],
+  "command_index": 83
 }

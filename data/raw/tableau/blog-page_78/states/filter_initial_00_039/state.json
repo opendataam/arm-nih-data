@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Երևան/ Yerevan",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_039/filter_commands/000.json",
-      "sha256": "1f42dce5929d8287e2c42f313c1a4720a45c02945920bf00c20d15e6d0b4ffde"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Հաստ աղիքի/  Colon",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_039/filter_commands/001.json",
-      "sha256": "400ea3042413476fa582a4f49d171426fa98c86037840c3bc72ae153efedab7e"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Երևան/ Yerevan"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Հաստ աղիքի/  Colon"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 42,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0042_categorical-filter-by-index.json.gz",
+      "sha256": "b7a44b47a231cbb9fd11d8ffd6e058046e6ebd2bfda9ffd73a8136170d6d3f0f"
+    }
+  ],
+  "command_index": 42
 }

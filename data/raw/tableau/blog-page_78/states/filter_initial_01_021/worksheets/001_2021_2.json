@@ -1,0 +1,11 @@
+{"format":2,"worksheet":"2021 (2)","columns":["Արժեք-value","Արժեք-alias","Կյանքում առաջին անգամ-alias","Մարզ-value","Մարզ-alias","Տեսակ-alias","SUM(Ընդամենը)-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"alias"],[2,"value"],[2,"alias"],[3,"alias"],[4,"alias"]],"fields":[{"key":"Արժեք","caption":"Արժեք","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]","role":"dimension","data_type":"cstring"},{"key":"Կյանքում առաջին անգամ","caption":"Կյանքում առաջին անգամ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Կյանքում առաջին անգամ:ok]","role":"dimension","data_type":"real"},{"key":"Մարզ","caption":"Մարզ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]","role":"dimension","data_type":"cstring"},{"key":"Տեսակ","caption":"Տեսակ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]","role":"dimension","data_type":"cstring"},{"key":"SUM(Ընդամենը)","caption":"SUM(Ընդամենը)","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[sum:Ընդամենը:qk]","role":"measure","data_type":"real"}],"panes":[{"rows":9,"columns":[0,1,2,3,4,5,6],"x_fields":["[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]"],"y_fields":[]}],"row_pane":[0,0,0,0,0,0,0,0,0],"data":[
+["հ. ա/ r. v.","հ. ա/ r. v.",16.12068453517279,"Տավուշ/ Tavush","Տավուշ/ Tavush","Վահանագեղձի/  Thyroid gland",100.8],
+["հ. ա/ r. v.","հ. ա/ r. v.",16.12068453517279,"Տավուշ/ Tavush","Տավուշ/ Tavush","Ստամոքսի/ Stomach",92.4],
+["հ. ա/ r. v.","հ. ա/ r. v.",44.96822528232409,"Տավուշ/ Tavush","Տավուշ/ Tavush","Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",139.8],
+["հ. ա/ r. v.","հ. ա/ r. v.",27.86048860331888,"Տավուշ/ Tavush","Տավուշ/ Tavush","Շագանակագեղձի/ Prostate",158.2],
+["հ. ա/ r. v.","հ. ա/ r. v.",24.605255343158465,"Տավուշ/ Tavush","Տավուշ/ Tavush","Միզապարկի/ Bladder",150],
+["հ. ա/ r. v.","հ. ա/ r. v.",22.90834118156133,"Տավուշ/ Tavush","Տավուշ/ Tavush","Հաստ աղիքի/  Colon",152.5],
+["հ. ա/ r. v.","հ. ա/ r. v.",26.302169504755604,"Տավուշ/ Tavush","Տավուշ/ Tavush","Կրծքագեղձի/ Breast",466.0464012744251],
+["հ. ա/ r. v.","հ. ա/ r. v.",9.928514694201747,"Տավուշ/ Tavush","Տավուշ/ Tavush","Արգանդի վզիկի/ Cervix",218.2],
+["հ. ա/ r. v.","հ. ա/ r. v.",15.272227454374221,"Տավուշ/ Tavush","Տավուշ/ Tavush","Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues",176.3]
+]}

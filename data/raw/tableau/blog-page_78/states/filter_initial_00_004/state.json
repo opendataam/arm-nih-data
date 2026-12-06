@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Արագածոտն/ Aragatsotn",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_004/filter_commands/000.json",
-      "sha256": "f7a42970186fd45b1b768606d7e2756dbe2220d0bf733243a82299dac65dbd2c"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Միզապարկի/ Bladder",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_004/filter_commands/001.json",
-      "sha256": "1ee861b3c2370603c95fb9a8c98c7b92e7c73bec7f7dc9433741c2b48034811f"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Արագածոտն/ Aragatsotn"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Միզապարկի/ Bladder"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 4,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0004_categorical-filter-by-index.json.gz",
+      "sha256": "7905b782bc3926455be71d2e972d0dcb1f888288a044bb358ba8815fbac849c6"
+    }
+  ],
+  "command_index": 4
 }

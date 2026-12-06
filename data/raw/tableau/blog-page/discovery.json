@@ -58,232 +58,228 @@
       "windowId": "{2B837674-C52A-4D86-B21B-E8F6346EFC2C}"
     }
   ],
-  "parameters": [],
-  "filters": {
-    "Sheet 1": [
-      {
-        "column": "Հիվանդություններ",
-        "ordinal": 2,
-        "values": [
-          "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
-          " սրտամկանի սուր ինֆարկտ/ \nAcute myocardial infarction",
-          "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ / Hypertensive diseases",
-          "Ուղեղի անոթային հիվանդություններ / Cerebrovascular diseases",
-          "ստենոկարդիա (կրծքահեղձուկ)/  Angina pectoris",
-          "սրտամկանի կրկնակի ինֆարկտ/ Subsequent myocardial infarction",
-          "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր /  Ischaemic heart diseases"
+  "dashboards": [
+    {
+      "state_id": "initial",
+      "dashboard_name": "Cardiovascular diseases",
+      "worksheets": [
+        "Sheet 1",
+        "Sheet 2",
+        "Sheet 3",
+        "Sheet 4",
+        "mah map",
+        "sex mortlity"
+      ],
+      "missing_worksheets": [],
+      "filters": {
+        "Sheet 1": [
+          {
+            "column": "Հիվանդություններ",
+            "caption": "Հիվանդություններ /diseases",
+            "field_caption": "Հիվանդություններ Set",
+            "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[Հիվանդություններ Set]",
+            "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[Հիվանդություններ]",
+            "column_count": 1,
+            "values": [
+              "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
+              " սրտամկանի սուր ինֆարկտ/ \nAcute myocardial infarction",
+              "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ / Hypertensive diseases",
+              "Ուղեղի անոթային հիվանդություններ / Cerebrovascular diseases",
+              "ստենոկարդիա (կրծքահեղձուկ)/  Angina pectoris",
+              "սրտամկանի կրկնակի ինֆարկտ/ Subsequent myocardial infarction",
+              "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր /  Ischaemic heart diseases"
+            ],
+            "selection": [
+              "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
+              " սրտամկանի սուր ինֆարկտ/ \nAcute myocardial infarction",
+              "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ / Hypertensive diseases",
+              "Ուղեղի անոթային հիվանդություններ / Cerebrovascular diseases",
+              "ստենոկարդիա (կրծքահեղձուկ)/  Angina pectoris",
+              "սրտամկանի կրկնակի ինֆարկտ/ Subsequent myocardial infarction",
+              "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր /  Ischaemic heart diseases"
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "checklist",
+            "domain_type": "database",
+            "target_sheets": [
+              "Sheet 1"
+            ]
+          },
+          {
+            "column": "թվականներ (group)",
+            "caption": "Թվական/Year",
+            "field_caption": "թվականներ (group)",
+            "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[թվականներ (group)]",
+            "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[թվականներ (group)]",
+            "column_count": 1,
+            "values": [
+              "2010",
+              "2011",
+              "2012",
+              "2013",
+              "2014",
+              "2015",
+              "2016",
+              "2017",
+              "2018",
+              "2019",
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "selection": [
+              "2010",
+              "2011",
+              "2012",
+              "2013",
+              "2014",
+              "2015",
+              "2016",
+              "2017",
+              "2018",
+              "2019",
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "dropdown",
+            "domain_type": "database",
+            "target_sheets": [
+              "Sheet 1"
+            ]
+          }
         ],
-        "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[Հիվանդություններ]",
-        "selection": [
-          "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
-          " սրտամկանի սուր ինֆարկտ/ \nAcute myocardial infarction",
-          "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ / Hypertensive diseases",
-          "Ուղեղի անոթային հիվանդություններ / Cerebrovascular diseases",
-          "ստենոկարդիա (կրծքահեղձուկ)/  Angina pectoris",
-          "սրտամկանի կրկնակի ինֆարկտ/ Subsequent myocardial infarction",
-          "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր /  Ischaemic heart diseases",
-          "all"
+        "Sheet 2": [
+          {
+            "column": "Մարզ",
+            "caption": "Մարզ",
+            "field_caption": "Մարզ Set",
+            "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[Մարզ Set]",
+            "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[F2 (2021)]",
+            "column_count": 1,
+            "values": [
+              "Արագածոտն/ Aragatsotn",
+              "Արարատ/Ararat",
+              "Արմավիր/ Armavir",
+              "Գեղարքունիք/ Gegharqunik",
+              "Երևան/ Yerevan",
+              "Լոռի/ Lori",
+              "Կոտայք/ Kotayk",
+              "Շիրակ/ Shirak",
+              "Սյունիք/ Syunik",
+              "Վայոց ձոր/ Vayots Dzor",
+              "Տավուշ/ Tavush"
+            ],
+            "selection": [
+              "Արագածոտն/ Aragatsotn",
+              "Արարատ/Ararat",
+              "Արմավիր/ Armavir",
+              "Գեղարքունիք/ Gegharqunik",
+              "Երևան/ Yerevan",
+              "Լոռի/ Lori",
+              "Կոտայք/ Kotayk",
+              "Շիրակ/ Shirak",
+              "Սյունիք/ Syunik",
+              "Վայոց ձոր/ Vayots Dzor",
+              "Տավուշ/ Tavush"
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "dropdown",
+            "domain_type": "database",
+            "target_sheets": [
+              "Sheet 2"
+            ]
+          }
         ],
-        "selectionAlt": []
+        "Sheet 3": [
+          {
+            "column": "ընդամենը",
+            "caption": "ընդամենը",
+            "field_caption": "ընդամենը",
+            "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2:nk]",
+            "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2:nk]",
+            "column_count": 1,
+            "values": [
+              "բ.ա./ a. v.",
+              "հ.ա./ r. v."
+            ],
+            "selection": [
+              "բ.ա./ a. v.",
+              "հ.ա./ r. v."
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "checklist",
+            "domain_type": "database",
+            "target_sheets": []
+          }
+        ],
+        "mah map": [
+          {
+            "column": "Պատճառներ",
+            "caption": "Պատճառներ",
+            "field_caption": "Պատճառներ",
+            "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+            "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+            "column_count": 1,
+            "values": [
+              "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
+              "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases",
+              "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases",
+              "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
+            ],
+            "selection": [
+              "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system"
+            ],
+            "all": false,
+            "exclude": false,
+            "mode": "radiolist",
+            "domain_type": "database",
+            "target_sheets": [
+              "mah map"
+            ]
+          }
+        ],
+        "sex mortlity": [
+          {
+            "column": "Պատճառներ",
+            "caption": "Պատճառներ",
+            "field_caption": "Պատճառներ",
+            "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+            "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+            "column_count": 1,
+            "values": [
+              "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
+              "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases",
+              "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases",
+              "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
+            ],
+            "selection": [
+              "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
+            ],
+            "all": false,
+            "exclude": false,
+            "mode": "radiolist",
+            "domain_type": "database",
+            "target_sheets": [
+              "sex mortlity"
+            ]
+          }
+        ]
       },
-      {
-        "column": "թվականներ (group)",
-        "ordinal": 79,
-        "values": [
-          "2010",
-          "2011",
-          "2012",
-          "2013",
-          "2014",
-          "2015",
-          "2016",
-          "2017",
-          "2018",
-          "2019",
-          "2020",
-          "2021",
-          "2022",
-          "2023",
-          "2024",
-          "2025"
-        ],
-        "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[թվականներ (group)]",
-        "selection": [
-          "2010",
-          "2011",
-          "2012",
-          "2013",
-          "2014",
-          "2015",
-          "2016",
-          "2017",
-          "2018",
-          "2019",
-          "2020",
-          "2021",
-          "2022",
-          "2023",
-          "2024",
-          "2025",
-          "all"
-        ],
-        "selectionAlt": [
-          {
-            "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[թվականներ (group)]",
-            "columnFullNames": [
-              "[թվականներ (group)]"
-            ],
-            "domainTables": [
-              {
-                "isSelected": true,
-                "label": "2010"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "Sheet 2": [
-      {
-        "column": "Մարզ",
-        "ordinal": 16,
-        "values": [
-          "Արագածոտն/ Aragatsotn",
-          "Արարատ/Ararat",
-          "Արմավիր/ Armavir",
-          "Գեղարքունիք/ Gegharqunik",
-          "Երևան/ Yerevan",
-          "Լոռի/ Lori",
-          "Կոտայք/ Kotayk",
-          "Շիրակ/ Shirak",
-          "Սյունիք/ Syunik",
-          "Վայոց ձոր/ Vayots Dzor",
-          "Տավուշ/ Tavush"
-        ],
-        "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[F2 (2021)]",
-        "selection": [
-          "Արագածոտն/ Aragatsotn",
-          "Արարատ/Ararat",
-          "Արմավիր/ Armavir",
-          "Գեղարքունիք/ Gegharqunik",
-          "Երևան/ Yerevan",
-          "Լոռի/ Lori",
-          "Կոտայք/ Kotayk",
-          "Շիրակ/ Shirak",
-          "Սյունիք/ Syunik",
-          "Վայոց ձոր/ Vayots Dzor",
-          "Տավուշ/ Tavush",
-          "all"
-        ],
-        "selectionAlt": []
-      }
-    ],
-    "Sheet 3": [
-      {
-        "column": "ընդամենը",
-        "ordinal": 0,
-        "values": [
-          "բ.ա./ a. v.",
-          "հ.ա./ r. v."
-        ],
-        "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2:nk]",
-        "selection": [
-          "բ.ա./ a. v.",
-          "հ.ա./ r. v.",
-          "all"
-        ],
-        "selectionAlt": [
-          {
-            "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2:nk]",
-            "columnFullNames": [
-              "[ընդամենը]"
-            ],
-            "domainTables": [
-              {
-                "isSelected": true,
-                "label": "բ.ա./ a. v."
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "Sheet 4": [],
-    "mah map": [
-      {
-        "column": "Պատճառներ",
-        "ordinal": 0,
-        "values": [
-          "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
-          "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases",
-          "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases",
-          "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
-        ],
-        "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
-        "selection": [
-          "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
-        ],
-        "selectionAlt": [
-          {
-            "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
-            "columnFullNames": [
-              "[Պատճառներ]"
-            ],
-            "domainTables": [
-              {
-                "label": "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "sex mortlity": [
-      {
-        "column": "Պատճառներ",
-        "ordinal": 0,
-        "values": [
-          "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system",
-          "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases",
-          "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases",
-          "Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25 /  Ischaemic heart diseases"
-        ],
-        "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
-        "selection": [
-          "Ուղեղի անոթային հիվանդություններ I60-I69 / Cerebrovascular diseases"
-        ],
-        "selectionAlt": [
-          {
-            "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
-            "columnFullNames": [
-              "[Պատճառներ]"
-            ],
-            "domainTables": [
-              {
-                "label": "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  "visible_sheets": [
-    "Cardiovascular diseases",
-    "Sheet 1",
-    "Sheet 2",
-    "Sheet 3",
-    "Sheet 4",
-    "mah map",
-    "sex mortlity",
-    "Bnakan ach",
-    "Bnakan ach (2)",
-    "Mohers mortality",
-    "3 ամյա ",
-    "kesaryan",
-    "Տոկոս",
-    "Dashboard 2",
-    "Dashboard 3)"
+      "parameters": [],
+      "parameter_worksheets": {}
+    }
   ],
-  "workbook_last_published_at": "2026-08-20T13:33:35.748Z"
+  "skipped_combinations": []
 }

@@ -27,16 +27,26 @@ The authoritative entry point is the Armenian National Institute of Health's [He
 ## Collection method
 
 1. `catalog` saves the NIH page, Blogger pages feed and each linked Blogger page. It extracts the Tableau embed and records source URLs and checksums.
-2. `fetch` starts a Tableau Public session using the current `startSession` protocol and saves configuration plus the chunked bootstrap response.
-3. Every visible dashboard tab is opened. Initial and navigation states are stored separately.
-4. For every partially selected filter, the collector visits every published value. Multiple partial filters on one worksheet are visited as their Cartesian combinations, so pairs such as region × neoplasm are not reduced to the last selected value.
-5. Each source is published atomically only after all its commands succeed. Worksheet JSON files have row/column counts and SHA-256 in `data/catalog/tableau.json`.
+2. `fetch` starts a Tableau Public guest session using the current `startSession` protocol and saves configuration plus the chunked bootstrap response. The collector sends the VizQL commands itself and does not depend on a scraping library.
+3. Every visible dashboard tab is opened. Initial and navigation states are stored separately, each with all worksheets of its dashboard.
+4. For every partially selected quick filter, the collector visits every published value. Multiple partial filters on one worksheet are visited as their Cartesian combinations, so pairs such as region × neoplasm are not reduced to the last selected value. A filter state stores the worksheet that owns the filter and every other worksheet that the selection re-rendered with different data; a filter shared by several worksheets is collected once. The server's own filter definition must confirm the requested selection, otherwise the combination is skipped and listed in `discovery.json`.
+5. For every dashboard list parameter — the year selector of the new Oncology and CVD workbooks — every other value is collected as a `parameter_value` state with all worksheets that changed.
+6. After each filter or parameter loop the default selection is restored and compared with the default state; collection stops if they differ, so one selection never leaks into the next state.
+7. Worksheets are decoded pane by pane. A Tableau worksheet consists of panes, each with its own marks and columns; values are aligned only inside a pane, and panes are stacked as rows rather than joined by position.
+8. Every server response — bootstrap, navigation, filter, parameter and restore commands — is kept in order in `commands.json` and `commands/*.json.gz`. `make replay` decodes them again without network access and compares every state and worksheet checksum.
+9. Each source is published atomically only after all its commands succeed. Worksheet JSON files have row, column, pane and cell counts and SHA-256 in `data/catalog/tableau.json`.
 
 The new Oncology and CVD workbooks open on navigation screens with no worksheets. This is a valid empty initial state, not a failed extraction; the analytical tabs are present as `navigation` states.
 
 ## Provenance and limits
 
-`meta_source` links each source to its NIH/Blogger and Tableau URLs. `meta_snapshot` records raw config/bootstrap checksums, `meta_state` records the exact dashboard/filter state, and `meta_worksheet_snapshot` identifies the JSON file for every worksheet.
+`meta_source` links each source to its NIH/Blogger and Tableau URLs. `meta_snapshot` records raw config, bootstrap and command-log checksums, `meta_state` records the exact dashboard, filter or parameter state, and `meta_worksheet_snapshot` identifies the JSON file for every worksheet.
+
+Coverage of interactive controls is deliberate but not exhaustive:
+
+- quick filters that publish "all" as their selection are stored in that state and are not visited value by value;
+- filter states are collected at the default parameter value and parameter states at the default filter selection; their cross-product is not collected;
+- a parameter is collected on every dashboard that shows its control.
 
 The database contains aggregates exposed in visualization models. It is not a patient-level extract and does not claim to reproduce the complete underlying Tableau data sources. Rights to the source data remain with the NIH/NHIAC publisher.
 

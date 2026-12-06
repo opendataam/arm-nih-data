@@ -1,0 +1,146 @@
+[
+  {
+    "index": 0,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"mah map\", \"dashboard\": \"Cardiovascular diseases\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Cardiovascular diseases",
+    "rendered_worksheets": [
+      "mah map"
+    ],
+    "local_path": "data/raw/tableau/blog-page/commands/0000_categorical-filter-by-index.json.gz",
+    "sha256": "0a03209b525ee014f65921afc956de59cea5276fdcbefb1ad7f257ab127745ec"
+  },
+  {
+    "index": 1,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"mah map\", \"dashboard\": \"Cardiovascular diseases\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[2]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Cardiovascular diseases",
+    "rendered_worksheets": [
+      "mah map"
+    ],
+    "local_path": "data/raw/tableau/blog-page/commands/0001_categorical-filter-by-index.json.gz",
+    "sha256": "af59c44ebc256c6eebad05ea7604c9e5725dec94a123789feef89f68a77be0f5"
+  },
+  {
+    "index": 2,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"mah map\", \"dashboard\": \"Cardiovascular diseases\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[3]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Cardiovascular diseases",
+    "rendered_worksheets": [
+      "mah map"
+    ],
+    "local_path": "data/raw/tableau/blog-page/commands/0002_categorical-filter-by-index.json.gz",
+    "sha256": "e71f63fb64704ab256c0bbb96a332e90564c90002e8a4ab83ff18a645eca8ab6"
+  },
+  {
+    "index": 3,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"mah map\", \"dashboard\": \"Cardiovascular diseases\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Cardiovascular diseases",
+    "rendered_worksheets": [
+      "mah map"
+    ],
+    "local_path": "data/raw/tableau/blog-page/commands/0003_categorical-filter-by-index.json.gz",
+    "sha256": "f6b1ab415267797c22029caaed7c32cf573d004804c9c1741d47c9443470d430"
+  },
+  {
+    "index": 4,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"sex mortlity\", \"dashboard\": \"Cardiovascular diseases\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Cardiovascular diseases",
+    "rendered_worksheets": [
+      "sex mortlity"
+    ],
+    "local_path": "data/raw/tableau/blog-page/commands/0004_categorical-filter-by-index.json.gz",
+    "sha256": "c2e70799d8b5eaceebdb6c1f03ad310c4e99acc095763d734f4fd58854890e7f"
+  },
+  {
+    "index": 5,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"sex mortlity\", \"dashboard\": \"Cardiovascular diseases\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Cardiovascular diseases",
+    "rendered_worksheets": [
+      "sex mortlity"
+    ],
+    "local_path": "data/raw/tableau/blog-page/commands/0005_categorical-filter-by-index.json.gz",
+    "sha256": "5f90a8cc00c9d691d734a479bbe1d8335fec83b2b97397fed1ed048a855136eb"
+  },
+  {
+    "index": 6,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"sex mortlity\", \"dashboard\": \"Cardiovascular diseases\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[2]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Cardiovascular diseases",
+    "rendered_worksheets": [
+      "sex mortlity"
+    ],
+    "local_path": "data/raw/tableau/blog-page/commands/0006_categorical-filter-by-index.json.gz",
+    "sha256": "cddb4cb0ee89e46bd318499a62790c86c084b68e904a152d9a6c44580f79d2a6"
+  },
+  {
+    "index": 7,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"sex mortlity\", \"dashboard\": \"Cardiovascular diseases\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2 (2020 ս․թ մահեր):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[3]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Cardiovascular diseases",
+    "rendered_worksheets": [
+      "sex mortlity"
+    ],
+    "local_path": "data/raw/tableau/blog-page/commands/0007_categorical-filter-by-index.json.gz",
+    "sha256": "8e436550a027f3eaa8a10d18d46bab466aa8a6a54f8c8ac05bc1108f04a41020"
+  }
+]

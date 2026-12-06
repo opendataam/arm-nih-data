@@ -1,0 +1,11 @@
+{"format":2,"worksheet":"2021 (2)","columns":["Արժեք-value","Արժեք-alias","Կյանքում առաջին անգամ-alias","Մարզ-value","Մարզ-alias","Տեսակ-alias","SUM(Ընդամենը)-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"alias"],[2,"value"],[2,"alias"],[3,"alias"],[4,"alias"]],"fields":[{"key":"Արժեք","caption":"Արժեք","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]","role":"dimension","data_type":"cstring"},{"key":"Կյանքում առաջին անգամ","caption":"Կյանքում առաջին անգամ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Կյանքում առաջին անգամ:ok]","role":"dimension","data_type":"real"},{"key":"Մարզ","caption":"Մարզ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]","role":"dimension","data_type":"cstring"},{"key":"Տեսակ","caption":"Տեսակ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]","role":"dimension","data_type":"cstring"},{"key":"SUM(Ընդամենը)","caption":"SUM(Ընդամենը)","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[sum:Ընդամենը:qk]","role":"measure","data_type":"real"}],"panes":[{"rows":9,"columns":[0,1,2,3,4,5,6],"x_fields":["[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]"],"y_fields":[]}],"row_pane":[0,0,0,0,0,0,0,0,0],"data":[
+["հ. ա/ r. v.","հ. ա/ r. v.",31.282658921150222,"Երևան/ Yerevan","Երևան/ Yerevan","Վահանագեղձի/  Thyroid gland",184.8],
+["հ. ա/ r. v.","հ. ա/ r. v.",14.680130443444797,"Երևան/ Yerevan","Երևան/ Yerevan","Ստամոքսի/ Stomach",79.9],
+["հ. ա/ r. v.","հ. ա/ r. v.",36.700326108611996,"Երևան/ Yerevan","Երևան/ Yerevan","Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",172.2],
+["հ. ա/ r. v.","հ. ա/ r. v.",48.352800675774084,"Երևան/ Yerevan","Երևան/ Yerevan","Շագանակագեղձի/ Prostate",307],
+["հ. ա/ r. v.","հ. ա/ r. v.",17.039437121855567,"Երևան/ Yerevan","Երևան/ Yerevan","Միզապարկի/ Bladder",176.7],
+["հ. ա/ r. v.","հ. ա/ r. v.",26.301900377838596,"Երևան/ Yerevan","Երևան/ Yerevan","Հաստ աղիքի/  Colon",191.2],
+["հ. ա/ r. v.","հ. ա/ r. v.",61.86626401166022,"Երևան/ Yerevan","Երևան/ Yerevan","Կրծքագեղձի/ Breast",715.4],
+["հ. ա/ r. v.","հ. ա/ r. v.",11.756500629926013,"Երևան/ Yerevan","Երևան/ Yerevan","Արգանդի վզիկի/ Cervix",169.2],
+["հ. ա/ r. v.","հ. ա/ r. v.",27.17571766613888,"Երևան/ Yerevan","Երևան/ Yerevan","Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues",216.9]
+]}

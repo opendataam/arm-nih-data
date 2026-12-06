@@ -1,0 +1,34 @@
+{
+  "state_id": "filter_navigation_001_03_006",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Մարզ",
+  "parent_state_id": "navigation_001",
+  "worksheet_count": 6,
+  "row_count": 25,
+  "target_worksheet_name": "marz",
+  "selection": [
+    {
+      "column": "Մարզ (Kadrer)",
+      "caption": "Մարզ ",
+      "global_field_name": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+      "value": "Կոտայք"
+    }
+  ],
+  "changed_worksheets": [
+    "bads and hosp",
+    "hr",
+    "hr (մաՐԶ) (sex) (2)",
+    "marz",
+    "հոսպ (մարզ)",
+    "նեղ մասնագ"
+  ],
+  "commands": [
+    {
+      "index": 6,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_14/commands/0006_categorical-filter-by-index.json.gz",
+      "sha256": "7d3d2101abcbf2d031c855e7612a3d5c587fca1157225792a0e52882bfb29b80"
+    }
+  ],
+  "command_index": 6
+}

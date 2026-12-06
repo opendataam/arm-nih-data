@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Արմավիր/ Armavir",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_025/filter_commands/000.json",
-      "sha256": "3b3e525983acb57eabca8ae0e899515cd145006299852f0d092bcf67d7e357d2"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Ստամոքսի/ Stomach",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_025/filter_commands/001.json",
-      "sha256": "96812039c8c14b1a3fcd6fbcf5518ad74f1d94a8597989916b48811527d1f404"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Արմավիր/ Armavir"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Ստամոքսի/ Stomach"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 26,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0026_categorical-filter-by-index.json.gz",
+      "sha256": "536ce55cd2022fd8c08dc9a4cb7f1b6fe9981b333d93c725bb54569c6afd5d52"
+    }
+  ],
+  "command_index": 26
 }

@@ -1,0 +1,28 @@
+{
+  "state_id": "parameter_navigation_006_00_000",
+  "extraction_method": "parameter_value",
+  "dashboard_name": "Մահացություններ",
+  "parent_state_id": "navigation_006",
+  "worksheet_count": 1,
+  "row_count": 376,
+  "selection": [
+    {
+      "column": "Ընտրել տարին",
+      "caption": "Ընտրել տարին",
+      "global_field_name": "[Parameters].[Parameter 1]",
+      "value": "2020"
+    }
+  ],
+  "changed_worksheets": [
+    "deathstotal"
+  ],
+  "commands": [
+    {
+      "index": 30,
+      "command": "set-parameter-value",
+      "local_path": "data/raw/tableau/blog-page_991/commands/0030_set-parameter-value.json.gz",
+      "sha256": "e72c7391ec45c58f3a623d7945c5e4ad16e02044163b07261570b18be76375cb"
+    }
+  ],
+  "command_index": 30
+}

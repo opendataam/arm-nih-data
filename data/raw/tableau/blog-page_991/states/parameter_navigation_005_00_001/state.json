@@ -1,0 +1,38 @@
+{
+  "state_id": "parameter_navigation_005_00_001",
+  "extraction_method": "parameter_value",
+  "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+  "parent_state_id": "navigation_005",
+  "worksheet_count": 11,
+  "row_count": 66,
+  "selection": [
+    {
+      "column": "Ընտրել տարին",
+      "caption": "Ընտրել տարին",
+      "global_field_name": "[Parameters].[Parameter 1]",
+      "value": "2021"
+    }
+  ],
+  "changed_worksheets": [
+    "agexdisease",
+    "cure_date",
+    "cure_date -1",
+    "cure_date -2",
+    "cure_diff",
+    "cure_diff -1",
+    "cure_diff -2",
+    "cure_map",
+    "cure_patients",
+    "cure_patients -1",
+    "cure_patients -2"
+  ],
+  "commands": [
+    {
+      "index": 24,
+      "command": "set-parameter-value",
+      "local_path": "data/raw/tableau/blog-page_991/commands/0024_set-parameter-value.json.gz",
+      "sha256": "68820d04da5c0cd9acdb1c9770edeb45185d8ceb68bd0ebd5a676b58e39a09f0"
+    }
+  ],
+  "command_index": 24
+}

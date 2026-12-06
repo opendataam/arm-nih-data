@@ -1,0 +1,11 @@
+{"format":2,"worksheet":"2021 (2)","columns":["Արժեք-value","Արժեք-alias","Կյանքում առաջին անգամ-alias","Մարզ-value","Մարզ-alias","Տեսակ-alias","SUM(Ընդամենը)-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"alias"],[2,"value"],[2,"alias"],[3,"alias"],[4,"alias"]],"fields":[{"key":"Արժեք","caption":"Արժեք","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]","role":"dimension","data_type":"cstring"},{"key":"Կյանքում առաջին անգամ","caption":"Կյանքում առաջին անգամ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Կյանքում առաջին անգամ:ok]","role":"dimension","data_type":"real"},{"key":"Մարզ","caption":"Մարզ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]","role":"dimension","data_type":"cstring"},{"key":"Տեսակ","caption":"Տեսակ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]","role":"dimension","data_type":"cstring"},{"key":"SUM(Ընդամենը)","caption":"SUM(Ընդամենը)","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[sum:Ընդամենը:qk]","role":"measure","data_type":"real"}],"panes":[{"rows":9,"columns":[0,1,2,3,4,5,6],"x_fields":["[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]"],"y_fields":[]}],"row_pane":[0,0,0,0,0,0,0,0,0],"data":[
+["հ. ա/ r. v.","հ. ա/ r. v.",24.523464496711625,"Արմավիր/ Armavir","Արմավիր/ Armavir","Վահանագեղձի/  Thyroid gland",171.2],
+["հ. ա/ r. v.","հ. ա/ r. v.",15.977408687251515,"Արմավիր/ Armavir","Արմավիր/ Armavir","Ստամոքսի/ Stomach",65.8],
+["հ. ա/ r. v.","հ. ա/ r. v.",37.89989967673615,"Արմավիր/ Armavir","Արմավիր/ Armavir","Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",125],
+["հ. ա/ r. v.","հ. ա/ r. v.",29.471997823606316,"Արմավիր/ Armavir","Արմավիր/ Armavir","Շագանակագեղձի/ Prostate",158.7],
+["հ. ա/ r. v.","հ. ա/ r. v.",19.693085126147214,"Արմավիր/ Armavir","Արմավիր/ Armavir","Միզապարկի/ Bladder",132.8],
+["հ. ա/ r. v.","հ. ա/ r. v.",20.807788057815927,"Արմավիր/ Armavir","Արմավիր/ Armavir","Հաստ աղիքի/  Colon",117.2],
+["հ. ա/ r. v.","հ. ա/ r. v.",41.24400847174228,"Արմավիր/ Armavir","Արմավիր/ Armavir","Կրծքագեղձի/ Breast",446],
+["հ. ա/ r. v.","հ. ա/ r. v.",19.005709022594864,"Արմավիր/ Armavir","Արմավիր/ Armavir","Արգանդի վզիկի/ Cervix",195.7],
+["հ. ա/ r. v.","հ. ա/ r. v.",27.867573291717758,"Արմավիր/ Armavir","Արմավիր/ Armavir","Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues",165.3]
+]}

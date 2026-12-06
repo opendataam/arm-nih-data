@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Վայոց Ձոր/Vayots Dzor",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_088/filter_commands/000.json",
-      "sha256": "b50ba595e0ff8a327ae9bc4f5a170ce8d66c56377405cad8b53d8f40f3191d5d"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Ստամոքսի/ Stomach",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_088/filter_commands/001.json",
-      "sha256": "8dc1c8b98da365daf9495d249f590d8a671f8eb24858d5ff98f848f33a5b005b"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Վայոց Ձոր/Vayots Dzor"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Ստամոքսի/ Stomach"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 96,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0096_categorical-filter-by-index.json.gz",
+      "sha256": "dbe81b75a0ee544c19602399d3ae9a87a191c8691860bf24f042b7dda507b057"
+    }
+  ],
+  "command_index": 96
 }

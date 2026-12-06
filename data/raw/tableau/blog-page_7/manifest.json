@@ -1,18 +1,27 @@
 {
   "source_id": "blog-page_7",
-  "fetched_at": "2026-12-05T08:37:22.500785+00:00",
+  "format": 2,
+  "fetched_at": "2026-12-06T07:57:33.389933+00:00",
   "tableau_url": "https://public.tableau.com/views/_16552219432630/-",
+  "workbook_last_published_at": "2026-08-13T08:33:02.976Z",
   "config_path": "data/raw/tableau/blog-page_7/config.json",
-  "config_sha256": "c64c5332ba1cf06ff5b947d2b0fda5df6cff8ba0c56f03ea09c9e318c32a35da",
+  "config_sha256": "9133836a2a187e726338685da5d940098ed69cd8589481051665c40f6c19aa79",
   "bootstrap_path": "data/raw/tableau/blog-page_7/bootstrap.txt",
-  "bootstrap_sha256": "88d00ef689893861d6cb034e31655b6e588f9279f2ff14d2a424f9968d8df257",
+  "bootstrap_sha256": "fd4c71d8c210e3099ad21e63352f2284b11d14999ce81704fb708f7a8f770e35",
+  "commands_path": "data/raw/tableau/blog-page_7/commands.json",
+  "commands_sha256": "4d79b02ce6b6e5522e6d8da1393d5996b753d764719bfe3757881224ccefbb69",
+  "discovery_path": "data/raw/tableau/blog-page_7/discovery.json",
+  "discovery_sha256": "155742d3788ec0a3e5c2b748ac37f531a983138df3cc0c5a5067f46d57bd1349",
   "response_headers": {
-    "x-tsi-request-id": "6217f16c01398c9afb29bc2338eeff79, axPNQUiXSaoQDc1aVPEsSgAAAEE",
-    "x-b3-traceid": "649d37dbbc8947fc9f44f9ee6a6b57ac"
+    "x-tsi-request-id": "e4e33ef679da463354fc7e9c235f8bb1, axUVahGW2TOx_yq_iWuURAAAAFU",
+    "x-b3-traceid": "06f962fd2a12492ba65bba34afab6202"
   },
   "state_count": 2,
   "worksheet_count": 5,
-  "row_count": 168,
+  "row_count": 248,
+  "cell_count": 1752,
+  "command_count": 2,
+  "skipped_combination_count": 0,
   "states": [
     {
       "state_id": "initial",
@@ -20,8 +29,8 @@
       "dashboard_name": "ՇԴ-Դ",
       "parent_state_id": null,
       "worksheet_count": 4,
-      "row_count": 146,
-      "commands": []
+      "row_count": 226,
+      "missing_worksheets": []
     },
     {
       "state_id": "filter_initial_02_001",
@@ -30,24 +39,27 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 22,
-      "commands": [
-        {
-          "worksheet_name": "մարզեր (2)",
-          "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
-          "column": "Ընդ․",
-          "selected_value": "հ․ա․",
-          "local_path": "data/raw/tableau/blog-page_7/states/filter_initial_02_001/filter_commands/000.json",
-          "sha256": "02d6c9c06828cb9f0a3609e0135b118a506223774f94e79d15d82eae9bb2ebb7"
-        }
-      ],
       "target_worksheet_name": "մարզեր (2)",
       "selection": [
         {
           "column": "Ընդ․",
+          "caption": null,
           "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
           "value": "հ․ա․"
         }
-      ]
+      ],
+      "changed_worksheets": [
+        "մարզեր (2)"
+      ],
+      "commands": [
+        {
+          "index": 0,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_7/commands/0000_categorical-filter-by-index.json.gz",
+          "sha256": "cc7bae891e87ca6f2ba95bac127113e22ab85af8af4e6157861860ae865967dc"
+        }
+      ],
+      "command_index": 0
     }
   ],
   "worksheets": [
@@ -56,47 +68,46 @@
       "state_id": "initial",
       "worksheet_index": 0,
       "worksheet_name": "ՇԴ",
-      "row_count": 64,
-      "column_count": 13,
+      "row_count": 128,
+      "column_count": 8,
+      "pane_count": 2,
+      "cell_count": 832,
       "columns": [
         "Տ/թ-value",
         "Տ/թ-alias",
-        "Տ/թ-[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:F1:qk]-value",
-        "Տ/թ-[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:F1:qk]-alias",
         "Քանակ-value",
         "Քանակ-alias",
-        "Քանակ-[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:F2:nk]-value",
-        "Քանակ-[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:F2:nk]-alias",
         "Արժեք-alias",
-        "Արժեք-[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք:nk]-alias",
         "տիպ 1-alias",
         "տիպ 2-value",
         "տիպ 2-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_7/states/initial/worksheets/000_ՇԴ.json",
-      "sha256": "7c492ea5b7a508dbad1aeb1768be4c22531a553324f32fd36ba2fba59dfd758b",
-      "filters": []
+      "sha256": "03fdcaf68a2809adc2665bd3f4add29cdc57a47efaaa50eeaf4dd4995f454715",
+      "filters": [],
+      "parameters": []
     },
     {
       "source_id": "blog-page_7",
       "state_id": "initial",
       "worksheet_index": 1,
       "worksheet_name": "ՇԴ մահեր",
-      "row_count": 16,
-      "column_count": 8,
+      "row_count": 32,
+      "column_count": 6,
+      "pane_count": 2,
+      "cell_count": 128,
       "columns": [
         "Թվական-value",
         "Թվական-alias",
-        "Թվական-[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:F1 (Մահ):qk]-value",
-        "Թվական-[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:F1 (Մահ):qk]-alias",
         "բ․ա-alias",
         "SUM(բ․ա)-alias",
         "SUM(հ․ա)-value",
         "SUM(հ․ա)-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_7/states/initial/worksheets/001_ՇԴ_մահեր.json",
-      "sha256": "bc5eddfee5f4293e68c80de492287a6c2cc5c357a1fd5d41395b2510d9a0dd2b",
-      "filters": []
+      "sha256": "1baaa53789d56172fc8abcfde01d75fe5f2fa84b14f7546bac401a10c6616dc2",
+      "filters": [],
+      "parameters": []
     },
     {
       "source_id": "blog-page_7",
@@ -105,6 +116,8 @@
       "worksheet_name": "մարզեր (2)",
       "row_count": 22,
       "column_count": 9,
+      "pane_count": 1,
+      "cell_count": 198,
       "columns": [
         "Արժեք (ՇԴ մարզեր)-value",
         "Արժեք (ՇԴ մարզեր)-alias",
@@ -117,63 +130,55 @@
         "SUM(տիպ 1 (ՇԴ մարզեր))-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_7/states/initial/worksheets/002_մարզեր_2.json",
-      "sha256": "0a3df6ab215869fe4949ab282e320a960b215f654e4b590538caab5375943d2a",
+      "sha256": "c8187458dacbbd0b581ea905b14889298c98351174f3618bf78c99439a4b6eac",
       "filters": [
         {
           "column": "Արժեք (ՇԴ մարզեր)",
-          "ordinal": 0,
+          "caption": null,
+          "field_caption": "Արժեք (ՇԴ մարզեր)",
+          "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+          "domain_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+          "column_count": 1,
           "values": [
             "Ընդամենը",
             "Կյանքում առաջին անգամ"
           ],
-          "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
           "selection": [
             "Ընդամենը",
-            "Կյանքում առաջին անգամ",
-            "all"
+            "Կյանքում առաջին անգամ"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
-              "columnFullNames": [
-                "[Արժեք (ՇԴ մարզեր)]"
-              ],
-              "domainTables": [
-                {
-                  "isSelected": true,
-                  "label": "Ընդամենը"
-                }
-              ]
-            }
+          "all": true,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր (2)"
           ]
         },
         {
           "column": "Ընդ․",
-          "ordinal": 0,
+          "caption": null,
+          "field_caption": "Ընդ․",
+          "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+          "domain_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+          "column_count": 1,
           "values": [
             "բ․ա․",
             "հ․ա․"
           ],
-          "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
           "selection": [
             "բ․ա․"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
-              "columnFullNames": [
-                "[Ընդ․]"
-              ],
-              "domainTables": [
-                {
-                  "isSelected": true,
-                  "label": "բ․ա․"
-                }
-              ]
-            }
+          "all": false,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր (2)"
           ]
         }
-      ]
+      ],
+      "parameters": []
     },
     {
       "source_id": "blog-page_7",
@@ -182,6 +187,8 @@
       "worksheet_name": "մարզեր (3)",
       "row_count": 44,
       "column_count": 9,
+      "pane_count": 1,
+      "cell_count": 396,
       "columns": [
         "Արժեք (ՇԴ մարզեր)-value",
         "Արժեք (ՇԴ մարզեր)-alias",
@@ -194,73 +201,66 @@
         "SUM(տիպ 1 (ՇԴ մարզեր))-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_7/states/initial/worksheets/003_մարզեր_3.json",
-      "sha256": "fddce862e28e5647ca259a6dc33f90c94301d623780af5a9e608dc60bb62858c",
+      "sha256": "d8767710afae0a4442ba097633616b972cac155553b415c79853d0c04c892c10",
       "filters": [
         {
           "column": "Արժեք (ՇԴ մարզեր)",
-          "ordinal": 0,
+          "caption": "Արժեք (ՇԴ մարզեր)",
+          "field_caption": "Արժեք (ՇԴ մարզեր)",
+          "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+          "domain_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+          "column_count": 1,
           "values": [
             "Ընդամենը",
             "Կյանքում առաջին անգամ"
           ],
-          "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
           "selection": [
             "Ընդամենը",
-            "Կյանքում առաջին անգամ",
-            "all"
+            "Կյանքում առաջին անգամ"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
-              "columnFullNames": [
-                "[Արժեք (ՇԴ մարզեր)]"
-              ],
-              "domainTables": [
-                {
-                  "isSelected": true,
-                  "label": "Ընդամենը"
-                }
-              ]
-            }
+          "all": true,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր (3)"
           ]
         },
         {
           "column": "Ընդ․",
-          "ordinal": 0,
+          "caption": "Ընդ․",
+          "field_caption": "Ընդ․",
+          "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+          "domain_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+          "column_count": 1,
           "values": [
             "բ․ա․",
             "հ․ա․"
           ],
-          "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
           "selection": [
             "բ․ա․",
-            "հ․ա․",
-            "all"
+            "հ․ա․"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
-              "columnFullNames": [
-                "[Ընդ․]"
-              ],
-              "domainTables": [
-                {
-                  "isSelected": true,
-                  "label": "բ․ա․"
-                }
-              ]
-            }
+          "all": true,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր (3)"
           ]
         }
-      ]
+      ],
+      "parameters": []
     },
     {
       "source_id": "blog-page_7",
       "state_id": "filter_initial_02_001",
-      "worksheet_index": 0,
+      "worksheet_index": 2,
       "worksheet_name": "մարզեր (2)",
       "row_count": 22,
       "column_count": 9,
+      "pane_count": 1,
+      "cell_count": 198,
       "columns": [
         "Արժեք (ՇԴ մարզեր)-value",
         "Արժեք (ՇԴ մարզեր)-alias",
@@ -272,50 +272,56 @@
         "տիպ 2 (ՇԴ մարզեր)-alias",
         "SUM(տիպ 1 (ՇԴ մարզեր))-alias"
       ],
-      "local_path": "data/raw/tableau/blog-page_7/states/filter_initial_02_001/worksheets/000_մարզեր_2.json",
-      "sha256": "a9bef1b0e86573538bf2e2bcd86469ca902037fefd839a9111585b4f9dd6bf83",
+      "local_path": "data/raw/tableau/blog-page_7/states/filter_initial_02_001/worksheets/002_մարզեր_2.json",
+      "sha256": "1f0be2d7cc5b2fe3ddaacaa94c649d136299490cdd5982546da7728d6a9f6602",
       "filters": [
         {
           "column": "Արժեք (ՇԴ մարզեր)",
-          "ordinal": 169,
+          "caption": null,
+          "field_caption": "Արժեք (ՇԴ մարզեր)",
+          "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+          "domain_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+          "column_count": 1,
           "values": [
             "Ընդամենը",
             "Կյանքում առաջին անգամ"
           ],
-          "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
           "selection": [
             "Ընդամենը",
-            "Կյանքում առաջին անգամ",
-            "all"
+            "Կյանքում առաջին անգամ"
           ],
-          "selectionAlt": []
+          "all": true,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր (2)"
+          ]
         },
         {
           "column": "Ընդ․",
-          "ordinal": 167,
+          "caption": null,
+          "field_caption": "Ընդ․",
+          "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+          "domain_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+          "column_count": 1,
           "values": [
             "բ․ա․",
             "հ․ա․"
           ],
-          "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
           "selection": [
             "հ․ա․"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
-              "columnFullNames": [
-                "[Ընդ․]"
-              ],
-              "domainTables": [
-                {
-                  "label": "բ․ա․"
-                }
-              ]
-            }
+          "all": false,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր (2)"
           ]
         }
-      ]
+      ],
+      "parameters": []
     }
   ]
 }

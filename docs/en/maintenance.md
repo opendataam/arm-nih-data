@@ -22,7 +22,9 @@ make all
 
 This runs `catalog → fetch → build → translate → build → docs → notebook → snapshot`. Network access is required for NIH, Blogger and Tableau; only missing translations require a translation provider.
 
-The Tableau collector wraps the current `startSession` and `bootstrapSession` protocol in `src/arm_nih_data/tableau.py`, including the routing header required by current Tableau Public responses. `fetch.py` owns tab navigation, filter combinations and atomic source publication. Keep these responsibilities separate when Tableau changes its protocol.
+`src/arm_nih_data/tableau.py` wraps the current `startSession`, `bootstrapSession` and command protocol, including the routing header required by current Tableau Public responses. `decode.py` turns responses into pane-aware worksheet tables and tracks the session data dictionary; it has no network or file access. `fetch.py` owns tab navigation, filter combinations, parameter values, the command log and atomic source publication. Keep these responsibilities separate when Tableau changes its protocol.
+
+A single source can be collected with `PYTHONPATH=src .venv/bin/python -m arm_nih_data fetch --source blog-page_21`; the other entries of `data/catalog/tableau.json` are kept. `make replay` decodes the stored raw responses again without network access and fails if any state, worksheet or command checksum differs. Run it and `make test` after changing `decode.py` or `fetch.py`: a decoder change that alters stored snapshots must be followed by a deliberate new collection, never by a silent rewrite.
 
 A failed source remains in a `.building` directory for diagnosis and does not replace the last complete source snapshot. Do not treat HTTP 200 alone as success: inspect worksheet counts, empty states and `make qc`.
 
@@ -58,7 +60,7 @@ make notebook
 
 1. Confirm the new Blogger link is present in the NIH section and the Blogger pages feed.
 2. Run `make catalog` and inspect `data/catalog/sources.json`; the expected-source check currently guards the 15-page scope and must be changed deliberately for a larger scope.
-3. Run `make fetch` and inspect initial/navigation states and partial filters in `data/catalog/tableau.json`.
+3. Run `make fetch` and inspect initial/navigation states in `data/catalog/tableau.json`, and the filters, parameters and skipped combinations of each dashboard in the source's `discovery.json`.
 4. Rebuild and inspect `v_source_inventory`, `qc_summary`, the generated inventory and all notebooks.
 5. Add terminology to overrides/model memory only after inspecting the actual source strings.
 

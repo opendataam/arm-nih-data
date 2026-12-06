@@ -1,0 +1,29 @@
+{
+  "state_id": "parameter_navigation_009_00_004",
+  "extraction_method": "parameter_value",
+  "dashboard_name": "Հոսպիտալացման վերլուծություն",
+  "parent_state_id": "navigation_009",
+  "worksheet_count": 2,
+  "row_count": 43,
+  "selection": [
+    {
+      "column": "Ընտրել տարին",
+      "caption": "Ընտրել տարին",
+      "global_field_name": "[Parameters].[Parameter 1]",
+      "value": "2024"
+    }
+  ],
+  "changed_worksheets": [
+    "hospit_deathvscure",
+    "hospit_map"
+  ],
+  "commands": [
+    {
+      "index": 55,
+      "command": "set-parameter-value",
+      "local_path": "data/raw/tableau/blog-page_991/commands/0055_set-parameter-value.json.gz",
+      "sha256": "8510961341ae5322d66f49e0014e8ec55422be351220740376434626454d06ba"
+    }
+  ],
+  "command_index": 55
+}

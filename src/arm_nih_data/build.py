@@ -7,11 +7,11 @@ from itertools import islice
 import duckdb
 
 from . import config
+from .decode import FORMAT_VERSION
 from .translations import contains_armenian, required_texts, translated, translation_map
 from .utils import clean_text, read_json, sha256_file, stable_id
 
 log = logging.getLogger(__name__)
-SUFFIX = re.compile(r"^(.*)-(value|alias)$")
 YEAR = re.compile(r"(?<!\d)((?:19|20)\d{2})(?!\d)")
 TEXT_NUMBER = re.compile(r"^[+-]?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?$")
 YEAR_CONTEXT = ("year", "yr:", "թվական", "տարեթիվ", "ամսաթիվ")
@@ -74,19 +74,6 @@ def localized(records, value, lang: str):
     return value
 
 
-def parse_column(column: str) -> tuple[str, str, str, str | None]:
-    match = SUFFIX.match(column)
-    if not match:
-        raise ValueError(f"Unexpected Tableau column name: {column!r}")
-    field_key, representation = match.groups()
-    full_field_name = None
-    caption = field_key
-    if field_key.endswith("]") and "-[" in field_key:
-        caption, full_field_name = field_key.rsplit("-[", 1)
-        full_field_name = "[" + full_field_name
-    return field_key, representation, caption, full_field_name
-
-
 def numeric(value):
     if isinstance(value, bool) or not isinstance(value, (int, float)):
         return None
@@ -103,6 +90,9 @@ def observation_number(value):
 
 
 def state_year(state: dict) -> int | None:
+    """Year selected by a quick filter. A parameter is not used: worksheets can show years relative to it."""
+    if state["extraction_method"] != "filter_value":
+        return None
     for selection in state.get("selection") or []:
         match = YEAR.search(str(selection.get("value", "")))
         if match:
@@ -184,10 +174,15 @@ def load_metadata(connection, sources, manifests, translations):
         "config_sha256": manifest["config_sha256"],
         "bootstrap_path": manifest["bootstrap_path"],
         "bootstrap_sha256": manifest["bootstrap_sha256"],
+        "commands_path": manifest["commands_path"],
+        "commands_sha256": manifest["commands_sha256"],
         "response_headers_json": json.dumps(manifest.get("response_headers"), ensure_ascii=False),
         "state_count": manifest["state_count"],
         "worksheet_count": manifest["worksheet_count"],
         "row_count": manifest["row_count"],
+        "cell_count": manifest["cell_count"],
+        "command_count": manifest["command_count"],
+        "skipped_combination_count": manifest["skipped_combination_count"],
     } for manifest in manifests])
     states = []
     filters = []
@@ -221,9 +216,12 @@ def load_metadata(connection, sources, manifests, translations):
                     "source_id": source_id,
                     "state_id": state["state_id"],
                     "filter_seq": index,
-                    "column_hy": selected.get("column") if contains_armenian(selected.get("column")) else None,
+                    "control": "parameter" if state["extraction_method"] == "parameter_value" else "filter",
+                    "column_name": selected.get("column"),
+                    "column_hy": clean_text(selected.get("column")) if contains_armenian(selected.get("column")) else None,
                     "global_field_name": selected.get("global_field_name"),
-                    "value_hy": selected.get("value") if contains_armenian(selected.get("value")) else None,
+                    "value": selected.get("value"),
+                    "value_hy": clean_text(selected.get("value")) if contains_armenian(selected.get("value")) else None,
                 })
         for snapshot in manifest["worksheets"]:
             name = snapshot["worksheet_name"]
@@ -243,10 +241,13 @@ def load_metadata(connection, sources, manifests, translations):
                 "worksheet_id": worksheet_id,
                 "row_count": snapshot["row_count"],
                 "column_count": snapshot["column_count"],
+                "pane_count": snapshot["pane_count"],
+                "cell_count": snapshot["cell_count"],
                 "columns_json": json.dumps(snapshot["columns"], ensure_ascii=False),
                 "local_path": snapshot["local_path"],
                 "sha256": snapshot["sha256"],
                 "filters_json": json.dumps(snapshot["filters"], ensure_ascii=False),
+                "parameters_json": json.dumps(snapshot["parameters"], ensure_ascii=False),
             })
     insert(connection, "meta_state", states)
     insert(connection, "state_filter", filters)
@@ -263,29 +264,41 @@ def process_snapshot(connection, snapshot, workbook_id, year, fields):
     if sha256_file(path) != snapshot["sha256"]:
         raise ValueError(f"SHA-256 changed for {path}")
     payload = read_json(path)
+    if payload.get("format") != FORMAT_VERSION:
+        raise ValueError(f"Unsupported worksheet snapshot format in {path}; collect the source again")
     columns = payload["columns"]
     rows = payload["data"]
-    if len(columns) != snapshot["column_count"] or len(rows) != snapshot["row_count"]:
+    panes = payload["panes"]
+    row_pane = payload["row_pane"]
+    if (len(columns) != snapshot["column_count"] or len(rows) != snapshot["row_count"]
+            or len(panes) != snapshot["pane_count"] or len(row_pane) != len(rows)):
         raise ValueError(f"Snapshot cardinality changed for {path}")
     column_info = []
-    for column in columns:
-        field_key, representation, caption, full_field_name = parse_column(column)
-        field_id = stable_id("field", workbook_id + "\0" + field_key)
-        fields[field_id] = {
+    for field_index, representation in payload["column_fields"]:
+        field = payload["fields"][field_index]
+        field_id = stable_id("field", "\0".join((workbook_id, field["caption"], field["fn"] or "")))
+        fields.setdefault(field_id, {
             "field_id": field_id,
             "workbook_id": workbook_id,
-            "field_key": field_key,
-            "field_caption": caption,
-            "full_field_name": full_field_name,
-        }
-        column_info.append((field_key, representation, caption, field_id))
+            "field_caption": field["caption"],
+            "full_field_name": field["fn"],
+            "field_role": field["role"],
+            "data_type": field["data_type"],
+        })
+        column_info.append((field["key"], representation, field["caption"], field_id))
+    # A pane only has some of the worksheet columns; the others do not exist for its marks and are not cells.
+    pane_columns = [set(pane["columns"]) for pane in panes]
     raw_records = []
     observations = []
-    for row_num, row in enumerate(rows):
+    for row_num, (pane_index, row) in enumerate(zip(row_pane, rows, strict=True)):
         if len(row) != len(columns):
             raise ValueError(f"Row width changed in {path} at zero-based row {row_num}")
         groups = {}
         for col_num, (value, info) in enumerate(zip(row, column_info, strict=True)):
+            if col_num not in pane_columns[pane_index]:
+                if value is not None:
+                    raise ValueError(f"Value outside its pane in {path} at zero-based row {row_num}, column {col_num}")
+                continue
             field_key, representation, caption, field_id = info
             number = numeric(value)
             raw_records.append({
@@ -294,6 +307,7 @@ def process_snapshot(connection, snapshot, workbook_id, year, fields):
                 "worksheet_index": snapshot["worksheet_index"],
                 "row_num": row_num,
                 "col_num": col_num,
+                "pane_index": pane_index,
                 "field_id": field_id,
                 "representation": representation,
                 "value_text": value if isinstance(value, str) else None,
@@ -335,6 +349,7 @@ def process_snapshot(connection, snapshot, workbook_id, year, fields):
                 "state_id": snapshot["state_id"],
                 "worksheet_index": snapshot["worksheet_index"],
                 "row_num": row_num,
+                "pane_index": pane_index,
                 "field_key": field_key,
                 "field_id": field_id,
                 "period_year": row_year(field_key, caption, effective_value, alias, record_year),
@@ -348,6 +363,8 @@ def process_snapshot(connection, snapshot, workbook_id, year, fields):
                 "text_raw": text_raw,
                 "label_hy": label,
             })
+    if len(raw_records) != snapshot["cell_count"]:
+        raise ValueError(f"Cell count changed for {path}")
     insert(connection, "raw_tableau_cell", raw_records)
     insert(connection, "observation", observations)
     return len(raw_records), len(observations)
@@ -383,8 +400,11 @@ def add_translations(connection, translations) -> None:
 def build() -> None:
     sources = read_json(config.CATALOG_DIR / "sources.json", [])
     manifests = read_json(config.CATALOG_DIR / "tableau.json", [])
-    if len(sources) != 15 or len(manifests) != 15:
-        raise RuntimeError("Expected complete 15-source catalog and Tableau collection; run catalog and fetch first")
+    if not sources or [source["source_id"] for source in sources] != [manifest["source_id"] for manifest in manifests]:
+        raise RuntimeError("The Tableau collection does not match the source catalogue; run catalog and fetch first")
+    outdated = [manifest["source_id"] for manifest in manifests if manifest.get("format") != FORMAT_VERSION]
+    if outdated:
+        raise RuntimeError(f"Sources collected in an older snapshot format; run fetch again: {outdated}")
     config.DATA_DIR.mkdir(parents=True, exist_ok=True)
     temporary = config.DATA_DIR / "arm_nih_data.building.duckdb"
     temporary.unlink(missing_ok=True)
@@ -398,9 +418,11 @@ def build() -> None:
         raw_cells = 0
         observations = 0
         for index, manifest in enumerate(manifests, 1):
-            for path_key, checksum_key in (("config_path", "config_sha256"), ("bootstrap_path", "bootstrap_sha256")):
-                path = config.ROOT / manifest[path_key]
-                if not path.exists() or sha256_file(path) != manifest[checksum_key]:
+            raw_files = [(manifest[f"{key}_path"], manifest[f"{key}_sha256"]) for key in ("config", "bootstrap", "commands")]
+            raw_files.extend((command["local_path"], command["sha256"]) for command in read_json(config.ROOT / manifest["commands_path"], []))
+            for local_path, checksum in raw_files:
+                path = config.ROOT / local_path
+                if not path.exists() or sha256_file(path) != checksum:
                     raise ValueError(f"Raw snapshot checksum failed: {path}")
             workbook_id = source_workbooks[manifest["source_id"]]
             for snapshot in manifest["worksheets"]:

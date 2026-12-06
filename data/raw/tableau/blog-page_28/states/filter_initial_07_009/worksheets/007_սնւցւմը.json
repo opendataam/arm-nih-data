@@ -1,0 +1,10 @@
+{"format":2,"worksheet":"սնւցւմը ","columns":["Մարզ-value","Մարզ-alias","Տեսակ-alias","SUM(արժեք)-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"alias"],[2,"alias"]],"fields":[{"key":"Մարզ","caption":"Մարզ","fn":"[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]","role":"dimension","data_type":"cstring"},{"key":"Տեսակ","caption":"Տեսակ","fn":"[federated.0pncvda121fxf91f0chzg1tys7b1].[none:տեսակ:nk]","role":"dimension","data_type":"cstring"},{"key":"SUM(արժեք)","caption":"SUM(արժեք)","fn":"[federated.0pncvda121fxf91f0chzg1tys7b1].[sum:արժեք:qk]","role":"measure","data_type":"integer"}],"panes":[{"rows":8,"columns":[0,1,2,3],"x_fields":[],"y_fields":[]}],"row_pane":[0,0,0,0,0,0,0,0],"data":[
+["Վայոց ձոր","Վայոց ձոր","Ծայրահեղ թերքաշություն",19],
+["Վայոց ձոր","Վայոց ձոր","Ծայրահեղ թերաճություն",97],
+["Վայոց ձոր","Վայոց ձոր","Ծայրահեղ Բարձրահասակություն",33],
+["Վայոց ձոր","Վայոց ձոր","Ծայրահեղ անհանգստացնող քաշ",153],
+["Վայոց ձոր","Վայոց ձոր","Թերքաշություն",43],
+["Վայոց ձոր","Վայոց ձոր","Թերաճություն",182],
+["Վայոց ձոր","Վայոց ձոր","Բարձրահասակություն",90],
+["Վայոց ձոր","Վայոց ձոր","Անհանգստացնող քաշ",126]
+]}

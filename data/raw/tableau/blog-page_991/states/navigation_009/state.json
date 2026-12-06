@@ -3,11 +3,15 @@
   "extraction_method": "navigation",
   "dashboard_name": "Հոսպիտալացման վերլուծություն",
   "parent_state_id": null,
-  "worksheet_count": 4,
+  "worksheet_count": 3,
   "row_count": 49,
-  "commands": [],
-  "command": {
-    "local_path": "data/raw/tableau/blog-page_991/states/navigation_009/command.json",
-    "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
-  }
+  "missing_worksheets": [],
+  "commands": [
+    {
+      "index": 50,
+      "command": "goto-sheet",
+      "local_path": "data/raw/tableau/blog-page_991/commands/0050_goto-sheet.json.gz",
+      "sha256": "89492a509fc5bc9e6c58202abcf8b03eb8b4760bf1b6b1d674b41c958664827e"
+    }
+  ]
 }

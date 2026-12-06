@@ -5,8 +5,6 @@ import uuid
 from urllib.parse import quote, urlsplit
 
 import requests
-from tableauscraper import TableauScraper as TS
-from tableauscraper import utils as tableau_utils
 
 from . import config
 
@@ -69,25 +67,6 @@ def parse_chunks(text: str) -> list[dict]:
     if len(chunks) < 2:
         raise ValueError(f"Expected primary and secondary Tableau payloads, found {len(chunks)}")
     return chunks
-
-
-def scraper_from_snapshot(tableau_config: dict, bootstrap: str) -> TS:
-    chunks = parse_chunks(bootstrap)
-    scraper = TS(delayMs=250, logLevel=logging.WARNING)
-    scraper.tableauData = tableau_config
-    scraper.host = config.TABLEAU_HOST
-    scraper.info = chunks[0]
-    scraper.data = chunks[1]
-    secondary = scraper.data.get("secondaryInfo", {})
-    if "presModelMap" in secondary:
-        pres_model = secondary["presModelMap"]
-        scraper.dataSegments = pres_model["dataDictionary"]["presModelHolder"]["genDataDictionaryPresModel"]["dataSegments"]
-    else:
-        scraper.dataSegments = {}
-    scraper.parameters = tableau_utils.getParameterControlInput(scraper.info)
-    scraper.dashboard = scraper.info["sheetName"]
-    scraper.filters = tableau_utils.getFiltersForAllWorksheet(scraper.logger, scraper.data, scraper.info, rootDashboard=scraper.dashboard)
-    return scraper
 
 
 def start_session_url(tableau_url: str) -> str:
@@ -174,3 +153,21 @@ def fetch_snapshot(session: requests.Session, tableau_url: str) -> tuple[bytes, 
     request_headers = {key: value for key, value in bootstrap.headers.items() if key.lower() in {"x-tsi-request-id", "x-b3-traceid"}}
     initial_content = redact_text(initial.text).encode("utf-8")
     return initial_content, redact_value(tableau_config), redact_bootstrap(bootstrap.text), redact_value(request_headers)
+
+
+def command_url(tableau_config: dict, name: str) -> str:
+    return f"{config.TABLEAU_HOST}{tableau_config['vizql_root']}/sessions/{tableau_config['sessionid']}/commands/tabdoc/{name}"
+
+
+def run_command(session: requests.Session, tableau_config: dict, name: str, fields: dict[str, str]) -> dict:
+    """Send one VizQL command of the open session and return its redacted JSON response."""
+    form = tuple((key, (None, value)) for key, value in fields.items())
+    response = session.post(command_url(tableau_config, name), files=form, timeout=config.HTTP_TIMEOUT)
+    response.raise_for_status()
+    try:
+        payload = response.json()
+    except ValueError as error:
+        raise ValueError(f"Tableau command {name} did not return JSON: {response.text[:200]!r}") from error
+    if "vqlCmdResponse" not in payload:
+        raise ValueError(f"Tableau command {name} failed: {json.dumps(payload, ensure_ascii=False)[:300]}")
+    return redact_value(payload)

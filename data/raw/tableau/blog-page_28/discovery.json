@@ -82,128 +82,109 @@
       "windowId": "{4A1614DF-EEED-487F-BC6D-6539F3EE2E25}"
     }
   ],
-  "parameters": [],
-  "filters": {
-    "hh iravicjhak": [],
-    "marzes": [],
-    "marzes  arancq": [],
-    "sn gr": [],
-    "ՀՀ ընտ": [
-      {
-        "column": "ա/ի",
-        "ordinal": 0,
-        "values": [
-          "աղջիկ",
-          "տղա"
-        ],
-        "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
-        "selection": [
-          "աղջիկ"
-        ],
-        "selectionAlt": [
+  "dashboards": [
+    {
+      "state_id": "initial",
+      "dashboard_name": "Dashboard 1",
+      "worksheets": [
+        "hh iravicjhak",
+        "marzes",
+        "marzes  arancq",
+        "sn gr",
+        "ՀՀ ընտ",
+        "ՀՀ սնուցում",
+        "հասակ տոկոս(2)",
+        "սնւցւմը ",
+        "քաշ տոկոս"
+      ],
+      "missing_worksheets": [],
+      "filters": {
+        "ՀՀ ընտ": [
           {
-            "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
-            "columnFullNames": [
-              "[ա/ի]"
+            "column": "ա/ի",
+            "caption": "սեռ",
+            "field_caption": "ա/ի",
+            "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
+            "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
+            "column_count": 1,
+            "values": [
+              "աղջիկ",
+              "տղա"
             ],
-            "domainTables": [
-              {
-                "isSelected": true,
-                "label": "աղջիկ"
-              }
+            "selection": [
+              "տղա"
+            ],
+            "all": false,
+            "exclude": false,
+            "mode": "radiolist",
+            "domain_type": "database",
+            "target_sheets": [
+              "ՀՀ ընտ"
+            ]
+          }
+        ],
+        "ՀՀ սնուցում": [
+          {
+            "column": "սեռ",
+            "caption": null,
+            "field_caption": "սեռ",
+            "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]",
+            "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]",
+            "column_count": 1,
+            "values": [
+              "աղջիկ",
+              "տղա"
+            ],
+            "selection": [
+              "աղջիկ",
+              "տղա"
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "radiolist",
+            "domain_type": "relevant",
+            "target_sheets": [
+              "ՀՀ սնուցում"
+            ]
+          }
+        ],
+        "սնւցւմը ": [
+          {
+            "column": "Մարզ",
+            "caption": "Մարզ",
+            "field_caption": "Մարզ",
+            "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+            "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+            "column_count": 1,
+            "values": [
+              "Արագածոտն",
+              "Արարատ",
+              "Արմավիր",
+              "Գեղարքունիք",
+              "Երեւան",
+              "Լոռի",
+              "Կոտայք",
+              "Շիրակ",
+              "Սյունիք",
+              "Վայոց ձոր",
+              "Տավուշ"
+            ],
+            "selection": [
+              "Տավուշ"
+            ],
+            "all": false,
+            "exclude": false,
+            "mode": "radiolist",
+            "domain_type": "database",
+            "target_sheets": [
+              "սնւցւմը "
             ]
           }
         ]
-      }
-    ],
-    "ՀՀ սնուցում": [
-      {
-        "column": "սեռ",
-        "ordinal": 0,
-        "values": [
-          "աղջիկ",
-          "տղա"
-        ],
-        "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]",
-        "selection": [
-          "աղջիկ",
-          "տղա",
-          "all"
-        ],
-        "selectionAlt": [
-          {
-            "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]",
-            "columnFullNames": [
-              "[սեռ]"
-            ],
-            "domainTables": [
-              {
-                "isSelected": true,
-                "label": "աղջիկներ"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "հասակ տոկոս(2)": [],
-    "սնւցւմը ": [
-      {
-        "column": "Մարզ",
-        "ordinal": 0,
-        "values": [
-          "Արագածոտն",
-          "Արարատ",
-          "Արմավիր",
-          "Գեղարքունիք",
-          "Երեւան",
-          "Լոռի",
-          "Կոտայք",
-          "Շիրակ",
-          "Սյունիք",
-          "Վայոց ձոր",
-          "Տավուշ"
-        ],
-        "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-        "selection": [
-          "Վայոց ձոր"
-        ],
-        "selectionAlt": [
-          {
-            "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-            "columnFullNames": [
-              "[Մարզ]"
-            ],
-            "domainTables": [
-              {
-                "label": "Արագածոտն"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "քաշ տոկոս": []
-  },
-  "visible_sheets": [
-    "Dashboard 1",
-    "ՀՀ սնուցում",
-    "ՀՀ ընտ",
-    "marzes",
-    "marzes  arancq",
-    "hh iravicjhak",
-    "հասակ տոկոս(2)",
-    "քաշ տոկոս",
-    "սնւցւմը ",
-    "անեմիա քարտեզ",
-    "սակ ՀՀ",
-    "սակ մարզեր",
-    "hh anemia %",
-    "անեմիա  տոկոս (2)",
-    "hem gr",
-    "sn gr",
-    "Dashboard 2",
-    "Story 1"
+      },
+      "parameters": [],
+      "parameter_worksheets": {}
+    }
   ],
-  "workbook_last_published_at": "2025-08-27T08:29:39.933Z"
+  "skipped_combinations": []
 }
