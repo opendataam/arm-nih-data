@@ -4,36 +4,38 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Լոռի/ Lori",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_045/filter_commands/000.json",
-      "sha256": "62fe0b49167ad4b5930cf85b7b031d036652fdbbd9a29cf65ce0acbda9d27542"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_045/filter_commands/001.json",
-      "sha256": "648649e4e60ab0f6a4d9c36556bb54c816abda6f2fe8a91ef5c973b2cad43aef"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Լոռի/ Lori"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 48,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0048_categorical-filter-by-index.json.gz",
+      "sha256": "5fb04d7d40d958a9798575871f658e37c1bfdd6e014a19affc567947ff08741c"
+    },
+    {
+      "index": 49,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0049_categorical-filter-by-index.json.gz",
+      "sha256": "f038638f4ee74c117b49571101b83fb3ed806e76a3f7147bc5a75a3ba2de74e3"
+    }
+  ],
+  "command_index": 49
 }

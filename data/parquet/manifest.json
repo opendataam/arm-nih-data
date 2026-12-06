@@ -1,27 +1,27 @@
 {
   "format_version": 1,
-  "created_at": "2026-12-05T12:29:51.718080+00:00",
+  "created_at": "2026-12-06T08:10:55.279139+00:00",
   "source_database": {
     "file": "arm_nih_data.duckdb",
-    "size_bytes": 17838080,
-    "sha256": "43671578517361896548698ea16bbdc558cad1fd4e98f88d87f638cf742a8f00"
+    "size_bytes": 31207424,
+    "sha256": "2bd215e5bac18ccfbdfbb99a80c1a8bee0a97b219dbbbb0a68deac5cb5ac09f8"
   },
   "compressed_database": {
     "file": "arm_nih_data.duckdb.zst",
     "compression": "ZStandard",
     "level": 19,
-    "size_bytes": 596803,
-    "sha256": "535ee963d81cc3ef040e7dcfd7e6c1bfef038ef031f6e16ea2fdc17fabf67cbb"
+    "size_bytes": 1254909,
+    "sha256": "297566e5e3a2ad1bffe71fb5778d57f06c1af341533e0eb3345e094f0367859f"
   },
   "parquet_compression": "ZStandard",
   "verification": "Exact two-way EXCEPT ALL comparison for every table and view",
-  "compression_ratio": 29.889,
+  "compression_ratio": 24.868,
   "objects": [
     {
       "name": "dim_field",
       "kind": "table",
       "file": "dim_field.parquet",
-      "rows": 429,
+      "rows": 451,
       "columns": [
         {
           "name": "field_id",
@@ -32,15 +32,19 @@
           "type": "VARCHAR"
         },
         {
-          "name": "field_key",
-          "type": "VARCHAR"
-        },
-        {
           "name": "field_caption",
           "type": "VARCHAR"
         },
         {
           "name": "full_field_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_role",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "data_type",
           "type": "VARCHAR"
         },
         {
@@ -56,8 +60,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 24419,
-      "sha256": "41e616396088c7f08cd62142ab892179b219aef2463e1fb08801bd00a80a23ef",
+      "size_bytes": 24603,
+      "sha256": "b31537b4b715400b6b3ab438eaf67f92ef7568a4527f68755738624e4c2b0077",
       "verified": true
     },
     {
@@ -145,6 +149,14 @@
           "type": "VARCHAR"
         },
         {
+          "name": "commands_path",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "commands_sha256",
+          "type": "VARCHAR"
+        },
+        {
           "name": "response_headers_json",
           "type": "VARCHAR"
         },
@@ -159,10 +171,22 @@
         {
           "name": "row_count",
           "type": "INTEGER"
+        },
+        {
+          "name": "cell_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "command_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "skipped_combination_count",
+          "type": "INTEGER"
         }
       ],
-      "size_bytes": 5372,
-      "sha256": "e2a164a64939a54cd5c445aa47320141058799abe723da81e9263e6a5ca5aa83",
+      "size_bytes": 7193,
+      "sha256": "a6e0ffd37b8795a7bb8315ac2ee64bcd1ff8310463d3e06306f596ffb0b26482",
       "verified": true
     },
     {
@@ -236,7 +260,7 @@
       "name": "meta_state",
       "kind": "table",
       "file": "meta_state.parquet",
-      "rows": 237,
+      "rows": 297,
       "columns": [
         {
           "name": "source_id",
@@ -291,8 +315,8 @@
           "type": "INTEGER"
         }
       ],
-      "size_bytes": 9544,
-      "sha256": "2914e383db3399dfc97d5050f07defadeda5b7ff0ee3e791dc78dcd8add47067",
+      "size_bytes": 10390,
+      "sha256": "6d86ff3ecd6c1b4eac25a727237b3ec6553fb24119010be4dd78f67ca9726e89",
       "verified": true
     },
     {
@@ -357,15 +381,15 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 6954,
-      "sha256": "7b5f7190fb509b8ecadcdb10a2139ac5c78a8ae6c22ace8e2a92036e1ee30a21",
+      "size_bytes": 6895,
+      "sha256": "964092883eace8aedb9c493629a44e6ead8cb986a3a047d7ec530318293cf29f",
       "verified": true
     },
     {
       "name": "meta_worksheet_snapshot",
       "kind": "table",
       "file": "meta_worksheet_snapshot.parquet",
-      "rows": 389,
+      "rows": 832,
       "columns": [
         {
           "name": "source_id",
@@ -392,6 +416,14 @@
           "type": "INTEGER"
         },
         {
+          "name": "pane_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "cell_count",
+          "type": "INTEGER"
+        },
+        {
           "name": "columns_json",
           "type": "VARCHAR"
         },
@@ -406,17 +438,21 @@
         {
           "name": "filters_json",
           "type": "VARCHAR"
+        },
+        {
+          "name": "parameters_json",
+          "type": "VARCHAR"
         }
       ],
-      "size_bytes": 38405,
-      "sha256": "36c3af497cb320e589d35a3a599704ca57e010203ddc72c234e81fef22400eaf",
+      "size_bytes": 59272,
+      "sha256": "18112c824215ab07269df8de56bd730b3d32a8d82b6f19781c6adb60c05257ea",
       "verified": true
     },
     {
       "name": "observation",
       "kind": "table",
       "file": "observation.parquet",
-      "rows": 41751,
+      "rows": 103966,
       "columns": [
         {
           "name": "source_id",
@@ -432,6 +468,10 @@
         },
         {
           "name": "row_num",
+          "type": "INTEGER"
+        },
+        {
+          "name": "pane_index",
           "type": "INTEGER"
         },
         {
@@ -479,8 +519,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 229167,
-      "sha256": "7dddee7a692ff1bbfbcec942b1e4753a76307a98f8ec4e29cf25b3f367523f46",
+      "size_bytes": 407020,
+      "sha256": "a11159ee21f3002345b4bd1cda03488205b4977e2c0a294648d17e49c5841b28",
       "verified": true
     },
     {
@@ -510,7 +550,7 @@
       "name": "raw_tableau_cell",
       "kind": "table",
       "file": "raw_tableau_cell.parquet",
-      "rows": 68292,
+      "rows": 167414,
       "columns": [
         {
           "name": "source_id",
@@ -530,6 +570,10 @@
         },
         {
           "name": "col_num",
+          "type": "INTEGER"
+        },
+        {
+          "name": "pane_index",
           "type": "INTEGER"
         },
         {
@@ -557,15 +601,15 @@
           "type": "BOOLEAN"
         }
       ],
-      "size_bytes": 122864,
-      "sha256": "71f93a0a4e64c234961fddfe5630254ffa90a14bed5b0637fc8fde3d6afb2808",
+      "size_bytes": 242594,
+      "sha256": "53370b5de2b26ec00fa63168c6d32f61f514fbb677435837552d136d43cb38ff",
       "verified": true
     },
     {
       "name": "state_filter",
       "kind": "table",
       "file": "state_filter.parquet",
-      "rows": 359,
+      "rows": 419,
       "columns": [
         {
           "name": "source_id",
@@ -580,6 +624,14 @@
           "type": "INTEGER"
         },
         {
+          "name": "control",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "column_name",
+          "type": "VARCHAR"
+        },
+        {
           "name": "column_hy",
           "type": "VARCHAR"
         },
@@ -588,19 +640,23 @@
           "type": "VARCHAR"
         },
         {
+          "name": "value",
+          "type": "VARCHAR"
+        },
+        {
           "name": "value_hy",
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 4212,
-      "sha256": "bbd237c33a8b8e3a63ec1b9fd70fa78f89e102463b485e769fb67f81379cd485",
+      "size_bytes": 6522,
+      "sha256": "d6b94edcd2777cb52aa18e53cd4808883e7f8900253aeffd29a6cc8d804f1576",
       "verified": true
     },
     {
       "name": "translation",
       "kind": "table",
       "file": "translation.parquet",
-      "rows": 615,
+      "rows": 627,
       "columns": [
         {
           "name": "text_id",
@@ -627,15 +683,15 @@
           "type": "BOOLEAN"
         }
       ],
-      "size_bytes": 26787,
-      "sha256": "8622fee4e553789cee863bbb38498fb5e89e75247a97a23a5c8aedd655a29a25",
+      "size_bytes": 27173,
+      "sha256": "b13d1c8a5b3379a603e793ea8bd18db3162aa5a013d45ba748f3b1c9859aa8a2",
       "verified": true
     },
     {
       "name": "qc_summary",
       "kind": "view",
       "file": "qc_summary.parquet",
-      "rows": 10,
+      "rows": 12,
       "columns": [
         {
           "name": "check_name",
@@ -650,15 +706,15 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 1194,
-      "sha256": "791f3fad0c9f5de19544a96ee7b5ff5d19c55817314df856b87cd91b4426b431",
+      "size_bytes": 1378,
+      "sha256": "a8ee27489c9729d30f006be81274ea7fec69a691b03f8cc3e8f7ddb162f7c61c",
       "verified": true
     },
     {
       "name": "v_default_observation",
       "kind": "view",
       "file": "v_default_observation.parquet",
-      "rows": 23629,
+      "rows": 27984,
       "columns": [
         {
           "name": "source_id",
@@ -674,6 +730,10 @@
         },
         {
           "name": "filter_json",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "parameter_json",
           "type": "VARCHAR"
         },
         {
@@ -725,11 +785,19 @@
           "type": "INTEGER"
         },
         {
+          "name": "pane_index",
+          "type": "INTEGER"
+        },
+        {
           "name": "field_key",
           "type": "VARCHAR"
         },
         {
           "name": "field_caption",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_role",
           "type": "VARCHAR"
         },
         {
@@ -813,15 +881,15 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 220299,
-      "sha256": "b6f78aec6170e754e70475387049bfd8f32abb00e568a951b7bceb591e5aa736",
+      "size_bytes": 230498,
+      "sha256": "32bba01e9f14f43861b8f4005f8527f911f791da7c339e0f47e6fe3ae03ef2f9",
       "verified": true
     },
     {
       "name": "v_filter_observation",
       "kind": "view",
       "file": "v_filter_observation.parquet",
-      "rows": 18122,
+      "rows": 26687,
       "columns": [
         {
           "name": "source_id",
@@ -837,6 +905,10 @@
         },
         {
           "name": "filter_json",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "parameter_json",
           "type": "VARCHAR"
         },
         {
@@ -888,11 +960,19 @@
           "type": "INTEGER"
         },
         {
+          "name": "pane_index",
+          "type": "INTEGER"
+        },
+        {
           "name": "field_key",
           "type": "VARCHAR"
         },
         {
           "name": "field_caption",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_role",
           "type": "VARCHAR"
         },
         {
@@ -976,15 +1056,15 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 117950,
-      "sha256": "0540349dd460d33ca01485e05f9856642e1cb7912c2063a95850a551a9bf2c7d",
+      "size_bytes": 145113,
+      "sha256": "ea8d2cbd9708ff4da580c42fa19369a4d3c2a0d24391316fea66c14949f1503a",
       "verified": true
     },
     {
       "name": "v_observation",
       "kind": "view",
       "file": "v_observation.parquet",
-      "rows": 41751,
+      "rows": 103966,
       "columns": [
         {
           "name": "source_id",
@@ -1000,6 +1080,10 @@
         },
         {
           "name": "filter_json",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "parameter_json",
           "type": "VARCHAR"
         },
         {
@@ -1051,11 +1135,19 @@
           "type": "INTEGER"
         },
         {
+          "name": "pane_index",
+          "type": "INTEGER"
+        },
+        {
           "name": "field_key",
           "type": "VARCHAR"
         },
         {
           "name": "field_caption",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_role",
           "type": "VARCHAR"
         },
         {
@@ -1139,8 +1231,183 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 291810,
-      "sha256": "d6aff7e840931ec94b0843d749e32e15d3f6146fca6718c9e6d59316055f842b",
+      "size_bytes": 501358,
+      "sha256": "f212926a437f8d2c00b4400da6c9cb4e2b3e65b2499eac9ee26e2c05c8acee80",
+      "verified": true
+    },
+    {
+      "name": "v_parameter_observation",
+      "kind": "view",
+      "file": "v_parameter_observation.parquet",
+      "rows": 49295,
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "extraction_method",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "filter_json",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "parameter_json",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "workbook_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "workbook_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_title_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_title_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_title_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "dashboard_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "dashboard_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "dashboard_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "worksheet_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_num",
+          "type": "INTEGER"
+        },
+        {
+          "name": "pane_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "field_key",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_caption",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_role",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_label_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_label_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "field_label_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "period_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "region_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_kind",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_number",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "value_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_bool",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "alias_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "text_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "label_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "label_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "label_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "snapshot_file",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "tableau_url",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "blog_url",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 237605,
+      "sha256": "be451093256daab72591d864c5476fd4522571d359eddd8dda447cdb833c0a55",
       "verified": true
     },
     {
@@ -1218,15 +1485,15 @@
           "type": "INTEGER"
         }
       ],
-      "size_bytes": 6243,
-      "sha256": "e64b6bfe33eeca4aa839ccdf215ecd5d2b19f45d92b530c68c91a9b38ce365a7",
+      "size_bytes": 6222,
+      "sha256": "4b5dd39bcbcaf240a2efb4fd4487dcfe8b1c96742e33e255e562a02fda62a32f",
       "verified": true
     },
     {
       "name": "v_state_filter",
       "kind": "view",
       "file": "v_state_filter.parquet",
-      "rows": 359,
+      "rows": 419,
       "columns": [
         {
           "name": "source_id",
@@ -1239,6 +1506,14 @@
         {
           "name": "filter_seq",
           "type": "INTEGER"
+        },
+        {
+          "name": "control",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "column_name",
+          "type": "VARCHAR"
         },
         {
           "name": "column_hy",
@@ -1257,6 +1532,10 @@
           "type": "VARCHAR"
         },
         {
+          "name": "value",
+          "type": "VARCHAR"
+        },
+        {
           "name": "value_hy",
           "type": "VARCHAR"
         },
@@ -1269,8 +1548,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 7251,
-      "sha256": "7061e0cf2ed263babeaa077bd11dc7ed4ee992be5bdc62e934a1a4f0aad411de",
+      "size_bytes": 9408,
+      "sha256": "84311ac6edaed6b5b246f4b0729212f0d22d71cf07eafb68cf56c20b577ab772",
       "verified": true
     },
     {
@@ -1308,8 +1587,8 @@
           "type": "BIGINT"
         }
       ],
-      "size_bytes": 1836,
-      "sha256": "d3741ea8285afacdbdc938a8a8b76d92e189c668938b89c0fefee05b80abd6a3",
+      "size_bytes": 1840,
+      "sha256": "be48f7da53e7c1e3171b35abda38b9830a95d3f348842ffea89fc9c85c0f8fd4",
       "verified": true
     }
   ]

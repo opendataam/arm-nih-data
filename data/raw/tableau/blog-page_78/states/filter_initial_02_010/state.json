@@ -4,36 +4,38 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 4,
-  "commands": [
-    {
-      "worksheet_name": "years",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
-      "column": "արժեք",
-      "selected_value": "հ. ա/ r. v.",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_010/filter_commands/000.json",
-      "sha256": "84e7f1379d58f6b1bb378ca4d6d18207f7747c9f1719bc2744dea7c4c02a8c8e"
-    },
-    {
-      "worksheet_name": "years",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
-      "column": "Հիվանդություններ",
-      "selected_value": "Արգանդի վզիկի/ Cervix",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_02_010/filter_commands/001.json",
-      "sha256": "6e920546667d877a2ef6198d1506404b6c30440ddf6c6b7a4f5cef64a1494e4d"
-    }
-  ],
+  "row_count": 64,
   "target_worksheet_name": "years",
   "selection": [
     {
       "column": "արժեք",
+      "caption": null,
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F3:nk]",
       "value": "հ. ա/ r. v."
     },
     {
       "column": "Հիվանդություններ",
+      "caption": "Հիվանդություններ/ Diseases",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Հիվանդություններ:nk]",
       "value": "Արգանդի վզիկի/ Cervix"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "years"
+  ],
+  "commands": [
+    {
+      "index": 143,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0143_categorical-filter-by-index.json.gz",
+      "sha256": "7e59939025fbcf1994538ae32c0f38903467187fcafa2120d8f0ec66efd40bf8"
+    },
+    {
+      "index": 144,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0144_categorical-filter-by-index.json.gz",
+      "sha256": "c63fb2bb434d5735f7b938d83a3cfddc9d3ba5c89f187941428eca6ddfca8aec"
+    }
+  ],
+  "command_index": 144
 }

@@ -5,35 +5,31 @@
   "parent_state_id": "initial",
   "worksheet_count": 1,
   "row_count": 11,
-  "commands": [
-    {
-      "worksheet_name": "քարտեզ",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
-      "column": "Արժեք",
-      "selected_value": "բ. ա/ a. v.",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_06_004/filter_commands/000.json",
-      "sha256": "6d3744a47ae6a6545b3830fde46726b30767f21ecb72bab82a50d166e18649b1"
-    },
-    {
-      "worksheet_name": "քարտեզ",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Միզապարկի/ Bladder",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_06_004/filter_commands/001.json",
-      "sha256": "4af76a0172e3f35909e7680c08a1137c3b8f382470609d4b7dee179ce653364b"
-    }
-  ],
   "target_worksheet_name": "քարտեզ",
   "selection": [
     {
       "column": "Արժեք",
+      "caption": "Արժեք",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
       "value": "բ. ա/ a. v."
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Միզապարկի/ Bladder"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "քարտեզ"
+  ],
+  "commands": [
+    {
+      "index": 165,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0165_categorical-filter-by-index.json.gz",
+      "sha256": "c90f3765b6a767cdbf287a91ed2b9fe67065ec762bf240e4dfb2d07736a3bf51"
+    }
+  ],
+  "command_index": 165
 }

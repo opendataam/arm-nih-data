@@ -3,13 +3,14 @@ PY ?= $(if $(wildcard $(VENV)/bin/python),$(VENV)/bin/python,python3)
 UV := $(shell command -v uv 2>/dev/null)
 RUN = PYTHONPATH=src $(PY) -m arm_nih_data
 
-.PHONY: help install all catalog fetch build translate docs notebook lab snapshot decompress qc lint clean
+.PHONY: help install all catalog fetch replay build translate docs notebook lab snapshot decompress qc lint test clean
 
 help:
 	@echo "make install   create $(VENV) and install the package"
 	@echo "make all       catalog -> fetch -> build -> translate -> build -> docs -> notebook -> snapshot"
 	@echo "make catalog   collect NIH and Blogger source manifests"
 	@echo "make fetch     download every catalogued Tableau view"
+	@echo "make replay    decode the stored raw Tableau responses again and compare checksums; no network access"
 	@echo "make build     rebuild data/arm_nih_data.duckdb from local snapshots"
 	@echo "make translate update the persistent hy/en/ru translation memory"
 	@echo "make docs      generate inventories and the data dictionary"
@@ -19,6 +20,7 @@ help:
 	@echo "make decompress restore DuckDB from .duckdb.zst (after make clean)"
 	@echo "make qc        run database quality checks"
 	@echo "make lint      run ruff"
+	@echo "make test      run the unit tests"
 
 install:
 ifdef UV
@@ -35,6 +37,9 @@ catalog:
 
 fetch:
 	$(RUN) fetch
+
+replay:
+	$(RUN) replay
 
 build:
 	$(RUN) build
@@ -65,7 +70,10 @@ qc:
 	$(RUN) qc
 
 lint:
-	$(PY) -m ruff check src scripts
+	$(PY) -m ruff check src scripts tests
+
+test:
+	PYTHONPATH=src $(PY) -m unittest discover -s tests
 
 clean:
 	rm -f data/arm_nih_data.duckdb data/*.building.duckdb data/*.duckdb.wal

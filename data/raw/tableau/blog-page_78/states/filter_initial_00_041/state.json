@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Երևան/ Yerevan",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_041/filter_commands/000.json",
-      "sha256": "4104abfdaf9228850ecea3c4ec2710951973d23a17f136e43d829336034eb1af"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Շագանակագեղձի/ Prostate",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_041/filter_commands/001.json",
-      "sha256": "6ead59bb78db4269edbe1e676121b6b1cc54b8209fede19d2704ce35b8227a73"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Երևան/ Yerevan"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Շագանակագեղձի/ Prostate"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 44,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0044_categorical-filter-by-index.json.gz",
+      "sha256": "17b252df4aa3a75e5dbc41e45f01042291192a3c510a8bf6614a60b7f7b6dca7"
+    }
+  ],
+  "command_index": 44
 }

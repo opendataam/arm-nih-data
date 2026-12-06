@@ -1,0 +1,11 @@
+{"format":2,"worksheet":"2021 (2)","columns":["Արժեք-value","Արժեք-alias","Կյանքում առաջին անգամ-alias","Մարզ-value","Մարզ-alias","Տեսակ-alias","SUM(Ընդամենը)-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"alias"],[2,"value"],[2,"alias"],[3,"alias"],[4,"alias"]],"fields":[{"key":"Արժեք","caption":"Արժեք","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]","role":"dimension","data_type":"cstring"},{"key":"Կյանքում առաջին անգամ","caption":"Կյանքում առաջին անգամ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Կյանքում առաջին անգամ:ok]","role":"dimension","data_type":"real"},{"key":"Մարզ","caption":"Մարզ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]","role":"dimension","data_type":"cstring"},{"key":"Տեսակ","caption":"Տեսակ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]","role":"dimension","data_type":"cstring"},{"key":"SUM(Ընդամենը)","caption":"SUM(Ընդամենը)","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[sum:Ընդամենը:qk]","role":"measure","data_type":"real"}],"panes":[{"rows":9,"columns":[0,1,2,3,4,5,6],"x_fields":["[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]"],"y_fields":[]}],"row_pane":[0,0,0,0,0,0,0,0,0],"data":[
+["հ. ա/ r. v.","հ. ա/ r. v.",18.7278670661945,"Սյունիք/ Syunik","Սյունիք/ Syunik","Վահանագեղձի/  Thyroid gland",136.1],
+["հ. ա/ r. v.","հ. ա/ r. v.",28.091800599291748,"Սյունիք/ Syunik","Սյունիք/ Syunik","Ստամոքսի/ Stomach",120.9],
+["հ. ա/ r. v.","հ. ա/ r. v.",53.62980114410242,"Սյունիք/ Syunik","Սյունիք/ Syunik","Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",170],
+["հ. ա/ r. v.","հ. ա/ r. v.",20.972787807819355,"Սյունիք/ Syunik","Սյունիք/ Syunik","Շագանակագեղձի/ Prostate",189],
+["հ. ա/ r. v.","հ. ա/ r. v.",17.025333696540454,"Սյունիք/ Syunik","Սյունիք/ Syunik","Միզապարկի/ Bladder",139.5],
+["հ. ա/ r. v.","հ. ա/ r. v.",19.57913375102152,"Սյունիք/ Syunik","Սյունիք/ Syunik","Հաստ աղիքի/  Colon",125.1],
+["հ. ա/ r. v.","հ. ա/ r. v.",33.19940070825388,"Սյունիք/ Syunik","Սյունիք/ Syunik","Կրծքագեղձի/ Breast",472.7],
+["հ. ա/ r. v.","հ. ա/ r. v.",16.59613310098747,"Սյունիք/ Syunik","Սյունիք/ Syunik","Արգանդի վզիկի/ Cervix",275.6],
+["հ. ա/ r. v.","հ. ա/ r. v.",18.7278670661945,"Սյունիք/ Syunik","Սյունիք/ Syunik","Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues",186]
+]}

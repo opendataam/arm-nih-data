@@ -58,69 +58,57 @@
       "windowId": "{EE964D2C-742C-44CB-8649-BBCC37A3205B}"
     }
   ],
-  "parameters": [],
-  "filters": {
-    "hem gr": [],
-    "hh anemia %": [],
-    "անեմիա  տոկոս (2)": [],
-    "անեմիա քարտեզ": [],
-    "սակ ՀՀ": [],
-    "սակ մարզեր": [
-      {
-        "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
-        "ordinal": 0,
-        "values": [
-          "Արագածոտն",
-          "Արարատ",
-          "Արմավիր",
-          "Գեղարքունիք",
-          "Երեւան",
-          "Լոռի",
-          "Կոտայք",
-          "Շիրակ",
-          "Սյունիք",
-          "Վայոց ձոր",
-          "Տավուշ"
-        ],
-        "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
-        "selection": [
-          "Տավուշ"
-        ],
-        "selectionAlt": [
+  "dashboards": [
+    {
+      "state_id": "initial",
+      "dashboard_name": "Dashboard 2",
+      "worksheets": [
+        "hem gr",
+        "hh anemia %",
+        "անեմիա  տոկոս (2)",
+        "անեմիա քարտեզ",
+        "սակ ՀՀ",
+        "սակ մարզեր"
+      ],
+      "missing_worksheets": [],
+      "filters": {
+        "սակ մարզեր": [
           {
-            "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
-            "columnFullNames": [
-              "[Մարզ (Սակավարյունություն Մարզեր 2)]"
+            "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+            "caption": "Մարզեր",
+            "field_caption": "Մարզ (Սակավարյունություն Մարզեր 2)",
+            "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+            "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+            "column_count": 1,
+            "values": [
+              "Արագածոտն",
+              "Արարատ",
+              "Արմավիր",
+              "Գեղարքունիք",
+              "Երեւան",
+              "Լոռի",
+              "Կոտայք",
+              "Շիրակ",
+              "Սյունիք",
+              "Վայոց ձոր",
+              "Տավուշ"
             ],
-            "domainTables": [
-              {
-                "label": "Արագածոտն"
-              }
+            "selection": [
+              "Երեւան"
+            ],
+            "all": false,
+            "exclude": false,
+            "mode": "radiolist",
+            "domain_type": "database",
+            "target_sheets": [
+              "սակ մարզեր"
             ]
           }
         ]
-      }
-    ]
-  },
-  "visible_sheets": [
-    "Dashboard 2",
-    "ՀՀ սնուցում",
-    "ՀՀ ընտ",
-    "marzes",
-    "marzes  arancq",
-    "hh iravicjhak",
-    "հասակ տոկոս(2)",
-    "քաշ տոկոս",
-    "սնւցւմը ",
-    "անեմիա քարտեզ",
-    "սակ ՀՀ",
-    "սակ մարզեր",
-    "hh anemia %",
-    "անեմիա  տոկոս (2)",
-    "hem gr",
-    "sn gr",
-    "Dashboard 1",
-    "Story 1"
+      },
+      "parameters": [],
+      "parameter_worksheets": {}
+    }
   ],
-  "workbook_last_published_at": "2025-08-27T08:29:39.933Z"
+  "skipped_combinations": []
 }

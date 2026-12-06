@@ -1,0 +1,11 @@
+{"format":2,"worksheet":"2021 (2)","columns":["Արժեք-value","Արժեք-alias","Կյանքում առաջին անգամ-alias","Մարզ-value","Մարզ-alias","Տեսակ-alias","SUM(Ընդամենը)-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"alias"],[2,"value"],[2,"alias"],[3,"alias"],[4,"alias"]],"fields":[{"key":"Արժեք","caption":"Արժեք","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]","role":"dimension","data_type":"cstring"},{"key":"Կյանքում առաջին անգամ","caption":"Կյանքում առաջին անգամ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Կյանքում առաջին անգամ:ok]","role":"dimension","data_type":"real"},{"key":"Մարզ","caption":"Մարզ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]","role":"dimension","data_type":"cstring"},{"key":"Տեսակ","caption":"Տեսակ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]","role":"dimension","data_type":"cstring"},{"key":"SUM(Ընդամենը)","caption":"SUM(Ընդամենը)","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[sum:Ընդամենը:qk]","role":"measure","data_type":"real"}],"panes":[{"rows":9,"columns":[0,1,2,3,4,5,6],"x_fields":["[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]"],"y_fields":[]}],"row_pane":[0,0,0,0,0,0,0,0,0],"data":[
+["բ. ա/ a. v.","բ. ա/ a. v.",32,"Արագածոտն/ Aragatsotn","Արագածոտն/ Aragatsotn","Վահանագեղձի/  Thyroid gland",180],
+["բ. ա/ a. v.","բ. ա/ a. v.",23,"Արագածոտն/ Aragatsotn","Արագածոտն/ Aragatsotn","Ստամոքսի/ Stomach",149],
+["բ. ա/ a. v.","բ. ա/ a. v.",54,"Արագածոտն/ Aragatsotn","Արագածոտն/ Aragatsotn","Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",223],
+["բ. ա/ a. v.","բ. ա/ a. v.",23,"Արագածոտն/ Aragatsotn","Արագածոտն/ Aragatsotn","Շագանակագեղձի/ Prostate",104],
+["բ. ա/ a. v.","բ. ա/ a. v.",19,"Արագածոտն/ Aragatsotn","Արագածոտն/ Aragatsotn","Միզապարկի/ Bladder",194],
+["բ. ա/ a. v.","բ. ա/ a. v.",26,"Արագածոտն/ Aragatsotn","Արագածոտն/ Aragatsotn","Հաստ աղիքի/  Colon",154],
+["բ. ա/ a. v.","բ. ա/ a. v.",48,"Արագածոտն/ Aragatsotn","Արագածոտն/ Aragatsotn","Կրծքագեղձի/ Breast",500],
+["բ. ա/ a. v.","բ. ա/ a. v.",5,"Արագածոտն/ Aragatsotn","Արագածոտն/ Aragatsotn","Արգանդի վզիկի/ Cervix",123],
+["բ. ա/ a. v.","բ. ա/ a. v.",25,"Արագածոտն/ Aragatsotn","Արագածոտն/ Aragatsotn","Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues",258]
+]}

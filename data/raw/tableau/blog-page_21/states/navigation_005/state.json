@@ -4,10 +4,14 @@
   "dashboard_name": "Չարորակ նորագոյացությունների հիվանդության փուլերը",
   "parent_state_id": null,
   "worksheet_count": 10,
-  "row_count": 332,
-  "commands": [],
-  "command": {
-    "local_path": "data/raw/tableau/blog-page_21/states/navigation_005/command.json",
-    "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
-  }
+  "row_count": 351,
+  "missing_worksheets": [],
+  "commands": [
+    {
+      "index": 23,
+      "command": "goto-sheet",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0023_goto-sheet.json.gz",
+      "sha256": "b16dc80e54ee80cd73625502ba56deb6656fd15511ece3b224c7ca09ee333616"
+    }
+  ]
 }

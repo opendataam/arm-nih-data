@@ -1,0 +1,200 @@
+[
+  {
+    "index": 0,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սակ մարզեր\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "սակ մարզեր"
+    ],
+    "local_path": "data/raw/tableau/0-2/commands/0000_categorical-filter-by-index.json.gz",
+    "sha256": "c1fd2f130bd8501a61677710237dfc0ec44a79adbfceace180b2b22e9231b1d4"
+  },
+  {
+    "index": 1,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սակ մարզեր\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "սակ մարզեր"
+    ],
+    "local_path": "data/raw/tableau/0-2/commands/0001_categorical-filter-by-index.json.gz",
+    "sha256": "edbcdcb90386841718b977677aad7d7fbbe95faf084e909ac5379542ccc561b7"
+  },
+  {
+    "index": 2,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սակ մարզեր\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[2]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "սակ մարզեր"
+    ],
+    "local_path": "data/raw/tableau/0-2/commands/0002_categorical-filter-by-index.json.gz",
+    "sha256": "35bcf4597dc0557865a0973ef8150bb51921bbae802f85b140081e78fe841567"
+  },
+  {
+    "index": 3,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սակ մարզեր\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[3]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "սակ մարզեր"
+    ],
+    "local_path": "data/raw/tableau/0-2/commands/0003_categorical-filter-by-index.json.gz",
+    "sha256": "42088c427e6956dfae39147543223bf797720a2c97f8ee0732fe615572a68c9e"
+  },
+  {
+    "index": 4,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սակ մարզեր\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[5]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "սակ մարզեր"
+    ],
+    "local_path": "data/raw/tableau/0-2/commands/0004_categorical-filter-by-index.json.gz",
+    "sha256": "1b8687a0aed914924a00bfc1bb36d0be5887602ce59caaaadd3aa557103cb5b3"
+  },
+  {
+    "index": 5,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սակ մարզեր\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[6]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "սակ մարզեր"
+    ],
+    "local_path": "data/raw/tableau/0-2/commands/0005_categorical-filter-by-index.json.gz",
+    "sha256": "2fb5e5881425c55b167f00035671d1f903170217bd0213aae3662388734b17d0"
+  },
+  {
+    "index": 6,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սակ մարզեր\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[7]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "սակ մարզեր"
+    ],
+    "local_path": "data/raw/tableau/0-2/commands/0006_categorical-filter-by-index.json.gz",
+    "sha256": "dd200260dfbfe50decc583062e7b4383a14462a42d7814af57b0adcbd4f597fa"
+  },
+  {
+    "index": 7,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սակ մարզեր\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[8]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "սակ մարզեր"
+    ],
+    "local_path": "data/raw/tableau/0-2/commands/0007_categorical-filter-by-index.json.gz",
+    "sha256": "6851b4657194c69e179101bba7c5704b67a7c1c793c0795dfb96001cd1d599d3"
+  },
+  {
+    "index": 8,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սակ մարզեր\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[9]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "սակ մարզեր"
+    ],
+    "local_path": "data/raw/tableau/0-2/commands/0008_categorical-filter-by-index.json.gz",
+    "sha256": "9b5dbc125cfe1f3bc82e6287efc3cb0046183dc5000c627df0544c9733f3e20e"
+  },
+  {
+    "index": 9,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սակ մարզեր\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[10]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "սակ մարզեր"
+    ],
+    "local_path": "data/raw/tableau/0-2/commands/0009_categorical-filter-by-index.json.gz",
+    "sha256": "d839a44674ebb83a50a88f8a80beb8365d0d2e8efeb58d3e35a8b5b3250e2ddc"
+  },
+  {
+    "index": 10,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սակ մարզեր\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[4]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "սակ մարզեր"
+    ],
+    "local_path": "data/raw/tableau/0-2/commands/0010_categorical-filter-by-index.json.gz",
+    "sha256": "91b54e8a1e8862d02f2d9311c8bed64aeaf77789191628f5c90f1ef2f756cecb"
+  }
+]

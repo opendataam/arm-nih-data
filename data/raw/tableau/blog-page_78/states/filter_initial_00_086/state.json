@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Վայոց Ձոր/Vayots Dzor",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_086/filter_commands/000.json",
-      "sha256": "dfdb08248e95f67203360c3576550d12998833329e5ed5bdbc03dbfb36cefa97"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Շագանակագեղձի/ Prostate",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_086/filter_commands/001.json",
-      "sha256": "cd9e61b0241efbd86361591c9395e9c66277aacab5c067809952325c1edd73ca"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Վայոց Ձոր/Vayots Dzor"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Շագանակագեղձի/ Prostate"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 94,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0094_categorical-filter-by-index.json.gz",
+      "sha256": "4f1850308c34eb323e8a089e1e470325b9e44d8f0d2b62a743f9390d2170b51f"
+    }
+  ],
+  "command_index": 94
 }

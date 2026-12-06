@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Երևան/ Yerevan",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_044/filter_commands/000.json",
-      "sha256": "e4e1a2cd2b41c3b0ed4399fec6f29fd77c1bc35bdeec7ee0870c62dd815b3557"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Վահանագեղձի/  Thyroid gland",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_044/filter_commands/001.json",
-      "sha256": "2ace7e4879bf405b016e1cd634c27c286e5ea1559becb6f842765c488e61ebcd"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Երևան/ Yerevan"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Վահանագեղձի/  Thyroid gland"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 47,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0047_categorical-filter-by-index.json.gz",
+      "sha256": "9193c4c842e023456a7e3bce2db335bc44e8140f0b9cd903dd3edd79ce8de6db"
+    }
+  ],
+  "command_index": 47
 }

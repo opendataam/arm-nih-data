@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Լոռի/ Lori",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_046/filter_commands/000.json",
-      "sha256": "7c60e80deed0cf5fbff3248283651228f0ecff8492af8b331f079c33b32b981d"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Արգանդի վզիկի/ Cervix",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_046/filter_commands/001.json",
-      "sha256": "2e11e6940533db6f5cd498a3d2cf578ee7e7f9bb75e83841d7da8381658a0c4b"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Լոռի/ Lori"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Արգանդի վզիկի/ Cervix"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 50,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0050_categorical-filter-by-index.json.gz",
+      "sha256": "c8ccdfba6798c9f4164eb167658bfbe9af27a802ba0db6d8e77209afe590e719"
+    }
+  ],
+  "command_index": 50
 }

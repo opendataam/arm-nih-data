@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Տավուշ/ Tavush",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_095/filter_commands/000.json",
-      "sha256": "aa2b66e49493c731ba8f35b851c6a0840baa8f3e52845cabc9b59d2b3891fbc4"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Շագանակագեղձի/ Prostate",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_095/filter_commands/001.json",
-      "sha256": "e324b5fa3234df4135e589adaf599dd31c58e5cdef6178a2489ee52f0676211f"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Տավուշ/ Tavush"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Շագանակագեղձի/ Prostate"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 104,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0104_categorical-filter-by-index.json.gz",
+      "sha256": "d17c45c55f8205c6d188dea5107b7717b0a9e27f7cbc52bc361e67795531df17"
+    }
+  ],
+  "command_index": 104
 }

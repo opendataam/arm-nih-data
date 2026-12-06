@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Լոռի/ Lori",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_049/filter_commands/000.json",
-      "sha256": "d22e6f580642e218e2754a58e14e95e4e55c3cf0803963eafb49bf9e9cd9f69f"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Միզապարկի/ Bladder",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_049/filter_commands/001.json",
-      "sha256": "7952a3a4bbaa817fa2ed9a19efb1f69e8822b802376d75b416a0677b1917d636"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Լոռի/ Lori"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Միզապարկի/ Bladder"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 53,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0053_categorical-filter-by-index.json.gz",
+      "sha256": "b17b1111a59ef81b5f937c777084f50b94574271af99f631b71f2a684888a0b3"
+    }
+  ],
+  "command_index": 53
 }

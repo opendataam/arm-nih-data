@@ -1,0 +1,11 @@
+{"format":2,"worksheet":"2021 (2)","columns":["Արժեք-value","Արժեք-alias","Կյանքում առաջին անգամ-alias","Մարզ-value","Մարզ-alias","Տեսակ-alias","SUM(Ընդամենը)-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"alias"],[2,"value"],[2,"alias"],[3,"alias"],[4,"alias"]],"fields":[{"key":"Արժեք","caption":"Արժեք","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]","role":"dimension","data_type":"cstring"},{"key":"Կյանքում առաջին անգամ","caption":"Կյանքում առաջին անգամ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Կյանքում առաջին անգամ:ok]","role":"dimension","data_type":"real"},{"key":"Մարզ","caption":"Մարզ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]","role":"dimension","data_type":"cstring"},{"key":"Տեսակ","caption":"Տեսակ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]","role":"dimension","data_type":"cstring"},{"key":"SUM(Ընդամենը)","caption":"SUM(Ընդամենը)","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[sum:Ընդամենը:qk]","role":"measure","data_type":"real"}],"panes":[{"rows":9,"columns":[0,1,2,3,4,5,6],"x_fields":["[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]"],"y_fields":[]}],"row_pane":[0,0,0,0,0,0,0,0,0],"data":[
+["հ. ա/ r. v.","հ. ա/ r. v.",9.07860420586973,"Շիրակ/ Shirak","Շիրակ/ Shirak","Վահանագեղձի/  Thyroid gland",98.2],
+["հ. ա/ r. v.","հ. ա/ r. v.",20.63319137697666,"Շիրակ/ Shirak","Շիրակ/ Shirak","Ստամոքսի/ Stomach",107.3],
+["հ. ա/ r. v.","հ. ա/ r. v.",37.55240830609752,"Շիրակ/ Shirak","Շիրակ/ Shirak","Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",189.4],
+["հ. ա/ r. v.","հ. ա/ r. v.",33.72885460269139,"Շիրակ/ Shirak","Շիրակ/ Shirak","Շագանակագեղձի/ Prostate",186.8],
+["հ. ա/ r. v.","հ. ա/ r. v.",17.331880756660393,"Շիրակ/ Shirak","Շիրակ/ Shirak","Միզապարկի/ Bladder",172.9],
+["հ. ա/ r. v.","հ. ա/ r. v.",35.07642534086032,"Շիրակ/ Shirak","Շիրակ/ Shirak","Հաստ աղիքի/  Colon",159.3],
+["հ. ա/ r. v.","հ. ա/ r. v.",41.679046581492855,"Շիրակ/ Shirak","Շիրակ/ Shirak","Կրծքագեղձի/ Breast",507.2],
+["հ. ա/ r. v.","հ. ա/ r. v.",12.628255722178373,"Շիրակ/ Shirak","Շիրակ/ Shirak","Արգանդի վզիկի/ Cervix",285],
+["հ. ա/ r. v.","հ. ա/ r. v.",25.99782113499059,"Շիրակ/ Shirak","Շիրակ/ Shirak","Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues",216.3]
+]}

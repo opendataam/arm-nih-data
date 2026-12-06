@@ -1,0 +1,989 @@
+[
+  {
+    "index": 0,
+    "command": "goto-sheet",
+    "purpose": "navigation",
+    "form": {
+      "windowId": "{980E02EF-6526-470A-897B-2E1F8C2D31BC}"
+    },
+    "dashboard_name": "Ծանոթագրություն",
+    "rendered_worksheets": [],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0000_goto-sheet.json.gz",
+    "sha256": "095694550e1883c7977d6569e900cc0b848f73aaa17bf0344747b11f2bead7d9"
+  },
+  {
+    "index": 1,
+    "command": "goto-sheet",
+    "purpose": "navigation",
+    "form": {
+      "windowId": "{E288948E-7935-48B4-A9C7-6D57608A9AB7}"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ ախտորոշումներ",
+    "rendered_worksheets": [
+      "Firsttime_Main table"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0001_goto-sheet.json.gz",
+    "sha256": "b16afbb343402123f0c91b574fe80e18a8e783e21c8c5d945b6d31f917145436"
+  },
+  {
+    "index": 2,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2020",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ ախտորոշումներ",
+    "rendered_worksheets": [
+      "Firsttime_Main table"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0002_set-parameter-value.json.gz",
+    "sha256": "803d6a1bc14636dd4a356172d98bc23b6bb4679c3464354e5f5478f28fcbee0a"
+  },
+  {
+    "index": 3,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2021",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ ախտորոշումներ",
+    "rendered_worksheets": [
+      "Firsttime_Main table"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0003_set-parameter-value.json.gz",
+    "sha256": "b15da34cb73dcf9fc2f09d78158640a2900bbc742fff210928be90da2beca702"
+  },
+  {
+    "index": 4,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2022",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ ախտորոշումներ",
+    "rendered_worksheets": [
+      "Firsttime_Main table"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0004_set-parameter-value.json.gz",
+    "sha256": "22777a0c9099175b17a23df3cc283cca8186744359edd4943e6ecdd9943dd4a0"
+  },
+  {
+    "index": 5,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2023",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ ախտորոշումներ",
+    "rendered_worksheets": [
+      "Firsttime_Main table"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0005_set-parameter-value.json.gz",
+    "sha256": "4c5d08f80c73533e682e22b62b447805311b24702b2aa051b2b1d56aa51c574e"
+  },
+  {
+    "index": 6,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2024",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ ախտորոշումներ",
+    "rendered_worksheets": [
+      "Firsttime_Main table"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0006_set-parameter-value.json.gz",
+    "sha256": "fe2d771529ec6b98b5bfc1268146e809f3dfe54acfce15a1584f2b13796115a1"
+  },
+  {
+    "index": 7,
+    "command": "set-parameter-value",
+    "purpose": "restore",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2025",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ ախտորոշումներ",
+    "rendered_worksheets": [
+      "Firsttime_Main table"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0007_set-parameter-value.json.gz",
+    "sha256": "28292a69c9b3997ae40cccd2b1e41131676d29bfe6fda2533f1b34d25c378a66"
+  },
+  {
+    "index": 8,
+    "command": "goto-sheet",
+    "purpose": "navigation",
+    "form": {
+      "windowId": "{40C2476C-41C6-4CDF-BF14-CB4D9A41DDDB}"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0008_goto-sheet.json.gz",
+    "sha256": "279f95bce9250945dea069d7109b3684bf6b7d1fc95f1a287789d90dd9f9df99"
+  },
+  {
+    "index": 9,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2020",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0009_set-parameter-value.json.gz",
+    "sha256": "1821d679f7cf7b2c6700a66d85c627d63718411a97b91781460e38497529787f"
+  },
+  {
+    "index": 10,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2021",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0010_set-parameter-value.json.gz",
+    "sha256": "5f58067358bb1980d48b0f7f14a6916ec674aac26f4aead59e2e088e93478309"
+  },
+  {
+    "index": 11,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2022",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0011_set-parameter-value.json.gz",
+    "sha256": "10b1dc9427cf582ee47d3f0f654406d215f55c5a227b57a28e9b2e94e4d25ecd"
+  },
+  {
+    "index": 12,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2023",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0012_set-parameter-value.json.gz",
+    "sha256": "6cd158b88e0505c572c9ad2fa395f29878436d6f4aeca208fb1c7718688877f3"
+  },
+  {
+    "index": 13,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2024",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0013_set-parameter-value.json.gz",
+    "sha256": "02714281e1f38c8fcea1e59e25fd0356c9c0481df6252ab3748e4691ed158340"
+  },
+  {
+    "index": 14,
+    "command": "set-parameter-value",
+    "purpose": "restore",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2025",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0014_set-parameter-value.json.gz",
+    "sha256": "6ebb29b3d4e4db3872ebed56a7f9a3109426b6f420ab1481db02ac9ff81b68ca"
+  },
+  {
+    "index": 15,
+    "command": "goto-sheet",
+    "purpose": "navigation",
+    "form": {
+      "windowId": "{C4B4A9FD-8D4E-416D-A126-63B38024702B}"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտներ",
+    "rendered_worksheets": [
+      "TOtal_CVD"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0015_goto-sheet.json.gz",
+    "sha256": "fac866a4a5472ce7d62aa69031edf47f644b8bc0f9a712eb80e229495f4de66b"
+  },
+  {
+    "index": 16,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2020",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտներ",
+    "rendered_worksheets": [
+      "TOtal_CVD"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0016_set-parameter-value.json.gz",
+    "sha256": "4dfa3b394c734ce07c920c9b6be69d0e0c74d868094ebd6c8a9426b174506ebf"
+  },
+  {
+    "index": 17,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2021",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտներ",
+    "rendered_worksheets": [
+      "TOtal_CVD"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0017_set-parameter-value.json.gz",
+    "sha256": "6067d6ebae1bf69063217839d8f87bf2268911b42b8672aa875a9a3f2e526b05"
+  },
+  {
+    "index": 18,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2022",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտներ",
+    "rendered_worksheets": [
+      "TOtal_CVD"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0018_set-parameter-value.json.gz",
+    "sha256": "0d8994ff5ed49ee6de35d3ae7e5747429e0ed8d5f06b9a0962fc05f27310380f"
+  },
+  {
+    "index": 19,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2023",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտներ",
+    "rendered_worksheets": [
+      "TOtal_CVD"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0019_set-parameter-value.json.gz",
+    "sha256": "ef293d6493a5bd2331665b082c0643b31bee8c56305dc7c7e47f60a4d07ff138"
+  },
+  {
+    "index": 20,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2024",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտներ",
+    "rendered_worksheets": [
+      "TOtal_CVD"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0020_set-parameter-value.json.gz",
+    "sha256": "2b8000d3186bd9cc54e551c6e2f0f2cf48f1ac6732e1b27d28a3cd6af4668063"
+  },
+  {
+    "index": 21,
+    "command": "set-parameter-value",
+    "purpose": "restore",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2025",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտներ",
+    "rendered_worksheets": [
+      "TOtal_CVD"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0021_set-parameter-value.json.gz",
+    "sha256": "288174ac9488cd6c72aa3cfff6a1ffa9d17b9d738e068881d5d5c16efa39d853"
+  },
+  {
+    "index": 22,
+    "command": "goto-sheet",
+    "purpose": "navigation",
+    "form": {
+      "windowId": "{3B65E908-D6BF-436C-9C1D-42EC3B2C09DD}"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+    "rendered_worksheets": [
+      "agexdisease",
+      "cure icon",
+      "cure icon (2)",
+      "cure icon (3)",
+      "cure_date",
+      "cure_date -1",
+      "cure_date -2",
+      "cure_diff",
+      "cure_diff -1",
+      "cure_diff -2",
+      "cure_map",
+      "cure_patients",
+      "cure_patients -1",
+      "cure_patients -2"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0022_goto-sheet.json.gz",
+    "sha256": "bfca870e53b9d9c8a7865ac5e1efc10a69ec10d4788f4e602bf51e7f9505d61e"
+  },
+  {
+    "index": 23,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2020",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+    "rendered_worksheets": [
+      "agexdisease",
+      "cure_date",
+      "cure_date -1",
+      "cure_date -2",
+      "cure_diff",
+      "cure_diff -1",
+      "cure_diff -2",
+      "cure_map",
+      "cure_patients",
+      "cure_patients -1",
+      "cure_patients -2"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0023_set-parameter-value.json.gz",
+    "sha256": "8876221414aabe7ee5960b5e219b74e03c1e90d1119ad0bf5405b7d9c9d50b11"
+  },
+  {
+    "index": 24,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2021",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+    "rendered_worksheets": [
+      "agexdisease",
+      "cure_date",
+      "cure_date -1",
+      "cure_diff",
+      "cure_map",
+      "cure_patients",
+      "cure_patients -1"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0024_set-parameter-value.json.gz",
+    "sha256": "68820d04da5c0cd9acdb1c9770edeb45185d8ceb68bd0ebd5a676b58e39a09f0"
+  },
+  {
+    "index": 25,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2022",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+    "rendered_worksheets": [
+      "agexdisease",
+      "cure_date",
+      "cure_date -1",
+      "cure_date -2",
+      "cure_diff",
+      "cure_diff -1",
+      "cure_diff -2",
+      "cure_map",
+      "cure_patients",
+      "cure_patients -1",
+      "cure_patients -2"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0025_set-parameter-value.json.gz",
+    "sha256": "a3ed44edd734eb1e73e59fc418464ca284243197538d1273ee99e19d51556ab0"
+  },
+  {
+    "index": 26,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2023",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+    "rendered_worksheets": [
+      "agexdisease",
+      "cure_date",
+      "cure_date -1",
+      "cure_date -2",
+      "cure_diff",
+      "cure_diff -1",
+      "cure_diff -2",
+      "cure_map",
+      "cure_patients",
+      "cure_patients -1",
+      "cure_patients -2"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0026_set-parameter-value.json.gz",
+    "sha256": "169a3006746c689e0a4cac6e3488eb07bd0f9e48aeb98e72dd4f2ffb4669ce60"
+  },
+  {
+    "index": 27,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2024",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+    "rendered_worksheets": [
+      "agexdisease",
+      "cure_date",
+      "cure_date -1",
+      "cure_date -2",
+      "cure_diff",
+      "cure_diff -1",
+      "cure_diff -2",
+      "cure_map",
+      "cure_patients",
+      "cure_patients -1",
+      "cure_patients -2"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0027_set-parameter-value.json.gz",
+    "sha256": "b9d6aecb06a4e6351719ba3305439d475a84ce2de52ce45bfecb0fa2123072ef"
+  },
+  {
+    "index": 28,
+    "command": "set-parameter-value",
+    "purpose": "restore",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2025",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+    "rendered_worksheets": [
+      "agexdisease",
+      "cure_date",
+      "cure_date -1",
+      "cure_date -2",
+      "cure_diff",
+      "cure_diff -1",
+      "cure_diff -2",
+      "cure_map",
+      "cure_patients",
+      "cure_patients -1",
+      "cure_patients -2"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0028_set-parameter-value.json.gz",
+    "sha256": "b31616319e3dc4d966d1ed8c6e4d38a70fc0a9021c9cd3b90a4affff0b83888d"
+  },
+  {
+    "index": 29,
+    "command": "goto-sheet",
+    "purpose": "navigation",
+    "form": {
+      "windowId": "{255B095A-57F4-4161-948A-DA0C6342FE00}"
+    },
+    "dashboard_name": "Մահացություններ",
+    "rendered_worksheets": [
+      "deathstotal"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0029_goto-sheet.json.gz",
+    "sha256": "8ec493861b4f68351151d756f4e3ea22c7c2c9d37798be9269192cae7ac2af31"
+  },
+  {
+    "index": 30,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2020",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Մահացություններ",
+    "rendered_worksheets": [
+      "deathstotal"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0030_set-parameter-value.json.gz",
+    "sha256": "e72c7391ec45c58f3a623d7945c5e4ad16e02044163b07261570b18be76375cb"
+  },
+  {
+    "index": 31,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2021",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Մահացություններ",
+    "rendered_worksheets": [
+      "deathstotal"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0031_set-parameter-value.json.gz",
+    "sha256": "4b75e5e94a4b19c2d4c61e4c7f0cde1995da183d8f1af5ea47031f1ecd487871"
+  },
+  {
+    "index": 32,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2022",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Մահացություններ",
+    "rendered_worksheets": [
+      "deathstotal"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0032_set-parameter-value.json.gz",
+    "sha256": "4f713fd1f9d21ea673a2cd5de434a8e627e3639774b8fa2720c5163601efdef3"
+  },
+  {
+    "index": 33,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2023",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Մահացություններ",
+    "rendered_worksheets": [
+      "deathstotal"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0033_set-parameter-value.json.gz",
+    "sha256": "e473dc425e22572f3af78f01139d039668147c88bd21a1dc8696676f031656e9"
+  },
+  {
+    "index": 34,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2024",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Մահացություններ",
+    "rendered_worksheets": [
+      "deathstotal"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0034_set-parameter-value.json.gz",
+    "sha256": "9ebdeece348c60f00992ef8553097e63a089556255c61776c373c98f409a2192"
+  },
+  {
+    "index": 35,
+    "command": "set-parameter-value",
+    "purpose": "restore",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2025",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Մահացություններ",
+    "rendered_worksheets": [
+      "deathstotal"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0035_set-parameter-value.json.gz",
+    "sha256": "f81bbded5070fdccf6ddde74a8f2c12e2cfe52ee1d440dc984ea50da324af43a"
+  },
+  {
+    "index": 36,
+    "command": "goto-sheet",
+    "purpose": "navigation",
+    "form": {
+      "windowId": "{B8E6C13A-0A03-4647-B8A9-B046687C95B3}"
+    },
+    "dashboard_name": "Մահացությունների վերլուծություն",
+    "rendered_worksheets": [
+      "deathage",
+      "deaths_years",
+      "deathstable"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0036_goto-sheet.json.gz",
+    "sha256": "511b00df04e5a294a94124c573a70f4db8157d78fe0d552bb23f127cfefe7055"
+  },
+  {
+    "index": 37,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2020",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Մահացությունների վերլուծություն",
+    "rendered_worksheets": [
+      "deathage",
+      "deathstable"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0037_set-parameter-value.json.gz",
+    "sha256": "d4e2e17b14203099cd7f6aae7300c0488011e7592d732df014e7f7f5c9066058"
+  },
+  {
+    "index": 38,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2021",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Մահացությունների վերլուծություն",
+    "rendered_worksheets": [
+      "deathage",
+      "deathstable"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0038_set-parameter-value.json.gz",
+    "sha256": "fc509c56136e55a61760448762df1210028dfea1fd6228e4fd3e4645a7c8df5f"
+  },
+  {
+    "index": 39,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2022",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Մահացությունների վերլուծություն",
+    "rendered_worksheets": [
+      "deathage",
+      "deathstable"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0039_set-parameter-value.json.gz",
+    "sha256": "a3759f0100f55ad204971c0cff61621c880730cb8e0afe96be8de56001e6a411"
+  },
+  {
+    "index": 40,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2023",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Մահացությունների վերլուծություն",
+    "rendered_worksheets": [
+      "deathage",
+      "deathstable"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0040_set-parameter-value.json.gz",
+    "sha256": "7d60eb884f59e13932ee176e1ea88dec337a040ff60670b886217721709ebac4"
+  },
+  {
+    "index": 41,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2024",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Մահացությունների վերլուծություն",
+    "rendered_worksheets": [
+      "deathage",
+      "deathstable"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0041_set-parameter-value.json.gz",
+    "sha256": "322f39cf9335a9c7a55de6455c2b94e3e5dddda2c71edcf64f1c0a91214eba2d"
+  },
+  {
+    "index": 42,
+    "command": "set-parameter-value",
+    "purpose": "restore",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2025",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Մահացությունների վերլուծություն",
+    "rendered_worksheets": [
+      "deathage",
+      "deathstable"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0042_set-parameter-value.json.gz",
+    "sha256": "86e2c2d11a8ab59f527e9446bf935cc30c0268c4ddb6630f943d65da289858a3"
+  },
+  {
+    "index": 43,
+    "command": "goto-sheet",
+    "purpose": "navigation",
+    "form": {
+      "windowId": "{E39B7A6F-A0F5-4F50-8939-1B5E263645F2}"
+    },
+    "dashboard_name": "Հոսպիտալացումներ",
+    "rendered_worksheets": [
+      "Hospit_maintable"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0043_goto-sheet.json.gz",
+    "sha256": "7f0e62f861bdea5f40a653162bb63a2e4adb81dfbec6c9c83fdc279929bbee8d"
+  },
+  {
+    "index": 44,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2020",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Հոսպիտալացումներ",
+    "rendered_worksheets": [
+      "Hospit_maintable"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0044_set-parameter-value.json.gz",
+    "sha256": "5d5ebbcf4c63137067fccca2fd9f91b28161a9544aba55cd9ece0c671d91f81e"
+  },
+  {
+    "index": 45,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2021",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Հոսպիտալացումներ",
+    "rendered_worksheets": [
+      "Hospit_maintable"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0045_set-parameter-value.json.gz",
+    "sha256": "e2d087825dd8fb5219c2e55fd9f49632b452aad9799d7e5d261843ee5748ecf8"
+  },
+  {
+    "index": 46,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2022",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Հոսպիտալացումներ",
+    "rendered_worksheets": [
+      "Hospit_maintable"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0046_set-parameter-value.json.gz",
+    "sha256": "bf11e14f9460a1c8e48fe5dc7a71e5d5584ab7641fcbf887baf71f883352548d"
+  },
+  {
+    "index": 47,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2023",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Հոսպիտալացումներ",
+    "rendered_worksheets": [
+      "Hospit_maintable"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0047_set-parameter-value.json.gz",
+    "sha256": "4f4054deea75010590e2ab0320d77fb3efd6a183ebd98898edde6ba45fce7b31"
+  },
+  {
+    "index": 48,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2024",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Հոսպիտալացումներ",
+    "rendered_worksheets": [
+      "Hospit_maintable"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0048_set-parameter-value.json.gz",
+    "sha256": "2528d05e0468b55aef0e9786dcdd153be1716abab0c2f9092f9544ba33752184"
+  },
+  {
+    "index": 49,
+    "command": "set-parameter-value",
+    "purpose": "restore",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2025",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Հոսպիտալացումներ",
+    "rendered_worksheets": [
+      "Hospit_maintable"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0049_set-parameter-value.json.gz",
+    "sha256": "5fa841a383f66b683ebc93d6f08710dcf2fee0737087fcb39ac527fce87dc6ea"
+  },
+  {
+    "index": 50,
+    "command": "goto-sheet",
+    "purpose": "navigation",
+    "form": {
+      "windowId": "{E5B2096B-D033-4246-90CC-3B8E7FFF4E1E}"
+    },
+    "dashboard_name": "Հոսպիտալացման վերլուծություն",
+    "rendered_worksheets": [
+      "hospit_by year",
+      "hospit_deathvscure",
+      "hospit_map"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0050_goto-sheet.json.gz",
+    "sha256": "89492a509fc5bc9e6c58202abcf8b03eb8b4760bf1b6b1d674b41c958664827e"
+  },
+  {
+    "index": 51,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2020",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Հոսպիտալացման վերլուծություն",
+    "rendered_worksheets": [
+      "hospit_deathvscure",
+      "hospit_map"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0051_set-parameter-value.json.gz",
+    "sha256": "f9f31dcb2bca9c5e2935c39720762f07e75e427b0239bcb51b43bb9bf7ffb37d"
+  },
+  {
+    "index": 52,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2021",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Հոսպիտալացման վերլուծություն",
+    "rendered_worksheets": [
+      "hospit_deathvscure",
+      "hospit_map"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0052_set-parameter-value.json.gz",
+    "sha256": "b3268e481c52f6de4a43c643b6282c6bca5b895318b781300a092946f76f6c39"
+  },
+  {
+    "index": 53,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2022",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Հոսպիտալացման վերլուծություն",
+    "rendered_worksheets": [
+      "hospit_by year",
+      "hospit_deathvscure",
+      "hospit_map"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0053_set-parameter-value.json.gz",
+    "sha256": "280f1cbaeb0ff1094c869754c3e645c8ce89fa2b4323c31cefd381f8f8d1869a"
+  },
+  {
+    "index": 54,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2023",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Հոսպիտալացման վերլուծություն",
+    "rendered_worksheets": [
+      "hospit_deathvscure",
+      "hospit_map"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0054_set-parameter-value.json.gz",
+    "sha256": "e73ca8b553510bac93a2bf7f7a20201f9d757079e83942f1d3c11aa540c9c78c"
+  },
+  {
+    "index": 55,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2024",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Հոսպիտալացման վերլուծություն",
+    "rendered_worksheets": [
+      "hospit_deathvscure",
+      "hospit_map"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0055_set-parameter-value.json.gz",
+    "sha256": "8510961341ae5322d66f49e0014e8ec55422be351220740376434626454d06ba"
+  },
+  {
+    "index": 56,
+    "command": "set-parameter-value",
+    "purpose": "restore",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2025",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Հոսպիտալացման վերլուծություն",
+    "rendered_worksheets": [
+      "hospit_by year",
+      "hospit_deathvscure",
+      "hospit_map"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0056_set-parameter-value.json.gz",
+    "sha256": "2d50b0fa2afa17db58a81e0b98bf7bc58121ba438c40a62660b99ec76d9ce0fd"
+  }
+]

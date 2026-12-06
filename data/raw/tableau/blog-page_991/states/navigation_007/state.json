@@ -5,9 +5,13 @@
   "parent_state_id": null,
   "worksheet_count": 3,
   "row_count": 1247,
-  "commands": [],
-  "command": {
-    "local_path": "data/raw/tableau/blog-page_991/states/navigation_007/command.json",
-    "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
-  }
+  "missing_worksheets": [],
+  "commands": [
+    {
+      "index": 36,
+      "command": "goto-sheet",
+      "local_path": "data/raw/tableau/blog-page_991/commands/0036_goto-sheet.json.gz",
+      "sha256": "511b00df04e5a294a94124c573a70f4db8157d78fe0d552bb23f127cfefe7055"
+    }
+  ]
 }

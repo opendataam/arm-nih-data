@@ -16,7 +16,7 @@ Languages of the consolidated database.
 
 ### `meta_snapshot` (table, 15 rows)
 
-Collection metadata and checksums for the raw Tableau bootstrap snapshot of each source.
+Collection metadata and checksums for the raw Tableau responses of each source: the bootstrap response and the ordered log of command responses.
 
 | column | type | description |
 |---|---|---|
@@ -26,10 +26,15 @@ Collection metadata and checksums for the raw Tableau bootstrap snapshot of each
 | `config_sha256` | VARCHAR |  |
 | `bootstrap_path` | VARCHAR |  |
 | `bootstrap_sha256` | VARCHAR |  |
+| `commands_path` | VARCHAR | Ordered log of the navigation, filter, parameter and restore commands; every response is stored next to it and checksummed. |
+| `commands_sha256` | VARCHAR |  |
 | `response_headers_json` | VARCHAR |  |
 | `state_count` | INTEGER |  |
 | `worksheet_count` | INTEGER |  |
 | `row_count` | INTEGER |  |
+| `cell_count` | INTEGER |  |
+| `command_count` | INTEGER |  |
+| `skipped_combination_count` | INTEGER | Filter combinations that the server did not accept as requested; they are listed in discovery.json and have no state. |
 
 ### `meta_source` (table, 15 rows)
 
@@ -52,9 +57,9 @@ The 15 Blogger pages linked from the NIH Health Analytics Center section, with t
 | `page_sha256` | VARCHAR |  |
 | `fetched_at` | TIMESTAMP WITH TIME ZONE |  |
 
-### `meta_state` (table, 237 rows)
+### `meta_state` (table, 297 rows)
 
-Initial, navigated and individual filter-value states. selection_json records the exact filter combination; no state is silently treated as another.
+Initial, navigated, filter-value and parameter-value states. selection_json records the exact filter combination or parameter value; no state is silently treated as another.
 
 | column | type | description |
 |---|---|---|
@@ -62,11 +67,11 @@ Initial, navigated and individual filter-value states. selection_json records th
 | `state_id` | VARCHAR |  |
 | `workbook_id` | VARCHAR |  |
 | `parent_state_id` | VARCHAR |  |
-| `extraction_method` | VARCHAR | initial \| navigation \| filter_value. |
+| `extraction_method` | VARCHAR | initial \| navigation \| filter_value \| parameter_value. |
 | `dashboard_hy` | VARCHAR |  |
 | `dashboard_en` | VARCHAR |  |
 | `dashboard_ru` | VARCHAR |  |
-| `target_worksheet_name` | VARCHAR |  |
+| `target_worksheet_name` | VARCHAR | Worksheet whose quick filter was changed. The state keeps every worksheet that the change re-rendered with different data; NULL for other states. |
 | `selection_json` | VARCHAR |  |
 | `worksheet_count` | INTEGER |  |
 | `row_count` | INTEGER |  |
@@ -97,36 +102,40 @@ Logical worksheets within a canonical Tableau workbook.
 | `name_en` | VARCHAR |  |
 | `name_ru` | VARCHAR |  |
 
-### `meta_worksheet_snapshot` (table, 389 rows)
+### `meta_worksheet_snapshot` (table, 832 rows)
 
-A worksheet in one dashboard state, with its normalized JSON snapshot, schema, checksum and filter definitions.
+A worksheet in one dashboard state, with its normalized JSON snapshot, schema, checksum, filter definitions and parameter context.
 
 | column | type | description |
 |---|---|---|
 | `source_id` | VARCHAR |  |
 | `state_id` | VARCHAR |  |
-| `worksheet_index` | INTEGER |  |
+| `worksheet_index` | INTEGER | Position of the worksheet among the worksheets of its dashboard, ordered by name; the same in every state of that dashboard. |
 | `worksheet_id` | VARCHAR |  |
-| `row_count` | INTEGER |  |
+| `row_count` | INTEGER | Marks of the worksheet, summed over its panes. |
 | `column_count` | INTEGER |  |
+| `pane_count` | INTEGER | Tableau panes of the worksheet. Each pane has its own marks and its own subset of the columns. |
+| `cell_count` | INTEGER | Cells that exist in the source: for every pane, its marks times its columns. |
 | `columns_json` | VARCHAR |  |
 | `local_path` | VARCHAR |  |
 | `sha256` | VARCHAR |  |
 | `filters_json` | VARCHAR |  |
+| `parameters_json` | VARCHAR | Dashboard parameters that this worksheet depends on, with the value in effect for this snapshot; empty when no collected parameter changes the worksheet. |
 
 ## Dimensions
 
-### `dim_field` (table, 429 rows)
+### `dim_field` (table, 451 rows)
 
-Tableau value/alias field pairs. field_key retains duplicate-field disambiguation; captions are translated without discarding the raw identifier.
+Tableau fields of a workbook, identified by caption and full field name. Fields that share a caption but differ in data source or aggregation stay separate; captions are translated without discarding the raw identifier.
 
 | column | type | description |
 |---|---|---|
 | `field_id` | VARCHAR |  |
 | `workbook_id` | VARCHAR |  |
-| `field_key` | VARCHAR |  |
 | `field_caption` | VARCHAR |  |
 | `full_field_name` | VARCHAR |  |
+| `field_role` | VARCHAR | dimension \| measure, as declared by Tableau. |
+| `data_type` | VARCHAR | Tableau data type of the field values: integer \| real \| cstring \| boolean \| date \| datetime. |
 | `label_hy` | VARCHAR |  |
 | `label_en` | VARCHAR |  |
 | `label_ru` | VARCHAR |  |
@@ -145,9 +154,9 @@ Armenia and its 10 provinces plus Yerevan, with ISO 3166-2:AM codes where applic
 
 ## Lossless source cells
 
-### `raw_tableau_cell` (table, 68,292 rows)
+### `raw_tableau_cell` (table, 167,414 rows)
 
-Lossless typed dump of every normalized Tableau worksheet cell. row_num and col_num are zero-based; raw JSON and source checksums remain available.
+Lossless typed dump of every Tableau worksheet cell. A row is one mark of one pane; columns that a pane does not have are not cells. row_num and col_num are zero-based positions in the worksheet JSON snapshot.
 
 | column | type | description |
 |---|---|---|
@@ -156,16 +165,17 @@ Lossless typed dump of every normalized Tableau worksheet cell. row_num and col_
 | `worksheet_index` | INTEGER |  |
 | `row_num` | INTEGER |  |
 | `col_num` | INTEGER |  |
+| `pane_index` | INTEGER | Zero-based Tableau pane of the mark. |
 | `field_id` | VARCHAR |  |
 | `representation` | VARCHAR |  |
 | `value_text` | VARCHAR |  |
 | `value_number` | DOUBLE |  |
 | `value_bool` | BOOLEAN |  |
-| `is_null` | BOOLEAN |  |
+| `is_null` | BOOLEAN | TRUE when Tableau published the null marker for this cell. |
 
 ## Normalized observations
 
-### `observation` (table, 41,751 rows)
+### `observation` (table, 103,966 rows)
 
 Long-format field observations with Tableau value and formatted alias combined. Values and aggregations are not rescaled or recalculated.
 
@@ -174,10 +184,11 @@ Long-format field observations with Tableau value and formatted alias combined. 
 | `source_id` | VARCHAR |  |
 | `state_id` | VARCHAR |  |
 | `worksheet_index` | INTEGER |  |
-| `row_num` | INTEGER |  |
-| `field_key` | VARCHAR |  |
+| `row_num` | INTEGER | Zero-based mark of the worksheet snapshot. Fields with the same row_num belong to the same mark, so they can be joined safely. |
+| `pane_index` | INTEGER | Zero-based Tableau pane of the mark. Different panes of a worksheet hold different measures or layers and are never aligned by position. |
+| `field_key` | VARCHAR | Field caption, extended with the full field name when two fields of the worksheet share a caption. |
 | `field_id` | VARCHAR |  |
-| `period_year` | INTEGER | Year detected in a year field or inherited from the filter state; NULL when no explicit year is published. |
+| `period_year` | INTEGER | Year detected in a year field of the mark or inherited from a year selected by a quick filter; NULL when no explicit year is published. A year chosen through a dashboard parameter is not propagated, see meta_worksheet_snapshot.parameters_json. |
 | `region_id` | VARCHAR | Canonical region for exact recognized region labels; NULL for every other value. |
 | `value_kind` | VARCHAR |  |
 | `value_text` | VARCHAR |  |
@@ -189,22 +200,25 @@ Long-format field observations with Tableau value and formatted alias combined. 
 
 ## Filter states
 
-### `state_filter` (table, 359 rows)
+### `state_filter` (table, 419 rows)
 
-One selected value per filter for a filter_value state. The raw value is preserved before translation.
+One selected value per quick filter of a filter_value state, or the parameter value of a parameter_value state.
 
 | column | type | description |
 |---|---|---|
 | `source_id` | VARCHAR |  |
 | `state_id` | VARCHAR |  |
 | `filter_seq` | INTEGER |  |
-| `column_hy` | VARCHAR |  |
+| `control` | VARCHAR | filter \| parameter. |
+| `column_name` | VARCHAR | Caption of the filter field or parameter exactly as published. |
+| `column_hy` | VARCHAR | column_name with normalized whitespace when it contains Armenian text, the key of its translation; NULL otherwise. |
 | `global_field_name` | VARCHAR |  |
-| `value_hy` | VARCHAR |  |
+| `value` | VARCHAR | Selected value exactly as published. |
+| `value_hy` | VARCHAR | value with normalized whitespace when it contains Armenian text, the key of its translation; NULL otherwise. |
 
 ## Translations
 
-### `translation` (table, 615 rows)
+### `translation` (table, 627 rows)
 
 Persistent Armenian-English-Russian translation memory. Machine translations are marked and are not represented as human-reviewed.
 
@@ -229,9 +243,9 @@ Armenian strings still lacking an English or Russian translation in the current 
 | `missing_en` | BOOLEAN |  |
 | `missing_ru` | BOOLEAN |  |
 
-### `qc_summary` (view, 10 rows)
+### `qc_summary` (view, 12 rows)
 
-Source cardinality, lossless-cell, filter-target, translation and observation checks.
+Source cardinality, lossless-cell, pane-alignment, filter-target, translation and observation checks.
 
 | column | type | description |
 |---|---|---|
@@ -241,9 +255,9 @@ Source cardinality, lossless-cell, filter-target, translation and observation ch
 
 ## Views
 
-### `v_default_observation` (view, 23,629 rows)
+### `v_default_observation` (view, 27,984 rows)
 
-Only the initially published and directly navigated dashboard states, excluding additional filter-value expansions.
+Only the initially published and directly navigated dashboard states, excluding additional filter-value and parameter-value expansions.
 
 | column | type | description |
 |---|---|---|
@@ -251,6 +265,7 @@ Only the initially published and directly navigated dashboard states, excluding 
 | `state_id` | VARCHAR |  |
 | `extraction_method` | VARCHAR |  |
 | `filter_json` | VARCHAR |  |
+| `parameter_json` | VARCHAR |  |
 | `workbook_id` | VARCHAR |  |
 | `workbook_name` | VARCHAR |  |
 | `source_title_hy` | VARCHAR |  |
@@ -263,8 +278,10 @@ Only the initially published and directly navigated dashboard states, excluding 
 | `worksheet_id` | VARCHAR |  |
 | `worksheet_name` | VARCHAR |  |
 | `row_num` | INTEGER |  |
+| `pane_index` | INTEGER |  |
 | `field_key` | VARCHAR |  |
 | `field_caption` | VARCHAR |  |
+| `field_role` | VARCHAR |  |
 | `field_label_hy` | VARCHAR |  |
 | `field_label_en` | VARCHAR |  |
 | `field_label_ru` | VARCHAR |  |
@@ -286,9 +303,9 @@ Only the initially published and directly navigated dashboard states, excluding 
 | `tableau_url` | VARCHAR |  |
 | `blog_url` | VARCHAR |  |
 
-### `v_filter_observation` (view, 18,122 rows)
+### `v_filter_observation` (view, 26,687 rows)
 
-Additional observations collected for every published filter value and their within-worksheet combinations.
+Additional observations collected for every published filter value and their within-worksheet combinations, for every worksheet that the filter changes.
 
 | column | type | description |
 |---|---|---|
@@ -296,6 +313,7 @@ Additional observations collected for every published filter value and their wit
 | `state_id` | VARCHAR |  |
 | `extraction_method` | VARCHAR |  |
 | `filter_json` | VARCHAR |  |
+| `parameter_json` | VARCHAR |  |
 | `workbook_id` | VARCHAR |  |
 | `workbook_name` | VARCHAR |  |
 | `source_title_hy` | VARCHAR |  |
@@ -308,8 +326,10 @@ Additional observations collected for every published filter value and their wit
 | `worksheet_id` | VARCHAR |  |
 | `worksheet_name` | VARCHAR |  |
 | `row_num` | INTEGER |  |
+| `pane_index` | INTEGER |  |
 | `field_key` | VARCHAR |  |
 | `field_caption` | VARCHAR |  |
+| `field_role` | VARCHAR |  |
 | `field_label_hy` | VARCHAR |  |
 | `field_label_en` | VARCHAR |  |
 | `field_label_ru` | VARCHAR |  |
@@ -331,16 +351,17 @@ Additional observations collected for every published filter value and their wit
 | `tableau_url` | VARCHAR |  |
 | `blog_url` | VARCHAR |  |
 
-### `v_observation` (view, 41,751 rows)
+### `v_observation` (view, 103,966 rows)
 
-All collected field observations with trilingual labels, year, region, exact filter state and source lineage.
+All collected field observations with trilingual labels, year, region, exact filter or parameter state and source lineage.
 
 | column | type | description |
 |---|---|---|
 | `source_id` | VARCHAR |  |
 | `state_id` | VARCHAR |  |
 | `extraction_method` | VARCHAR |  |
-| `filter_json` | VARCHAR |  |
+| `filter_json` | VARCHAR | Selection that defines the state: quick-filter values of a filter_value state or the parameter value of a parameter_value state. |
+| `parameter_json` | VARCHAR | Dashboard parameters that the worksheet depends on and their value in this snapshot, including the published default. |
 | `workbook_id` | VARCHAR |  |
 | `workbook_name` | VARCHAR |  |
 | `source_title_hy` | VARCHAR |  |
@@ -353,8 +374,58 @@ All collected field observations with trilingual labels, year, region, exact fil
 | `worksheet_id` | VARCHAR |  |
 | `worksheet_name` | VARCHAR |  |
 | `row_num` | INTEGER |  |
+| `pane_index` | INTEGER |  |
 | `field_key` | VARCHAR |  |
 | `field_caption` | VARCHAR |  |
+| `field_role` | VARCHAR |  |
+| `field_label_hy` | VARCHAR |  |
+| `field_label_en` | VARCHAR |  |
+| `field_label_ru` | VARCHAR |  |
+| `period_year` | INTEGER |  |
+| `region_id` | VARCHAR |  |
+| `region_hy` | VARCHAR |  |
+| `region_en` | VARCHAR |  |
+| `region_ru` | VARCHAR |  |
+| `value_kind` | VARCHAR |  |
+| `value_number` | DOUBLE |  |
+| `value_text` | VARCHAR |  |
+| `value_bool` | BOOLEAN |  |
+| `alias_text` | VARCHAR |  |
+| `text_raw` | VARCHAR |  |
+| `label_hy` | VARCHAR |  |
+| `label_en` | VARCHAR |  |
+| `label_ru` | VARCHAR |  |
+| `snapshot_file` | VARCHAR |  |
+| `tableau_url` | VARCHAR |  |
+| `blog_url` | VARCHAR |  |
+
+### `v_parameter_observation` (view, 49,295 rows)
+
+Additional observations collected for every other value of a dashboard list parameter, for every worksheet that the parameter changes.
+
+| column | type | description |
+|---|---|---|
+| `source_id` | VARCHAR |  |
+| `state_id` | VARCHAR |  |
+| `extraction_method` | VARCHAR |  |
+| `filter_json` | VARCHAR |  |
+| `parameter_json` | VARCHAR |  |
+| `workbook_id` | VARCHAR |  |
+| `workbook_name` | VARCHAR |  |
+| `source_title_hy` | VARCHAR |  |
+| `source_title_en` | VARCHAR |  |
+| `source_title_ru` | VARCHAR |  |
+| `dashboard_hy` | VARCHAR |  |
+| `dashboard_en` | VARCHAR |  |
+| `dashboard_ru` | VARCHAR |  |
+| `worksheet_index` | INTEGER |  |
+| `worksheet_id` | VARCHAR |  |
+| `worksheet_name` | VARCHAR |  |
+| `row_num` | INTEGER |  |
+| `pane_index` | INTEGER |  |
+| `field_key` | VARCHAR |  |
+| `field_caption` | VARCHAR |  |
+| `field_role` | VARCHAR |  |
 | `field_label_hy` | VARCHAR |  |
 | `field_label_en` | VARCHAR |  |
 | `field_label_ru` | VARCHAR |  |
@@ -400,19 +471,22 @@ Coverage and collection counts for each of the 15 NIH-linked dashboard pages.
 | `first_year` | INTEGER |  |
 | `last_year` | INTEGER |  |
 
-### `v_state_filter` (view, 359 rows)
+### `v_state_filter` (view, 419 rows)
 
-Filter combinations with English and Russian labels where translations are available.
+Filter combinations and parameter values with English and Russian labels where translations are available; values without Armenian text are shown as published.
 
 | column | type | description |
 |---|---|---|
 | `source_id` | VARCHAR |  |
 | `state_id` | VARCHAR |  |
 | `filter_seq` | INTEGER |  |
+| `control` | VARCHAR |  |
+| `column_name` | VARCHAR |  |
 | `column_hy` | VARCHAR |  |
 | `column_en` | VARCHAR |  |
 | `column_ru` | VARCHAR |  |
 | `global_field_name` | VARCHAR |  |
+| `value` | VARCHAR |  |
 | `value_hy` | VARCHAR |  |
 | `value_en` | VARCHAR |  |
 | `value_ru` | VARCHAR |  |

@@ -147,9 +147,17 @@ translation_d5852fd573693a94,"ԱԿԴՖ,Տուբ․ԿԿԽ","DPT, tuberculosis, MM
 translation_5e7fef8a8ee91129,Աթերոսկլերոզ,Atherosclerosis,Атеросклероз,model_translation,false
 translation_602a9b82d0991a51,Ամիս,Month,Месяц,model_translation,false
 translation_59f5e84c1f3fbb48,Այլ (33),Other (33),Другое (33),model_translation,false
+translation_43d4f05a4587719b,Այլ (57),Other (57),Другое (57),model_translation,false
+translation_cbe2e168cbfa1ba6,Այլ (59),Other (59),Другое (59),model_translation,false
+translation_b79316ed72985a1c,Այլ (60),Other (60),Другое (60),model_translation,false
 translation_e0174eb48181c2ba,Այլ (61),Other (61),Другое (61),model_translation,false
 translation_503a1f5c71cbd18d,Այլ (62),Other (62),Другое (62),model_translation,false
+translation_eaa76ffbc642c931,Այլ (63),Other (63),Другое (63),model_translation,false
+translation_f4f5d12d727bc8da,Այլ (64),Other (64),Другое (64),model_translation,false
+translation_6372ed26a025cf7d,Այլ (66),Other (66),Другое (66),model_translation,false
+translation_6bcbcb8e5d4a7bd9,Այլ (67),Other (67),Другое (67),model_translation,false
 translation_b5de7b7e2c9be7d0,Այլ երակների թրոմբոզ և խցանում,Other venous thrombosis and embolism,Тромбоз и эмболия других вен,model_translation,false
+translation_a1199e77d5f9f55a,Այլ տեղակայումներով երկրորդային չարորակ նորագոյացություններ,Secondary malignant neoplasms of other sites,Вторичные злокачественные новообразования других локализаций,model_translation,false
 translation_a2cfa4cb763034bb,Անհանգստացնող Քաշ,Low weight-for-height (wasting),Недостаточный вес по росту (истощение),model_translation,false
 translation_68c3c6af7d75fb35,Անհանգստացնող քաշ,Low weight-for-height (wasting),Недостаточный вес по росту (истощение),model_translation,false
 translation_c3cece6fae05d7a7,Անևրիզմիայի և շերտազատման այլ ձևեր,Other forms of aneurysm and dissection,Другие формы аневризмы и расслоения,model_translation,false
@@ -215,6 +223,7 @@ translation_8b442fde2f350f76,Երակների այլ ախտահարումներ,
 translation_938bdc958161367b,Երակների վարիկոզ լայնացում` այլ տեղակայումներով,Varicose veins at other sites,Варикозное расширение вен других локализаций,model_translation,false
 translation_a39a6875fae66a25,Երեւան,Yerevan,Ереван,model_translation,false
 translation_7842716a94a82dfd,Երիկամային տիպի գերճնշումային հիվանդություն,Hypertensive renal disease,Гипертензивная болезнь почек,model_translation,false
+translation_3b6fa53a5e58963f,"Երիկամների չարորակ նորագոյացություններ, բացի երիկամային ավազանից","Malignant neoplasms of the kidney, except renal pelvis","Злокачественные новообразования почки, кроме почечной лоханки",model_translation,false
 translation_c9822e03a3444fc6,Երկրորդային գերճնշում,Secondary hypertension,Вторичная гипертензия,model_translation,false
 translation_376a4b220438f91f,Երկփեղկ (միտրալ) փականի ռևմատիկ հիվանդություններ,Rheumatic mitral valve diseases,Ревматические болезни митрального клапана,model_translation,false
 translation_8dd4d9038112ea74,Երկփեղկ փականի ոչ ռևմատիկ ախտահարում,Nonrheumatic mitral valve disorders,Неревматическое поражение митрального клапана,model_translation,false
@@ -235,6 +244,7 @@ translation_d14698de098a6efa,Ընդամենը/Total,Total,Всего,model_trans
 translation_6340587c73464a64,Ընդհանուր ծնունդների թիվը/Total number of births,Total number of births,Общее число рождений,model_translation+source_alias_en,false
 translation_0140f6502ab7c212,Ընդ․,Total,Всего,model_translation,false
 translation_4ec99b7fd1304a2d,Ընտանեկ(2),Family medicine (2),Семейная медицина (2),model_translation,false
+translation_dbe1b35c1656ea06,Ընտրել տարին,Select year,Выбрать год,model_translation,false
 translation_8b7acec30b7557e4,Ըստ բուժման տեսակների հաշվետվություն,Report by treatment type,Отчёт по видам лечения,manual_override,true
 translation_d08ac4d63eebfdb4,Ըստ մարզերի,By region,По регионам,model_translation,false
 translation_eab8b83d21bdac01,ԹՔՕՀ,Chronic obstructive pulmonary disease,Хроническая обструктивная болезнь лёгких,model_translation,false
@@ -310,6 +320,7 @@ translation_705021c1545c3266,Հաստ աղիքի/ Colon,Colon,Толстая к�
 translation_d484b40f9ef22f75,Հավասարակշռված Անեմիա,Compensated anemia,Компенсированная анемия,model_translation,false
 translation_90c2fc76447d63c5,Հավասարակշռված անեմիա,Compensated anemia,Компенсированная анемия,model_translation,false
 translation_3a09f5aeb5627604,Հեմոգլոբինի մակարդակի որոշում,Determination of haemoglobin level,Определение уровня гемоглобина,model_translation,false
+translation_a2e555b1e766c946,Հեշտոցի չարորակ նորագոյացություններ,Malignant neoplasms of the vagina,Злокачественные новообразования влагалища,model_translation,false
 translation_752864134387ae48,Հիվանդացություն/ Incidence,Incidence,Заболеваемость,model_translation+source_alias_en,false
 translation_1e4cd963d92859c6,Հիվանդություն,Disease,Заболевание,model_translation,false
 translation_5d513f4226b81005,Հիվանդություններ,Diseases,Заболевания,model_translation,false
@@ -386,6 +397,7 @@ translation_fafc84042b6ae6c8,Ուղեղի արյունազեղում,Cerebral ha
 translation_c8aaef5dd0cf5d04,Ուղեղի ինֆարկտ,Cerebral infarction,Инфаркт головного мозга,model_translation,false
 translation_3feb7f4b722893a1,Ուղեղի ինֆարկտ չառաջացնող նախաուղեղային զարկերակների խցանում,Occlusion of precerebral arteries without cerebral infarction,Окклюзия прецеребральных артерий без инфаркта головного мозга,model_translation,false
 translation_3c90644a52a634b8,Ուղեղի ինֆարկտ չառաջացնող` նախաուղեղայյին և ուղեղային զարկերակների խցանում և նեղացում,Occlusion and stenosis of precerebral and cerebral arteries without cerebral infarction,Окклюзия и стеноз прецеребральных и церебральных артерий без инфаркта головного мозга,model_translation,false
+translation_37e6b6af4c3f704e,Ուղիղ աղիքի չարորակ նորագոյացություններ,Malignant neoplasms of the rectum,Злокачественные новообразования прямой кишки,model_translation,false
 translation_8468a04c0eea13c4,ՉՆ-դ (2),Malignant neoplasms (2),Злокачественные новообразования (2),manual_override,true
 translation_61ab79e27f09908b,Չարորակ նորագոյացությույնների վիճակագրական վերլուծություն,Statistical analysis of malignant neoplasms,Статистический анализ злокачественных новообразований,manual_override,true
 translation_fccf4d039587fd1d,Չարորակ նորագոյացություններ Malignant neoplasms,Malignant neoplasms,Злокачественные новообразования,manual_override,true
@@ -544,7 +556,6 @@ translation_75b9f96f87d32308,հ.ա.,Relative value,Относительное з
 translation_717219fcc860ae34,հ.ա./ r. v.,r. v.,Относительное значение,model_translation+source_alias_en,false
 translation_ad2355f06d18eb53,հ.ա./r.v.,r.v.,Относительное значение,model_translation+source_alias_en,false
 translation_b37f57bb81e5cde1,համակցված,Combined therapy,Комбинированная терапия,manual_override,true
-translation_7df60f241edf6cc9,համակցված կամ համալիր (բացի քիմիա-ճառա-գայթայինից),Combined or complex therapy (other than chemoradiotherapy),Комбинированная или комплексная терапия (кроме химиолучевой),model_translation,false
 translation_b31711b05cec4fee,հասակ տոկոս(2),Height percentage (2),Процент по росту (2),model_translation,false
 translation_29e86d98015b2537,հաստ աղիք,Colon,Толстая кишка,manual_override,true
 translation_9c90c406c41839ff,հիվանդություն,Disease,Заболевание,model_translation,false
@@ -612,5 +623,4 @@ translation_a074f6eb5529cb60,քաշ տ,Weight (t),Вес (т),model_translation,
 translation_e6d04eb780efa14e,քաշ տոկոս,Weight percentage,Процент по весу,model_translation,false
 translation_6ba30d25d3b9d130,քարտեզ,Map,Карта,model_translation,false
 translation_4e010d1b8466b58d,"քթի խոռոչներ, միջին ականջի հավելյալ ծոցեր",Nasal cavities and accessory sinuses of the middle ear,Полости носа и придаточные пазухи среднего уха,model_translation,false
-translation_e9e9cad04a4a6798,քիմիա-ճառագայ-թային,Chemoradiotherapy,Химиолучевая терапия,model_translation,false
 translation_ec83c5d1386f40e8,քիմիա-ճառագայթային,Chemoradiotherapy,Химиолучевая терапия,manual_override,true

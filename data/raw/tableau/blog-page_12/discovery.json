@@ -42,94 +42,102 @@
       "windowId": "{86DC1308-1D7B-4D48-8BB8-80B22554CA4C}"
     }
   ],
-  "parameters": [],
-  "filters": {
-    "3 ամյա ": [],
-    "Bnakan ach": [
-      {
-        "column": "Ընդ",
-        "ordinal": 25,
-        "values": [
-          "բ.ա.",
-          "հ.ա."
-        ],
-        "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[F3]",
-        "selection": [
-          "հ.ա."
-        ],
-        "selectionAlt": []
-      },
-      {
-        "column": "Տեսակ",
-        "ordinal": 88,
-        "values": [],
-        "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
-        "selection": [
-          "all"
-        ],
-        "selectionAlt": [
+  "dashboards": [
+    {
+      "state_id": "initial",
+      "dashboard_name": "Dashboard 2",
+      "worksheets": [
+        "3 ամյա ",
+        "Bnakan ach",
+        "Bnakan ach (2)",
+        "Mohers mortality"
+      ],
+      "missing_worksheets": [],
+      "filters": {
+        "Bnakan ach": [
           {
-            "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
-            "columnFullNames": [
-              "[Տեսակ]"
+            "column": "Ընդ",
+            "caption": "Արժեք",
+            "field_caption": "F3 Set",
+            "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[F3 Set]",
+            "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[F3]",
+            "column_count": 1,
+            "values": [
+              "բ.ա.",
+              "հ.ա."
             ],
-            "domainTables": []
+            "selection": [
+              "հ.ա."
+            ],
+            "all": false,
+            "exclude": false,
+            "mode": "radiolist",
+            "domain_type": "database",
+            "target_sheets": [
+              "Bnakan ach"
+            ]
+          },
+          {
+            "column": "Տեսակ",
+            "caption": "Տեսակ",
+            "field_caption": "Տեսակ",
+            "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+            "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+            "column_count": 1,
+            "values": [
+              "Կենդանի ծնվածների թվաքանակը*",
+              "Մահացածների թվաքանակը*",
+              "այդ թվում՝ մինչև 1 տարեկան երեխաներ**",
+              "Բնական աճ"
+            ],
+            "selection": [
+              "Կենդանի ծնվածների թվաքանակը*",
+              "Մահացածների թվաքանակը*",
+              "այդ թվում՝ մինչև 1 տարեկան երեխաներ**",
+              "Բնական աճ"
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "checklist",
+            "domain_type": "relevant",
+            "target_sheets": [
+              "Bnakan ach"
+            ]
           }
-        ]
-      }
-    ],
-    "Bnakan ach (2)": [
-      {
-        "column": "Տեսակ",
-        "ordinal": 0,
-        "values": [
-          "Կենդանի ծնվածների թվաքանակը*",
-          "Մահացածների թվաքանակը*",
-          "այդ թվում՝ մինչև 1 տարեկան երեխաներ**",
-          "Բնական աճ"
         ],
-        "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
-        "selection": [
-          "Կենդանի ծնվածների թվաքանակը*",
-          "Մահացածների թվաքանակը*",
-          "այդ թվում՝ մինչև 1 տարեկան երեխաներ**",
-          "Բնական աճ",
-          "all"
-        ],
-        "selectionAlt": [
+        "Bnakan ach (2)": [
           {
-            "fn": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
-            "columnFullNames": [
-              "[Տեսակ]"
+            "column": "Տեսակ",
+            "caption": "Տեսակ",
+            "field_caption": "Տեսակ",
+            "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+            "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+            "column_count": 1,
+            "values": [
+              "Կենդանի ծնվածների թվաքանակը*",
+              "Մահացածների թվաքանակը*",
+              "այդ թվում՝ մինչև 1 տարեկան երեխաներ**",
+              "Բնական աճ"
             ],
-            "domainTables": [
-              {
-                "isSelected": true,
-                "label": "Կենդանի ծնվածների թվաքանակը/  Number of live births "
-              }
+            "selection": [
+              "Կենդանի ծնվածների թվաքանակը*",
+              "Մահացածների թվաքանակը*",
+              "այդ թվում՝ մինչև 1 տարեկան երեխաներ**",
+              "Բնական աճ"
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "checklist",
+            "domain_type": "relevant",
+            "target_sheets": [
+              "Bnakan ach (2)"
             ]
           }
         ]
-      }
-    ],
-    "Mohers mortality": []
-  },
-  "visible_sheets": [
-    "Dashboard 2",
-    "Sheet 1",
-    "Sheet 2",
-    "Sheet 3",
-    "Sheet 4",
-    "mah map",
-    "sex mortlity",
-    "Cardiovascular diseases",
-    "Bnakan ach",
-    "Bnakan ach (2)",
-    "Mohers mortality",
-    "3 ամյա ",
-    "kesaryan",
-    "Տոկոս",
-    "Dashboard 3)"
+      },
+      "parameters": [],
+      "parameter_worksheets": {}
+    }
   ],
-  "workbook_last_published_at": "2026-08-20T13:33:35.748Z"
+  "skipped_combinations": []
 }

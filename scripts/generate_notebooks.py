@@ -1,6 +1,7 @@
 from pathlib import Path
 from textwrap import dedent
 
+import duckdb
 import nbformat as nbf
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -12,14 +13,14 @@ SOURCES = [
 TEXT = {
     "en": {
         "title": "Armenia NIH health analytics: DuckDB examples",
-        "intro": "This notebook uses the collected Tableau snapshot: 15 NIH-linked pages, 11 workbooks, 237 states, 68,292 raw cells and 41,751 observations. All queries run locally against `data/arm_nih_data.duckdb`.",
+        "intro": "This notebook uses the collected Tableau snapshot: {sources} NIH-linked pages, {workbooks} workbooks, {states} states, {cells} raw cells and {observations} observations. All queries run locally against `data/arm_nih_data.duckdb`.",
         "inventory": "## 1. Source inventory\n\nAll 15 topics and the 11 canonical workbooks. `worksheet_rows` counts collected source rows; `observations` counts normalized value/alias fields.",
         "analytical": "## 2. One analytical view\n\n`v_observation` combines source, dashboard state, worksheet, field, year, region, value and trilingual labels. `field_label_*` describes the measure/dimension; `label_*` translates a categorical value when one exists.",
-        "states": "## 3. Default and expanded states\n\nUse `v_default_observation` for initial/directly navigated dashboards and `v_filter_observation` for additional filter combinations. State counts below cover states with observations; empty navigation/note screens and one zero-row `Bnakan ach` absolute-value response remain in `meta_state`. The example below shows the old oncology workbook, where region and neoplasm filters were expanded as combinations.",
-        "demography": "## 4. Demographics: live births\n\nThe query joins the indicator label and the numeric measure within the same source row, avoiding reliance on Tableau column positions.",
+        "states": "## 3. Default and expanded states\n\nUse `v_default_observation` for initial/directly navigated dashboards, `v_filter_observation` for additional filter combinations and `v_parameter_observation` for the other values of a dashboard parameter. State counts below cover states with observations; empty navigation/note screens remain in `meta_state`. The filter example shows the old oncology workbook, where region and neoplasm filters were expanded as combinations. The parameter example shows the year selector of the new oncology workbook: `parameter_json` holds the selected year for the published default and for every other value.",
+        "demography": "## 4. Demographics: live births\n\nThe query joins the indicator label and the numeric measure within the same mark (`row_num`) of a worksheet, so values of different Tableau panes are never combined.",
         "diabetes": "## 5. Diabetes: prevalence by type\n\nAbsolute published values for type 1 and type 2 diabetes. No rates or percentages are recalculated.",
         "regional": "## 6. Regional resources: attached population\n\nEach filter state contributes one region to this chart. Latitude/longitude fields are deliberately excluded.",
-        "cvd": "## 7. Cardiovascular analysis: largest patient counts\n\nTop disease categories in the new CVD workbook. The plain patient-count field is selected, excluding percentage-of-total variants.",
+        "cvd": "## 7. Cardiovascular analysis: largest patient counts\n\nTop disease categories in the new CVD workbook. The plain patient-count field is selected, excluding percentage-of-total variants. This worksheet draws its marks in several panes — totals repeated on three axes, a split by sex, the leading region and age group — so the query takes the totals from pane 0 through `pane_index`.",
         "nutrition": "## 8. Child nutrition: stunting by region\n\nPublished counts from the 0–2 nutrition workbook. Cross-sectional records are not assigned an invented calendar year.",
         "topics": "## 9. Numeric examples for every topic\n\nFive numeric observations per source, excluding coordinates and year-only fields. These samples demonstrate one access pattern for all 15 topics; use `source_id`, `state_id`, `worksheet_name`, `field_key` and `filter_json` for precise subsetting.",
         "translation": "## 10. Trilingual terminology search\n\nThe translation memory distinguishes curated overrides, official Tableau aliases and model translations. Machine translations retain `reviewed=false`.",
@@ -34,14 +35,14 @@ TEXT = {
     },
     "ru": {
         "title": "Аналитика здравоохранения Армении NIH: примеры DuckDB",
-        "intro": "Тетрадь использует собранный снимок Tableau: 15 страниц по ссылкам NIH, 11 рабочих книг, 237 состояний, 68 292 исходные ячейки и 41 751 наблюдение. Все запросы выполняются локально к `data/arm_nih_data.duckdb`.",
+        "intro": "Тетрадь использует собранный снимок Tableau: страниц по ссылкам NIH — {sources}, рабочих книг — {workbooks}, состояний — {states}, исходных ячеек — {cells}, наблюдений — {observations}. Все запросы выполняются локально к `data/arm_nih_data.duckdb`.",
         "inventory": "## 1. Перечень источников\n\nВсе 15 тем и 11 канонических рабочих книг. `worksheet_rows` — число исходных строк, `observations` — число нормализованных полей value/alias.",
         "analytical": "## 2. Единое аналитическое представление\n\n`v_observation` объединяет источник, состояние панели, лист, поле, год, регион, значение и трёхъязычные подписи. `field_label_*` описывает показатель/измерение, а `label_*` переводит категориальное значение, если оно есть.",
-        "states": "## 3. Начальные и расширенные состояния\n\nИспользуйте `v_default_observation` для начальных/навигационных панелей и `v_filter_observation` для дополнительных комбинаций. Подсчёт ниже охватывает состояния с наблюдениями; пустые навигационные экраны/заметки и один нулевой ответ `Bnakan ach` для абсолютного значения остаются в `meta_state`. Пример — старая онкологическая книга с комбинациями региона и нозологии.",
-        "demography": "## 4. Демография: живорождённые\n\nЗапрос соединяет подпись показателя и числовую меру внутри одной исходной строки, не полагаясь на позицию столбца Tableau.",
+        "states": "## 3. Начальные и расширенные состояния\n\nИспользуйте `v_default_observation` для начальных/навигационных панелей, `v_filter_observation` для дополнительных комбинаций фильтров и `v_parameter_observation` для остальных значений параметра панели. Подсчёт ниже охватывает состояния с наблюдениями; пустые навигационные экраны/заметки остаются в `meta_state`. Пример с фильтрами — старая онкологическая книга с комбинациями региона и нозологии. Пример с параметром — селектор года новой онкологической книги: `parameter_json` содержит выбранный год и для опубликованного значения по умолчанию, и для каждого другого значения.",
+        "demography": "## 4. Демография: живорождённые\n\nЗапрос соединяет подпись показателя и числовую меру внутри одной отметки (`row_num`) листа, поэтому значения разных панелей Tableau не смешиваются.",
         "diabetes": "## 5. Диабет: распространённость по типам\n\nОпубликованные абсолютные значения для диабета 1 и 2 типов. Доли и проценты не пересчитываются.",
         "regional": "## 6. Региональные ресурсы: прикреплённое население\n\nКаждое filter-состояние даёт один регион. Поля широты и долготы исключены.",
-        "cvd": "## 7. Сердечно-сосудистые болезни: наибольшие числа пациентов\n\nОсновные категории болезней новой CVD-книги. Выбрано простое поле числа пациентов, без вариантов «процент от итога».",
+        "cvd": "## 7. Сердечно-сосудистые болезни: наибольшие числа пациентов\n\nОсновные категории болезней новой CVD-книги. Выбрано простое поле числа пациентов, без вариантов «процент от итога». Этот лист рисует отметки в нескольких панелях — итоги, повторённые на трёх осях, разбивка по полу, лидирующие регион и возрастная группа, — поэтому запрос берёт итоги из панели 0 через `pane_index`.",
         "nutrition": "## 8. Питание детей: задержка роста по регионам\n\nОпубликованные количества из книги о питании детей 0–2 лет. Поперечным записям не присваивается выдуманный календарный год.",
         "topics": "## 9. Числовые примеры для всех тем\n\nПо пять числовых наблюдений на источник, исключая координаты и поля, содержащие только год. Для точной выборки используйте `source_id`, `state_id`, `worksheet_name`, `field_key` и `filter_json`.",
         "translation": "## 10. Поиск по трёхъязычной терминологии\n\nПамять различает ручной словарь, официальные alias Tableau и модельные переводы. Машинный перевод имеет `reviewed=false`.",
@@ -56,14 +57,14 @@ TEXT = {
     },
     "hy": {
         "title": "Հայաստանի NIH առողջապահական վերլուծություն. DuckDB օրինակներ",
-        "intro": "Այս նոթբուքը օգտագործում է Tableau-ի հավաքագրված պատկերացուցանիշը՝ NIH-ի հղումով 15 էջ, 11 աշխատանքային գիրք, 237 վիճակ, 68 292 սկզբնական բջիջ և 41 751 դիտարկում։ Բոլոր հարցումները կատարվում են տեղային `data/arm_nih_data.duckdb` բազայի նկատմամբ։",
+        "intro": "Այս նոթբուքը օգտագործում է Tableau-ի հավաքագրված պատկերացուցանիշը՝ NIH-ի հղումով {sources} էջ, {workbooks} աշխատանքային գիրք, {states} վիճակ, {cells} սկզբնական բջիջ և {observations} դիտարկում։ Բոլոր հարցումները կատարվում են տեղային `data/arm_nih_data.duckdb` բազայի նկատմամբ։",
         "inventory": "## 1. Աղբյուրների ցանկ\n\nԲոլոր 15 թեմաները և 11 կանոնական աշխատանքային գրքերը։ `worksheet_rows`-ը սկզբնական տողերի քանակն է, `observations`-ը՝ նորմալացված value/alias դաշտերի քանակը։",
         "analytical": "## 2. Միասնական վերլուծական տեսարան\n\n`v_observation`-ը միացնում է աղբյուրը, վահանակի վիճակը, թերթը, դաշտը, տարին, մարզը, արժեքը և եռալեզու պիտակները։ `field_label_*`-ը նկարագրում է ցուցանիշը/չափումը, իսկ `label_*`-ը թարգմանում է կատեգորիական արժեքը, եթե այն առկա է։",
-        "states": "## 3. Սկզբնական և ընդլայնված վիճակներ\n\nՕգտագործեք `v_default_observation` սկզբնական/նավիգացիոն վահանակների և `v_filter_observation` լրացուցիչ զուգակցումների համար։ Ստորևի քանակները ներառում են դիտարկումներ ունեցող վիճակները, իսկ դատարկ նավիգացիոն էկրանները/նոթագրությունները և `Bnakan ach`-ի բացարձակ արժեքի մեկ դատարկ պատասխանը մնում են `meta_state`-ում։ Օրինակը հին օնկոլոգիական գիրքն է՝ մարզի և նոզոլոգիայի զուգակցումներով։",
-        "demography": "## 4. Ժողովրդագրություն. կենդանի ծնվածներ\n\nՀարցումը միացնում է ցուցանիշի պիտակը և թվային չափը նույն սկզբնական տողում՝ չհենվելով Tableau սյան դիրքի վրա։",
+        "states": "## 3. Սկզբնական և ընդլայնված վիճակներ\n\nՕգտագործեք `v_default_observation` սկզբնական/նավիգացիոն վահանակների, `v_filter_observation` ֆիլտրերի լրացուցիչ զուգակցումների և `v_parameter_observation` վահանակի պարամետրի մյուս արժեքների համար։ Ստորևի քանակները ներառում են դիտարկումներ ունեցող վիճակները, իսկ դատարկ նավիգացիոն էկրանները/նոթագրությունները մնում են `meta_state`-ում։ Ֆիլտրերի օրինակը հին օնկոլոգիական գիրքն է՝ մարզի և նոզոլոգիայի զուգակցումներով։ Պարամետրի օրինակը նոր օնկոլոգիական գրքի տարվա ընտրիչն է. `parameter_json`-ը պարունակում է ընտրված տարին թե՛ հրապարակված լռելյայն արժեքի, թե՛ յուրաքանչյուր այլ արժեքի համար։",
+        "demography": "## 4. Ժողովրդագրություն. կենդանի ծնվածներ\n\nՀարցումը միացնում է ցուցանիշի պիտակը և թվային չափը թերթի նույն նիշի (`row_num`) ներսում, ուստի Tableau-ի տարբեր պանելների արժեքները չեն խառնվում։",
         "diabetes": "## 5. Դիաբետ. տարածվածություն ըստ տիպի\n\n1 և 2 տիպի դիաբետի հրապարակված բացարձակ արժեքներ։ Տոկոսները չեն վերահաշվարկվում։",
         "regional": "## 6. Մարզային ռեսուրսներ. կցագրված բնակչություն\n\nՅուրաքանչյուր filter վիճակ տալիս է մեկ մարզ։ Լայնության և երկարության դաշտերը բացառված են։",
-        "cvd": "## 7. Սրտանոթային հիվանդություններ. պացիենտների ամենամեծ քանակներ\n\nՆոր CVD գրքի հիվանդությունների հիմնական կատեգորիաները։ Ընտրված է պացիենտների թվի պարզ դաշտը՝ առանց «ընդհանուրի տոկոս» տարբերակների։",
+        "cvd": "## 7. Սրտանոթային հիվանդություններ. պացիենտների ամենամեծ քանակներ\n\nՆոր CVD գրքի հիվանդությունների հիմնական կատեգորիաները։ Ընտրված է պացիենտների թվի պարզ դաշտը՝ առանց «ընդհանուրի տոկոս» տարբերակների։ Այս թերթը նիշերը գծում է մի քանի պանելներում՝ երեք առանցքի վրա կրկնվող հանրագումարներ, բաշխում ըստ սեռի, առաջատար մարզ և տարիքային խումբ, ուստի հարցումը հանրագումարները վերցնում է 0 պանելից՝ `pane_index`-ի միջոցով։",
         "nutrition": "## 8. Երեխաների սնուցում. թերաճություն ըստ մարզերի\n\n0–2 տարեկան երեխաների սնուցման գրքի հրապարակված քանակներ։ Հատվածային գրառումներին հորինված օրացուցային տարի չի վերագրվում։",
         "topics": "## 9. Թվային օրինակներ բոլոր թեմաների համար\n\nՅուրաքանչյուր աղբյուրից հինգ թվային դիտարկում՝ բացառելով կոորդինատները և միայն տարի պարունակող դաշտերը։ Ճշգրիտ ընտրման համար օգտագործեք `source_id`, `state_id`, `worksheet_name`, `field_key` և `filter_json`։",
         "translation": "## 10. Եռալեզու տերմինաբանության որոնում\n\nՀիշողությունը տարբերում է ձեռքով խմբագրված բառարանը, Tableau-ի պաշտոնական alias-ները և մոդելային թարգմանությունները։ Մեքենայական թարգմանությունը ունի `reviewed=false`։",
@@ -87,11 +88,24 @@ def code(notebook, text):
     notebook.cells.append(nbf.v4.new_code_cell(dedent(text).strip()))
 
 
+def snapshot_figures(lang: str) -> dict:
+    """Counts quoted in the introduction, read from the database that the notebooks query."""
+    connection = duckdb.connect(str(ROOT / "data" / "arm_nih_data.duckdb"), read_only=True)
+    try:
+        figures = {name: connection.execute(f"SELECT count(*) FROM {table}").fetchone()[0] for name, table in (
+            ("sources", "meta_source"), ("workbooks", "meta_workbook"), ("states", "meta_state"),
+            ("cells", "raw_tableau_cell"), ("observations", "observation"))}
+    finally:
+        connection.close()
+    separator = "," if lang == "en" else "\u00a0"
+    return {name: f"{value:,}".replace(",", separator) for name, value in figures.items()}
+
+
 def generate(lang: str, text: dict) -> None:
     nb = nbf.v4.new_notebook()
     nb.metadata["kernelspec"] = {"display_name": "Python 3", "language": "python", "name": "python3"}
     nb.metadata["language_info"] = {"name": "python", "version": "3.12"}
-    markdown(nb, f"# {text['title']}\n\n{text['intro']}")
+    markdown(nb, f"# {text['title']}\n\n{text['intro'].format(**snapshot_figures(lang))}")
     code(nb, """
         from pathlib import Path
         import hashlib
@@ -107,7 +121,7 @@ def generate(lang: str, text: dict) -> None:
         ROOT = Path("../..").resolve()
         DB_PATH = ROOT / "data" / "arm_nih_data.duckdb"
         con = duckdb.connect(str(DB_PATH), read_only=True)
-        print(DB_PATH)
+        print(DB_PATH.relative_to(ROOT))
     """)
     markdown(nb, text["inventory"])
     code(nb, f"""
@@ -161,6 +175,16 @@ def generate(lang: str, text: dict) -> None:
             LIMIT 20
         ''').fetchdf()
         display(filter_labels)
+        parameter_example = con.execute('''
+            SELECT json_extract_string(parameter_json, '$[0].value') AS selected_year, extraction_method, state_id,
+                   field_caption, value_number
+            FROM v_observation
+            WHERE source_id = 'blog-page_21'
+              AND worksheet_name = 'female'
+              AND value_number IS NOT NULL
+            ORDER BY selected_year
+        ''').fetchdf()
+        display(parameter_example)
     """)
     markdown(nb, text["demography"])
     code(nb, f"""
@@ -242,6 +266,7 @@ def generate(lang: str, text: dict) -> None:
               USING (source_id, state_id, worksheet_index, row_num)
             WHERE m.source_id = 'blog-page_991'
               AND m.state_id = 'navigation_002'
+              AND m.pane_index = 0
               AND m.field_key = 'AGG(Պացիենտ տարի)'
               AND d.field_caption = 'Հիվանդություն'
             ORDER BY value DESC
@@ -319,6 +344,7 @@ def generate(lang: str, text: dict) -> None:
             JOIN meta_worksheet_snapshot s
               USING (source_id, state_id, worksheet_index)
             WHERE NOT c.is_null
+            ORDER BY c.source_id, c.state_id, c.worksheet_index, c.row_num, c.col_num
             LIMIT 1
         ''').fetchone()
         source_id, state_id, worksheet_index, row_num, col_num, value_text, value_number, local_path, expected_sha = lineage

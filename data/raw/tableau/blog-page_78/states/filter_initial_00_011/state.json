@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Արարատ/ Ararat",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_011/filter_commands/000.json",
-      "sha256": "2c5235a7f8c7287f7033b162285d34f8dc0a983a22792c971025938fcfe3cac9"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Կրծքագեղձի/ Breast",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_011/filter_commands/001.json",
-      "sha256": "11823f79eccdf4ba253b8bfafe074716ac50b56503cff846d022c2d288a95a57"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Արարատ/ Ararat"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Կրծքագեղձի/ Breast"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 11,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0011_categorical-filter-by-index.json.gz",
+      "sha256": "b16466901f47ebac8318c54bdc3ad59bc51fd3607b840221566f47da6964273b"
+    }
+  ],
+  "command_index": 11
 }

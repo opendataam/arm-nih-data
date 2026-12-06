@@ -26,61 +26,63 @@
       "windowId": "{2D892047-BBF7-417A-B6FD-E6881D8F787E}"
     }
   ],
-  "parameters": [],
-  "filters": {
-    "kesaryan": [],
-    "Տոկոս": [
-      {
-        "column": "Մարզ1",
-        "ordinal": 0,
-        "values": [
-          "Արագածոտն/Aragatsotn",
-          "Արարատ/Ararat",
-          "Արմավիր/Armavir",
-          "Գեղարքունիք/Gegharqunik",
-          "Երևան/Yerevan",
-          "Լոռի/Lori",
-          "Կոտայք/Kotayk",
-          "Շիրակ/Shirak",
-          "Սյունիք/Syunik",
-          "Վայոց Ձոր/Vayots Dzor",
-          "Տավուշ/Tavush"
-        ],
-        "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Մարզ:nk]",
-        "selection": [
-          "Արագածոտն/Aragatsotn",
-          "Արարատ/Ararat",
-          "Արմավիր/Armavir",
-          "Գեղարքունիք/Gegharqunik",
-          "Երևան/Yerevan",
-          "Լոռի/Lori",
-          "Կոտայք/Kotayk",
-          "Շիրակ/Shirak",
-          "Սյունիք/Syunik",
-          "Վայոց Ձոր/Vayots Dzor",
-          "Տավուշ/Tavush",
-          "all"
-        ],
-        "selectionAlt": []
-      }
-    ]
-  },
-  "visible_sheets": [
-    "Dashboard 3)",
-    "Sheet 1",
-    "Sheet 2",
-    "Sheet 3",
-    "Sheet 4",
-    "mah map",
-    "sex mortlity",
-    "Cardiovascular diseases",
-    "Bnakan ach",
-    "Bnakan ach (2)",
-    "Mohers mortality",
-    "3 ամյա ",
-    "kesaryan",
-    "Տոկոս",
-    "Dashboard 2"
+  "dashboards": [
+    {
+      "state_id": "initial",
+      "dashboard_name": "Dashboard 3)",
+      "worksheets": [
+        "kesaryan",
+        "Տոկոս"
+      ],
+      "missing_worksheets": [],
+      "filters": {
+        "Տոկոս": [
+          {
+            "column": "Մարզ1",
+            "caption": "ըստ մարզի/by region",
+            "field_caption": "ըստ մարզի",
+            "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+            "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Մարզ:nk]",
+            "column_count": 1,
+            "values": [
+              "Արագածոտն/Aragatsotn",
+              "Արարատ/Ararat",
+              "Արմավիր/Armavir",
+              "Գեղարքունիք/Gegharqunik",
+              "Երևան/Yerevan",
+              "Լոռի/Lori",
+              "Կոտայք/Kotayk",
+              "Շիրակ/Shirak",
+              "Սյունիք/Syunik",
+              "Վայոց Ձոր/Vayots Dzor",
+              "Տավուշ/Tavush"
+            ],
+            "selection": [
+              "Արագածոտն/Aragatsotn",
+              "Արարատ/Ararat",
+              "Արմավիր/Armavir",
+              "Գեղարքունիք/Gegharqunik",
+              "Երևան/Yerevan",
+              "Լոռի/Lori",
+              "Կոտայք/Kotayk",
+              "Շիրակ/Shirak",
+              "Սյունիք/Syunik",
+              "Վայոց Ձոր/Vayots Dzor",
+              "Տավուշ/Tavush"
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "checklist",
+            "domain_type": "database",
+            "target_sheets": [
+              "Տոկոս"
+            ]
+          }
+        ]
+      },
+      "parameters": [],
+      "parameter_worksheets": {}
+    }
   ],
-  "workbook_last_published_at": "2026-08-20T13:33:35.748Z"
+  "skipped_combinations": []
 }

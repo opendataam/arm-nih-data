@@ -4,23 +4,26 @@
   "dashboard_name": "Dashboard 2",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 0,
-  "commands": [
-    {
-      "worksheet_name": "Bnakan ach",
-      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[F3]",
-      "column": "Ընդ",
-      "selected_value": "բ.ա.",
-      "local_path": "data/raw/tableau/blog-page_12/states/filter_initial_01_000/filter_commands/000.json",
-      "sha256": "f0222128ab629ca108cf6045cf480fb9c3c5cf353f9d18d54e74f60cf2acc7fb"
-    }
-  ],
+  "row_count": 704,
   "target_worksheet_name": "Bnakan ach",
   "selection": [
     {
       "column": "Ընդ",
-      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[F3]",
+      "caption": "Արժեք",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[F3 Set]",
       "value": "բ.ա."
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "Bnakan ach"
+  ],
+  "commands": [
+    {
+      "index": 0,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_12/commands/0000_categorical-filter-by-index.json.gz",
+      "sha256": "74a2037c0aa2a477e03c30ad4e507a92b5d7fd7eb45fab81adf19d67b3bec664"
+    }
+  ],
+  "command_index": 0
 }

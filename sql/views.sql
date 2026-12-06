@@ -1,10 +1,10 @@
 CREATE VIEW v_observation AS
-SELECT o.source_id, o.state_id, s.extraction_method, s.selection_json AS filter_json,
+SELECT o.source_id, o.state_id, s.extraction_method, s.selection_json AS filter_json, snap.parameters_json AS parameter_json,
        w.workbook_id, w.tableau_name AS workbook_name,
        src.title_hy AS source_title_hy, src.title_en AS source_title_en, src.title_ru AS source_title_ru,
        s.dashboard_hy, s.dashboard_en, s.dashboard_ru,
        o.worksheet_index, ws.worksheet_id, ws.worksheet_name,
-       o.row_num, o.field_key, f.field_caption,
+       o.row_num, o.pane_index, o.field_key, f.field_caption, f.field_role,
        f.label_hy AS field_label_hy, f.label_en AS field_label_en, f.label_ru AS field_label_ru,
        o.period_year, o.region_id, r.name_hy AS region_hy, r.name_en AS region_en, r.name_ru AS region_ru,
        o.value_kind, o.value_number, o.value_text, o.value_bool, o.alias_text, o.text_raw,
@@ -19,25 +19,36 @@ JOIN meta_worksheet ws ON ws.worksheet_id = snap.worksheet_id AND ws.workbook_id
 JOIN dim_field f ON f.field_id = o.field_id AND f.workbook_id = w.workbook_id
 LEFT JOIN dim_region r USING (region_id)
 LEFT JOIN translation t ON t.hy = o.label_hy;
-COMMENT ON VIEW v_observation IS 'All collected field observations with trilingual labels, year, region, exact filter state and source lineage.';
+COMMENT ON VIEW v_observation IS 'All collected field observations with trilingual labels, year, region, exact filter or parameter state and source lineage.';
+COMMENT ON COLUMN v_observation.filter_json IS 'Selection that defines the state: quick-filter values of a filter_value state or the parameter value of a parameter_value state.';
+COMMENT ON COLUMN v_observation.parameter_json IS 'Dashboard parameters that the worksheet depends on and their value in this snapshot, including the published default.';
 
 CREATE VIEW v_default_observation AS
 SELECT * FROM v_observation
 WHERE extraction_method IN ('initial', 'navigation');
-COMMENT ON VIEW v_default_observation IS 'Only the initially published and directly navigated dashboard states, excluding additional filter-value expansions.';
+COMMENT ON VIEW v_default_observation IS 'Only the initially published and directly navigated dashboard states, excluding additional filter-value and parameter-value expansions.';
 
 CREATE VIEW v_filter_observation AS
 SELECT * FROM v_observation
 WHERE extraction_method = 'filter_value';
-COMMENT ON VIEW v_filter_observation IS 'Additional observations collected for every published filter value and their within-worksheet combinations.';
+COMMENT ON VIEW v_filter_observation IS 'Additional observations collected for every published filter value and their within-worksheet combinations, for every worksheet that the filter changes.';
+
+CREATE VIEW v_parameter_observation AS
+SELECT * FROM v_observation
+WHERE extraction_method = 'parameter_value';
+COMMENT ON VIEW v_parameter_observation IS 'Additional observations collected for every other value of a dashboard list parameter, for every worksheet that the parameter changes.';
 
 CREATE VIEW v_state_filter AS
-SELECT f.source_id, f.state_id, f.filter_seq, f.column_hy, ft.en AS column_en, ft.ru AS column_ru,
-       f.global_field_name, f.value_hy, vt.en AS value_en, vt.ru AS value_ru
+SELECT f.source_id, f.state_id, f.filter_seq, f.control, f.column_name, f.column_hy,
+       coalesce(ft.en, CASE WHEN f.column_hy IS NULL THEN f.column_name END) AS column_en,
+       coalesce(ft.ru, CASE WHEN f.column_hy IS NULL THEN f.column_name END) AS column_ru,
+       f.global_field_name, f.value, f.value_hy,
+       coalesce(vt.en, CASE WHEN f.value_hy IS NULL THEN f.value END) AS value_en,
+       coalesce(vt.ru, CASE WHEN f.value_hy IS NULL THEN f.value END) AS value_ru
 FROM state_filter f
 LEFT JOIN translation ft ON ft.hy = f.column_hy
 LEFT JOIN translation vt ON vt.hy = f.value_hy;
-COMMENT ON VIEW v_state_filter IS 'Filter combinations with English and Russian labels where translations are available.';
+COMMENT ON VIEW v_state_filter IS 'Filter combinations and parameter values with English and Russian labels where translations are available; values without Armenian text are shown as published.';
 
 CREATE VIEW v_source_inventory AS
 SELECT src.source_id, src.workbook_id, src.title_hy, src.title_en, src.title_ru, src.tableau_url, src.blog_url,
@@ -72,19 +83,31 @@ SELECT 'canonical_workbooks', CASE WHEN count(*) = 11 THEN 'PASS' ELSE 'ERROR' E
        count(*)::VARCHAR || ' canonical workbooks; expected 11' FROM meta_workbook
 UNION ALL
 SELECT 'raw_cell_cardinality',
-       CASE WHEN (SELECT count(*) FROM raw_tableau_cell) = (SELECT sum(row_count * column_count) FROM meta_worksheet_snapshot)
+       CASE WHEN (SELECT count(*) FROM raw_tableau_cell) = (SELECT sum(cell_count) FROM meta_worksheet_snapshot)
             THEN 'PASS' ELSE 'ERROR' END,
        (SELECT count(*) FROM raw_tableau_cell)::VARCHAR || ' cells; expected ' ||
-       (SELECT sum(row_count * column_count) FROM meta_worksheet_snapshot)::VARCHAR
+       (SELECT sum(cell_count) FROM meta_worksheet_snapshot)::VARCHAR
+UNION ALL
+SELECT 'pane_alignment', CASE WHEN count(*) = 0 THEN 'PASS' ELSE 'ERROR' END,
+       count(*)::VARCHAR || ' marks whose cells or observations disagree on the pane'
+FROM (SELECT source_id, state_id, worksheet_index, row_num FROM raw_tableau_cell
+      GROUP BY ALL HAVING count(DISTINCT pane_index) > 1
+      UNION ALL
+      SELECT source_id, state_id, worksheet_index, row_num FROM observation
+      GROUP BY ALL HAVING count(DISTINCT pane_index) > 1)
 UNION ALL
 SELECT 'filter_state_targets',
        CASE WHEN count(*) = 0 THEN 'PASS' ELSE 'ERROR' END,
-       count(*)::VARCHAR || ' filter states without their target worksheet'
-FROM meta_state WHERE extraction_method = 'filter_value' AND worksheet_count = 0
+       count(*)::VARCHAR || ' filter or parameter states without a worksheet'
+FROM meta_state WHERE extraction_method IN ('filter_value', 'parameter_value') AND worksheet_count = 0
 UNION ALL
-SELECT 'empty_filter_results', CASE WHEN count(*) <= 1 THEN 'PASS' ELSE 'WARN' END,
-       count(*)::VARCHAR || ' filter states with zero observations; raw response retained (Bnakan ach absolute value)'
-FROM meta_state WHERE extraction_method = 'filter_value' AND row_count = 0
+SELECT 'empty_filter_results', CASE WHEN count(*) = 0 THEN 'PASS' ELSE 'WARN' END,
+       count(*)::VARCHAR || ' filter or parameter states with zero marks; raw responses retained'
+FROM meta_state WHERE extraction_method IN ('filter_value', 'parameter_value') AND row_count = 0
+UNION ALL
+SELECT 'skipped_filter_combinations', CASE WHEN coalesce(sum(skipped_combination_count), 0) = 0 THEN 'PASS' ELSE 'WARN' END,
+       coalesce(sum(skipped_combination_count), 0)::VARCHAR || ' filter combinations not accepted by the server; listed in discovery.json'
+FROM meta_snapshot
 UNION ALL
 SELECT 'english_translation_coverage',
        CASE WHEN count(*) = 0 THEN 'PASS' ELSE 'WARN' END,
@@ -106,7 +129,7 @@ FROM observation o
 UNION ALL
 SELECT 'collection_states', 'PASS',
        count(*)::VARCHAR || ' states: ' || count(*) FILTER (WHERE extraction_method = 'filter_value')::VARCHAR ||
-       ' filter-value, ' || count(*) FILTER (WHERE extraction_method = 'navigation')::VARCHAR || ' navigation, ' ||
+       ' filter-value, ' || count(*) FILTER (WHERE extraction_method = 'parameter_value')::VARCHAR || ' parameter-value, ' || count(*) FILTER (WHERE extraction_method = 'navigation')::VARCHAR || ' navigation, ' ||
        count(*) FILTER (WHERE extraction_method = 'initial')::VARCHAR || ' initial'
 FROM meta_state;
-COMMENT ON VIEW qc_summary IS 'Source cardinality, lossless-cell, filter-target, translation and observation checks.';
+COMMENT ON VIEW qc_summary IS 'Source cardinality, lossless-cell, pane-alignment, filter-target, translation and observation checks.';

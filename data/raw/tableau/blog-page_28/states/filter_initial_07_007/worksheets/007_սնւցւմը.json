@@ -1,0 +1,10 @@
+{"format":2,"worksheet":"սնւցւմը ","columns":["Մարզ-value","Մարզ-alias","Տեսակ-alias","SUM(արժեք)-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"alias"],[2,"alias"]],"fields":[{"key":"Մարզ","caption":"Մարզ","fn":"[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]","role":"dimension","data_type":"cstring"},{"key":"Տեսակ","caption":"Տեսակ","fn":"[federated.0pncvda121fxf91f0chzg1tys7b1].[none:տեսակ:nk]","role":"dimension","data_type":"cstring"},{"key":"SUM(արժեք)","caption":"SUM(արժեք)","fn":"[federated.0pncvda121fxf91f0chzg1tys7b1].[sum:արժեք:qk]","role":"measure","data_type":"integer"}],"panes":[{"rows":8,"columns":[0,1,2,3],"x_fields":[],"y_fields":[]}],"row_pane":[0,0,0,0,0,0,0,0],"data":[
+["Շիրակ","Շիրակ","Ծայրահեղ թերքաշություն",68],
+["Շիրակ","Շիրակ","Ծայրահեղ թերաճություն",424],
+["Շիրակ","Շիրակ","Ծայրահեղ Բարձրահասակություն",188],
+["Շիրակ","Շիրակ","Ծայրահեղ անհանգստացնող քաշ",1745],
+["Շիրակ","Շիրակ","Թերքաշություն",167],
+["Շիրակ","Շիրակ","Թերաճություն",500],
+["Շիրակ","Շիրակ","Բարձրահասակություն",745],
+["Շիրակ","Շիրակ","Անհանգստացնող քաշ",456]
+]}

@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Շիրակ/ Shirak",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_064/filter_commands/000.json",
-      "sha256": "cf639fe42f4f956c2aba2bca72cadf12338f87da1db05a9ffcb4071f3cab3a8b"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Արգանդի վզիկի/ Cervix",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_064/filter_commands/001.json",
-      "sha256": "24e4d6eb22acb5280ce83938278bf3b34e83440b8ce9cb3a8e72dcd5c3088e46"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Շիրակ/ Shirak"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Արգանդի վզիկի/ Cervix"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 70,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0070_categorical-filter-by-index.json.gz",
+      "sha256": "7c7bfda1171217078101b17e8b384f91f8fe2d8e22187e09dbc84788524c8c5c"
+    }
+  ],
+  "command_index": 70
 }

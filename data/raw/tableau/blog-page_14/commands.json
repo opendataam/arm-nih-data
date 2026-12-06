@@ -1,0 +1,274 @@
+[
+  {
+    "index": 0,
+    "command": "goto-sheet",
+    "purpose": "navigation",
+    "form": {
+      "windowId": "{A1CB72B7-EAE3-413A-8DC2-5878F6B35A7E}"
+    },
+    "dashboard_name": "Մարզ",
+    "rendered_worksheets": [
+      "bads and hosp",
+      "hr",
+      "hr (մաՐԶ) (sex) (2)",
+      "marz",
+      "հոսպ (մարզ)",
+      "նեղ մասնագ"
+    ],
+    "local_path": "data/raw/tableau/blog-page_14/commands/0000_goto-sheet.json.gz",
+    "sha256": "050bdf100d8a7b6df04cac93e5bfd8a2ef4166fb71852aed2dbfbd1e0e3a65de"
+  },
+  {
+    "index": 1,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Մարզ\"}",
+      "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Մարզ",
+    "rendered_worksheets": [
+      "bads and hosp",
+      "hr",
+      "hr (մաՐԶ) (sex) (2)",
+      "marz",
+      "հոսպ (մարզ)",
+      "նեղ մասնագ"
+    ],
+    "local_path": "data/raw/tableau/blog-page_14/commands/0001_categorical-filter-by-index.json.gz",
+    "sha256": "fbd0f81428dbe2db33b0db10068eea569291c313630f8eb3bf08868f3edd5874"
+  },
+  {
+    "index": 2,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Մարզ\"}",
+      "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Մարզ",
+    "rendered_worksheets": [
+      "bads and hosp",
+      "hr",
+      "hr (մաՐԶ) (sex) (2)",
+      "marz",
+      "հոսպ (մարզ)",
+      "նեղ մասնագ"
+    ],
+    "local_path": "data/raw/tableau/blog-page_14/commands/0002_categorical-filter-by-index.json.gz",
+    "sha256": "0eb4e87a3b45327b3a844866af61186426ea6b0d0ee885647b96909630fdf819"
+  },
+  {
+    "index": 3,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Մարզ\"}",
+      "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[2]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Մարզ",
+    "rendered_worksheets": [
+      "bads and hosp",
+      "hr",
+      "hr (մաՐԶ) (sex) (2)",
+      "marz",
+      "հոսպ (մարզ)",
+      "նեղ մասնագ"
+    ],
+    "local_path": "data/raw/tableau/blog-page_14/commands/0003_categorical-filter-by-index.json.gz",
+    "sha256": "89b05ddfc59270ef2356e4b49fbb9a8c7533c3a22c38dd4fbb56dd0e7d2c3890"
+  },
+  {
+    "index": 4,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Մարզ\"}",
+      "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[4]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Մարզ",
+    "rendered_worksheets": [
+      "bads and hosp",
+      "hr",
+      "hr (մաՐԶ) (sex) (2)",
+      "marz",
+      "հոսպ (մարզ)",
+      "նեղ մասնագ"
+    ],
+    "local_path": "data/raw/tableau/blog-page_14/commands/0004_categorical-filter-by-index.json.gz",
+    "sha256": "aae5015173cd55a1c74701dc93ca0fa018627c6ef1b39c16638bc0da54236eb4"
+  },
+  {
+    "index": 5,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Մարզ\"}",
+      "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[5]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Մարզ",
+    "rendered_worksheets": [
+      "bads and hosp",
+      "hr",
+      "hr (մաՐԶ) (sex) (2)",
+      "marz",
+      "հոսպ (մարզ)",
+      "նեղ մասնագ"
+    ],
+    "local_path": "data/raw/tableau/blog-page_14/commands/0005_categorical-filter-by-index.json.gz",
+    "sha256": "e252aade7ae45cf571170bb179c8741274a2b820db5510c761cce6449351144a"
+  },
+  {
+    "index": 6,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Մարզ\"}",
+      "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[6]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Մարզ",
+    "rendered_worksheets": [
+      "bads and hosp",
+      "hr",
+      "hr (մաՐԶ) (sex) (2)",
+      "marz",
+      "հոսպ (մարզ)",
+      "նեղ մասնագ"
+    ],
+    "local_path": "data/raw/tableau/blog-page_14/commands/0006_categorical-filter-by-index.json.gz",
+    "sha256": "7d3d2101abcbf2d031c855e7612a3d5c587fca1157225792a0e52882bfb29b80"
+  },
+  {
+    "index": 7,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Մարզ\"}",
+      "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[7]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Մարզ",
+    "rendered_worksheets": [
+      "bads and hosp",
+      "hr",
+      "hr (մաՐԶ) (sex) (2)",
+      "marz",
+      "հոսպ (մարզ)",
+      "նեղ մասնագ"
+    ],
+    "local_path": "data/raw/tableau/blog-page_14/commands/0007_categorical-filter-by-index.json.gz",
+    "sha256": "58d0352e0b98ac6fc9eb5d7923495f4d6192fadeadf5331527cfcb8ed1f8f89f"
+  },
+  {
+    "index": 8,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Մարզ\"}",
+      "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[8]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Մարզ",
+    "rendered_worksheets": [
+      "bads and hosp",
+      "hr",
+      "hr (մաՐԶ) (sex) (2)",
+      "marz",
+      "հոսպ (մարզ)",
+      "նեղ մասնագ"
+    ],
+    "local_path": "data/raw/tableau/blog-page_14/commands/0008_categorical-filter-by-index.json.gz",
+    "sha256": "66ad6f36be2e8eebe79bd00300de0e91e19d363ee6895acc21114421e404e110"
+  },
+  {
+    "index": 9,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Մարզ\"}",
+      "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[9]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Մարզ",
+    "rendered_worksheets": [
+      "bads and hosp",
+      "hr",
+      "hr (մաՐԶ) (sex) (2)",
+      "marz",
+      "հոսպ (մարզ)",
+      "նեղ մասնագ"
+    ],
+    "local_path": "data/raw/tableau/blog-page_14/commands/0009_categorical-filter-by-index.json.gz",
+    "sha256": "21e2cf0655cf5da948c77099f70932ae8316dd1c60696aa4a884e0e06d270967"
+  },
+  {
+    "index": 10,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Մարզ\"}",
+      "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[10]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Մարզ",
+    "rendered_worksheets": [
+      "bads and hosp",
+      "hr",
+      "hr (մաՐԶ) (sex) (2)",
+      "marz",
+      "հոսպ (մարզ)",
+      "նեղ մասնագ"
+    ],
+    "local_path": "data/raw/tableau/blog-page_14/commands/0010_categorical-filter-by-index.json.gz",
+    "sha256": "023e726349458e1460f7edf0025472cc708f35acb633435ab87091f381adc90f"
+  },
+  {
+    "index": 11,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Մարզ\"}",
+      "globalFieldName": "[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[3]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Մարզ",
+    "rendered_worksheets": [
+      "bads and hosp",
+      "hr",
+      "hr (մաՐԶ) (sex) (2)",
+      "marz",
+      "հոսպ (մարզ)",
+      "նեղ մասնագ"
+    ],
+    "local_path": "data/raw/tableau/blog-page_14/commands/0011_categorical-filter-by-index.json.gz",
+    "sha256": "a3c70563cd57fae09ac1626159747e915fccc6acf3f006b2c8f06fe8e9444f0f"
+  }
+]

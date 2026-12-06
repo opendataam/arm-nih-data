@@ -5,22 +5,25 @@
   "parent_state_id": "initial",
   "worksheet_count": 1,
   "row_count": 22,
-  "commands": [
-    {
-      "worksheet_name": "ըստ մարզի եւ տեսակի",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_03_006/filter_commands/000.json",
-      "sha256": "0a63cbf0bc33787f0179d3d207ca2a5cf6e04b2ae50e7a07a4c352e7dcad6219"
-    }
-  ],
   "target_worksheet_name": "ըստ մարզի եւ տեսակի",
   "selection": [
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "ըստ մարզի եւ տեսակի"
+  ],
+  "commands": [
+    {
+      "index": 159,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0159_categorical-filter-by-index.json.gz",
+      "sha256": "f0681482bac8b7b48fc94e742aa46e36954d90d43a055daf40fb01ddcbea53b6"
+    }
+  ],
+  "command_index": 159
 }

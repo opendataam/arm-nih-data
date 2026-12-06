@@ -5,22 +5,25 @@
   "parent_state_id": "initial",
   "worksheet_count": 1,
   "row_count": 8,
-  "commands": [
-    {
-      "worksheet_name": "սնւցւմը ",
-      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Վայոց ձոր",
-      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_009/filter_commands/000.json",
-      "sha256": "e9570a2bc8b5c8b6f1055e38a54a21f358771a2826678caf9f433eecee69f2ad"
-    }
-  ],
   "target_worksheet_name": "սնւցւմը ",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ",
       "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
       "value": "Վայոց ձոր"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "սնւցւմը "
+  ],
+  "commands": [
+    {
+      "index": 11,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_28/commands/0011_categorical-filter-by-index.json.gz",
+      "sha256": "b728c44f810c931b1a234c61d9dca5df7469df26a6d7070514f9c0dce519858d"
+    }
+  ],
+  "command_index": 11
 }

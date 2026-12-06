@@ -5,22 +5,25 @@
   "parent_state_id": "initial",
   "worksheet_count": 1,
   "row_count": 4,
-  "commands": [
-    {
-      "worksheet_name": "սակ մարզեր",
-      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
-      "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
-      "selected_value": "Արագածոտն",
-      "local_path": "data/raw/tableau/0-2/states/filter_initial_05_000/filter_commands/000.json",
-      "sha256": "3fe89af5cb2a6db05525343605c029790e829fa002df31d461363c957dc4b048"
-    }
-  ],
   "target_worksheet_name": "սակ մարզեր",
   "selection": [
     {
       "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
+      "caption": "Մարզեր",
       "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ (Սակավարյունություն մարզեր 2):nk]",
       "value": "Արագածոտն"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "սակ մարզեր"
+  ],
+  "commands": [
+    {
+      "index": 0,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/0-2/commands/0000_categorical-filter-by-index.json.gz",
+      "sha256": "c1fd2f130bd8501a61677710237dfc0ec44a79adbfceace180b2b22e9231b1d4"
+    }
+  ],
+  "command_index": 0
 }

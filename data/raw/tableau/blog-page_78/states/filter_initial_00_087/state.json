@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Վայոց Ձոր/Vayots Dzor",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_087/filter_commands/000.json",
-      "sha256": "ff5bec86d9b3714d23ed1e73271d6048831d6ce62e9add0443f4a099c9395747"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_087/filter_commands/001.json",
-      "sha256": "ed0458ec434506d2a271d717ea312a3a159e0aa9dd0cb2fbeb9f2c1c68eb25bd"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Վայոց Ձոր/Vayots Dzor"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 95,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0095_categorical-filter-by-index.json.gz",
+      "sha256": "0ec1f7c933d5fd6d5004943ec5167edc4533bdfe567d5da2427df66244af2669"
+    }
+  ],
+  "command_index": 95
 }

@@ -4,10 +4,14 @@
   "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
   "parent_state_id": null,
   "worksheet_count": 3,
-  "row_count": 39,
-  "commands": [],
-  "command": {
-    "local_path": "data/raw/tableau/blog-page_991/states/navigation_003/command.json",
-    "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
-  }
+  "row_count": 45,
+  "missing_worksheets": [],
+  "commands": [
+    {
+      "index": 8,
+      "command": "goto-sheet",
+      "local_path": "data/raw/tableau/blog-page_991/commands/0008_goto-sheet.json.gz",
+      "sha256": "279f95bce9250945dea069d7109b3684bf6b7d1fc95f1a287789d90dd9f9df99"
+    }
+  ]
 }

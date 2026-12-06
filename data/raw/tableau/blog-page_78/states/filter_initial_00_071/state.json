@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Շիրակ/ Shirak",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_071/filter_commands/000.json",
-      "sha256": "c4439b5f2a2aae271cc72f95dc0d1d68fe61c21a24dc3c6738bc985814dc2345"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Վահանագեղձի/  Thyroid gland",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_071/filter_commands/001.json",
-      "sha256": "0f21f64ca3bcf1e7b201d1cd2a3386ab24d00a6572a15e240fb95ed72a60c82f"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Շիրակ/ Shirak"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Վահանագեղձի/  Thyroid gland"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 77,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0077_categorical-filter-by-index.json.gz",
+      "sha256": "2cb18ac2704c985fd45ef38256f1f0d921e9ec941778a1776085b15c5693c833"
+    }
+  ],
+  "command_index": 77
 }

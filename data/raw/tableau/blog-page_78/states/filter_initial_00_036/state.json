@@ -4,36 +4,38 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Երևան/ Yerevan",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_036/filter_commands/000.json",
-      "sha256": "a709102c7060651617e332b354ba7a2755d31890ae3d78f7105dd9bc02e1c613"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_036/filter_commands/001.json",
-      "sha256": "a5272fbe880212e31acacd51a8aac7e13ba0e7be34ed71e19de4762cfe8b06c7"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Երևան/ Yerevan"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 38,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0038_categorical-filter-by-index.json.gz",
+      "sha256": "b4406305a055a6c17ed94ecdea3f321c861da2cbc0f6c36d9beb44e8218b494f"
+    },
+    {
+      "index": 39,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0039_categorical-filter-by-index.json.gz",
+      "sha256": "eb9bd1e22ccea848dda3f26f0e69812153ca13dd8319aa45f75ed93a00d3bcca"
+    }
+  ],
+  "command_index": 39
 }

@@ -117,7 +117,6 @@ dependencies = [
     { name = "pandas", version = "2.3.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
     { name = "pandas", version = "3.1.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
     { name = "requests" },
-    { name = "tableauscraper" },
 ]
 
 [package.optional-dependencies]
@@ -146,7 +145,6 @@ requires-dist = [
     { name = "pandas", specifier = ">=2.0" },
     { name = "requests", specifier = ">=2.31" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.5" },
-    { name = "tableauscraper", specifier = "==0.1.29" },
 ]
 provides-extras = ["dev", "notebook"]
 
@@ -3832,21 +3830,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/28/e3/55dcc2cfbc3ca9c29519eb6884dd1415ecb53b0e934862d3559ddcb7e20b/stack_data-0.6.3.tar.gz", hash = "sha256:836a778de4fec4dcd1dcd89ed8abff8a221f58308462e1c4aa2a3cf30148f0b9", size = 44707, upload-time = "2023-09-30T13:58:05.479Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/f1/7b/ce1eafaf1a76852e2ec9b22edecf1daa58175c090266e9f6c64afcd81d91/stack_data-0.6.3-py3-none-any.whl", hash = "sha256:d5558e0c25a4cb0853cddad3d77da9891a08cb85dd9f9f91b9f8cd66e511e695", size = 24521, upload-time = "2023-09-30T13:58:03.53Z" },
-]
-
-[[package]]
-name = "tableauscraper"
-version = "0.1.29"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "beautifulsoup4" },
-    { name = "pandas", version = "2.3.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "pandas", version = "3.1.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
-    { name = "requests" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/5c/a1/9a8872dd93d598a710b8a61ffcd75897cf45eb1c8d0ac3507ab4496d683f/TableauScraper-0.1.29.tar.gz", hash = "sha256:7fa031b9b4aacecb8b525ad1d5908623456c3975fc46bf88fb2b6fd13156288e", size = 18329, upload-time = "2021-11-10T23:27:28.546Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/f4/27/383c7996dbaedbd743af92e77bea2478ff5a2a2f89401bec8005681ff1f5/TableauScraper-0.1.29-py3-none-any.whl", hash = "sha256:bd0011d6c8da8b39f07147a6dc32ffb9008dfe0994070e4caf40e3573ffdb846", size = 22546, upload-time = "2021-11-10T23:27:26.559Z" },
 ]
 
 [[package]]

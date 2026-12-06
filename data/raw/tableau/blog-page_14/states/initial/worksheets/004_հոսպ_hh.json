@@ -1,1 +1,5 @@
-{"columns":["SUM(Պոլիկլինիկա)-alias","SUM(Հիվանդանոց)-alias","SUM(ԲԱ)-value","SUM(ԲԱ)-alias"],"data":[[86,117,203,203]]}
+{"format":2,"worksheet":"հոսպ (hh)","columns":["SUM(Պոլիկլինիկա)-alias","SUM(Հիվանդանոց)-alias","SUM(ԲԱ)-value","SUM(ԲԱ)-alias"],"column_fields":[[0,"alias"],[1,"alias"],[2,"value"],[2,"alias"]],"fields":[{"key":"SUM(Պոլիկլինիկա)","caption":"SUM(Պոլիկլինիկա)","fn":"[federated.091z32j02j03ox15d0uie0fdnsoc].[sum:Պոլիկլինիկա:qk]","role":"measure","data_type":"integer"},{"key":"SUM(Հիվանդանոց)","caption":"SUM(Հիվանդանոց)","fn":"[federated.091z32j02j03ox15d0uie0fdnsoc].[sum:Հիվանդանոց:qk]","role":"measure","data_type":"integer"},{"key":"SUM(ԲԱ)","caption":"SUM(ԲԱ)","fn":"[federated.091z32j02j03ox15d0uie0fdnsoc].[sum:ԲԱ:qk]","role":"measure","data_type":"integer"}],"panes":[{"rows":1,"columns":[0],"x_fields":["[federated.091z32j02j03ox15d0uie0fdnsoc].[sum:Պոլիկլինիկա:qk]"],"y_fields":[]},{"rows":1,"columns":[1],"x_fields":["[federated.091z32j02j03ox15d0uie0fdnsoc].[sum:Հիվանդանոց:qk]"],"y_fields":[]},{"rows":1,"columns":[2,3],"x_fields":["[federated.091z32j02j03ox15d0uie0fdnsoc].[sum:ԲԱ:qk]"],"y_fields":[]}],"row_pane":[0,1,2],"data":[
+[86,null,null,null],
+[null,117,null,null],
+[null,null,203,203]
+]}

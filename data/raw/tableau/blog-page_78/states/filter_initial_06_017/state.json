@@ -5,35 +5,31 @@
   "parent_state_id": "initial",
   "worksheet_count": 1,
   "row_count": 11,
-  "commands": [
-    {
-      "worksheet_name": "քարտեզ",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
-      "column": "Արժեք",
-      "selected_value": "հ. ա/ r. v.",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_06_017/filter_commands/000.json",
-      "sha256": "72ec8ac0415b3862b8164814cd4c5222da9c76e05332c4f41b9a1eb9199c2374"
-    },
-    {
-      "worksheet_name": "քարտեզ",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Վահանագեղձի/  Thyroid gland",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_06_017/filter_commands/001.json",
-      "sha256": "3e66debf46d1ab8f5b848ae99f88e071c8ea313c76dc8aff2f42acb410543f41"
-    }
-  ],
   "target_worksheet_name": "քարտեզ",
   "selection": [
     {
       "column": "Արժեք",
+      "caption": "Արժեք",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
       "value": "հ. ա/ r. v."
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Վահանագեղձի/  Thyroid gland"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "քարտեզ"
+  ],
+  "commands": [
+    {
+      "index": 179,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0179_categorical-filter-by-index.json.gz",
+      "sha256": "a1e5fc882214ceb3fa3b77dd784fe8ebcd4e181fae656045d3284fcf802478fa"
+    }
+  ],
+  "command_index": 179
 }

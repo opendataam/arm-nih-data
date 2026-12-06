@@ -1,0 +1,11 @@
+{"format":2,"worksheet":"2021 (2)","columns":["Արժեք-value","Արժեք-alias","Կյանքում առաջին անգամ-alias","Մարզ-value","Մարզ-alias","Տեսակ-alias","SUM(Ընդամենը)-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"alias"],[2,"value"],[2,"alias"],[3,"alias"],[4,"alias"]],"fields":[{"key":"Արժեք","caption":"Արժեք","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]","role":"dimension","data_type":"cstring"},{"key":"Կյանքում առաջին անգամ","caption":"Կյանքում առաջին անգամ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Կյանքում առաջին անգամ:ok]","role":"dimension","data_type":"real"},{"key":"Մարզ","caption":"Մարզ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]","role":"dimension","data_type":"cstring"},{"key":"Տեսակ","caption":"Տեսակ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]","role":"dimension","data_type":"cstring"},{"key":"SUM(Ընդամենը)","caption":"SUM(Ընդամենը)","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[sum:Ընդամենը:qk]","role":"measure","data_type":"real"}],"panes":[{"rows":9,"columns":[0,1,2,3,4,5,6],"x_fields":["[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]"],"y_fields":[]}],"row_pane":[0,0,0,0,0,0,0,0,0],"data":[
+["հ. ա/ r. v.","հ. ա/ r. v.",17.44211398421489,"Լոռի/ Lori","Լոռի/ Lori","Վահանագեղձի/  Thyroid gland",111.6],
+["հ. ա/ r. v.","հ. ա/ r. v.",22.23869532987398,"Լոռի/ Lori","Լոռի/ Lori","Ստամոքսի/ Stomach",109.8],
+["հ. ա/ r. v.","հ. ա/ r. v.",44.47739065974796,"Լոռի/ Lori","Լոռի/ Lori","Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",176.5],
+["հ. ա/ r. v.","հ. ա/ r. v.",52.899250129927985,"Լոռի/ Lori","Լոռի/ Lori","Շագանակագեղձի/ Prostate",230.9],
+["հ. ա/ r. v.","հ. ա/ r. v.",20.058431081847118,"Լոռի/ Lori","Լոռի/ Lori","Միզապարկի/ Bladder",166],
+["հ. ա/ r. v.","հ. ա/ r. v.",30.959752321981423,"Լոռի/ Lori","Լոռի/ Lori","Հաստ աղիքի/  Colon",182.2],
+["հ. ա/ r. v.","հ. ա/ r. v.",50.1460777046178,"Լոռի/ Lori","Լոռի/ Lori","Կրծքագեղձի/ Breast",557],
+["հ. ա/ r. v.","հ. ա/ r. v.",13.982792939512082,"Լոռի/ Lori","Լոռի/ Lori","Արգանդի վզիկի/ Cervix",254],
+["հ. ա/ r. v.","հ. ա/ r. v.",18.750272533031005,"Լոռի/ Lori","Լոռի/ Lori","Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues",206.1]
+]}

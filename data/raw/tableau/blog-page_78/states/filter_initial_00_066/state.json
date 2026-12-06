@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Շիրակ/ Shirak",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_066/filter_commands/000.json",
-      "sha256": "5ae9df484345441a949c1b2b1bebe1a0fa5f7988395d15a4389ceeb110a270cf"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Հաստ աղիքի/  Colon",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_066/filter_commands/001.json",
-      "sha256": "2db097885250169f1b91026456042946ca409fb2dbf9cc98a9ffb39cdd1bdcab"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Շիրակ/ Shirak"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Հաստ աղիքի/  Colon"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 72,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0072_categorical-filter-by-index.json.gz",
+      "sha256": "cd1ea3e7c96476addc78485d647079d104b187724a8c45505f76687db07d0f66"
+    }
+  ],
+  "command_index": 72
 }

@@ -1,18 +1,27 @@
 {
   "source_id": "blog-page_28",
-  "fetched_at": "2026-12-05T08:41:47.031526+00:00",
+  "format": 2,
+  "fetched_at": "2026-12-06T08:01:47.685068+00:00",
   "tableau_url": "https://public.tableau.com/views/Snucum2024/Dashboard1",
+  "workbook_last_published_at": "2025-08-27T08:29:39.933Z",
   "config_path": "data/raw/tableau/blog-page_28/config.json",
-  "config_sha256": "4cce6431f9619114bcd4ecd8e060413f9901a2d6d4271552db80c1f9c254ad7c",
+  "config_sha256": "c6cd9c9e6b2b70dddb5a79dec6303569920cd0ee1998df3ced19bf13d155331a",
   "bootstrap_path": "data/raw/tableau/blog-page_28/bootstrap.txt",
-  "bootstrap_sha256": "7d13db3db9e905239fadf310bc1bf02a0da01f1e69ac71e854b2a1e3779b4405",
+  "bootstrap_sha256": "10417fe9c44d842f0a863e13c7ac25d742855c82aae378b40f26311420593818",
+  "commands_path": "data/raw/tableau/blog-page_28/commands.json",
+  "commands_sha256": "4d4b13ba11810ceb5801347bb1a1b961535760fbb84b584c2dfdbded1dae82f4",
+  "discovery_path": "data/raw/tableau/blog-page_28/discovery.json",
+  "discovery_sha256": "f9133aadb1cae0ab2721a53e7aeecb1638464aaa237b32141bf219b67f539df2",
   "response_headers": {
-    "x-tsi-request-id": "0687823524d2e7234cc87fcb3d600b1d, axPOQBm0CJcAQNOWonKluAAAALo",
-    "x-b3-traceid": "288b3750a4d9447a8948c79b1fe3ab9d"
+    "x-tsi-request-id": "535c32d108d5d869ce5f75dbfb3285d1, axUWW0xS5JSxAPbmXMfhxQAAAFQ",
+    "x-b3-traceid": "a5ba00ca3d7d452c9b363244bfd96576"
   },
   "state_count": 12,
   "worksheet_count": 20,
-  "row_count": 319,
+  "row_count": 330,
+  "cell_count": 1868,
+  "command_count": 13,
+  "skipped_combination_count": 0,
   "states": [
     {
       "state_id": "initial",
@@ -20,8 +29,8 @@
       "dashboard_name": "Dashboard 1",
       "parent_state_id": null,
       "worksheet_count": 9,
-      "row_count": 232,
-      "commands": []
+      "row_count": 243,
+      "missing_worksheets": []
     },
     {
       "state_id": "filter_initial_04_000",
@@ -30,24 +39,27 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 7,
-      "commands": [
-        {
-          "worksheet_name": "ՀՀ ընտ",
-          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
-          "column": "ա/ի",
-          "selected_value": "աղջիկ",
-          "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_04_000/filter_commands/000.json",
-          "sha256": "4363e157611812eed0f9cd8d170ede3d1f8dbd51970503f18239d40e1c14bd75"
-        }
-      ],
       "target_worksheet_name": "ՀՀ ընտ",
       "selection": [
         {
           "column": "ա/ի",
+          "caption": "սեռ",
           "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
           "value": "աղջիկ"
         }
-      ]
+      ],
+      "changed_worksheets": [
+        "ՀՀ ընտ"
+      ],
+      "commands": [
+        {
+          "index": 0,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_28/commands/0000_categorical-filter-by-index.json.gz",
+          "sha256": "122f783436de48dfa93db22b0998e74c357a146d1e7042a4eaf6e97648940b2b"
+        }
+      ],
+      "command_index": 0
     },
     {
       "state_id": "filter_initial_07_000",
@@ -56,24 +68,27 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
-      "commands": [
-        {
-          "worksheet_name": "սնւցւմը ",
-          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-          "column": "Մարզ",
-          "selected_value": "Արագածոտն",
-          "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_000/filter_commands/000.json",
-          "sha256": "fac54136395afaf3cd1f752becc32792a12816a863928ee1478fb40e0ddcc8f8"
-        }
-      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
           "column": "Մարզ",
+          "caption": "Մարզ",
           "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "value": "Արագածոտն"
         }
-      ]
+      ],
+      "changed_worksheets": [
+        "սնւցւմը "
+      ],
+      "commands": [
+        {
+          "index": 2,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_28/commands/0002_categorical-filter-by-index.json.gz",
+          "sha256": "df97f6ac9b4819cfc9850f86cd09fa080191e3831317b1942e19636ffa25dcaf"
+        }
+      ],
+      "command_index": 2
     },
     {
       "state_id": "filter_initial_07_001",
@@ -82,24 +97,27 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
-      "commands": [
-        {
-          "worksheet_name": "սնւցւմը ",
-          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-          "column": "Մարզ",
-          "selected_value": "Արարատ",
-          "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_001/filter_commands/000.json",
-          "sha256": "bd759375b4607eaa1b00e571dee9d1daf5d828e86bbaee9886072c1f83efd7d8"
-        }
-      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
           "column": "Մարզ",
+          "caption": "Մարզ",
           "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "value": "Արարատ"
         }
-      ]
+      ],
+      "changed_worksheets": [
+        "սնւցւմը "
+      ],
+      "commands": [
+        {
+          "index": 3,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_28/commands/0003_categorical-filter-by-index.json.gz",
+          "sha256": "271fb1d093f668262f4ae46bcb9c642181faf545de49baf090a7a651b69d3afe"
+        }
+      ],
+      "command_index": 3
     },
     {
       "state_id": "filter_initial_07_002",
@@ -108,24 +126,27 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
-      "commands": [
-        {
-          "worksheet_name": "սնւցւմը ",
-          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-          "column": "Մարզ",
-          "selected_value": "Արմավիր",
-          "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_002/filter_commands/000.json",
-          "sha256": "9f36c930159788b37981125d9950d0119aba4245353c098740cab1030a05ab83"
-        }
-      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
           "column": "Մարզ",
+          "caption": "Մարզ",
           "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "value": "Արմավիր"
         }
-      ]
+      ],
+      "changed_worksheets": [
+        "սնւցւմը "
+      ],
+      "commands": [
+        {
+          "index": 4,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_28/commands/0004_categorical-filter-by-index.json.gz",
+          "sha256": "c56ed6ea4899eb5d174676d5cec641a17fb4d29dc36706318702503c5d55c0e1"
+        }
+      ],
+      "command_index": 4
     },
     {
       "state_id": "filter_initial_07_003",
@@ -134,24 +155,27 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
-      "commands": [
-        {
-          "worksheet_name": "սնւցւմը ",
-          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-          "column": "Մարզ",
-          "selected_value": "Գեղարքունիք",
-          "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_003/filter_commands/000.json",
-          "sha256": "c9a467ee9e4fbb9d33a769961b08679f29b05e4994d66cbde33df9ad00d6be19"
-        }
-      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
           "column": "Մարզ",
+          "caption": "Մարզ",
           "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "value": "Գեղարքունիք"
         }
-      ]
+      ],
+      "changed_worksheets": [
+        "սնւցւմը "
+      ],
+      "commands": [
+        {
+          "index": 5,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_28/commands/0005_categorical-filter-by-index.json.gz",
+          "sha256": "0c3102b4704a9177835965c9ff7fcf614b7cba49fbc05ced7444b0832ade0379"
+        }
+      ],
+      "command_index": 5
     },
     {
       "state_id": "filter_initial_07_004",
@@ -160,24 +184,27 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
-      "commands": [
-        {
-          "worksheet_name": "սնւցւմը ",
-          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-          "column": "Մարզ",
-          "selected_value": "Երեւան",
-          "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_004/filter_commands/000.json",
-          "sha256": "965b1e5f0e68732890d61708e93be102f8242b35603cbf91ccc11d1bb39cec31"
-        }
-      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
           "column": "Մարզ",
+          "caption": "Մարզ",
           "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "value": "Երեւան"
         }
-      ]
+      ],
+      "changed_worksheets": [
+        "սնւցւմը "
+      ],
+      "commands": [
+        {
+          "index": 6,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_28/commands/0006_categorical-filter-by-index.json.gz",
+          "sha256": "69db79d407db0e56f09eac53729cd52fe4b3e396b9661964363c3e2bfa97622c"
+        }
+      ],
+      "command_index": 6
     },
     {
       "state_id": "filter_initial_07_005",
@@ -186,24 +213,27 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
-      "commands": [
-        {
-          "worksheet_name": "սնւցւմը ",
-          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-          "column": "Մարզ",
-          "selected_value": "Լոռի",
-          "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_005/filter_commands/000.json",
-          "sha256": "6c68079d018160f0b4dbef8cfed391652afb1fcbf4fe3b5c80ca82484b4507f2"
-        }
-      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
           "column": "Մարզ",
+          "caption": "Մարզ",
           "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "value": "Լոռի"
         }
-      ]
+      ],
+      "changed_worksheets": [
+        "սնւցւմը "
+      ],
+      "commands": [
+        {
+          "index": 7,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_28/commands/0007_categorical-filter-by-index.json.gz",
+          "sha256": "631fc9e3bf5bd7aea0c789c203f5b80be1498d7b8defe4695d8f39aedc4db0ed"
+        }
+      ],
+      "command_index": 7
     },
     {
       "state_id": "filter_initial_07_006",
@@ -212,24 +242,27 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
-      "commands": [
-        {
-          "worksheet_name": "սնւցւմը ",
-          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-          "column": "Մարզ",
-          "selected_value": "Կոտայք",
-          "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_006/filter_commands/000.json",
-          "sha256": "ff4dd21c0f155f2c2752dc08bd5698dcc877fc01bbc36cfc248bfc5c5f2fecbd"
-        }
-      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
           "column": "Մարզ",
+          "caption": "Մարզ",
           "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "value": "Կոտայք"
         }
-      ]
+      ],
+      "changed_worksheets": [
+        "սնւցւմը "
+      ],
+      "commands": [
+        {
+          "index": 8,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_28/commands/0008_categorical-filter-by-index.json.gz",
+          "sha256": "5d8619d10d4512b381cdf23c9b198f77c82c5454423b6b0123bcdbfd503437a9"
+        }
+      ],
+      "command_index": 8
     },
     {
       "state_id": "filter_initial_07_007",
@@ -238,24 +271,27 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
-      "commands": [
-        {
-          "worksheet_name": "սնւցւմը ",
-          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-          "column": "Մարզ",
-          "selected_value": "Շիրակ",
-          "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_007/filter_commands/000.json",
-          "sha256": "8296ab2fb9e388607d8b69672ab37c8271ce283441c6dfd375ce00ceaa99870a"
-        }
-      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
           "column": "Մարզ",
+          "caption": "Մարզ",
           "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "value": "Շիրակ"
         }
-      ]
+      ],
+      "changed_worksheets": [
+        "սնւցւմը "
+      ],
+      "commands": [
+        {
+          "index": 9,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_28/commands/0009_categorical-filter-by-index.json.gz",
+          "sha256": "c87cbacefbb48bde039836511684bf4d4136a4cf16ed926c8443adb556346d2f"
+        }
+      ],
+      "command_index": 9
     },
     {
       "state_id": "filter_initial_07_008",
@@ -264,24 +300,27 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
-      "commands": [
-        {
-          "worksheet_name": "սնւցւմը ",
-          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-          "column": "Մարզ",
-          "selected_value": "Սյունիք",
-          "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_008/filter_commands/000.json",
-          "sha256": "bf3a78192ab43de15f8180513b46cc87d77dc63f2d7c67ba8a65b0bf1fd045d7"
-        }
-      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
           "column": "Մարզ",
+          "caption": "Մարզ",
           "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "value": "Սյունիք"
         }
-      ]
+      ],
+      "changed_worksheets": [
+        "սնւցւմը "
+      ],
+      "commands": [
+        {
+          "index": 10,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_28/commands/0010_categorical-filter-by-index.json.gz",
+          "sha256": "d9ed343cc55d3b36eeeca9753eba51da5c297469a4179419bc9b0c64d2476c55"
+        }
+      ],
+      "command_index": 10
     },
     {
       "state_id": "filter_initial_07_009",
@@ -290,24 +329,27 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
-      "commands": [
-        {
-          "worksheet_name": "սնւցւմը ",
-          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-          "column": "Մարզ",
-          "selected_value": "Վայոց ձոր",
-          "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_009/filter_commands/000.json",
-          "sha256": "e9570a2bc8b5c8b6f1055e38a54a21f358771a2826678caf9f433eecee69f2ad"
-        }
-      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
           "column": "Մարզ",
+          "caption": "Մարզ",
           "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "value": "Վայոց ձոր"
         }
-      ]
+      ],
+      "changed_worksheets": [
+        "սնւցւմը "
+      ],
+      "commands": [
+        {
+          "index": 11,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_28/commands/0011_categorical-filter-by-index.json.gz",
+          "sha256": "b728c44f810c931b1a234c61d9dca5df7469df26a6d7070514f9c0dce519858d"
+        }
+      ],
+      "command_index": 11
     }
   ],
   "worksheets": [
@@ -318,13 +360,16 @@
       "worksheet_name": "hh iravicjhak",
       "row_count": 11,
       "column_count": 2,
+      "pane_count": 1,
+      "cell_count": 22,
       "columns": [
         "0-2 Տ (Մարզեր)-alias",
         "SUM(Թերաճություն (Մարզեր))-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/000_hh_iravicjhak.json",
-      "sha256": "af0f243213bdf8500d858cfcf32f2096bdd8aa0053e41a2b76799dbdaf0e2b9b",
-      "filters": []
+      "sha256": "289d00885b0bb4bb712713a5ba1cfe24ae424767e6c78c48c8e2904bf03a3b72",
+      "filters": [],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
@@ -333,6 +378,8 @@
       "worksheet_name": "marzes",
       "row_count": 11,
       "column_count": 7,
+      "pane_count": 1,
+      "cell_count": 77,
       "columns": [
         "0-2 Տ (Մարզեր)-alias",
         "SUM(Թերաճություն (Մարզեր))-alias",
@@ -343,30 +390,30 @@
         "Longitude (generated)-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/001_marzes.json",
-      "sha256": "ed3fb8dbf1231c19576e4caa3ef51ae39ea2a869c16eecfa9bcc281f4577072b",
-      "filters": []
+      "sha256": "feacf93a3ff7f8cd4c7874ba28f4de81d6ebd266f6f693c12a5c118738c629f6",
+      "filters": [],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
       "state_id": "initial",
       "worksheet_index": 2,
       "worksheet_name": "marzes  arancq",
-      "row_count": 11,
-      "column_count": 9,
+      "row_count": 22,
+      "column_count": 5,
+      "pane_count": 2,
+      "cell_count": 99,
       "columns": [
         "0-2 Տ (Մարզեր)-value",
         "0-2 Տ (Մարզեր)-alias",
-        "0-2 Տ (Մարզեր)-[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ (Մարզեր):nk]-value",
-        "0-2 Տ (Մարզեր)-[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ (Մարզեր):nk]-alias",
         "SUM(Թերաճություն (Մարզեր))-alias",
         "SUM(Թերքաշություն (Մարզեր))-value",
-        "SUM(Թերքաշություն (Մարզեր))-alias",
-        "SUM(Թերքաշություն (Մարզեր))-[federated.0pncvda121fxf91f0chzg1tys7b1].[sum:Թերքաշություն (Մարզեր):qk]-value",
-        "SUM(Թերքաշություն (Մարզեր))-[federated.0pncvda121fxf91f0chzg1tys7b1].[sum:Թերքաշություն (Մարզեր):qk]-alias"
+        "SUM(Թերքաշություն (Մարզեր))-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/002_marzes_arancq.json",
-      "sha256": "831c19176dde06f81f1fb9b690e5761d9707f38b0734ddf4a52ae6fd65606b73",
-      "filters": []
+      "sha256": "637c06bce88db6483a65b5d09b80f3f3d2aeaac3795daa1d62dd7359b2e5ddc4",
+      "filters": [],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
@@ -375,6 +422,8 @@
       "worksheet_name": "sn gr",
       "row_count": 150,
       "column_count": 7,
+      "pane_count": 1,
+      "cell_count": 1050,
       "columns": [
         "Սեռ-value",
         "Սեռ-alias",
@@ -385,8 +434,9 @@
         "Measure Values-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/003_sn_gr.json",
-      "sha256": "cfbaaca287a28cb8f4cf7042bcd6342c9a5a05084ccfa6fa9580deea221154de",
-      "filters": []
+      "sha256": "44c92aa738b9006ecc162af962db61205dcf3912f55754def8a4d5cf3875ef6c",
+      "filters": [],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
@@ -395,6 +445,8 @@
       "worksheet_name": "ՀՀ ընտ",
       "row_count": 7,
       "column_count": 6,
+      "pane_count": 1,
+      "cell_count": 42,
       "columns": [
         "տեսակ-value",
         "տեսակ-alias",
@@ -404,34 +456,32 @@
         "SUM(F3)-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/004_ՀՀ_ընտ.json",
-      "sha256": "bc91c80c7ad9c750fb7a3db554504f00932adc779c35458199cd04e40c18b4e9",
+      "sha256": "369f02cb399c817ebb547e9beec15ee7da2ca10d581a95bb690a50e4846ecbf6",
       "filters": [
         {
           "column": "ա/ի",
-          "ordinal": 0,
+          "caption": "սեռ",
+          "field_caption": "ա/ի",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
+          "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
+          "column_count": 1,
           "values": [
             "աղջիկ",
             "տղա"
           ],
-          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
           "selection": [
             "տղա"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
-              "columnFullNames": [
-                "[ա/ի]"
-              ],
-              "domainTables": [
-                {
-                  "label": "աղջիկ"
-                }
-              ]
-            }
+          "all": false,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "database",
+          "target_sheets": [
+            "ՀՀ ընտ"
           ]
         }
-      ]
+      ],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
@@ -440,6 +490,8 @@
       "worksheet_name": "ՀՀ սնուցում",
       "row_count": 14,
       "column_count": 6,
+      "pane_count": 1,
+      "cell_count": 84,
       "columns": [
         "սեռ-value",
         "սեռ-alias",
@@ -449,37 +501,33 @@
         "Measure Values-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/005_ՀՀ_սնուցում.json",
-      "sha256": "d22a904219caca2ec1f1784ca95fb5c0e0260c01bfff9be37b0c9e2026756286",
+      "sha256": "de2fda840205667d536006d9eaab068f1e150c05a1ce5d41e1948facbe493948",
       "filters": [
         {
           "column": "սեռ",
-          "ordinal": 0,
+          "caption": null,
+          "field_caption": "սեռ",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]",
+          "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]",
+          "column_count": 1,
           "values": [
             "աղջիկ",
             "տղա"
           ],
-          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]",
           "selection": [
             "աղջիկ",
-            "տղա",
-            "all"
+            "տղա"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]",
-              "columnFullNames": [
-                "[սեռ]"
-              ],
-              "domainTables": [
-                {
-                  "isSelected": true,
-                  "label": "աղջիկներ"
-                }
-              ]
-            }
+          "all": true,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "relevant",
+          "target_sheets": [
+            "ՀՀ սնուցում"
           ]
         }
-      ]
+      ],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
@@ -488,6 +536,8 @@
       "worksheet_name": "հասակ տոկոս(2)",
       "row_count": 10,
       "column_count": 5,
+      "pane_count": 1,
+      "cell_count": 50,
       "columns": [
         "Հասակ-alias",
         "աղջիկ/տղա-value",
@@ -496,8 +546,9 @@
         "SUM(ա․)-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/006_հասակ_տոկոս_2.json",
-      "sha256": "4beaa2ef648c015e4a49c222438ab07316e56c201be53f7cad166262d4e8b4d0",
-      "filters": []
+      "sha256": "c62bde41baefeaa0bf15fd4b883afba81e05b73945977066f99b6b8ee6bb5b77",
+      "filters": [],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
@@ -506,6 +557,8 @@
       "worksheet_name": "սնւցւմը ",
       "row_count": 8,
       "column_count": 4,
+      "pane_count": 1,
+      "cell_count": 32,
       "columns": [
         "Մարզ-value",
         "Մարզ-alias",
@@ -513,11 +566,15 @@
         "SUM(արժեք)-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/007_սնւցւմը.json",
-      "sha256": "9c4ae7dd9e396d4baba5234837918d7b2849af53f571901784c7ffe44c3da870",
+      "sha256": "af3bfdef72e1d7441fe29c7e6ef51ea26d65cd9e808111e9553140d56aef31d7",
       "filters": [
         {
           "column": "Մարզ",
-          "ordinal": 0,
+          "caption": "Մարզ",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "column_count": 1,
           "values": [
             "Արագածոտն",
             "Արարատ",
@@ -531,25 +588,19 @@
             "Վայոց ձոր",
             "Տավուշ"
           ],
-          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "selection": [
             "Տավուշ"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-              "columnFullNames": [
-                "[Մարզ]"
-              ],
-              "domainTables": [
-                {
-                  "label": "Արագածոտն"
-                }
-              ]
-            }
+          "all": false,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "database",
+          "target_sheets": [
+            "սնւցւմը "
           ]
         }
-      ]
+      ],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
@@ -558,6 +609,8 @@
       "worksheet_name": "քաշ տոկոս",
       "row_count": 10,
       "column_count": 5,
+      "pane_count": 1,
+      "cell_count": 50,
       "columns": [
         "քաշ տ-alias",
         "սեռ տ-value",
@@ -566,16 +619,19 @@
         "SUM(տոկոս տ)-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/008_քաշ_տոկոս.json",
-      "sha256": "f2ae3674f436a596f5634b8844191e69a77178429c5986f5320bf072af145693",
-      "filters": []
+      "sha256": "45ef74510605ddeb1e81c9c287f2b3f29290081b95b9a2e75fb6e5d766c6317f",
+      "filters": [],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
       "state_id": "filter_initial_04_000",
-      "worksheet_index": 0,
+      "worksheet_index": 4,
       "worksheet_name": "ՀՀ ընտ",
       "row_count": 7,
       "column_count": 6,
+      "pane_count": 1,
+      "cell_count": 42,
       "columns": [
         "տեսակ-value",
         "տեսակ-alias",
@@ -584,56 +640,59 @@
         "SUM(F3)-value",
         "SUM(F3)-alias"
       ],
-      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_04_000/worksheets/000_ՀՀ_ընտ.json",
-      "sha256": "6e67450529ed4a62e273a3811a20f632bfe9b3c6c46168d491d78865d3b05cb6",
+      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_04_000/worksheets/004_ՀՀ_ընտ.json",
+      "sha256": "c76448c469dd2688e0d0eaf0f44bb786ba272ae2e2b2721db74a69b2085fbb93",
       "filters": [
         {
           "column": "ա/ի",
-          "ordinal": 0,
+          "caption": "սեռ",
+          "field_caption": "ա/ի",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
+          "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
+          "column_count": 1,
           "values": [
             "աղջիկ",
             "տղա"
           ],
-          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
           "selection": [
             "աղջիկ"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
-              "columnFullNames": [
-                "[ա/ի]"
-              ],
-              "domainTables": [
-                {
-                  "isSelected": true,
-                  "label": "աղջիկ"
-                }
-              ]
-            }
+          "all": false,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "database",
+          "target_sheets": [
+            "ՀՀ ընտ"
           ]
         }
-      ]
+      ],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
       "state_id": "filter_initial_07_000",
-      "worksheet_index": 0,
+      "worksheet_index": 7,
       "worksheet_name": "սնւցւմը ",
       "row_count": 8,
       "column_count": 4,
+      "pane_count": 1,
+      "cell_count": 32,
       "columns": [
         "Մարզ-value",
         "Մարզ-alias",
         "Տեսակ-alias",
         "SUM(արժեք)-alias"
       ],
-      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_000/worksheets/000_սնւցւմը.json",
-      "sha256": "dc7262f3fa4e9851340827bd042b0dda6ca76db3ee11caf95891ce61a9849811",
+      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_000/worksheets/007_սնւցւմը.json",
+      "sha256": "c25340d43c218028ccf30190b8dfa2afedf0bb9b311f709b5a2baa63d0cd6705",
       "filters": [
         {
           "column": "Մարզ",
-          "ordinal": 0,
+          "caption": "Մարզ",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "column_count": 1,
           "values": [
             "Արագածոտն",
             "Արարատ",
@@ -647,46 +706,45 @@
             "Վայոց ձոր",
             "Տավուշ"
           ],
-          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "selection": [
             "Արագածոտն"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-              "columnFullNames": [
-                "[Մարզ]"
-              ],
-              "domainTables": [
-                {
-                  "isSelected": true,
-                  "label": "Արագածոտն"
-                }
-              ]
-            }
+          "all": false,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "database",
+          "target_sheets": [
+            "սնւցւմը "
           ]
         }
-      ]
+      ],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
       "state_id": "filter_initial_07_001",
-      "worksheet_index": 0,
+      "worksheet_index": 7,
       "worksheet_name": "սնւցւմը ",
       "row_count": 8,
       "column_count": 4,
+      "pane_count": 1,
+      "cell_count": 32,
       "columns": [
         "Մարզ-value",
         "Մարզ-alias",
         "Տեսակ-alias",
         "SUM(արժեք)-alias"
       ],
-      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_001/worksheets/000_սնւցւմը.json",
-      "sha256": "2997cf9c9a18b2bd2d7c619b12ffefcdf0bed54a68c9b8fef67dc4df3ab4345f",
+      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_001/worksheets/007_սնւցւմը.json",
+      "sha256": "0797059b66ccfba9164dcf6b46beb95b5992c97e06c4447852f6289b85d9279c",
       "filters": [
         {
           "column": "Մարզ",
-          "ordinal": 0,
+          "caption": "Մարզ",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "column_count": 1,
           "values": [
             "Արագածոտն",
             "Արարատ",
@@ -700,45 +758,45 @@
             "Վայոց ձոր",
             "Տավուշ"
           ],
-          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "selection": [
             "Արարատ"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-              "columnFullNames": [
-                "[Մարզ]"
-              ],
-              "domainTables": [
-                {
-                  "label": "Արագածոտն"
-                }
-              ]
-            }
+          "all": false,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "database",
+          "target_sheets": [
+            "սնւցւմը "
           ]
         }
-      ]
+      ],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
       "state_id": "filter_initial_07_002",
-      "worksheet_index": 0,
+      "worksheet_index": 7,
       "worksheet_name": "սնւցւմը ",
       "row_count": 8,
       "column_count": 4,
+      "pane_count": 1,
+      "cell_count": 32,
       "columns": [
         "Մարզ-value",
         "Մարզ-alias",
         "Տեսակ-alias",
         "SUM(արժեք)-alias"
       ],
-      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_002/worksheets/000_սնւցւմը.json",
-      "sha256": "e0303d40553fcc9001936b2a0be7c62fb526d010cd814ed66e74f3cc7129396f",
+      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_002/worksheets/007_սնւցւմը.json",
+      "sha256": "49449d16f6a099a792b6df9b5b09e6933bc53d621a67864a1680575b27b3c81f",
       "filters": [
         {
           "column": "Մարզ",
-          "ordinal": 0,
+          "caption": "Մարզ",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "column_count": 1,
           "values": [
             "Արագածոտն",
             "Արարատ",
@@ -752,45 +810,45 @@
             "Վայոց ձոր",
             "Տավուշ"
           ],
-          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "selection": [
             "Արմավիր"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-              "columnFullNames": [
-                "[Մարզ]"
-              ],
-              "domainTables": [
-                {
-                  "label": "Արագածոտն"
-                }
-              ]
-            }
+          "all": false,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "database",
+          "target_sheets": [
+            "սնւցւմը "
           ]
         }
-      ]
+      ],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
       "state_id": "filter_initial_07_003",
-      "worksheet_index": 0,
+      "worksheet_index": 7,
       "worksheet_name": "սնւցւմը ",
       "row_count": 8,
       "column_count": 4,
+      "pane_count": 1,
+      "cell_count": 32,
       "columns": [
         "Մարզ-value",
         "Մարզ-alias",
         "Տեսակ-alias",
         "SUM(արժեք)-alias"
       ],
-      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_003/worksheets/000_սնւցւմը.json",
-      "sha256": "a4a2df61a561f11680d98abe530b6a376623357ae663f729e2d4e5b0976a9f89",
+      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_003/worksheets/007_սնւցւմը.json",
+      "sha256": "49e8797243aae17d5bb19d72626d57d87c2c0c92ed52066a8d98efb08b9c56d8",
       "filters": [
         {
           "column": "Մարզ",
-          "ordinal": 0,
+          "caption": "Մարզ",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "column_count": 1,
           "values": [
             "Արագածոտն",
             "Արարատ",
@@ -804,45 +862,45 @@
             "Վայոց ձոր",
             "Տավուշ"
           ],
-          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "selection": [
             "Գեղարքունիք"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-              "columnFullNames": [
-                "[Մարզ]"
-              ],
-              "domainTables": [
-                {
-                  "label": "Արագածոտն"
-                }
-              ]
-            }
+          "all": false,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "database",
+          "target_sheets": [
+            "սնւցւմը "
           ]
         }
-      ]
+      ],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
       "state_id": "filter_initial_07_004",
-      "worksheet_index": 0,
+      "worksheet_index": 7,
       "worksheet_name": "սնւցւմը ",
       "row_count": 8,
       "column_count": 4,
+      "pane_count": 1,
+      "cell_count": 32,
       "columns": [
         "Մարզ-value",
         "Մարզ-alias",
         "Տեսակ-alias",
         "SUM(արժեք)-alias"
       ],
-      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_004/worksheets/000_սնւցւմը.json",
-      "sha256": "33bdc3bdeb79d0eb3100a53dfcd9f5c6c3c3c8c77eb9a08202d70b5dec8f6d34",
+      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_004/worksheets/007_սնւցւմը.json",
+      "sha256": "2bca6cdf63f9e754a05458e6102944b6dc6b37cb80ae9a47f5dced9895cd8c8b",
       "filters": [
         {
           "column": "Մարզ",
-          "ordinal": 0,
+          "caption": "Մարզ",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "column_count": 1,
           "values": [
             "Արագածոտն",
             "Արարատ",
@@ -856,45 +914,45 @@
             "Վայոց ձոր",
             "Տավուշ"
           ],
-          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "selection": [
             "Երեւան"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-              "columnFullNames": [
-                "[Մարզ]"
-              ],
-              "domainTables": [
-                {
-                  "label": "Արագածոտն"
-                }
-              ]
-            }
+          "all": false,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "database",
+          "target_sheets": [
+            "սնւցւմը "
           ]
         }
-      ]
+      ],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
       "state_id": "filter_initial_07_005",
-      "worksheet_index": 0,
+      "worksheet_index": 7,
       "worksheet_name": "սնւցւմը ",
       "row_count": 8,
       "column_count": 4,
+      "pane_count": 1,
+      "cell_count": 32,
       "columns": [
         "Մարզ-value",
         "Մարզ-alias",
         "Տեսակ-alias",
         "SUM(արժեք)-alias"
       ],
-      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_005/worksheets/000_սնւցւմը.json",
-      "sha256": "ca82b30db4ce4b92681d079625c6b049fbf5384a14ce47543ec5fe71fe4b0816",
+      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_005/worksheets/007_սնւցւմը.json",
+      "sha256": "4cb90304ecaf729113b64e747ead0e984ebf99d4eb02a44994acb85eb464d6a4",
       "filters": [
         {
           "column": "Մարզ",
-          "ordinal": 0,
+          "caption": "Մարզ",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "column_count": 1,
           "values": [
             "Արագածոտն",
             "Արարատ",
@@ -908,45 +966,45 @@
             "Վայոց ձոր",
             "Տավուշ"
           ],
-          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "selection": [
             "Լոռի"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-              "columnFullNames": [
-                "[Մարզ]"
-              ],
-              "domainTables": [
-                {
-                  "label": "Արագածոտն"
-                }
-              ]
-            }
+          "all": false,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "database",
+          "target_sheets": [
+            "սնւցւմը "
           ]
         }
-      ]
+      ],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
       "state_id": "filter_initial_07_006",
-      "worksheet_index": 0,
+      "worksheet_index": 7,
       "worksheet_name": "սնւցւմը ",
       "row_count": 8,
       "column_count": 4,
+      "pane_count": 1,
+      "cell_count": 32,
       "columns": [
         "Մարզ-value",
         "Մարզ-alias",
         "Տեսակ-alias",
         "SUM(արժեք)-alias"
       ],
-      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_006/worksheets/000_սնւցւմը.json",
-      "sha256": "0fd6b6dc8bc5c4cbbe16e0254109505ab722f1b0102f6c8557be94bab68ee849",
+      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_006/worksheets/007_սնւցւմը.json",
+      "sha256": "54e97bbdd7bf12f4072ff09c5d82f234ee07ab0cae3c80c1e9d26f30e249391e",
       "filters": [
         {
           "column": "Մարզ",
-          "ordinal": 0,
+          "caption": "Մարզ",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "column_count": 1,
           "values": [
             "Արագածոտն",
             "Արարատ",
@@ -960,45 +1018,45 @@
             "Վայոց ձոր",
             "Տավուշ"
           ],
-          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "selection": [
             "Կոտայք"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-              "columnFullNames": [
-                "[Մարզ]"
-              ],
-              "domainTables": [
-                {
-                  "label": "Արագածոտն"
-                }
-              ]
-            }
+          "all": false,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "database",
+          "target_sheets": [
+            "սնւցւմը "
           ]
         }
-      ]
+      ],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
       "state_id": "filter_initial_07_007",
-      "worksheet_index": 0,
+      "worksheet_index": 7,
       "worksheet_name": "սնւցւմը ",
       "row_count": 8,
       "column_count": 4,
+      "pane_count": 1,
+      "cell_count": 32,
       "columns": [
         "Մարզ-value",
         "Մարզ-alias",
         "Տեսակ-alias",
         "SUM(արժեք)-alias"
       ],
-      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_007/worksheets/000_սնւցւմը.json",
-      "sha256": "71b3ae9e915a64513df0c7a6740c70fbdd7551b6e5fa9cbd7399c82e10b984a9",
+      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_007/worksheets/007_սնւցւմը.json",
+      "sha256": "5d472d2274dcdee7fd0d63158d4320c8274819783f761c3c1305dfe67edde7f3",
       "filters": [
         {
           "column": "Մարզ",
-          "ordinal": 0,
+          "caption": "Մարզ",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "column_count": 1,
           "values": [
             "Արագածոտն",
             "Արարատ",
@@ -1012,45 +1070,45 @@
             "Վայոց ձոր",
             "Տավուշ"
           ],
-          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "selection": [
             "Շիրակ"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-              "columnFullNames": [
-                "[Մարզ]"
-              ],
-              "domainTables": [
-                {
-                  "label": "Արագածոտն"
-                }
-              ]
-            }
+          "all": false,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "database",
+          "target_sheets": [
+            "սնւցւմը "
           ]
         }
-      ]
+      ],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
       "state_id": "filter_initial_07_008",
-      "worksheet_index": 0,
+      "worksheet_index": 7,
       "worksheet_name": "սնւցւմը ",
       "row_count": 8,
       "column_count": 4,
+      "pane_count": 1,
+      "cell_count": 32,
       "columns": [
         "Մարզ-value",
         "Մարզ-alias",
         "Տեսակ-alias",
         "SUM(արժեք)-alias"
       ],
-      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_008/worksheets/000_սնւցւմը.json",
-      "sha256": "e9b05009143d610fccd6d495ce1c6a88dc179d6b462908e0c921cf3c84ec7c06",
+      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_008/worksheets/007_սնւցւմը.json",
+      "sha256": "b55b615cec7dc0db5f575d1258d8feb11477a7fb68fcec15ad0b63071f0fd45a",
       "filters": [
         {
           "column": "Մարզ",
-          "ordinal": 0,
+          "caption": "Մարզ",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "column_count": 1,
           "values": [
             "Արագածոտն",
             "Արարատ",
@@ -1064,45 +1122,45 @@
             "Վայոց ձոր",
             "Տավուշ"
           ],
-          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "selection": [
             "Սյունիք"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-              "columnFullNames": [
-                "[Մարզ]"
-              ],
-              "domainTables": [
-                {
-                  "label": "Արագածոտն"
-                }
-              ]
-            }
+          "all": false,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "database",
+          "target_sheets": [
+            "սնւցւմը "
           ]
         }
-      ]
+      ],
+      "parameters": []
     },
     {
       "source_id": "blog-page_28",
       "state_id": "filter_initial_07_009",
-      "worksheet_index": 0,
+      "worksheet_index": 7,
       "worksheet_name": "սնւցւմը ",
       "row_count": 8,
       "column_count": 4,
+      "pane_count": 1,
+      "cell_count": 32,
       "columns": [
         "Մարզ-value",
         "Մարզ-alias",
         "Տեսակ-alias",
         "SUM(արժեք)-alias"
       ],
-      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_009/worksheets/000_սնւցւմը.json",
-      "sha256": "9ebf218582a7b052c03dd5abcd729b994bd1bfc8cedc69efbdb6a9c4d6ee7e91",
+      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_009/worksheets/007_սնւցւմը.json",
+      "sha256": "a93fca557b64b0bc252bfb2042b5a61cb73bb93c79b816e64d117d154b8729e0",
       "filters": [
         {
           "column": "Մարզ",
-          "ordinal": 0,
+          "caption": "Մարզ",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+          "column_count": 1,
           "values": [
             "Արագածոտն",
             "Արարատ",
@@ -1116,25 +1174,19 @@
             "Վայոց ձոր",
             "Տավուշ"
           ],
-          "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
           "selection": [
             "Վայոց ձոր"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
-              "columnFullNames": [
-                "[Մարզ]"
-              ],
-              "domainTables": [
-                {
-                  "label": "Արագածոտն"
-                }
-              ]
-            }
+          "all": false,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "database",
+          "target_sheets": [
+            "սնւցւմը "
           ]
         }
-      ]
+      ],
+      "parameters": []
     }
   ]
 }

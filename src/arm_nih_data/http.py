@@ -20,6 +20,10 @@ class Client:
         if remaining > 0:
             time.sleep(remaining)
 
+    def mark(self) -> None:
+        """Record a request that was sent through the session directly."""
+        self._last = time.monotonic()
+
     def get(self, url: str, **kwargs) -> requests.Response:
         last_error = None
         for attempt in range(1, config.HTTP_RETRIES + 1):

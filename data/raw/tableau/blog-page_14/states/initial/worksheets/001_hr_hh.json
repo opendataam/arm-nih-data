@@ -1,1 +1,4 @@
-{"columns":["SUM(Բժիշկների Թիվը (Hh))-alias","SUM(Միջին Բուժանձնակազմի Թիվը (Hh))-value","SUM(Միջին Բուժանձնակազմի Թիվը (Hh))-alias"],"data":[[11743,15903,15903]]}
+{"format":2,"worksheet":"hr (hh)","columns":["SUM(Բժիշկների Թիվը (Hh))-alias","SUM(Միջին Բուժանձնակազմի Թիվը (Hh))-value","SUM(Միջին Բուժանձնակազմի Թիվը (Hh))-alias"],"column_fields":[[0,"alias"],[1,"value"],[1,"alias"]],"fields":[{"key":"SUM(Բժիշկների Թիվը (Hh))","caption":"SUM(Բժիշկների Թիվը (Hh))","fn":"[federated.091z32j02j03ox15d0uie0fdnsoc].[sum:Բժիշկների թիվը (hh):qk]","role":"measure","data_type":"integer"},{"key":"SUM(Միջին Բուժանձնակազմի Թիվը (Hh))","caption":"SUM(Միջին Բուժանձնակազմի Թիվը (Hh))","fn":"[federated.091z32j02j03ox15d0uie0fdnsoc].[sum:Միջին բուժանձնակազմի թիվը (hh):qk]","role":"measure","data_type":"integer"}],"panes":[{"rows":1,"columns":[0],"x_fields":["[federated.091z32j02j03ox15d0uie0fdnsoc].[sum:Բժիշկների թիվը (hh):qk]"],"y_fields":[]},{"rows":1,"columns":[1,2],"x_fields":["[federated.091z32j02j03ox15d0uie0fdnsoc].[sum:Միջին բուժանձնակազմի թիվը (hh):qk]"],"y_fields":[]}],"row_pane":[0,1],"data":[
+[11743,null,null],
+[null,15903,15903]
+]}

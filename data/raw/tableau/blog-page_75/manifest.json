@@ -1,18 +1,27 @@
 {
   "source_id": "blog-page_75",
-  "fetched_at": "2026-12-05T08:37:19.843987+00:00",
+  "format": 2,
+  "fetched_at": "2026-12-06T07:57:28.696960+00:00",
   "tableau_url": "https://public.tableau.com/views/_16552922360100/sheet3",
+  "workbook_last_published_at": "2026-08-11T07:32:39.360Z",
   "config_path": "data/raw/tableau/blog-page_75/config.json",
-  "config_sha256": "1738531543de20fbc545467602765b033dcb2e0536e9311870cd44a3465bc3e0",
+  "config_sha256": "ef9fa006b9d1a1b58e5d7ff38e1c5fade4c5fa0237d7f5c32a537a09d3abc200",
   "bootstrap_path": "data/raw/tableau/blog-page_75/bootstrap.txt",
-  "bootstrap_sha256": "b8ac603be59ec866aba225672ba639515577a18684cf41ad2ce69134cdadcecd",
+  "bootstrap_sha256": "8c1afc677facbf0b24ad7f9274cb222eabcdf5529afa3ac9116ee619eda4180a",
+  "commands_path": "data/raw/tableau/blog-page_75/commands.json",
+  "commands_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "discovery_path": "data/raw/tableau/blog-page_75/discovery.json",
+  "discovery_sha256": "b627ff27ed3dde17cdc912a827bd2d1cbd9257373abe276329d6dc766f6e8940",
   "response_headers": {
-    "x-tsi-request-id": "c1ba1312d2d4a97badc91b031b9cc9da, axPNP74t5J7hv0hmvpnl4QAAAIE",
-    "x-b3-traceid": "b1fe2835be8d45218629d0b8fed02432"
+    "x-tsi-request-id": "ed7baece6f54f9d22af0704dbf56ef2f, axUVZ28AN4pelPXaO4HeNAAAAJ0",
+    "x-b3-traceid": "c57121b0986b47a3aab9f2d25d83dcfe"
   },
   "state_count": 1,
   "worksheet_count": 3,
-  "row_count": 91,
+  "row_count": 171,
+  "cell_count": 1000,
+  "command_count": 0,
+  "skipped_combination_count": 0,
   "states": [
     {
       "state_id": "initial",
@@ -20,8 +29,8 @@
       "dashboard_name": "հոգեկան խանգ",
       "parent_state_id": null,
       "worksheet_count": 3,
-      "row_count": 91,
-      "commands": []
+      "row_count": 171,
+      "missing_worksheets": []
     }
   ],
   "worksheets": [
@@ -30,50 +39,47 @@
       "state_id": "initial",
       "worksheet_index": 0,
       "worksheet_name": "հխ տ",
-      "row_count": 32,
-      "column_count": 15,
+      "row_count": 64,
+      "column_count": 9,
+      "pane_count": 2,
+      "cell_count": 480,
       "columns": [
         "հխ-value",
         "հխ-alias",
-        "հխ-[federated.03m5cyo06dblib129kjpe10rps1g].[none:F2:nk]-value",
-        "հխ-[federated.03m5cyo06dblib129kjpe10rps1g].[none:F2:nk]-alias",
         "Տարեթիվ-value",
         "Տարեթիվ-alias",
-        "Տարեթիվ-[federated.03m5cyo06dblib129kjpe10rps1g].[none:Տարեթիվ:qk]-value",
-        "Տարեթիվ-[federated.03m5cyo06dblib129kjpe10rps1g].[none:Տարեթիվ:qk]-alias",
         "բ. ա-alias",
         "SUM(Տարեթիվ)-alias",
-        "SUM(Տարեթիվ)-[federated.03m5cyo06dblib129kjpe10rps1g].[sum:Տարեթիվ:qk]-alias",
         "SUM(բ. ա)-alias",
-        "SUM(բ. ա)-[federated.03m5cyo06dblib129kjpe10rps1g].[cum:sum:բ. ա:qk]-alias",
         "հ. ա-value",
         "հ. ա-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_75/states/initial/worksheets/000_հխ_տ.json",
-      "sha256": "a702f371d2dbd555ed03cc58d165c82f7deada7023f48b3fb51385186ec67ec9",
-      "filters": []
+      "sha256": "c2d983f23e022e985bad90a12355d98718cc7d6a5eaf650c4e6044a4b2701046",
+      "filters": [],
+      "parameters": []
     },
     {
       "source_id": "blog-page_75",
       "state_id": "initial",
       "worksheet_index": 1,
       "worksheet_name": "մահ հխ",
-      "row_count": 48,
-      "column_count": 9,
+      "row_count": 96,
+      "column_count": 6,
+      "pane_count": 2,
+      "cell_count": 432,
       "columns": [
         "բ․ա-alias",
         "Տ/թ-value",
         "Տ/թ-alias",
-        "Տ/թ-[federated.03m5cyo06dblib129kjpe10rps1g].[none:Տ/թ:qk]-value",
-        "Տ/թ-[federated.03m5cyo06dblib129kjpe10rps1g].[none:Տ/թ:qk]-alias",
         "հ. ա-alias",
-        "հ. ա-[federated.03m5cyo06dblib129kjpe10rps1g].[none:հ. ա:qk]-alias",
         "հ․ա-value",
         "հ․ա-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_75/states/initial/worksheets/001_մահ_հխ.json",
-      "sha256": "6ed553b2172b127fcda32c4f55c6753e49f574cb941371ab78a3264625d40d03",
-      "filters": []
+      "sha256": "a3cb4061b8eba3d6c9c0e350a83250c9d2edfaf559235174f9c7d1f0a9a70da8",
+      "filters": [],
+      "parameters": []
     },
     {
       "source_id": "blog-page_75",
@@ -82,6 +88,8 @@
       "worksheet_name": "մարզեր",
       "row_count": 11,
       "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 88,
       "columns": [
         "Հիվանդություն-alias",
         "Մարզ-value",
@@ -93,11 +101,15 @@
         "SUM(ընդ․ բ.ա.)-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_75/states/initial/worksheets/002_մարզեր.json",
-      "sha256": "6ab01217fe24bc7dc62992b360d2679b2d886db9acb7743ce6763159e0b1817e",
+      "sha256": "df7702fde8b0c89e64cf8992d3b56de1e2cccf0fd2b8038c382beb9806b0df7c",
       "filters": [
         {
           "column": "Մարզ",
-          "ordinal": 0,
+          "caption": "Մարզ/Region",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "column_count": 1,
           "values": [
             "Արագածոտն/Aragatsotn",
             "Արարատ/Ararat",
@@ -111,7 +123,6 @@
             "Վայոց Ձոր/Vayots Dzor",
             "Տավուշ/Tavush"
           ],
-          "globalFieldName": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
           "selection": [
             "Արագածոտն/Aragatsotn",
             "Արարատ/Ararat",
@@ -123,25 +134,18 @@
             "Շիրակ/Shirak",
             "Սյունիք/Syunik",
             "Վայոց Ձոր/Vayots Dzor",
-            "Տավուշ/Tavush",
-            "all"
+            "Տավուշ/Tavush"
           ],
-          "selectionAlt": [
-            {
-              "fn": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
-              "columnFullNames": [
-                "[Մարզ]"
-              ],
-              "domainTables": [
-                {
-                  "isSelected": true,
-                  "label": "Արագածոտն/Aragatsotn"
-                }
-              ]
-            }
+          "all": true,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր"
           ]
         }
-      ]
+      ],
+      "parameters": []
     }
   ]
 }

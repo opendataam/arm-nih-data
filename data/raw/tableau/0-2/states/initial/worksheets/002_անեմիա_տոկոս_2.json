@@ -1,1 +1,6 @@
-{"columns":["տեսակ տ-alias","SUM(արժեք ատ)-alias","SUM(տոկոս ատ)-alias"],"data":[["Թեթև անեմիա",1966,0.0942654392],["Հավասարակշռված անեմիա",506,0.0242616034],["Նորմա",18347,0.8796988876],["Սուր անեմիա",37,0.0017740698]]}
+{"format":2,"worksheet":"անեմիա  տոկոս (2)","columns":["տեսակ տ-alias","SUM(արժեք ատ)-alias","SUM(տոկոս ատ)-alias"],"column_fields":[[0,"alias"],[1,"alias"],[2,"alias"]],"fields":[{"key":"տեսակ տ","caption":"տեսակ տ","fn":"[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F1 (տոկոս անեմիա):nk]","role":"dimension","data_type":"cstring"},{"key":"SUM(արժեք ատ)","caption":"SUM(արժեք ատ)","fn":"[federated.0pncvda121fxf91f0chzg1tys7b1].[sum:F2 (տոկոս անեմիա):qk]","role":"measure","data_type":"integer"},{"key":"SUM(տոկոս ատ)","caption":"SUM(տոկոս ատ)","fn":"[federated.0pncvda121fxf91f0chzg1tys7b1].[sum:F3 (տոկոս անեմիա):qk]","role":"measure","data_type":"real"}],"panes":[{"rows":4,"columns":[0,1,2],"x_fields":[],"y_fields":[]}],"row_pane":[0,0,0,0],"data":[
+["Թեթև անեմիա",1966,0.09426543920214807],
+["Հավասարակշռված անեմիա",506,0.024261603375527425],
+["Նորմա",18347,0.87969888761028],
+["Սուր անեմիա",37,0.0017740698120444955]
+]}

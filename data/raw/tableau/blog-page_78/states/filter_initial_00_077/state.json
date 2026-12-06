@@ -4,36 +4,32 @@
   "dashboard_name": "ՉՆ-դ (2)",
   "parent_state_id": "initial",
   "worksheet_count": 1,
-  "row_count": 2,
-  "commands": [
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
-      "column": "Մարզ",
-      "selected_value": "Սյունիք/ Syunik",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_077/filter_commands/000.json",
-      "sha256": "6259ae537618c3f3980bc8e45c905e0f62a2566148a12269f482e60f471eedf8"
-    },
-    {
-      "worksheet_name": "2021",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Շագանակագեղձի/ Prostate",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_00_077/filter_commands/001.json",
-      "sha256": "f99f7d94cd4b6d36481b44f2e8f27192df631f39b08f9593f0694275669ce975"
-    }
-  ],
+  "row_count": 4,
   "target_worksheet_name": "2021",
   "selection": [
     {
       "column": "Մարզ",
+      "caption": "Մարզ/ Region",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]",
       "value": "Սյունիք/ Syunik"
     },
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ/ Types",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Շագանակագեղձի/ Prostate"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 84,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0084_categorical-filter-by-index.json.gz",
+      "sha256": "0461e39d95a2b4285098343304233420e9e5d6d148c7bfea68615bce68ab9647"
+    }
+  ],
+  "command_index": 84
 }

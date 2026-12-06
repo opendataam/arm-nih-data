@@ -5,22 +5,25 @@
   "parent_state_id": "initial",
   "worksheet_count": 1,
   "row_count": 22,
-  "commands": [
-    {
-      "worksheet_name": "ըստ մարզի եւ տեսակի",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Շագանակագեղձի/ Prostate",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_03_005/filter_commands/000.json",
-      "sha256": "27098a2674d636d3e54af3ed037fde433a248903308205824876765588ad8bef"
-    }
-  ],
   "target_worksheet_name": "ըստ մարզի եւ տեսակի",
   "selection": [
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Շագանակագեղձի/ Prostate"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "ըստ մարզի եւ տեսակի"
+  ],
+  "commands": [
+    {
+      "index": 158,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0158_categorical-filter-by-index.json.gz",
+      "sha256": "f06fb26437c9046fdcb533740c439a885efce7dda3b16f32d20b5b10d3ca2a2f"
+    }
+  ],
+  "command_index": 158
 }

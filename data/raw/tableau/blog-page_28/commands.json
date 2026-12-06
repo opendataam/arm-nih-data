@@ -1,0 +1,236 @@
+[
+  {
+    "index": 0,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"ՀՀ ընտ\", \"dashboard\": \"Dashboard 1\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 1",
+    "rendered_worksheets": [
+      "ՀՀ ընտ"
+    ],
+    "local_path": "data/raw/tableau/blog-page_28/commands/0000_categorical-filter-by-index.json.gz",
+    "sha256": "122f783436de48dfa93db22b0998e74c357a146d1e7042a4eaf6e97648940b2b"
+  },
+  {
+    "index": 1,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"ՀՀ ընտ\", \"dashboard\": \"Dashboard 1\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:F2:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 1",
+    "rendered_worksheets": [
+      "ՀՀ ընտ"
+    ],
+    "local_path": "data/raw/tableau/blog-page_28/commands/0001_categorical-filter-by-index.json.gz",
+    "sha256": "29e86e168b8a4e9cfedf0ffc176f538eebd8a0ed6a0e8a697e23c7c287b26763"
+  },
+  {
+    "index": 2,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սնւցւմը \", \"dashboard\": \"Dashboard 1\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 1",
+    "rendered_worksheets": [
+      "սնւցւմը "
+    ],
+    "local_path": "data/raw/tableau/blog-page_28/commands/0002_categorical-filter-by-index.json.gz",
+    "sha256": "df97f6ac9b4819cfc9850f86cd09fa080191e3831317b1942e19636ffa25dcaf"
+  },
+  {
+    "index": 3,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սնւցւմը \", \"dashboard\": \"Dashboard 1\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 1",
+    "rendered_worksheets": [
+      "սնւցւմը "
+    ],
+    "local_path": "data/raw/tableau/blog-page_28/commands/0003_categorical-filter-by-index.json.gz",
+    "sha256": "271fb1d093f668262f4ae46bcb9c642181faf545de49baf090a7a651b69d3afe"
+  },
+  {
+    "index": 4,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սնւցւմը \", \"dashboard\": \"Dashboard 1\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[2]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 1",
+    "rendered_worksheets": [
+      "սնւցւմը "
+    ],
+    "local_path": "data/raw/tableau/blog-page_28/commands/0004_categorical-filter-by-index.json.gz",
+    "sha256": "c56ed6ea4899eb5d174676d5cec641a17fb4d29dc36706318702503c5d55c0e1"
+  },
+  {
+    "index": 5,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սնւցւմը \", \"dashboard\": \"Dashboard 1\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[3]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 1",
+    "rendered_worksheets": [
+      "սնւցւմը "
+    ],
+    "local_path": "data/raw/tableau/blog-page_28/commands/0005_categorical-filter-by-index.json.gz",
+    "sha256": "0c3102b4704a9177835965c9ff7fcf614b7cba49fbc05ced7444b0832ade0379"
+  },
+  {
+    "index": 6,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սնւցւմը \", \"dashboard\": \"Dashboard 1\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[4]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 1",
+    "rendered_worksheets": [
+      "սնւցւմը "
+    ],
+    "local_path": "data/raw/tableau/blog-page_28/commands/0006_categorical-filter-by-index.json.gz",
+    "sha256": "69db79d407db0e56f09eac53729cd52fe4b3e396b9661964363c3e2bfa97622c"
+  },
+  {
+    "index": 7,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սնւցւմը \", \"dashboard\": \"Dashboard 1\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[5]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 1",
+    "rendered_worksheets": [
+      "սնւցւմը "
+    ],
+    "local_path": "data/raw/tableau/blog-page_28/commands/0007_categorical-filter-by-index.json.gz",
+    "sha256": "631fc9e3bf5bd7aea0c789c203f5b80be1498d7b8defe4695d8f39aedc4db0ed"
+  },
+  {
+    "index": 8,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սնւցւմը \", \"dashboard\": \"Dashboard 1\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[6]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 1",
+    "rendered_worksheets": [
+      "սնւցւմը "
+    ],
+    "local_path": "data/raw/tableau/blog-page_28/commands/0008_categorical-filter-by-index.json.gz",
+    "sha256": "5d8619d10d4512b381cdf23c9b198f77c82c5454423b6b0123bcdbfd503437a9"
+  },
+  {
+    "index": 9,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սնւցւմը \", \"dashboard\": \"Dashboard 1\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[7]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 1",
+    "rendered_worksheets": [
+      "սնւցւմը "
+    ],
+    "local_path": "data/raw/tableau/blog-page_28/commands/0009_categorical-filter-by-index.json.gz",
+    "sha256": "c87cbacefbb48bde039836511684bf4d4136a4cf16ed926c8443adb556346d2f"
+  },
+  {
+    "index": 10,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սնւցւմը \", \"dashboard\": \"Dashboard 1\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[8]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 1",
+    "rendered_worksheets": [
+      "սնւցւմը "
+    ],
+    "local_path": "data/raw/tableau/blog-page_28/commands/0010_categorical-filter-by-index.json.gz",
+    "sha256": "d9ed343cc55d3b36eeeca9753eba51da5c297469a4179419bc9b0c64d2476c55"
+  },
+  {
+    "index": 11,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սնւցւմը \", \"dashboard\": \"Dashboard 1\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[9]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 1",
+    "rendered_worksheets": [
+      "սնւցւմը "
+    ],
+    "local_path": "data/raw/tableau/blog-page_28/commands/0011_categorical-filter-by-index.json.gz",
+    "sha256": "b728c44f810c931b1a234c61d9dca5df7469df26a6d7070514f9c0dce519858d"
+  },
+  {
+    "index": 12,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"սնւցւմը \", \"dashboard\": \"Dashboard 1\"}",
+      "globalFieldName": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[10]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 1",
+    "rendered_worksheets": [
+      "սնւցւմը "
+    ],
+    "local_path": "data/raw/tableau/blog-page_28/commands/0012_categorical-filter-by-index.json.gz",
+    "sha256": "589e7bc09775fe36676142a091dd67a2312a18a31b9e01d81fa13ddd1b4e3817"
+  }
+]

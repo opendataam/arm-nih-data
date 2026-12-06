@@ -1,0 +1,28 @@
+{
+  "state_id": "parameter_navigation_008_00_002",
+  "extraction_method": "parameter_value",
+  "dashboard_name": "Հոսպիտալացումներ",
+  "parent_state_id": "navigation_008",
+  "worksheet_count": 1,
+  "row_count": 96,
+  "selection": [
+    {
+      "column": "Ընտրել տարին",
+      "caption": "Ընտրել տարին",
+      "global_field_name": "[Parameters].[Parameter 1]",
+      "value": "2022"
+    }
+  ],
+  "changed_worksheets": [
+    "Hospit_maintable"
+  ],
+  "commands": [
+    {
+      "index": 46,
+      "command": "set-parameter-value",
+      "local_path": "data/raw/tableau/blog-page_991/commands/0046_set-parameter-value.json.gz",
+      "sha256": "bf11e14f9460a1c8e48fe5dc7a71e5d5584ab7641fcbf887baf71f883352548d"
+    }
+  ],
+  "command_index": 46
+}

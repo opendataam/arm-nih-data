@@ -1,1 +1,8 @@
-{"columns":["SUM(Պացիենտ)-value","SUM(Պացիենտ)-alias","YEAR(Տարեթիվ)-value","YEAR(Տարեթիվ)-alias"],"data":[[41601,41601,2020,"2020"],[52365,52365,2021,"2021"],[61148,61148,2022,"2022"],[69698,69698,2023,"2023"],[73803,73803,2024,"2024"],[71859,71859,2025,"2025"]]}
+{"format":2,"worksheet":"hospit_by year","columns":["SUM(Պացիենտ)-value","SUM(Պացիենտ)-alias","YEAR(Տարեթիվ)-value","YEAR(Տարեթիվ)-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"value"],[1,"alias"]],"fields":[{"key":"SUM(Պացիենտ)","caption":"SUM(Պացիենտ)","fn":"[federated.125g33u1g6sefp1fyrsp61jnn2gw].[sum:Պացիենտ:qk]","role":"measure","data_type":"integer"},{"key":"YEAR(Տարեթիվ)","caption":"YEAR(Տարեթիվ)","fn":"[federated.125g33u1g6sefp1fyrsp61jnn2gw].[yr:Տարեթիվ:ok]","role":"dimension","data_type":"integer"}],"panes":[{"rows":6,"columns":[0,1,2,3],"x_fields":["[federated.125g33u1g6sefp1fyrsp61jnn2gw].[yr:Տարեթիվ:ok]"],"y_fields":["[federated.125g33u1g6sefp1fyrsp61jnn2gw].[sum:Պացիենտ:qk]"]}],"row_pane":[0,0,0,0,0,0],"data":[
+[41601,41601,2020,"2020"],
+[52365,52365,2021,"2021"],
+[61148,61148,2022,"2022"],
+[69698,69698,2023,"2023"],
+[73803,73803,2024,"2024"],
+[71859,71859,2025,"2025"]
+]}

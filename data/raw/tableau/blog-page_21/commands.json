@@ -1,0 +1,998 @@
+[
+  {
+    "index": 0,
+    "command": "goto-sheet",
+    "purpose": "navigation",
+    "form": {
+      "windowId": "{980E02EF-6526-470A-897B-2E1F8C2D31BC}"
+    },
+    "dashboard_name": "Ծանոթագրություն",
+    "rendered_worksheets": [],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0000_goto-sheet.json.gz",
+    "sha256": "d753e03bfa0b1445c33de755fc260d0c08aeda03ed200522407405aff51f1191"
+  },
+  {
+    "index": 1,
+    "command": "goto-sheet",
+    "purpose": "navigation",
+    "form": {
+      "windowId": "{40C2476C-41C6-4CDF-BF14-CB4D9A41DDDB}"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "Top10 f",
+      "Top10 m",
+      "cy",
+      "cy -1",
+      "cy -2",
+      "female",
+      "female -1",
+      "female -1-",
+      "female -2",
+      "female dif -1",
+      "female dif -2",
+      "icon f",
+      "icon f (2)",
+      "icon f (3)",
+      "icon m",
+      "icon m (2)",
+      "icon m (3)",
+      "male",
+      "male -1",
+      "male -1- ",
+      "male -2 ",
+      "male dif -1 ",
+      "male dif -2 ",
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0001_goto-sheet.json.gz",
+    "sha256": "b2db91c27abb98b0504539ef5d2f76cbcae61701d23d9ca8af36d9189246816e"
+  },
+  {
+    "index": 2,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2020",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "Top10 f",
+      "Top10 m",
+      "cy",
+      "cy -1",
+      "cy -2",
+      "female",
+      "female -1",
+      "female -1-",
+      "female -2",
+      "female dif -1",
+      "female dif -2",
+      "male",
+      "male -1",
+      "male -1- ",
+      "male -2 ",
+      "male dif -1 ",
+      "male dif -2 ",
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0002_set-parameter-value.json.gz",
+    "sha256": "7a32fc1897882eb41b5fa6a141ab8b1a495432356d91372e96256bf65b84ab8e"
+  },
+  {
+    "index": 3,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2021",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "Top10 f",
+      "Top10 m",
+      "cy",
+      "cy -1",
+      "female",
+      "female -1",
+      "female -1-",
+      "male",
+      "male -1",
+      "male -1- ",
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0003_set-parameter-value.json.gz",
+    "sha256": "d02754969595ab8eba0d7addc6df0605a9487c173b440efcbaec82ad78a11de1"
+  },
+  {
+    "index": 4,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2022",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "Top10 f",
+      "Top10 m",
+      "cy",
+      "cy -1",
+      "cy -2",
+      "female",
+      "female -1",
+      "female -1-",
+      "female -2",
+      "female dif -1",
+      "female dif -2",
+      "male",
+      "male -1",
+      "male -1- ",
+      "male -2 ",
+      "male dif -1 ",
+      "male dif -2 ",
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0004_set-parameter-value.json.gz",
+    "sha256": "54b3f3a3abb2b2592864506d49e220de3b237ea9293bcb411564272a5f71817e"
+  },
+  {
+    "index": 5,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2024",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "Top10 f",
+      "Top10 m",
+      "cy",
+      "cy -1",
+      "cy -2",
+      "female",
+      "female -1",
+      "female -1-",
+      "female -2",
+      "female dif -1",
+      "female dif -2",
+      "male",
+      "male -1",
+      "male -1- ",
+      "male -2 ",
+      "male dif -1 ",
+      "male dif -2 ",
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0005_set-parameter-value.json.gz",
+    "sha256": "41c6be8e8b10c08a66ba3f55be98fb5717c9282b8548c4e342cf496dab52ebc4"
+  },
+  {
+    "index": 6,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2025",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "Top10 f",
+      "Top10 m",
+      "cy",
+      "cy -1",
+      "cy -2",
+      "female",
+      "female -1",
+      "female -1-",
+      "female -2",
+      "female dif -1",
+      "female dif -2",
+      "male",
+      "male -1",
+      "male -1- ",
+      "male -2 ",
+      "male dif -1 ",
+      "male dif -2 ",
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0006_set-parameter-value.json.gz",
+    "sha256": "b4c5d21d566c800d21014f6a44d674b3b89d8ded47777ebec459244ae67502f9"
+  },
+  {
+    "index": 7,
+    "command": "set-parameter-value",
+    "purpose": "restore",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2023",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "Top10 f",
+      "Top10 m",
+      "cy",
+      "cy -1",
+      "cy -2",
+      "female",
+      "female -1",
+      "female -1-",
+      "female -2",
+      "female dif -1",
+      "female dif -2",
+      "male",
+      "male -1",
+      "male -1- ",
+      "male -2 ",
+      "male dif -1 ",
+      "male dif -2 ",
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0007_set-parameter-value.json.gz",
+    "sha256": "a41803057f33b49ea00aa0e80dbcd48e0634ad81bac119d134c61fb1264b900f"
+  },
+  {
+    "index": 8,
+    "command": "goto-sheet",
+    "purpose": "navigation",
+    "form": {
+      "windowId": "{3B65E908-D6BF-436C-9C1D-42EC3B2C09DD}"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+    "rendered_worksheets": [
+      "cure icon",
+      "cure icon (2)",
+      "cure icon (3)",
+      "cure_date",
+      "cure_date -1",
+      "cure_date -2",
+      "cure_diff",
+      "cure_diff -1",
+      "cure_diff -2",
+      "cure_map",
+      "cure_patients",
+      "cure_patients -1",
+      "cure_patients -2",
+      "cure_types",
+      "top 10 cure"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0008_goto-sheet.json.gz",
+    "sha256": "094227df54fd3078f5969938b415cd751e623bfa4df8348c3f01b9bc842bdcfb"
+  },
+  {
+    "index": 9,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2020",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+    "rendered_worksheets": [
+      "cure_date",
+      "cure_date -1",
+      "cure_date -2",
+      "cure_diff",
+      "cure_diff -1",
+      "cure_diff -2",
+      "cure_map",
+      "cure_patients",
+      "cure_patients -1",
+      "cure_patients -2",
+      "cure_types",
+      "top 10 cure"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0009_set-parameter-value.json.gz",
+    "sha256": "91017d6fe4c0968d8b4ed1ee8547cd3072e629406c793603b200bfbc1ee66444"
+  },
+  {
+    "index": 10,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2021",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+    "rendered_worksheets": [
+      "cure_date",
+      "cure_date -1",
+      "cure_diff",
+      "cure_map",
+      "cure_patients",
+      "cure_patients -1",
+      "cure_types",
+      "top 10 cure"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0010_set-parameter-value.json.gz",
+    "sha256": "955396fc072993366228558563fcce363fea22ad67a347f979190b9d95faa9d2"
+  },
+  {
+    "index": 11,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2022",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+    "rendered_worksheets": [
+      "cure icon",
+      "cure icon (2)",
+      "cure icon (3)",
+      "cure_date",
+      "cure_date -1",
+      "cure_date -2",
+      "cure_diff",
+      "cure_diff -1",
+      "cure_diff -2",
+      "cure_map",
+      "cure_patients",
+      "cure_patients -1",
+      "cure_patients -2",
+      "cure_types",
+      "top 10 cure"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0011_set-parameter-value.json.gz",
+    "sha256": "10156390fd617a9caac27545f80c1869285afc0d2747261d17cdb940c8c66990"
+  },
+  {
+    "index": 12,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2024",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+    "rendered_worksheets": [
+      "cure_date",
+      "cure_date -1",
+      "cure_date -2",
+      "cure_diff",
+      "cure_diff -1",
+      "cure_diff -2",
+      "cure_map",
+      "cure_patients",
+      "cure_patients -1",
+      "cure_patients -2",
+      "cure_types",
+      "top 10 cure"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0012_set-parameter-value.json.gz",
+    "sha256": "1a49640820e40f96f12b419414c2a234201dd957a28a13b08c6f9beb6df1633e"
+  },
+  {
+    "index": 13,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2025",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+    "rendered_worksheets": [
+      "cure_date",
+      "cure_date -1",
+      "cure_date -2",
+      "cure_diff",
+      "cure_diff -1",
+      "cure_diff -2",
+      "cure_map",
+      "cure_patients",
+      "cure_patients -1",
+      "cure_patients -2",
+      "cure_types",
+      "top 10 cure"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0013_set-parameter-value.json.gz",
+    "sha256": "d15d78409fe0b61cc62d6bc8f8027f52fe7772995aeb01e40086bd061bd7b419"
+  },
+  {
+    "index": 14,
+    "command": "set-parameter-value",
+    "purpose": "restore",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2023",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+    "rendered_worksheets": [
+      "cure icon",
+      "cure icon (2)",
+      "cure icon (3)",
+      "cure_date",
+      "cure_date -1",
+      "cure_date -2",
+      "cure_diff",
+      "cure_diff -1",
+      "cure_diff -2",
+      "cure_map",
+      "cure_patients",
+      "cure_patients -1",
+      "cure_patients -2",
+      "cure_types",
+      "top 10 cure"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0014_set-parameter-value.json.gz",
+    "sha256": "67007ce0539715c43ed4b176820cbba954137b96d27444381861ad033bcf7d5a"
+  },
+  {
+    "index": 15,
+    "command": "goto-sheet",
+    "purpose": "navigation",
+    "form": {
+      "windowId": "{248707E0-A6FA-4521-B8E7-F140831977CF}"
+    },
+    "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
+    "rendered_worksheets": [
+      "types and cures"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0015_goto-sheet.json.gz",
+    "sha256": "b44c9888435742a6b25520c6668683fcceb019f50e910fabecbdcd8457bd489a"
+  },
+  {
+    "index": 16,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"types and cures\", \"dashboard\": \"Ըստ բուժման տեսակների հաշվետվություն\"}",
+      "globalFieldName": "[federated.1biy45s1baduz11259ep91npvafi].[yr:Տարեթիվ:ok]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
+    "rendered_worksheets": [
+      "types and cures"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0016_categorical-filter-by-index.json.gz",
+    "sha256": "26ba02faffe7ed96fdcca0d895433c2a81a7028175997fb362ca98ece0b2aa76"
+  },
+  {
+    "index": 17,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"types and cures\", \"dashboard\": \"Ըստ բուժման տեսակների հաշվետվություն\"}",
+      "globalFieldName": "[federated.1biy45s1baduz11259ep91npvafi].[yr:Տարեթիվ:ok]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
+    "rendered_worksheets": [
+      "types and cures"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0017_categorical-filter-by-index.json.gz",
+    "sha256": "63f45a35e8f44a770c80a87027844eaac78887596077d30aa60119a65d959e7c"
+  },
+  {
+    "index": 18,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"types and cures\", \"dashboard\": \"Ըստ բուժման տեսակների հաշվետվություն\"}",
+      "globalFieldName": "[federated.1biy45s1baduz11259ep91npvafi].[yr:Տարեթիվ:ok]",
+      "membershipTarget": "filter",
+      "filterIndices": "[2]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
+    "rendered_worksheets": [
+      "types and cures"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0018_categorical-filter-by-index.json.gz",
+    "sha256": "d9003f7bb122b1aef235829f6aef19cf4049140a50719e7ca07d32af67fb93ec"
+  },
+  {
+    "index": 19,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"types and cures\", \"dashboard\": \"Ըստ բուժման տեսակների հաշվետվություն\"}",
+      "globalFieldName": "[federated.1biy45s1baduz11259ep91npvafi].[yr:Տարեթիվ:ok]",
+      "membershipTarget": "filter",
+      "filterIndices": "[3]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
+    "rendered_worksheets": [
+      "types and cures"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0019_categorical-filter-by-index.json.gz",
+    "sha256": "1d9239a783c8e68c4e44989702d715792bdec9d20ca4da041537e99d58423cc4"
+  },
+  {
+    "index": 20,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"types and cures\", \"dashboard\": \"Ըստ բուժման տեսակների հաշվետվություն\"}",
+      "globalFieldName": "[federated.1biy45s1baduz11259ep91npvafi].[yr:Տարեթիվ:ok]",
+      "membershipTarget": "filter",
+      "filterIndices": "[4]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
+    "rendered_worksheets": [
+      "types and cures"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0020_categorical-filter-by-index.json.gz",
+    "sha256": "190f8d526362cf9cf36f01c4b0ce9cf33f09eb34945981c7f87207e892fcd6a8"
+  },
+  {
+    "index": 21,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"types and cures\", \"dashboard\": \"Ըստ բուժման տեսակների հաշվետվություն\"}",
+      "globalFieldName": "[federated.1biy45s1baduz11259ep91npvafi].[yr:Տարեթիվ:ok]",
+      "membershipTarget": "filter",
+      "filterIndices": "[5]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
+    "rendered_worksheets": [
+      "types and cures"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0021_categorical-filter-by-index.json.gz",
+    "sha256": "7ce6ca74a8768e94a8435f9a70b38830faf35febe57032a7ca4e1cf4c97762cd"
+  },
+  {
+    "index": 22,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"types and cures\", \"dashboard\": \"Ըստ բուժման տեսակների հաշվետվություն\"}",
+      "globalFieldName": "[federated.1biy45s1baduz11259ep91npvafi].[yr:Տարեթիվ:ok]",
+      "membershipTarget": "filter",
+      "filterIndices": "[2, 3, 4, 5]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
+    "rendered_worksheets": [
+      "types and cures"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0022_categorical-filter-by-index.json.gz",
+    "sha256": "a52f3f0f8ed03ec161b18c087a1b2cdf4fd4f35f3fbe019e5337025b071d2d11"
+  },
+  {
+    "index": 23,
+    "command": "goto-sheet",
+    "purpose": "navigation",
+    "form": {
+      "windowId": "{6645A0C1-4036-4AD7-A0AF-692A743A11AA}"
+    },
+    "dashboard_name": "Չարորակ նորագոյացությունների հիվանդության փուլերը",
+    "rendered_worksheets": [
+      "Phases",
+      "Phases -1",
+      "Phases -2",
+      "phase_map",
+      "phase_types (2)",
+      "phase_types (3)",
+      "phase_year",
+      "phase_year -1",
+      "phase_year -2",
+      "phases_pie"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0023_goto-sheet.json.gz",
+    "sha256": "b16dc80e54ee80cd73625502ba56deb6656fd15511ece3b224c7ca09ee333616"
+  },
+  {
+    "index": 24,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2020",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Չարորակ նորագոյացությունների հիվանդության փուլերը",
+    "rendered_worksheets": [
+      "Phases",
+      "Phases -1",
+      "Phases -2",
+      "phase_types (2)",
+      "phase_year",
+      "phase_year -1",
+      "phase_year -2",
+      "phases_pie"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0024_set-parameter-value.json.gz",
+    "sha256": "cec6336aeeb9da69d24fdd05dd6939302c67acc69037654aadd0b99e943df6e7"
+  },
+  {
+    "index": 25,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2021",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Չարորակ նորագոյացությունների հիվանդության փուլերը",
+    "rendered_worksheets": [
+      "Phases",
+      "Phases -1",
+      "phase_types (2)",
+      "phase_year",
+      "phase_year -1",
+      "phases_pie"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0025_set-parameter-value.json.gz",
+    "sha256": "deace6408c4bd0c685c5dba5c09373ed33aee8dc570f8c7b7f1d65233b8e284e"
+  },
+  {
+    "index": 26,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2022",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Չարորակ նորագոյացությունների հիվանդության փուլերը",
+    "rendered_worksheets": [
+      "Phases",
+      "Phases -1",
+      "Phases -2",
+      "phase_types (2)",
+      "phase_types (3)",
+      "phase_year",
+      "phase_year -1",
+      "phase_year -2",
+      "phases_pie"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0026_set-parameter-value.json.gz",
+    "sha256": "dca0a65b5d8c5751709a902a6570fe02cca0050fcdadf197fa29f543ffbab387"
+  },
+  {
+    "index": 27,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2024",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Չարորակ նորագոյացությունների հիվանդության փուլերը",
+    "rendered_worksheets": [
+      "Phases",
+      "Phases -1",
+      "Phases -2",
+      "phase_types (2)",
+      "phase_year",
+      "phase_year -1",
+      "phase_year -2",
+      "phases_pie"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0027_set-parameter-value.json.gz",
+    "sha256": "4495ead831a55407b9081a7c8d9a22373b78f4b8d314cde447098a76b154b57f"
+  },
+  {
+    "index": 28,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2025",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Չարորակ նորագոյացությունների հիվանդության փուլերը",
+    "rendered_worksheets": [
+      "Phases",
+      "Phases -1",
+      "Phases -2",
+      "phase_types (2)",
+      "phase_year",
+      "phase_year -1",
+      "phase_year -2",
+      "phases_pie"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0028_set-parameter-value.json.gz",
+    "sha256": "cf24591d1e410064327ed4419bb3b10a11f9ce329391ceb02e558d8863ffa146"
+  },
+  {
+    "index": 29,
+    "command": "set-parameter-value",
+    "purpose": "restore",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2023",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Չարորակ նորագոյացությունների հիվանդության փուլերը",
+    "rendered_worksheets": [
+      "Phases",
+      "Phases -1",
+      "Phases -2",
+      "phase_types (2)",
+      "phase_types (3)",
+      "phase_year",
+      "phase_year -1",
+      "phase_year -2",
+      "phases_pie"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0029_set-parameter-value.json.gz",
+    "sha256": "a7c528eb7cd24f5604ede96645b9a742750fb52da40a49dec55afe69aba533a2"
+  },
+  {
+    "index": 30,
+    "command": "goto-sheet",
+    "purpose": "navigation",
+    "form": {
+      "windowId": "{3D3A3545-7658-4103-BFA9-0ECEDBC044EA}"
+    },
+    "dashboard_name": "Չարորակ նորագոյացություններից  մահացությունների վերլուծություն",
+    "rendered_worksheets": [
+      "cy",
+      "cy -1",
+      "cy -2",
+      "death10m",
+      "death10m (2)",
+      "deathagesex\\",
+      "deathdiff",
+      "deathdiff (2)",
+      "deathdiff (3)",
+      "deathdifm",
+      "deathdifm (2)",
+      "deathdifm (3)",
+      "deathfmy1",
+      "deathfmy1 (2)",
+      "deathfmy1 (3)",
+      "deathmy1 ",
+      "deathmy1 (2)",
+      "deathmy1 (3)",
+      "deathpie",
+      "icon f",
+      "icon f (2)",
+      "icon f (3)",
+      "icon m",
+      "icon m (2)",
+      "icon m (3)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0030_goto-sheet.json.gz",
+    "sha256": "87c62e514e983cb458c4e2036636a18798db4801eb61144685c5d6dc65ac1566"
+  },
+  {
+    "index": 31,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2020",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Չարորակ նորագոյացություններից  մահացությունների վերլուծություն",
+    "rendered_worksheets": [
+      "cy",
+      "cy -1",
+      "cy -2",
+      "death10m",
+      "death10m (2)",
+      "deathagesex\\",
+      "deathdiff",
+      "deathdiff (2)",
+      "deathdiff (3)",
+      "deathdifm",
+      "deathdifm (2)",
+      "deathdifm (3)",
+      "deathfmy1",
+      "deathfmy1 (2)",
+      "deathfmy1 (3)",
+      "deathmy1 ",
+      "deathmy1 (2)",
+      "deathmy1 (3)",
+      "deathpie"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0031_set-parameter-value.json.gz",
+    "sha256": "0f1d21797cc9a727705bdee28fb6e50e034d56caef830e1122213aeeedda306e"
+  },
+  {
+    "index": 32,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2021",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Չարորակ նորագոյացություններից  մահացությունների վերլուծություն",
+    "rendered_worksheets": [
+      "cy",
+      "cy -1",
+      "death10m",
+      "death10m (2)",
+      "deathagesex\\",
+      "deathdiff",
+      "deathdiff (2)",
+      "deathdiff (3)",
+      "deathdifm",
+      "deathdifm (2)",
+      "deathdifm (3)",
+      "deathfmy1",
+      "deathfmy1 (2)",
+      "deathmy1 ",
+      "deathmy1 (2)",
+      "deathpie",
+      "icon f",
+      "icon f (2)",
+      "icon f (3)",
+      "icon m",
+      "icon m (2)",
+      "icon m (3)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0032_set-parameter-value.json.gz",
+    "sha256": "a820f71c3fb9db0cd68bc00a9f8c97b8e39ff486c2718b3123d009aae1e1caa9"
+  },
+  {
+    "index": 33,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2022",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Չարորակ նորագոյացություններից  մահացությունների վերլուծություն",
+    "rendered_worksheets": [
+      "cy",
+      "cy -1",
+      "cy -2",
+      "death10m",
+      "death10m (2)",
+      "deathagesex\\",
+      "deathdiff",
+      "deathdiff (2)",
+      "deathdifm",
+      "deathdifm (2)",
+      "deathfmy1",
+      "deathfmy1 (2)",
+      "deathfmy1 (3)",
+      "deathmy1 ",
+      "deathmy1 (2)",
+      "deathmy1 (3)",
+      "deathpie"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0033_set-parameter-value.json.gz",
+    "sha256": "7f24c8862ece7cc9c32a638600b4ce4c2d2cd6d4e5afb9d1da4a2393d06c9ecb"
+  },
+  {
+    "index": 34,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2024",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Չարորակ նորագոյացություններից  մահացությունների վերլուծություն",
+    "rendered_worksheets": [
+      "cy",
+      "cy -1",
+      "cy -2",
+      "death10m",
+      "death10m (2)",
+      "deathagesex\\",
+      "deathdiff",
+      "deathdiff (2)",
+      "deathdiff (3)",
+      "deathdifm",
+      "deathdifm (2)",
+      "deathdifm (3)",
+      "deathfmy1",
+      "deathfmy1 (2)",
+      "deathfmy1 (3)",
+      "deathmy1 ",
+      "deathmy1 (2)",
+      "deathmy1 (3)",
+      "deathpie"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0034_set-parameter-value.json.gz",
+    "sha256": "98130fe1105dcd2ca969a29cd6a4243f6a89239fca59245dc8495b73034763a6"
+  },
+  {
+    "index": 35,
+    "command": "set-parameter-value",
+    "purpose": "parameter",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2025",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Չարորակ նորագոյացություններից  մահացությունների վերլուծություն",
+    "rendered_worksheets": [
+      "cy",
+      "cy -1",
+      "cy -2",
+      "death10m",
+      "death10m (2)",
+      "deathagesex\\",
+      "deathdiff",
+      "deathdiff (2)",
+      "deathdiff (3)",
+      "deathdifm",
+      "deathdifm (2)",
+      "deathdifm (3)",
+      "deathfmy1",
+      "deathfmy1 (2)",
+      "deathfmy1 (3)",
+      "deathmy1 ",
+      "deathmy1 (2)",
+      "deathmy1 (3)",
+      "deathpie",
+      "icon f",
+      "icon f (2)",
+      "icon f (3)",
+      "icon m",
+      "icon m (2)",
+      "icon m (3)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0035_set-parameter-value.json.gz",
+    "sha256": "a3d2c2602c2e6827180bb0b4ca2440789f35e6aa0a6fbe962755193314a11e13"
+  },
+  {
+    "index": 36,
+    "command": "set-parameter-value",
+    "purpose": "restore",
+    "form": {
+      "globalFieldName": "[Parameters].[Parameter 1]",
+      "valueString": "2023",
+      "useUsLocale": "false"
+    },
+    "dashboard_name": "Չարորակ նորագոյացություններից  մահացությունների վերլուծություն",
+    "rendered_worksheets": [
+      "cy",
+      "cy -1",
+      "cy -2",
+      "death10m",
+      "death10m (2)",
+      "deathagesex\\",
+      "deathdiff",
+      "deathdiff (2)",
+      "deathdiff (3)",
+      "deathdifm",
+      "deathdifm (2)",
+      "deathdifm (3)",
+      "deathfmy1",
+      "deathfmy1 (2)",
+      "deathfmy1 (3)",
+      "deathmy1 ",
+      "deathmy1 (2)",
+      "deathmy1 (3)",
+      "deathpie"
+    ],
+    "local_path": "data/raw/tableau/blog-page_21/commands/0036_set-parameter-value.json.gz",
+    "sha256": "3c280322e80101aed3bb80e7365678babbcba705079c00f31b53707ae0436a8b"
+  }
+]

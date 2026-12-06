@@ -5,22 +5,25 @@
   "parent_state_id": "initial",
   "worksheet_count": 1,
   "row_count": 22,
-  "commands": [
-    {
-      "worksheet_name": "ըստ մարզի եւ տեսակի",
-      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
-      "column": "Տեսակ",
-      "selected_value": "Միզապարկի/ Bladder",
-      "local_path": "data/raw/tableau/blog-page_78/states/filter_initial_03_004/filter_commands/000.json",
-      "sha256": "2dff97f370f338c8c5b3906f2b6e410b4a7579c5bb6542bbcf37e4ac18b461e0"
-    }
-  ],
   "target_worksheet_name": "ըստ մարզի եւ տեսակի",
   "selection": [
     {
       "column": "Տեսակ",
+      "caption": "Տեսակ",
       "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]",
       "value": "Միզապարկի/ Bladder"
     }
-  ]
+  ],
+  "changed_worksheets": [
+    "ըստ մարզի եւ տեսակի"
+  ],
+  "commands": [
+    {
+      "index": 157,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0157_categorical-filter-by-index.json.gz",
+      "sha256": "38e01db51a6c55095ece98a9e7decb33db5b327b52cb3a4f3bddf842dc72a1ea"
+    }
+  ],
+  "command_index": 157
 }

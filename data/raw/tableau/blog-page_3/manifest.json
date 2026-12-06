@@ -1,18 +1,27 @@
 {
   "source_id": "blog-page_3",
-  "fetched_at": "2026-12-05T08:41:33.317567+00:00",
+  "format": 2,
+  "fetched_at": "2026-12-06T08:01:23.973269+00:00",
   "tableau_url": "https://public.tableau.com/views/aah/Dashboard3_1",
+  "workbook_last_published_at": "2026-08-20T13:33:35.748Z",
   "config_path": "data/raw/tableau/blog-page_3/config.json",
-  "config_sha256": "5bd28ad7946cad385f413f196322169897a699d787de77d556042ba9947f2fee",
+  "config_sha256": "fba575336154ce04c34e86278fa18888b2c6ce1707c899a48a5f112d577033d1",
   "bootstrap_path": "data/raw/tableau/blog-page_3/bootstrap.txt",
-  "bootstrap_sha256": "7a03b4e0290c91becc83587b8df08e9e6d904ecf8b022a617538b668020a6766",
+  "bootstrap_sha256": "b4b1ffade2129fd187bea6add12d4546a2e0ec35012afa9a453672c9c555636e",
+  "commands_path": "data/raw/tableau/blog-page_3/commands.json",
+  "commands_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "discovery_path": "data/raw/tableau/blog-page_3/discovery.json",
+  "discovery_sha256": "e989b3583833692aaa4c86f74d4432d1c2595b4ec583184b880b986ea3f936e4",
   "response_headers": {
-    "x-tsi-request-id": "068b35758c773e759a1144c45e77f40f, axPOPWdzgHBaKhhAkVnhLAAAAK4",
-    "x-b3-traceid": "b1668865566240139432adb24c5ffceb"
+    "x-tsi-request-id": "bae517b289e40abab44366a41561b7ed, axUWUt3TWJYTosriOZzA-AAAALI",
+    "x-b3-traceid": "46218209fc0a4a30a6c6d09e165bed6c"
   },
   "state_count": 1,
   "worksheet_count": 2,
   "row_count": 44,
+  "cell_count": 286,
+  "command_count": 0,
+  "skipped_combination_count": 0,
   "states": [
     {
       "state_id": "initial",
@@ -21,7 +30,7 @@
       "parent_state_id": null,
       "worksheet_count": 2,
       "row_count": 44,
-      "commands": []
+      "missing_worksheets": []
     }
   ],
   "worksheets": [
@@ -32,6 +41,8 @@
       "worksheet_name": "kesaryan",
       "row_count": 22,
       "column_count": 5,
+      "pane_count": 1,
+      "cell_count": 110,
       "columns": [
         "մարզ-value",
         "մարզ-alias",
@@ -40,8 +51,9 @@
         "Measure Values-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_3/states/initial/worksheets/000_kesaryan.json",
-      "sha256": "df24353060ce1324e52edddeed4026597df187755b0b74523639d9d6bf0cb122",
-      "filters": []
+      "sha256": "46ed1b750b9957a1fa4440fa6818368a1df8714fcb615cc2de4758d0b72ec127",
+      "filters": [],
+      "parameters": []
     },
     {
       "source_id": "blog-page_3",
@@ -50,6 +62,8 @@
       "worksheet_name": "Տոկոս",
       "row_count": 22,
       "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 176,
       "columns": [
         "Բնական Ճանապարհով Ծնունդներ-alias",
         "Կեսարյան Վիրահատություններ-alias",
@@ -61,11 +75,15 @@
         "Measure Values-alias"
       ],
       "local_path": "data/raw/tableau/blog-page_3/states/initial/worksheets/001_Տոկոս.json",
-      "sha256": "8f377fc50a55424c1536971e780093ee33391aebed78698d5dd84d51f8bd3733",
+      "sha256": "523a5cb83d4f78fc450044896eae5b3a7aaf9f9349a20e82946ee4a4e40d82bb",
       "filters": [
         {
           "column": "Մարզ1",
-          "ordinal": 0,
+          "caption": "ըստ մարզի/by region",
+          "field_caption": "ըստ մարզի",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Մարզ:nk]",
+          "column_count": 1,
           "values": [
             "Արագածոտն/Aragatsotn",
             "Արարատ/Ararat",
@@ -79,7 +97,6 @@
             "Վայոց Ձոր/Vayots Dzor",
             "Տավուշ/Tavush"
           ],
-          "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Մարզ:nk]",
           "selection": [
             "Արագածոտն/Aragatsotn",
             "Արարատ/Ararat",
@@ -91,12 +108,18 @@
             "Շիրակ/Shirak",
             "Սյունիք/Syunik",
             "Վայոց Ձոր/Vayots Dzor",
-            "Տավուշ/Tavush",
-            "all"
+            "Տավուշ/Tavush"
           ],
-          "selectionAlt": []
+          "all": true,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "Տոկոս"
+          ]
         }
-      ]
+      ],
+      "parameters": []
     }
   ]
 }

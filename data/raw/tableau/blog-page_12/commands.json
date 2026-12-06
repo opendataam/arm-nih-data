@@ -1,0 +1,41 @@
+[
+  {
+    "index": 0,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Bnakan ach\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[F3 Set]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "3 ամյա ",
+      "Bnakan ach",
+      "Bnakan ach (2)",
+      "Mohers mortality"
+    ],
+    "local_path": "data/raw/tableau/blog-page_12/commands/0000_categorical-filter-by-index.json.gz",
+    "sha256": "74a2037c0aa2a477e03c30ad4e507a92b5d7fd7eb45fab81adf19d67b3bec664"
+  },
+  {
+    "index": 1,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Bnakan ach\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[F3 Set]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "Bnakan ach"
+    ],
+    "local_path": "data/raw/tableau/blog-page_12/commands/0001_categorical-filter-by-index.json.gz",
+    "sha256": "9ea9e4d5fcc6c0795d3b8112701e95f7522788e2354322fb93ef1ad38a05e986"
+  }
+]

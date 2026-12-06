@@ -34,80 +34,89 @@
       "windowId": "{5BE3CDD9-F919-4AEC-9B71-038D21819185}"
     }
   ],
-  "parameters": [],
-  "filters": {
-    "2021": [
-      {
-        "column": "Մարզ",
-        "ordinal": 0,
-        "values": [
-          "Արագածոտն/Aragatsotn",
-          "Արարատ/Ararat",
-          "Արմավիր/Armavir",
-          "Գեղարքունիք/Gegharqunik",
-          "Երևան/Yerevan",
-          "Լոռի/Lori",
-          "Կոտայք/Kotayk",
-          "Շիրակ/Shirak",
-          "Սյունիք/Syunik",
-          "Վայոց Ձոր/Vayots Dzor",
-          "Տավուշ/Tavush"
-        ],
-        "globalFieldName": "[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Մարզ:nk]",
-        "selection": [
-          "Արագածոտն/Aragatsotn",
-          "Արարատ/Ararat",
-          "Արմավիր/Armavir",
-          "Գեղարքունիք/Gegharqunik",
-          "Երևան/Yerevan",
-          "Լոռի/Lori",
-          "Կոտայք/Kotayk",
-          "Շիրակ/Shirak",
-          "Սյունիք/Syunik",
-          "Վայոց Ձոր/Vayots Dzor",
-          "Տավուշ/Tavush",
-          "all"
-        ],
-        "selectionAlt": []
-      }
-    ],
-    "deads": [],
-    "ըստ թվականների": [
-      {
-        "column": "Արժեքը/Value",
-        "ordinal": 0,
-        "values": [
-          "Ընդամենը/ Prevalence of diseases",
-          "Կյանքում առաջին անգամ/Incidence of diseases"
-        ],
-        "globalFieldName": "[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Արժեքը:nk]",
-        "selection": [
-          "Ընդամենը/ Prevalence of diseases",
-          "Կյանքում առաջին անգամ/Incidence of diseases",
-          "all"
-        ],
-        "selectionAlt": [
+  "dashboards": [
+    {
+      "state_id": "initial",
+      "dashboard_name": "Dashboard 1",
+      "worksheets": [
+        "2021",
+        "deads",
+        "ըստ թվականների"
+      ],
+      "missing_worksheets": [],
+      "filters": {
+        "2021": [
           {
-            "fn": "[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Արժեքը:nk]",
-            "columnFullNames": [
-              "[Արժեքը/Value]"
+            "column": "Մարզ",
+            "caption": "Մարզ Set",
+            "field_caption": "Մարզ Set",
+            "global_field_name": "[federated.1pz58770gihvlg1gs8xkr0h9vm13].[Մարզ Set]",
+            "domain_field_name": "[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Մարզ:nk]",
+            "column_count": 1,
+            "values": [
+              "Արագածոտն/Aragatsotn",
+              "Արարատ/Ararat",
+              "Արմավիր/Armavir",
+              "Գեղարքունիք/Gegharqunik",
+              "Երևան/Yerevan",
+              "Լոռի/Lori",
+              "Կոտայք/Kotayk",
+              "Շիրակ/Shirak",
+              "Սյունիք/Syunik",
+              "Վայոց Ձոր/Vayots Dzor",
+              "Տավուշ/Tavush"
             ],
-            "domainTables": [
-              {
-                "isSelected": true,
-                "label": "Ընդամենը/ Prevalence of diseases"
-              }
+            "selection": [
+              "Արագածոտն/Aragatsotn",
+              "Արարատ/Ararat",
+              "Արմավիր/Armavir",
+              "Գեղարքունիք/Gegharqunik",
+              "Երևան/Yerevan",
+              "Լոռի/Lori",
+              "Կոտայք/Kotayk",
+              "Շիրակ/Shirak",
+              "Սյունիք/Syunik",
+              "Վայոց Ձոր/Vayots Dzor",
+              "Տավուշ/Tavush"
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "checklist",
+            "domain_type": "database",
+            "target_sheets": [
+              "2021"
+            ]
+          }
+        ],
+        "ըստ թվականների": [
+          {
+            "column": "Արժեքը/Value",
+            "caption": "Արժեքը/Value",
+            "field_caption": "Արժեքը/Value",
+            "global_field_name": "[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Արժեքը:nk]",
+            "domain_field_name": "[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Արժեքը:nk]",
+            "column_count": 1,
+            "values": [
+              "Ընդամենը/ Prevalence of diseases",
+              "Կյանքում առաջին անգամ/Incidence of diseases"
+            ],
+            "selection": [
+              "Ընդամենը/ Prevalence of diseases",
+              "Կյանքում առաջին անգամ/Incidence of diseases"
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "checklist",
+            "domain_type": "database",
+            "target_sheets": [
+              "ըստ թվականների"
             ]
           }
         ]
-      }
-    ]
-  },
-  "visible_sheets": [
-    "Dashboard 1",
-    "ըստ թվականների",
-    "2021",
-    "deads"
+      },
+      "parameters": [],
+      "parameter_worksheets": {}
+    }
   ],
-  "workbook_last_published_at": "2026-08-12T07:04:50.719Z"
+  "skipped_combinations": []
 }

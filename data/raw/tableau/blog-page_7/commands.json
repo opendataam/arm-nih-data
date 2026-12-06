@@ -1,0 +1,38 @@
+[
+  {
+    "index": 0,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր (2)\", \"dashboard\": \"ՇԴ-Դ\"}",
+      "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՇԴ-Դ",
+    "rendered_worksheets": [
+      "մարզեր (2)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_7/commands/0000_categorical-filter-by-index.json.gz",
+    "sha256": "cc7bae891e87ca6f2ba95bac127113e22ab85af8af4e6157861860ae865967dc"
+  },
+  {
+    "index": 1,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր (2)\", \"dashboard\": \"ՇԴ-Դ\"}",
+      "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՇԴ-Դ",
+    "rendered_worksheets": [
+      "մարզեր (2)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_7/commands/0001_categorical-filter-by-index.json.gz",
+    "sha256": "4108ba41b0bb89cf93ad3a7b1ad154fe98c775b9a8a9a738d752d43b658ff7c4"
+  }
+]

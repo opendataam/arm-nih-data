@@ -4,10 +4,14 @@
   "dashboard_name": "Բուժում ստացող պացիենտներ",
   "parent_state_id": null,
   "worksheet_count": 1,
-  "row_count": 14,
-  "commands": [],
-  "command": {
-    "local_path": "data/raw/tableau/blog-page_991/states/navigation_004/command.json",
-    "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
-  }
+  "row_count": 56,
+  "missing_worksheets": [],
+  "commands": [
+    {
+      "index": 15,
+      "command": "goto-sheet",
+      "local_path": "data/raw/tableau/blog-page_991/commands/0015_goto-sheet.json.gz",
+      "sha256": "fac866a4a5472ce7d62aa69031edf47f644b8bc0f9a712eb80e229495f4de66b"
+    }
+  ]
 }

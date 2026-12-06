@@ -1,0 +1,46 @@
+{
+  "state_id": "parameter_navigation_006_00_002",
+  "extraction_method": "parameter_value",
+  "dashboard_name": "Չարորակ նորագոյացություններից  մահացությունների վերլուծություն",
+  "parent_state_id": "navigation_006",
+  "worksheet_count": 19,
+  "row_count": 78,
+  "selection": [
+    {
+      "column": "Ընտրել տարին",
+      "caption": "Ընտրել տարին",
+      "global_field_name": "[Parameters].[Parameter 1]",
+      "value": "2022"
+    }
+  ],
+  "changed_worksheets": [
+    "cy",
+    "cy -1",
+    "cy -2",
+    "death10m",
+    "death10m (2)",
+    "deathagesex\\",
+    "deathdiff",
+    "deathdiff (2)",
+    "deathdiff (3)",
+    "deathdifm",
+    "deathdifm (2)",
+    "deathdifm (3)",
+    "deathfmy1",
+    "deathfmy1 (2)",
+    "deathfmy1 (3)",
+    "deathmy1 ",
+    "deathmy1 (2)",
+    "deathmy1 (3)",
+    "deathpie"
+  ],
+  "commands": [
+    {
+      "index": 33,
+      "command": "set-parameter-value",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0033_set-parameter-value.json.gz",
+      "sha256": "7f24c8862ece7cc9c32a638600b4ce4c2d2cd6d4e5afb9d1da4a2393d06c9ecb"
+    }
+  ],
+  "command_index": 33
+}

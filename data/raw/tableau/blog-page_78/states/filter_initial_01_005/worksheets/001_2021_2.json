@@ -1,0 +1,11 @@
+{"format":2,"worksheet":"2021 (2)","columns":["Արժեք-value","Արժեք-alias","Կյանքում առաջին անգամ-alias","Մարզ-value","Մարզ-alias","Տեսակ-alias","SUM(Ընդամենը)-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"alias"],[2,"value"],[2,"alias"],[3,"alias"],[4,"alias"]],"fields":[{"key":"Արժեք","caption":"Արժեք","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]","role":"dimension","data_type":"cstring"},{"key":"Կյանքում առաջին անգամ","caption":"Կյանքում առաջին անգամ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Կյանքում առաջին անգամ:ok]","role":"dimension","data_type":"real"},{"key":"Մարզ","caption":"Մարզ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]","role":"dimension","data_type":"cstring"},{"key":"Տեսակ","caption":"Տեսակ","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Տեսակ:nk]","role":"dimension","data_type":"cstring"},{"key":"SUM(Ընդամենը)","caption":"SUM(Ընդամենը)","fn":"[federated.08phusu0xksw2g1570hyo0cpwufe].[sum:Ընդամենը:qk]","role":"measure","data_type":"real"}],"panes":[{"rows":9,"columns":[0,1,2,3,4,5,6],"x_fields":["[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Մարզ:nk]"],"y_fields":[]}],"row_pane":[0,0,0,0,0,0,0,0,0],"data":[
+["բ. ա/ a. v.","բ. ա/ a. v.",40,"Լոռի/ Lori","Լոռի/ Lori","Վահանագեղձի/  Thyroid gland",256],
+["բ. ա/ a. v.","բ. ա/ a. v.",51,"Լոռի/ Lori","Լոռի/ Lori","Ստամոքսի/ Stomach",252],
+["բ. ա/ a. v.","բ. ա/ a. v.",102,"Լոռի/ Lori","Լոռի/ Lori","Շնչափողի, բրոնխների, թոքի/ Trachea, bronchi, lung",405],
+["բ. ա/ a. v.","բ. ա/ a. v.",57,"Լոռի/ Lori","Լոռի/ Lori","Շագանակագեղձի/ Prostate",249],
+["բ. ա/ a. v.","բ. ա/ a. v.",46,"Լոռի/ Lori","Լոռի/ Lori","Միզապարկի/ Bladder",381],
+["բ. ա/ a. v.","բ. ա/ a. v.",71,"Լոռի/ Lori","Լոռի/ Lori","Հաստ աղիքի/  Colon",418],
+["բ. ա/ a. v.","բ. ա/ a. v.",115,"Լոռի/ Lori","Լոռի/ Lori","Կրծքագեղձի/ Breast",1278],
+["բ. ա/ a. v.","բ. ա/ a. v.",17,"Լոռի/ Lori","Լոռի/ Lori","Արգանդի վզիկի/ Cervix",309],
+["բ. ա/ a. v.","բ. ա/ a. v.",43,"Լոռի/ Lori","Լոռի/ Lori","Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues",473]
+]}

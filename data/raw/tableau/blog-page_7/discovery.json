@@ -42,121 +42,117 @@
       "windowId": "{CB2AFCFB-ABE1-4B41-9E7D-EA913F2E7C76}"
     }
   ],
-  "parameters": [],
-  "filters": {
-    "ՇԴ": [],
-    "ՇԴ մահեր": [],
-    "մարզեր (2)": [
-      {
-        "column": "Արժեք (ՇԴ մարզեր)",
-        "ordinal": 169,
-        "values": [
-          "Ընդամենը",
-          "Կյանքում առաջին անգամ"
+  "dashboards": [
+    {
+      "state_id": "initial",
+      "dashboard_name": "ՇԴ-Դ",
+      "worksheets": [
+        "ՇԴ",
+        "ՇԴ մահեր",
+        "մարզեր (2)",
+        "մարզեր (3)"
+      ],
+      "missing_worksheets": [],
+      "filters": {
+        "մարզեր (2)": [
+          {
+            "column": "Արժեք (ՇԴ մարզեր)",
+            "caption": null,
+            "field_caption": "Արժեք (ՇԴ մարզեր)",
+            "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+            "domain_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+            "column_count": 1,
+            "values": [
+              "Ընդամենը",
+              "Կյանքում առաջին անգամ"
+            ],
+            "selection": [
+              "Ընդամենը",
+              "Կյանքում առաջին անգամ"
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "checklist",
+            "domain_type": "database",
+            "target_sheets": [
+              "մարզեր (2)"
+            ]
+          },
+          {
+            "column": "Ընդ․",
+            "caption": null,
+            "field_caption": "Ընդ․",
+            "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+            "domain_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+            "column_count": 1,
+            "values": [
+              "բ․ա․",
+              "հ․ա․"
+            ],
+            "selection": [
+              "բ․ա․"
+            ],
+            "all": false,
+            "exclude": false,
+            "mode": "radiolist",
+            "domain_type": "database",
+            "target_sheets": [
+              "մարզեր (2)"
+            ]
+          }
         ],
-        "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
-        "selection": [
-          "Ընդամենը",
-          "Կյանքում առաջին անգամ",
-          "all"
-        ],
-        "selectionAlt": []
+        "մարզեր (3)": [
+          {
+            "column": "Արժեք (ՇԴ մարզեր)",
+            "caption": "Արժեք (ՇԴ մարզեր)",
+            "field_caption": "Արժեք (ՇԴ մարզեր)",
+            "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+            "domain_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+            "column_count": 1,
+            "values": [
+              "Ընդամենը",
+              "Կյանքում առաջին անգամ"
+            ],
+            "selection": [
+              "Ընդամենը",
+              "Կյանքում առաջին անգամ"
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "checklist",
+            "domain_type": "database",
+            "target_sheets": [
+              "մարզեր (3)"
+            ]
+          },
+          {
+            "column": "Ընդ․",
+            "caption": "Ընդ․",
+            "field_caption": "Ընդ․",
+            "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+            "domain_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+            "column_count": 1,
+            "values": [
+              "բ․ա․",
+              "հ․ա․"
+            ],
+            "selection": [
+              "բ․ա․",
+              "հ․ա․"
+            ],
+            "all": true,
+            "exclude": false,
+            "mode": "checklist",
+            "domain_type": "database",
+            "target_sheets": [
+              "մարզեր (3)"
+            ]
+          }
+        ]
       },
-      {
-        "column": "Ընդ․",
-        "ordinal": 167,
-        "values": [
-          "բ․ա․",
-          "հ․ա․"
-        ],
-        "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
-        "selection": [
-          "հ․ա․"
-        ],
-        "selectionAlt": [
-          {
-            "fn": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
-            "columnFullNames": [
-              "[Ընդ․]"
-            ],
-            "domainTables": [
-              {
-                "label": "բ․ա․"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "մարզեր (3)": [
-      {
-        "column": "Արժեք (ՇԴ մարզեր)",
-        "ordinal": 0,
-        "values": [
-          "Ընդամենը",
-          "Կյանքում առաջին անգամ"
-        ],
-        "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
-        "selection": [
-          "Ընդամենը",
-          "Կյանքում առաջին անգամ",
-          "all"
-        ],
-        "selectionAlt": [
-          {
-            "fn": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
-            "columnFullNames": [
-              "[Արժեք (ՇԴ մարզեր)]"
-            ],
-            "domainTables": [
-              {
-                "isSelected": true,
-                "label": "Ընդամենը"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "column": "Ընդ․",
-        "ordinal": 0,
-        "values": [
-          "բ․ա․",
-          "հ․ա․"
-        ],
-        "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
-        "selection": [
-          "բ․ա․",
-          "հ․ա․",
-          "all"
-        ],
-        "selectionAlt": [
-          {
-            "fn": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
-            "columnFullNames": [
-              "[Ընդ․]"
-            ],
-            "domainTables": [
-              {
-                "isSelected": true,
-                "label": "բ․ա․"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  "visible_sheets": [
-    "ՇԴ-Դ",
-    "ՇԴ",
-    "ՇԴ մահեր",
-    "մարզեր (2)",
-    "մարզեր (3)",
-    "ՆՅ",
-    "ՆՅ մահ",
-    "ՆՅ մարզեր",
-    "ՆՅ–դ"
+      "parameters": [],
+      "parameter_worksheets": {}
+    }
   ],
-  "workbook_last_published_at": "2026-08-13T08:33:02.976Z"
+  "skipped_combinations": []
 }

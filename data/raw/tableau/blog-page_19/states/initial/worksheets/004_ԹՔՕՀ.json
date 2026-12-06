@@ -1,1 +1,24 @@
-{"columns":["Latitude (Kadrer)-value","Latitude (Kadrer)-alias","Latitude (Kadrer)-[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Latitude (Kadrer):qk]-value","Latitude (Kadrer)-[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Latitude (Kadrer):qk]-alias","Longitude (Kadrer)-value","Longitude (Kadrer)-alias","Longitude (Kadrer)-[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Longitude (Kadrer):qk]-value","Longitude (Kadrer)-[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Longitude (Kadrer):qk]-alias","Մարզ (Kadrer)-alias","SUM(ԹՔՕՀ հիվան.-ների տարածվածություն)-alias","SUM(Թոքաբաններ)-alias","ATTR(Մարզ (Kadrer))-alias"],"data":[[40.887,"40.887",39.478,"39.478",45.3897,"45.390",46.1395,"46.140","Տավուշ",1125.1,2,"Սյունիք"],[39.765,"39.765",40.887,"40.887",45.3338,"45.334",45.3897,"45.390","Վայոց Ձոր",2574.7,4,"Տավուշ"],[39.478,"39.478",39.765,"39.765",46.1395,"46.140",45.3338,"45.334","Սյունիք",1291.4,2,"Վայոց Ձոր"],[40.7974,"40.797",40.3513,"40.351",43.8468,"43.847",45.1263,"45.126","Շիրակ",1527.3,4,"Գեղարքունիք"],[40.5198,"40.520",40.5198,"40.520",44.7492,"44.749",44.7492,"44.749","Կոտայք",1588.4,5,"Կոտայք"],[40.8107,"40.811",39.9589,"39.959",44.4855,"44.486",44.5482,"44.548","Լոռի",1531,5,"Արարատ"],[40.17494,"40.175",40.17494,"40.175",44.5039,"44.504",44.5039,"44.504","Երևան",857.6,68,"Երևան"],[40.3513,"40.351",40.8107,"40.811",45.1263,"45.126",44.4855,"44.486","Գեղարքունիք",2429.8,7,"Լոռի"],[40.1557,"40.156",40.4342,"40.434",44.0377,"44.038",44.2021,"44.202","Արմավիր",1520.5,5,"Արագածոտն"],[39.9589,"39.959",40.1557,"40.156",44.5482,"44.548",44.0377,"44.038","Արարատ",1655,6,"Արմավիր"],[40.4342,"40.434",40.7974,"40.797",44.2021,"44.202",43.8468,"43.847","Արագածոտն",1781.2,8,"Շիրակ"]]}
+{"format":2,"worksheet":"ԹՔՕՀ ","columns":["Latitude (Kadrer)-value","Latitude (Kadrer)-alias","Longitude (Kadrer)-value","Longitude (Kadrer)-alias","Մարզ (Kadrer)-alias","SUM(ԹՔՕՀ հիվան.-ների տարածվածություն)-alias","SUM(Թոքաբաններ)-alias","ATTR(Մարզ (Kadrer))-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"value"],[1,"alias"],[2,"alias"],[3,"alias"],[4,"alias"],[5,"alias"]],"fields":[{"key":"Latitude (Kadrer)","caption":"Latitude (Kadrer)","fn":"[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Latitude (Kadrer):qk]","role":"dimension","data_type":"real"},{"key":"Longitude (Kadrer)","caption":"Longitude (Kadrer)","fn":"[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Longitude (Kadrer):qk]","role":"dimension","data_type":"real"},{"key":"Մարզ (Kadrer)","caption":"Մարզ (Kadrer)","fn":"[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Մարզ (Kadrer):nk]","role":"dimension","data_type":"cstring"},{"key":"SUM(ԹՔՕՀ հիվան.-ների տարածվածություն)","caption":"SUM(ԹՔՕՀ հիվան.-ների տարածվածություն)","fn":"[federated.091z32j02j03ox15d0uie0fdnsoc].[sum:ԹՔՕՀ հիվան.-ների տարածվածություն:qk]","role":"measure","data_type":"real"},{"key":"SUM(Թոքաբաններ)","caption":"SUM(Թոքաբաններ)","fn":"[federated.091z32j02j03ox15d0uie0fdnsoc].[sum:Թոքաբաններ:qk]","role":"measure","data_type":"integer"},{"key":"ATTR(Մարզ (Kadrer))","caption":"ATTR(Մարզ (Kadrer))","fn":"[federated.091z32j02j03ox15d0uie0fdnsoc].[attr:Մարզ (Kadrer):nk]","role":"measure","data_type":"cstring"}],"panes":[{"rows":11,"columns":[0,1,2,3,4,5],"x_fields":["[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Longitude (Kadrer):qk]"],"y_fields":["[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Latitude (Kadrer):qk]"]},{"rows":11,"columns":[0,1,2,3,6,7],"x_fields":["[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Longitude (Kadrer):qk]"],"y_fields":["[federated.091z32j02j03ox15d0uie0fdnsoc].[none:Latitude (Kadrer):qk]"]}],"row_pane":[0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1],"data":[
+[40.887,"40.887",45.3897,"45.390","Տավուշ",1125.1,null,null],
+[39.765,"39.765",45.3338,"45.334","Վայոց Ձոր",2574.7,null,null],
+[39.478,"39.478",46.1395,"46.140","Սյունիք",1291.4,null,null],
+[40.7974,"40.797",43.8468,"43.847","Շիրակ",1527.3,null,null],
+[40.5198,"40.520",44.7492,"44.749","Կոտայք",1588.4,null,null],
+[40.8107,"40.811",44.4855,"44.486","Լոռի",1531,null,null],
+[40.17494,"40.175",44.5039,"44.504","Երևան",857.6,null,null],
+[40.3513,"40.351",45.1263,"45.126","Գեղարքունիք",2429.8,null,null],
+[40.1557,"40.156",44.0377,"44.038","Արմավիր",1520.5,null,null],
+[39.9589,"39.959",44.5482,"44.548","Արարատ",1655,null,null],
+[40.4342,"40.434",44.2021,"44.202","Արագածոտն",1781.2,null,null],
+[39.478,"39.478",46.1395,"46.140",null,null,2,"Սյունիք"],
+[40.887,"40.887",45.3897,"45.390",null,null,4,"Տավուշ"],
+[39.765,"39.765",45.3338,"45.334",null,null,2,"Վայոց Ձոր"],
+[40.3513,"40.351",45.1263,"45.126",null,null,4,"Գեղարքունիք"],
+[40.5198,"40.520",44.7492,"44.749",null,null,5,"Կոտայք"],
+[39.9589,"39.959",44.5482,"44.548",null,null,5,"Արարատ"],
+[40.17494,"40.175",44.5039,"44.504",null,null,68,"Երևան"],
+[40.8107,"40.811",44.4855,"44.486",null,null,7,"Լոռի"],
+[40.4342,"40.434",44.2021,"44.202",null,null,5,"Արագածոտն"],
+[40.1557,"40.156",44.0377,"44.038",null,null,6,"Արմավիր"],
+[40.7974,"40.797",43.8468,"43.847",null,null,8,"Շիրակ"]
+]}
