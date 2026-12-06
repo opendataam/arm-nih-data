@@ -6,7 +6,7 @@ from lxml import html
 from . import config
 from .http import Client
 from .tableau import redact_text
-from .utils import clean_text, sha256_file, utc_now, write_json
+from .utils import clean_text, read_json, sha256_file, utc_now, write_json
 
 log = logging.getLogger(__name__)
 
@@ -34,7 +34,14 @@ def embed_url(content: str) -> str:
     raise ValueError(f"Unsupported Tableau embed parameters: {params}")
 
 
-def crawl() -> None:
+def catalogue_changes(previous: list[dict], current: list[dict]) -> tuple[list[str], list[str]]:
+    """Source ids that appeared on the NIH page and that disappeared from it since the stored catalogue."""
+    before = [record["source_id"] for record in previous]
+    after = [record["source_id"] for record in current]
+    return [source_id for source_id in after if source_id not in before], [source_id for source_id in before if source_id not in after]
+
+
+def crawl(accept_removed: bool = False) -> None:
     client = Client()
     fetched_at = utc_now()
     nih_response = client.get(config.NIH_URL)
@@ -85,8 +92,20 @@ def crawl() -> None:
             "fetched_at": fetched_at,
         })
         log.info("Catalogued %s -> %s", source_id, tableau_url)
-    if len(sources) != 15 or len({record["source_id"] for record in sources}) != 15:
-        raise RuntimeError(f"Expected 15 distinct NIH dashboard links, found {len(sources)}")
+    distinct = len({record["source_id"] for record in sources})
+    if not sources or distinct != len(sources):
+        raise RuntimeError(f"Expected distinct NIH dashboard links, found {len(sources)} links to {distinct} pages")
+    # The number of dashboards is not fixed. A new page is collected; a page that disappeared is never dropped silently,
+    # because a broken or partial NIH page would otherwise shrink the dataset.
+    previous = read_json(config.CATALOG_DIR / "sources.json", [])
+    added, removed = catalogue_changes(previous, sources)
+    if previous and added:
+        log.warning("New dashboard pages linked from the NIH page: %s", added)
+    if removed and not accept_removed:
+        raise RuntimeError(f"Dashboard pages are no longer linked from the NIH page: {removed}. The stored catalogue is kept; "
+                           "check the page and run the catalog command with --accept-removed to drop them")
+    if removed:
+        log.warning("Dropped dashboard pages that the NIH page no longer links: %s", removed)
     write_json(config.CATALOG_DIR / "sources.json", sources)
     write_json(config.CATALOG_DIR / "catalog.json", {
         "generated_at": fetched_at,

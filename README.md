@@ -85,9 +85,10 @@ make qc
 | `v_workbook_inventory` | coverage for the 11 canonical workbooks |
 | `meta_state`, `state_filter` | exact dashboard state and selected filter or parameter values |
 | `meta_worksheet_snapshot` | worksheet schema, JSON path, row, pane and cell counts, parameter context and SHA-256 |
+| `meta_control` | quick filters and parameters of every dashboard, the size of their domain and how far each was expanded into states |
 | `dim_field`, `dim_region` | translated Tableau fields and canonical Armenian regions |
 | `translation` | translation method and review flag for every collected Armenian label |
-| `qc_summary` | source cardinality, lossless-cell, pane-alignment, filter, year and translation checks |
+| `qc_summary`, `qc_collection_issue` | source coverage, lossless-cell, pane-alignment, worksheet-composition, selection, value-coverage, year and translation checks; the individual findings of the collection checks |
 
 See the [database guide](docs/en/database.md), [source inventory](docs/en/inventory.md) and [data dictionary](docs/data_dictionary.md).
 
@@ -110,6 +111,7 @@ make lab LANG=all  # all three notebooks in the JupyterLab file browser
 ## Repository layout
 
 ```text
+├── .github/workflows/   CI: lint, tests, replay, build and quality checks
 ├── Makefile
 ├── pyproject.toml
 ├── src/arm_nih_data/
@@ -117,6 +119,7 @@ make lab LANG=all  # all three notebooks in the JupyterLab file browser
 │   ├── tableau.py       current Tableau startSession/bootstrap/command protocol
 │   ├── decode.py        pane-aware decoding of Tableau responses
 │   ├── fetch.py         atomic snapshots, dashboard tabs, filter combinations, parameters and raw command log
+│   ├── checks.py        semantic checks of a stored collection
 │   ├── build.py         checksums, normalization and atomic DuckDB rebuild
 │   ├── translations.py  persistent trilingual translation memory
 │   └── docs.py          generated inventories and data dictionary
@@ -126,7 +129,7 @@ make lab LANG=all  # all three notebooks in the JupyterLab file browser
 ├── scripts/
 │   ├── generate_notebooks.py
 │   └── run_notebook.py
-├── tests/               decoder unit tests
+├── tests/               offline tests: decoder, collector against a fake Tableau server, checks and build
 ├── data/
 │   ├── catalog/
 │   ├── translations/
@@ -142,7 +145,7 @@ make lab LANG=all  # all three notebooks in the JupyterLab file browser
 - **Aggregates, not patient records.** The collector preserves measures exposed in Tableau visualizations. It does not claim to reconstruct the original databases behind Tableau.
 - **States are deliberate, not duplicates to discard blindly.** Initial, navigation, filter-value and parameter-value states can repeat a worksheet with different selections. Use `v_default_observation` for the published default view; use `v_filter_observation`, `v_parameter_observation` and `filter_json` for expanded coverage.
 - **A row is a mark of one pane.** A Tableau worksheet can draw several panes — dual axes, layers, totals next to breakdowns. Fields are comparable only within the same `row_num`; different panes of a worksheet can repeat the same marks or hold different measures, so select by `pane_index` or field before aggregating.
-- **Values retain published conventions.** No unit conversion, percent scaling or recalculation is applied. Numeric strings are parsed only when the entire string is numeric, optionally with comma grouping; ranges and percent-formatted strings remain text.
+- **Values retain published conventions.** No unit conversion, percent scaling or recalculation is applied. A number published only as formatted text is parsed strictly by the convention of its workbook — a decimal point with comma grouping, or a decimal comma with space grouping — which is recorded in `meta_snapshot.number_format`; ranges and percent-formatted strings remain text.
 - **Year and region are contextual.** A year is derived only from explicit year fields/filters. A single unambiguous year or region in a source row is propagated to its other fields; ambiguous multi-region rows are left unassigned. A year chosen through a dashboard parameter is not propagated, because some worksheets show the preceding years relative to it; it is recorded in `parameter_json`.
 - **Translations are traceable.** `manual_override` is curated, `source_alias_en` comes from Tableau, `model_translation` is the committed offline translation, and `google_en`/`google_ru` would indicate endpoint-generated additions. Verify terminology before official or clinical use.
 - Empty navigation screens are intentional. The new Oncology and CVD workbooks open on navigation pages; their analytical tabs are collected separately.

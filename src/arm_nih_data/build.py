@@ -7,13 +7,21 @@ from itertools import islice
 import duckdb
 
 from . import config
+from .checks import collection_report
 from .decode import FORMAT_VERSION
 from .translations import contains_armenian, required_texts, translated, translation_map
 from .utils import clean_text, read_json, sha256_file, stable_id
 
 log = logging.getLogger(__name__)
 YEAR = re.compile(r"(?<!\d)((?:19|20)\d{2})(?!\d)")
-TEXT_NUMBER = re.compile(r"^[+-]?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?$")
+GROUP_SPACE = " \u00a0\u202f"
+INTEGER = re.compile(r"[+-]?\d+")
+DOT_NUMBER = re.compile(r"[+-]?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?")
+COMMA_NUMBER = re.compile(rf"[+-]?(?:\d{{1,3}}(?:[{GROUP_SPACE}]\d{{3}})+|\d+)(?:,\d+)?")
+# Formatted numbers that can be read in one way only. One separator followed by exactly three digits is ambiguous:
+# "1,234" is 1234 with a decimal point and 1.234 with a decimal comma, so it is no evidence for either.
+DOT_EVIDENCE = re.compile(r"[+-]?(?:\d{1,3}(?:,\d{3})+\.\d+|\d+\.(?:\d{1,2}|\d{4,})|\d{1,3}(?:,\d{3}){2,})\s?%?")
+COMMA_EVIDENCE = re.compile(rf"[+-]?(?:\d{{1,3}}(?:[{GROUP_SPACE}]\d{{3}})+(?:,\d+)?|\d+,(?:\d{{1,2}}|\d{{4,}}))\s?%?")
 YEAR_CONTEXT = ("year", "yr:", "թվական", "տարեթիվ", "ամսաթիվ")
 YEAR_CAPTIONS = {"թ", "թ․", "թ.", "թվ", "թվ.", "տ/թ", "year", "yr"}
 REGIONS = [
@@ -80,12 +88,37 @@ def numeric(value):
     return float(value) if math.isfinite(value) else None
 
 
-def observation_number(value):
+def number_format(texts) -> str:
+    """Convention of the numbers that a source publishes as formatted text: dot, comma or mixed.
+
+    Workbooks differ: some print 27,754 and 4.94, others 1 560 and 28,82%. The convention is decided by the strings
+    that can be read in one way only. Without such strings the decimal point is assumed; when both kinds occur the
+    source is mixed and only plain integers are parsed.
+    """
+    dot = comma = False
+    for text in texts:
+        candidate = text.strip()
+        dot = dot or bool(DOT_EVIDENCE.fullmatch(candidate))
+        comma = comma or bool(COMMA_EVIDENCE.fullmatch(candidate))
+        if dot and comma:
+            return "mixed"
+    return "comma" if comma else "dot"
+
+
+def observation_number(value, convention: str = "dot"):
+    """A typed number, or a number published as text and parsed strictly by the convention of its source."""
     number = numeric(value)
     if number is not None:
         return number
-    if isinstance(value, str) and TEXT_NUMBER.fullmatch(value.strip()):
-        return float(value.replace(",", ""))
+    if not isinstance(value, str):
+        return None
+    text = value.strip()
+    if INTEGER.fullmatch(text):
+        return float(text)
+    if convention == "dot" and DOT_NUMBER.fullmatch(text):
+        return float(text.replace(",", ""))
+    if convention == "comma" and COMMA_NUMBER.fullmatch(text):
+        return float(re.sub(f"[{GROUP_SPACE}]", "", text).replace(",", "."))
     return None
 
 
@@ -167,23 +200,6 @@ def load_metadata(connection, sources, manifests, translations):
         "title_en": translated(translations, source["title_hy"], "en"),
         "title_ru": translated(translations, source["title_hy"], "ru"),
     } for source in sources])
-    insert(connection, "meta_snapshot", [{
-        "source_id": manifest["source_id"],
-        "fetched_at": manifest["fetched_at"],
-        "config_path": manifest["config_path"],
-        "config_sha256": manifest["config_sha256"],
-        "bootstrap_path": manifest["bootstrap_path"],
-        "bootstrap_sha256": manifest["bootstrap_sha256"],
-        "commands_path": manifest["commands_path"],
-        "commands_sha256": manifest["commands_sha256"],
-        "response_headers_json": json.dumps(manifest.get("response_headers"), ensure_ascii=False),
-        "state_count": manifest["state_count"],
-        "worksheet_count": manifest["worksheet_count"],
-        "row_count": manifest["row_count"],
-        "cell_count": manifest["cell_count"],
-        "command_count": manifest["command_count"],
-        "skipped_combination_count": manifest["skipped_combination_count"],
-    } for manifest in manifests])
     states = []
     filters = []
     worksheets = {}
@@ -257,15 +273,46 @@ def load_metadata(connection, sources, manifests, translations):
     return source_workbooks, years
 
 
-def process_snapshot(connection, snapshot, workbook_id, year, fields):
-    path = config.ROOT / snapshot["local_path"]
+def snapshot_record(manifest: dict, convention: str) -> dict:
+    return {
+        "source_id": manifest["source_id"],
+        "fetched_at": manifest["fetched_at"],
+        "config_path": manifest["config_path"],
+        "config_sha256": manifest["config_sha256"],
+        "bootstrap_path": manifest["bootstrap_path"],
+        "bootstrap_sha256": manifest["bootstrap_sha256"],
+        "commands_path": manifest["commands_path"],
+        "commands_sha256": manifest["commands_sha256"],
+        "response_headers_json": json.dumps(manifest.get("response_headers"), ensure_ascii=False),
+        "state_count": manifest["state_count"],
+        "worksheet_count": manifest["worksheet_count"],
+        "row_count": manifest["row_count"],
+        "cell_count": manifest["cell_count"],
+        "command_count": manifest["command_count"],
+        "skipped_combination_count": manifest["skipped_combination_count"],
+        "number_format": convention,
+    }
+
+
+def verified(local_path: str, checksum: str):
+    path = config.ROOT / local_path
     if not path.exists():
         raise FileNotFoundError(path)
-    if sha256_file(path) != snapshot["sha256"]:
+    if sha256_file(path) != checksum:
         raise ValueError(f"SHA-256 changed for {path}")
+    return path
+
+
+def load_snapshot(snapshot: dict) -> dict:
+    path = verified(snapshot["local_path"], snapshot["sha256"])
     payload = read_json(path)
     if payload.get("format") != FORMAT_VERSION:
         raise ValueError(f"Unsupported worksheet snapshot format in {path}; collect the source again")
+    return payload
+
+
+def process_snapshot(connection, snapshot, payload, workbook_id, year, fields, convention):
+    path = config.ROOT / snapshot["local_path"]
     columns = payload["columns"]
     rows = payload["data"]
     panes = payload["panes"]
@@ -337,7 +384,7 @@ def process_snapshot(connection, snapshot, workbook_id, year, fields):
                 value, caption, field_id = None, pair["alias"][1], pair["alias"][2]
             alias = pair.get("alias", (None,))[0]
             effective_value = value if value is not None else alias
-            number = observation_number(effective_value)
+            number = observation_number(effective_value, convention)
             value_text = value if isinstance(value, str) else None
             alias_text = clean_text(alias) if isinstance(alias, str) else None
             text_raw = clean_text(value) if isinstance(value, str) else alias_text
@@ -418,16 +465,22 @@ def build() -> None:
         raw_cells = 0
         observations = 0
         for index, manifest in enumerate(manifests, 1):
-            raw_files = [(manifest[f"{key}_path"], manifest[f"{key}_sha256"]) for key in ("config", "bootstrap", "commands")]
-            raw_files.extend((command["local_path"], command["sha256"]) for command in read_json(config.ROOT / manifest["commands_path"], []))
-            for local_path, checksum in raw_files:
-                path = config.ROOT / local_path
-                if not path.exists() or sha256_file(path) != checksum:
-                    raise ValueError(f"Raw snapshot checksum failed: {path}")
+            for key in ("config", "bootstrap", "commands", "discovery"):
+                verified(manifest[f"{key}_path"], manifest[f"{key}_sha256"])
+            commands = read_json(config.ROOT / manifest["commands_path"])
+            for command in commands:
+                verified(command["local_path"], command["sha256"])
+            controls, issues = collection_report(manifest, read_json(config.ROOT / manifest["discovery_path"]), commands)
+            insert(connection, "meta_control", controls)
+            insert(connection, "qc_collection_issue", issues)
+            # The number convention is a property of the workbook, so it is detected over all worksheets of the source.
+            payloads = [load_snapshot(snapshot) for snapshot in manifest["worksheets"]]
+            convention = number_format(value for payload in payloads for row in payload["data"] for value in row if isinstance(value, str))
+            insert(connection, "meta_snapshot", [snapshot_record(manifest, convention)])
             workbook_id = source_workbooks[manifest["source_id"]]
-            for snapshot in manifest["worksheets"]:
-                cells, values = process_snapshot(connection, snapshot, workbook_id,
-                                                 years[(manifest["source_id"], snapshot["state_id"])], fields)
+            for snapshot, payload in zip(manifest["worksheets"], payloads, strict=True):
+                cells, values = process_snapshot(connection, snapshot, payload, workbook_id,
+                                                 years[(manifest["source_id"], snapshot["state_id"])], fields, convention)
                 raw_cells += cells
                 observations += values
             log.info("[%d/%d] %s: %d worksheet snapshots", index, len(manifests), manifest["source_id"], len(manifest["worksheets"]))
