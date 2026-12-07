@@ -1,0 +1,35 @@
+{
+  "state_id": "filter_navigation_005_00_00_000",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Չարորակ նորագոյացությունների հիվանդության փուլերը",
+  "parent_state_id": "navigation_005",
+  "worksheet_count": 7,
+  "row_count": 72,
+  "target_worksheet_name": "Phases",
+  "selection": [
+    {
+      "column": "Հմդ 10",
+      "caption": "Հմդ 10",
+      "global_field_name": "[federated.0ve6wfd0d1r3pl1cwv07308p9kdw].[none:ՀՄԴ 10:nk]",
+      "value": "Այլ"
+    }
+  ],
+  "changed_worksheets": [
+    "Phases",
+    "Phases -1",
+    "Phases -2",
+    "phase_map",
+    "phase_types (2)",
+    "phase_types (3)",
+    "phases_pie"
+  ],
+  "commands": [
+    {
+      "index": 334,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0334_categorical-filter-by-index.json.gz",
+      "sha256": "d9539911c9c21104982a6c8da8c3836f7c26328a7fa126a0e9fa27f1c03676a5"
+    }
+  ],
+  "command_index": 334
+}

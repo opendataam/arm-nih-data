@@ -142,6 +142,7 @@ def dataset_summary(connection) -> dict:
         "observations": one("SELECT count(*) FROM observation"),
         "numeric": one("SELECT count(value_number) FROM observation"),
         "labels": one("SELECT count(*) FROM translation"),
+        "reviewed_labels": one("SELECT count(*) FROM translation WHERE reviewed"),
         "missing_labels": one("SELECT count(*) FROM qc_missing_translation"),
         "checks": one("SELECT count(*) FROM qc_summary"),
         "passed": one("SELECT count(*) FROM qc_summary WHERE status = 'PASS'"),
@@ -169,7 +170,8 @@ def write_release_metadata(manifest: dict, packages: list[dict], summary: dict) 
         "- `arm_nih_data-parquet.zip`: every table and analytical view as Parquet, with manifest;",
         "- `arm_nih_data-raw.zip`: raw sources, catalogs and translation memories for offline rebuilding;", "",
         ("Source code, documentation and notebooks are available in the tag's source archive. "
-         "Values are published aggregates, not patient-level records. Machine translations retain `reviewed=false`."), "",
+         f"Values are published aggregates, not patient-level records. {summary['reviewed_labels']:,} of {summary['labels']:,} "
+         "translated labels are marked as reviewed by a person."), "",
         f"Snapshot created at `{manifest['created_at']}`.", "",
     ]
     (config.RELEASE_DIR / "RELEASE_NOTES.md").write_text("\n".join(lines), encoding="utf-8")

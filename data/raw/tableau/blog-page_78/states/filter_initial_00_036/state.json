@@ -28,13 +28,13 @@
       "index": 38,
       "command": "categorical-filter-by-index",
       "local_path": "data/raw/tableau/blog-page_78/commands/0038_categorical-filter-by-index.json.gz",
-      "sha256": "b4406305a055a6c17ed94ecdea3f321c861da2cbc0f6c36d9beb44e8218b494f"
+      "sha256": "ba2b228bbb70eeb4f6441e74b1c982c8ad000072c75eb594eeed1dc4103a52da"
     },
     {
       "index": 39,
       "command": "categorical-filter-by-index",
       "local_path": "data/raw/tableau/blog-page_78/commands/0039_categorical-filter-by-index.json.gz",
-      "sha256": "eb9bd1e22ccea848dda3f26f0e69812153ca13dd8319aa45f75ed93a00d3bcca"
+      "sha256": "b7941dd5baa44c79a6753e65f6f463e446cee049361fb29ce32d5dfa9bc354e8"
     }
   ],
   "command_index": 39

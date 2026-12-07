@@ -12,10 +12,16 @@
     },
     "dashboard_name": "ՉՆ-դ (2)",
     "rendered_worksheets": [
-      "2021"
+      "2021",
+      "2021 (2)",
+      "years",
+      "ըստ մարզի եւ տեսակի",
+      "կրծքագեղձ",
+      "մահ",
+      "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0000_categorical-filter-by-index.json.gz",
-    "sha256": "e41d50f9c96bc4a37cc796aad50dd909be75742bceaa0763528c70754d038f51"
+    "sha256": "74f3bd1e39f407a0349eb871a8e337d1cd84755bfbceb8ab94de8b1941c2c53e"
   },
   {
     "index": 1,
@@ -33,7 +39,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0001_categorical-filter-by-index.json.gz",
-    "sha256": "36eed89105b21a5aad078e850a87e515f6d378049581319526500d8f12e157fb"
+    "sha256": "c9af17e5147740892f31fb64fcffd557b26fbaf2a494f4a4d4fa9d1746a7ff04"
   },
   {
     "index": 2,
@@ -51,7 +57,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0002_categorical-filter-by-index.json.gz",
-    "sha256": "1b73cf72f0647f2f27aca74a646aa59af4fbbbf01f0027017851526d5ac5997c"
+    "sha256": "f965c6c37058330385b9cc50cba30d11f3c677066131ec48227f7c6c9c6a978e"
   },
   {
     "index": 3,
@@ -69,7 +75,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0003_categorical-filter-by-index.json.gz",
-    "sha256": "048ea6b669d86dadf946d7b40125b12a7891d4efbc4418101bd9acbe21b75176"
+    "sha256": "6abda16231b1b5c7f6cf22fb4b38350b240ddcf168f45b8b22ae27fc1eedf1cd"
   },
   {
     "index": 4,
@@ -87,7 +93,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0004_categorical-filter-by-index.json.gz",
-    "sha256": "7905b782bc3926455be71d2e972d0dcb1f888288a044bb358ba8815fbac849c6"
+    "sha256": "389a655fde6f763e3420a003c701dd08a10ab08b5ca9760747128363ad60d462"
   },
   {
     "index": 5,
@@ -105,7 +111,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0005_categorical-filter-by-index.json.gz",
-    "sha256": "658fcada3a2516bdb21cb160b8c9050c9010b4b42f4476410680df9407c88060"
+    "sha256": "2b05b73de957c70c2530f9ffcc7ef9300b56e9257b98c149078a8c013045bf4b"
   },
   {
     "index": 6,
@@ -123,7 +129,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0006_categorical-filter-by-index.json.gz",
-    "sha256": "e5863b3ada5f0aff55d2dd095ee26c9e4e0502b0cb727ddc137304ebf892dbe8"
+    "sha256": "c67ea2d48d6d883ab6112be7888d0f0a7a6e85aa2bf0253482f43cd7bd979fbc"
   },
   {
     "index": 7,
@@ -141,7 +147,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0007_categorical-filter-by-index.json.gz",
-    "sha256": "ee1a22b36f79f252f2e75f0b733567b628567de54c2c73b35f8bc956b97493bb"
+    "sha256": "5a403d78de507d6c799e7fcc6d9135ae974b700ed268a42d689b8e1b49320859"
   },
   {
     "index": 8,
@@ -159,7 +165,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0008_categorical-filter-by-index.json.gz",
-    "sha256": "2d1a6014288689e8f485254dcce17d56c2bdf6bd7ee43a7b062a60561f52fa3f"
+    "sha256": "623e31fc4138b8d65e34852b176a174122fac8a702603a5a62e8fc79fd0d5bed"
   },
   {
     "index": 9,
@@ -177,7 +183,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0009_categorical-filter-by-index.json.gz",
-    "sha256": "03ebf78c238e8ded6570e192eac88e8fbe895ccee67416f49c16c87c5682ca05"
+    "sha256": "7275458dbba33bab0ffa810e6b9b8177a5e8edc49b11a81a596fa5f2099e67be"
   },
   {
     "index": 10,
@@ -195,7 +201,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0010_categorical-filter-by-index.json.gz",
-    "sha256": "5e8ca440ee84976d97d9925edcb91e7a7d44339dc37b6824b5231ca16a36d1f1"
+    "sha256": "c4d0a803341a6dfe2c74ebd4b83f0ef7da5c8c32b3522e735fbc32077d5b4dac"
   },
   {
     "index": 11,
@@ -213,7 +219,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0011_categorical-filter-by-index.json.gz",
-    "sha256": "b16466901f47ebac8318c54bdc3ad59bc51fd3607b840221566f47da6964273b"
+    "sha256": "f9cf71b17d70c290cfb69742b2209e52aab286f74a94098901dcc36768919087"
   },
   {
     "index": 12,
@@ -231,7 +237,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0012_categorical-filter-by-index.json.gz",
-    "sha256": "dff38d84e0a3d55097af64fa95dfdd2b6bf24e7d95f05819d7aa5e06e8bd51c1"
+    "sha256": "6f05a1a0077d80c020944228a80ced4bb165cdaf63a836bf1581df1477eb016e"
   },
   {
     "index": 13,
@@ -249,7 +255,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0013_categorical-filter-by-index.json.gz",
-    "sha256": "2749587ba06e034551512fa34b5cdea428ba6c21f024fbe119999584c711f669"
+    "sha256": "b238bddd7359ec24f6a0eaa9ac5b742aea37e4cd98e72f5aaebfbd8a0df04861"
   },
   {
     "index": 14,
@@ -267,7 +273,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0014_categorical-filter-by-index.json.gz",
-    "sha256": "c401ccfaab67f7feaeb6ff13a7122ba7ddffbde14c965bbac7778a51cb023b24"
+    "sha256": "f22d549a446ba47aa775d519869610827abe24b9545b33d11045b8e9fe849c89"
   },
   {
     "index": 15,
@@ -285,7 +291,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0015_categorical-filter-by-index.json.gz",
-    "sha256": "03dc66b199a0e497eec914d5b3c76ad5d5587d9af74a593beb8f18e812b04ff0"
+    "sha256": "32bd220abe2605039efa07f9a2769fd77c7a4936cb56588363adffb035d37352"
   },
   {
     "index": 16,
@@ -303,7 +309,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0016_categorical-filter-by-index.json.gz",
-    "sha256": "7eaf1d4bdce343612def6398b023b709a9b72cc9a38c342b1bae057289ffc14a"
+    "sha256": "1b0eff7759df16b16943f97e500ee3c4b0931db003e7b6ac861f1497efb49ccd"
   },
   {
     "index": 17,
@@ -321,7 +327,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0017_categorical-filter-by-index.json.gz",
-    "sha256": "c105cc8dfbb49c0af35763ba46787fa028ba6c20e457e109257b562abf333bee"
+    "sha256": "7639767fed7d1014aeaece2303c3918e33832ea428fd6813dac87181a103a4be"
   },
   {
     "index": 18,
@@ -339,7 +345,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0018_categorical-filter-by-index.json.gz",
-    "sha256": "64e959aa6f282e6b57e8bf10b970e816b4fc98f754915052f3e99d20c5511ec1"
+    "sha256": "3b8f3b41e77c925800cc5e40004efc01758efacad206e5cb892a617ef1787227"
   },
   {
     "index": 19,
@@ -357,7 +363,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0019_categorical-filter-by-index.json.gz",
-    "sha256": "2a88a74e9854898aa5e75d7ab22b41f05865cb764300de72dd70b1111e0ef0ae"
+    "sha256": "b5e3d5608e6f995e2d8de7cb1d6e662461e8ab8f260e0e28d2e68970aec7eae3"
   },
   {
     "index": 20,
@@ -375,7 +381,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0020_categorical-filter-by-index.json.gz",
-    "sha256": "cfd9df59bac390e642f5a5febef40eeb441431ffa9d0366d7d807300c04f2d4c"
+    "sha256": "216439f629e701e426e06a595feaa889883aaae0cfc2d1fa93de41a4c89282cf"
   },
   {
     "index": 21,
@@ -393,7 +399,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0021_categorical-filter-by-index.json.gz",
-    "sha256": "78f2da08e05547b09de62ce3797ec8785cda2afdb961a2185bfb94de601476a3"
+    "sha256": "7c35e7a608da5cdad2d4c49ac5549fb81702e64b8a25ef49c3785029a78a0dfd"
   },
   {
     "index": 22,
@@ -411,7 +417,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0022_categorical-filter-by-index.json.gz",
-    "sha256": "057d3a7be1213a19226c05a7cddb47e0b96d6c279e0c9cd4256bd195ab29ee9b"
+    "sha256": "afeb326e3068bab4d9f96bce827cab7753c9e5ba0aebd0cd4548e5456399e0c1"
   },
   {
     "index": 23,
@@ -429,7 +435,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0023_categorical-filter-by-index.json.gz",
-    "sha256": "6a65e360f09c3b37938b7c337fa2e44f15d1f6c5a4087c77fcb1efb97ff44261"
+    "sha256": "83c387ee6aaf29a520fac53d4e1d6ee6df920f02f62a6bef2018b85f2f5ee82b"
   },
   {
     "index": 24,
@@ -447,7 +453,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0024_categorical-filter-by-index.json.gz",
-    "sha256": "0b9ed4e689de776f7093cbb0c27f48f7e76e81138a852974495b5fde936a0658"
+    "sha256": "eb5abe94eaf7159b5f5449083a6f4212fb54b44690729bc8f034bd612eb7a151"
   },
   {
     "index": 25,
@@ -465,7 +471,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0025_categorical-filter-by-index.json.gz",
-    "sha256": "23e97c95817bc02a05c81bc3e9c2adfe2658c6a11c976c21f91b240425e56f1a"
+    "sha256": "5556292d47fce455f0fce80389bfbd60b785da684c3ec3e6403eb5e1197d14f3"
   },
   {
     "index": 26,
@@ -483,7 +489,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0026_categorical-filter-by-index.json.gz",
-    "sha256": "536ce55cd2022fd8c08dc9a4cb7f1b6fe9981b333d93c725bb54569c6afd5d52"
+    "sha256": "35c506d1b19fa6009c94de53974fa952fff0cd92acee3999dbb626a5e5f53153"
   },
   {
     "index": 27,
@@ -501,7 +507,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0027_categorical-filter-by-index.json.gz",
-    "sha256": "9919a4c46f4f4883b1722f3b3242a9f09385c5f660fcd5d55652d4be17e38aba"
+    "sha256": "172add9d96ac058ff109e5a031d61d59914efc56cf0bf4171db0fd1b41b03951"
   },
   {
     "index": 28,
@@ -519,7 +525,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0028_categorical-filter-by-index.json.gz",
-    "sha256": "245147b002f19a8a9085a0176ce50f5a14f14215bb730beb50b6c8fcdd0546c0"
+    "sha256": "65f258dfd9a8bcc04524e194ccee5c19ab3ff57b9fcac6668b566802c6f27f34"
   },
   {
     "index": 29,
@@ -537,7 +543,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0029_categorical-filter-by-index.json.gz",
-    "sha256": "03502c8a9b384f673cd0396765c872e74b8d838ff020a1fbd6be4b6473820882"
+    "sha256": "2abd946d3fa176794ec1cc4934c20f3badfb5129b570dd97b90ac10766bbb649"
   },
   {
     "index": 30,
@@ -555,7 +561,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0030_categorical-filter-by-index.json.gz",
-    "sha256": "36d69e33390a8fa4c4b5d1b7adf2a3355924f90c3cbe186336de59eb6fa80067"
+    "sha256": "da463794611b065d820be206583fa91613c77e698d455eb8f3821843136cc0e2"
   },
   {
     "index": 31,
@@ -573,7 +579,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0031_categorical-filter-by-index.json.gz",
-    "sha256": "f567fbd2243192c437ba2b4b6694d1b778409f4239a5dbc5d563d372c6324dcd"
+    "sha256": "2b254fda68517d7ae0412a7b4d2ce0e92a755996f5cf09aa7e226d848cccfec4"
   },
   {
     "index": 32,
@@ -591,7 +597,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0032_categorical-filter-by-index.json.gz",
-    "sha256": "2dcc9c53344980112ca014b1bce4ab1af3c0ce969504a46c980ab9f80e5e9ebb"
+    "sha256": "a9b6ae3846e0d97cff5ee1f3ea7bb3907eae24812c769f8f2dfcdf2d12d4df68"
   },
   {
     "index": 33,
@@ -609,7 +615,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0033_categorical-filter-by-index.json.gz",
-    "sha256": "2bc75960af2dda127c4ca7e241dba6c3c4dfaa360e23c98a9096ef889cba0cee"
+    "sha256": "1a838789cd1ebfbba692ff9d80be16a654a63ddebf179154f9f50571770f3372"
   },
   {
     "index": 34,
@@ -627,7 +633,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0034_categorical-filter-by-index.json.gz",
-    "sha256": "1db5c9b9ad581849e551f7dca33b7e87c7e4dcb4bbe39fbe32e379d5edfda0ae"
+    "sha256": "ed16e17c76f971d44052b578fe1936c30a8bd3ff545c4d49bdfc4e84abf3e143"
   },
   {
     "index": 35,
@@ -645,7 +651,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0035_categorical-filter-by-index.json.gz",
-    "sha256": "45919714fc83347dc8d0d1b087a1b6c89d11b8dab29895a81a59cbef0071aff5"
+    "sha256": "c17caf6c4fe44b518e8a7cf90fc605006e0869eeb5c343c04232ca54fe26a9b0"
   },
   {
     "index": 36,
@@ -663,7 +669,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0036_categorical-filter-by-index.json.gz",
-    "sha256": "ca12c15ad72beb584ead53e053f4b962aedd1fc45278040f72794a267fbfd1a1"
+    "sha256": "c54472cdb58cfedb4a5a2383c060029fd08e3cecccf933cdd04a54eb0ccc4a29"
   },
   {
     "index": 37,
@@ -681,7 +687,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0037_categorical-filter-by-index.json.gz",
-    "sha256": "23512c41d7c1f0570fad42fefc5b99ec0797cda37294ea0c95e20a3feec07b9d"
+    "sha256": "7b87e31e8583e4d5cf661875b2d6f8015648e47ef268503f385562be441cd498"
   },
   {
     "index": 38,
@@ -699,7 +705,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0038_categorical-filter-by-index.json.gz",
-    "sha256": "b4406305a055a6c17ed94ecdea3f321c861da2cbc0f6c36d9beb44e8218b494f"
+    "sha256": "ba2b228bbb70eeb4f6441e74b1c982c8ad000072c75eb594eeed1dc4103a52da"
   },
   {
     "index": 39,
@@ -717,7 +723,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0039_categorical-filter-by-index.json.gz",
-    "sha256": "eb9bd1e22ccea848dda3f26f0e69812153ca13dd8319aa45f75ed93a00d3bcca"
+    "sha256": "b7941dd5baa44c79a6753e65f6f463e446cee049361fb29ce32d5dfa9bc354e8"
   },
   {
     "index": 40,
@@ -735,7 +741,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0040_categorical-filter-by-index.json.gz",
-    "sha256": "8ee46db1916721164cf31bace582e65d46a962bd40b9eaf46fe41340ff5fe124"
+    "sha256": "0a1f56ef87edad2ba96a51584b92137952fd39e00434bc1ea2e56295c40be605"
   },
   {
     "index": 41,
@@ -755,7 +761,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0041_categorical-filter-by-index.json.gz",
-    "sha256": "9c6138a60b6966e48696b4b87bd8e301fad00e2ff2924d442c818a03ce68903c"
+    "sha256": "ac184335c5546ece3b68e50f460aac60c23d0b6608af7496dc1975098940e6b9"
   },
   {
     "index": 42,
@@ -773,7 +779,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0042_categorical-filter-by-index.json.gz",
-    "sha256": "b7a44b47a231cbb9fd11d8ffd6e058046e6ebd2bfda9ffd73a8136170d6d3f0f"
+    "sha256": "e5c31e6d97834668299f505413bf330b92b6f19cd9fc7e75d2f63bbe3dbdcf2d"
   },
   {
     "index": 43,
@@ -791,7 +797,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0043_categorical-filter-by-index.json.gz",
-    "sha256": "204bcd2beeccc190bd045d1e85ae462ec69b4303af142f7e88e72a3f355e9d05"
+    "sha256": "d6281d6480f8e3e489e84bf95d1b7ef0c6f5462e930d0e68b0cbed21e042c03f"
   },
   {
     "index": 44,
@@ -809,7 +815,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0044_categorical-filter-by-index.json.gz",
-    "sha256": "17b252df4aa3a75e5dbc41e45f01042291192a3c510a8bf6614a60b7f7b6dca7"
+    "sha256": "84c4dec3cbc2b7c435a664fd45a25cfd2f707e46a5dc8710675e1d07c9570de6"
   },
   {
     "index": 45,
@@ -827,7 +833,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0045_categorical-filter-by-index.json.gz",
-    "sha256": "fd103c36526905e45eb8857d4453d7284581a59c2173e274486a7b95a749403e"
+    "sha256": "2539315fa5c9f5c7bdd1d0148c61bec125c45447e79b4a7ea4c101f7851a33b3"
   },
   {
     "index": 46,
@@ -845,7 +851,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0046_categorical-filter-by-index.json.gz",
-    "sha256": "c2a3c12ec6b21f0204fae14837bf3f8cd32a3018a0e1e109b5ca8ac441c2efdf"
+    "sha256": "3135118e3ddc6f935dc8163ab82a4f742ba7ab0c881a08f2a16969429281ece1"
   },
   {
     "index": 47,
@@ -863,7 +869,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0047_categorical-filter-by-index.json.gz",
-    "sha256": "9193c4c842e023456a7e3bce2db335bc44e8140f0b9cd903dd3edd79ce8de6db"
+    "sha256": "e46e8b955e44cdd815bfc82b0fd537940df8acaaff0e448e3b023fbb69ba72fb"
   },
   {
     "index": 48,
@@ -881,7 +887,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0048_categorical-filter-by-index.json.gz",
-    "sha256": "5fb04d7d40d958a9798575871f658e37c1bfdd6e014a19affc567947ff08741c"
+    "sha256": "d5138cf3209bf53a08851f57e14a5c63367d824386283d7f379d16ad7f982ce2"
   },
   {
     "index": 49,
@@ -899,7 +905,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0049_categorical-filter-by-index.json.gz",
-    "sha256": "f038638f4ee74c117b49571101b83fb3ed806e76a3f7147bc5a75a3ba2de74e3"
+    "sha256": "0eb005b471defb6184deb764f6df21004e29697f986a252f057bf96c34339fcc"
   },
   {
     "index": 50,
@@ -917,7 +923,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0050_categorical-filter-by-index.json.gz",
-    "sha256": "c8ccdfba6798c9f4164eb167658bfbe9af27a802ba0db6d8e77209afe590e719"
+    "sha256": "7d9862a52da96cb8ea51eaa0d2a4c0d4ba3890fe62d98a21958023e40f1a474f"
   },
   {
     "index": 51,
@@ -935,7 +941,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0051_categorical-filter-by-index.json.gz",
-    "sha256": "cbea3593d51ad358fa07ea93c90b0327918e639ed1f348a70346cd37c14c8548"
+    "sha256": "1ea970cd414057312a6668d22d08614b0c2eeb5e6fbcdd3dcafc87fa5a628a60"
   },
   {
     "index": 52,
@@ -953,7 +959,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0052_categorical-filter-by-index.json.gz",
-    "sha256": "fbc6aae942cd94d8a75d187ed4742ea9c6c7a6039fb2a29b67ae84eaf3bac538"
+    "sha256": "cf11e24ed601e522ae9d06bf0f6be6b4a8d8c788bd6af8ac75548226be654bb7"
   },
   {
     "index": 53,
@@ -971,7 +977,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0053_categorical-filter-by-index.json.gz",
-    "sha256": "b17b1111a59ef81b5f937c777084f50b94574271af99f631b71f2a684888a0b3"
+    "sha256": "7ea8405f2762bd53f5a98d3cbcbe6acf55866952b7f58da9063fd124120b142d"
   },
   {
     "index": 54,
@@ -989,7 +995,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0054_categorical-filter-by-index.json.gz",
-    "sha256": "2bfa024bc47d3946caba3ca38e11aa67113d37e0f4da8fe8c4e713634dd01623"
+    "sha256": "465eef106d383632e935b4cf0bd3202248b8bc402f71969042419d46ab1792a1"
   },
   {
     "index": 55,
@@ -1007,7 +1013,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0055_categorical-filter-by-index.json.gz",
-    "sha256": "ec301d96aa0c12139186f85a5d0f9b56fb6f905160db5c8eb78d4c305458beb8"
+    "sha256": "9f4a2a424746e73e87cf17e6139f4336c7650852d4601a19a98bb6d17a74060c"
   },
   {
     "index": 56,
@@ -1025,7 +1031,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0056_categorical-filter-by-index.json.gz",
-    "sha256": "1c6934c28d224733b283ad4c6dcea9fa6599b4c310997a5ca783991d83e90629"
+    "sha256": "16f537cb3e3443a5afb3271e47f3814a800525c0189f3cb12107e4ae093d4c60"
   },
   {
     "index": 57,
@@ -1043,7 +1049,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0057_categorical-filter-by-index.json.gz",
-    "sha256": "060bdfd6825ee9d2765e0d8a875e9f381c54c905bb7874ba468a9d41a943cc2a"
+    "sha256": "1b891bbd44f59c24524c7285a4de394b8dd2d0c30dd519429fcb0d120d1a8bee"
   },
   {
     "index": 58,
@@ -1061,7 +1067,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0058_categorical-filter-by-index.json.gz",
-    "sha256": "0debaddbb9f0233994c9a354bde70437b776b3b65fd1eefe794b0b18a80dd0ee"
+    "sha256": "3a2fc95d9165a75a7115c400de0651cebc8c355ded7f85401c7e0169885f63dd"
   },
   {
     "index": 59,
@@ -1079,7 +1085,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0059_categorical-filter-by-index.json.gz",
-    "sha256": "762142854da9af5d7e90154898ecfa35e12a78aa58b8d73a7817a24cb7172c73"
+    "sha256": "613fe3c463f09c03ec606ee333fdb9959635c0ccc0abeeba99e1cff21c0da0bc"
   },
   {
     "index": 60,
@@ -1097,7 +1103,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0060_categorical-filter-by-index.json.gz",
-    "sha256": "43b79d58e0b8e093a0243c30c1f2cfe3eb4cbc7e64b550e5cc5c9ec20fa2512c"
+    "sha256": "6578e728907420b6e5f0a6ecaa9bfd7d5f3951874ca6124138dca3ade09fb204"
   },
   {
     "index": 61,
@@ -1115,7 +1121,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0061_categorical-filter-by-index.json.gz",
-    "sha256": "46b6b6f02e1ee049820bb21ee63f1e9780ed966d78d4f580b4f687f07e72ba4c"
+    "sha256": "0bbae0ff7cdcb24bbe42df58d6c86bf0f61a6cdd7cd602f135852d03c8765c7a"
   },
   {
     "index": 62,
@@ -1133,7 +1139,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0062_categorical-filter-by-index.json.gz",
-    "sha256": "36c50949ec1c75cc92485c7d736f6194170bdbea85781263197b4a1d4b618bb6"
+    "sha256": "b933cc152820984ff59a397f836062ff93585ba67860a249daca8a587ed380be"
   },
   {
     "index": 63,
@@ -1151,7 +1157,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0063_categorical-filter-by-index.json.gz",
-    "sha256": "340bc8b5fd4fbd4d372806fc172b2380bb680a7364b2ab12b62a082d1f55e7f2"
+    "sha256": "c6f3e02979542d3bfe4a339e8a4c25ebb68c0731e62756bc0eb96edc88aa6133"
   },
   {
     "index": 64,
@@ -1169,7 +1175,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0064_categorical-filter-by-index.json.gz",
-    "sha256": "6876d3b949627856944f2c1f5023755dca0a4aa61bdba8e30accc3a39fb6025d"
+    "sha256": "da337e93001c33e370afa3c97323274b6901b723e236cfa285e2be902653c7c3"
   },
   {
     "index": 65,
@@ -1187,7 +1193,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0065_categorical-filter-by-index.json.gz",
-    "sha256": "302fb2e7cccf94e28da38eded7b3a8dd087d0ee48c46b25ee576cde602ca706f"
+    "sha256": "cd8082636d3c52181907a062f22c4c9fcebe4021d23c0f245de28464c6375f22"
   },
   {
     "index": 66,
@@ -1205,7 +1211,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0066_categorical-filter-by-index.json.gz",
-    "sha256": "fbc6f4b1829f5e02a769ccbf71f6176130600fe282e352d7fe73b1dc78da850b"
+    "sha256": "824d71a55eb1c6d0ded0ab4b04f9a4a6dcd5270d08a7df3da73b67f6f5b66f52"
   },
   {
     "index": 67,
@@ -1223,7 +1229,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0067_categorical-filter-by-index.json.gz",
-    "sha256": "9a2a0d865afae47e3f4081a863f4d5365f24702c0becdb9843b36f5f5657b6f0"
+    "sha256": "c70604d8a41520da3de1b0637f4d3b8d2ade6f4c598c3222d48482af4608aeaf"
   },
   {
     "index": 68,
@@ -1241,7 +1247,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0068_categorical-filter-by-index.json.gz",
-    "sha256": "8061f5996113ef768fabf473a748071505f0ec351652c50436517c162672a6c9"
+    "sha256": "6137f69cab829bbaba6790497ff94589237e7db4515c44ed3fec0ec9e88fb20b"
   },
   {
     "index": 69,
@@ -1259,7 +1265,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0069_categorical-filter-by-index.json.gz",
-    "sha256": "58fbb5a074a3477d730eb88d7d84b80984e2583ed802d8755ee3d1498b78a0db"
+    "sha256": "ef2f251feba9d03eeeb1cb2c4a8796abb9eb8deb57e0fb939230ae34452f8e78"
   },
   {
     "index": 70,
@@ -1277,7 +1283,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0070_categorical-filter-by-index.json.gz",
-    "sha256": "7c7bfda1171217078101b17e8b384f91f8fe2d8e22187e09dbc84788524c8c5c"
+    "sha256": "de1bbe83cb8883d1c9b2f20e3dea1839890d0ca33449fcdf8186b43750944a69"
   },
   {
     "index": 71,
@@ -1295,7 +1301,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0071_categorical-filter-by-index.json.gz",
-    "sha256": "3e5ea41cfd3ecbc36ee7552fa717c3e82e0ea519770f480228af088bf4b0c32a"
+    "sha256": "053e53bac95b137c06bcc27d57737b83569bee5c291a08d0247d08c7814125a3"
   },
   {
     "index": 72,
@@ -1313,7 +1319,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0072_categorical-filter-by-index.json.gz",
-    "sha256": "cd1ea3e7c96476addc78485d647079d104b187724a8c45505f76687db07d0f66"
+    "sha256": "8f97d3cf01e0bb61fbc5d97998d35350a15998a90196c9f1717e8b5775fd0ec6"
   },
   {
     "index": 73,
@@ -1331,7 +1337,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0073_categorical-filter-by-index.json.gz",
-    "sha256": "76b295ad71285254614a5a82990aa0d4427508e6774e976fed301371e0897056"
+    "sha256": "ea2bdf3572164574ea9b41f7fd8de47715ed506dd8abf61d3d5263efa7ca2fd0"
   },
   {
     "index": 74,
@@ -1349,7 +1355,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0074_categorical-filter-by-index.json.gz",
-    "sha256": "5dd0adb89e28f88251ce81d758acd631bdddeb664a6ae027a8a31780d19b5b92"
+    "sha256": "f8faaf6ba2a43e942446e11ffc702a24165ec031e129729b3fd9affd89c51b6a"
   },
   {
     "index": 75,
@@ -1367,7 +1373,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0075_categorical-filter-by-index.json.gz",
-    "sha256": "07ef1764b8f8e6b6a538652cfeddb326553fcab3aa8aa5fa3f15b4be733b0ec6"
+    "sha256": "1b4188e01cf7500be607013489fa45365e0544eb1b2819960861dc6dd473a777"
   },
   {
     "index": 76,
@@ -1385,7 +1391,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0076_categorical-filter-by-index.json.gz",
-    "sha256": "b62444dd60a45d6c70eb975f922da4235ecd44ba209716200f8164c9701d34ea"
+    "sha256": "f497f23441209a95538ca0102f585ac248d72d28b613d42ed9bcd12b19b1e5a3"
   },
   {
     "index": 77,
@@ -1406,7 +1412,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0077_categorical-filter-by-index.json.gz",
-    "sha256": "2cb18ac2704c985fd45ef38256f1f0d921e9ec941778a1776085b15c5693c833"
+    "sha256": "380cdc145502134711fc4cfea95c0fceedcadf8d30ab48debf1c38157133d888"
   },
   {
     "index": 78,
@@ -1424,7 +1430,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0078_categorical-filter-by-index.json.gz",
-    "sha256": "1938864aad6d89a5b51c207f7d5669ceb6db2f747031fbfb779b7f92419fb6ec"
+    "sha256": "425c3a46f9ed0b4299db33586b46f1daca4dbd934a80f34d1590a782f87bab75"
   },
   {
     "index": 79,
@@ -1442,7 +1448,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0079_categorical-filter-by-index.json.gz",
-    "sha256": "eb7c43be0c9b3091e4b5ab1f5a216c8935bfed017b276ca2ff2b4454064ee201"
+    "sha256": "272a3fda64a9272208f4dd19a1b2b0a193072edb7c9fdb353948e26861d71afd"
   },
   {
     "index": 80,
@@ -1460,7 +1466,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0080_categorical-filter-by-index.json.gz",
-    "sha256": "8b01dee29cb8b8ecd0f087d2ac2acf6e3b85a3d81b6a64ed81d6833c8196233a"
+    "sha256": "54778ec376e33f4a013121042042849f33e8a6b39c363e41fa681453d2e0f261"
   },
   {
     "index": 81,
@@ -1478,7 +1484,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0081_categorical-filter-by-index.json.gz",
-    "sha256": "de65cf1707c5de965d665365f5b6edcc02621e006c5862851f2af45bad3ed57d"
+    "sha256": "d744e794b17af635a973ae593c86b621beb5f454b813855b25ea7ee9a6d19362"
   },
   {
     "index": 82,
@@ -1496,7 +1502,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0082_categorical-filter-by-index.json.gz",
-    "sha256": "32b1be43155c56397d83618a0c32b8af7c982d4232af1eb4119db307d0223324"
+    "sha256": "25b8fefa3cad7cd01f75cf8a839ff2d12695b6f085c7380a3a4ca8680adf7732"
   },
   {
     "index": 83,
@@ -1514,7 +1520,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0083_categorical-filter-by-index.json.gz",
-    "sha256": "61524e2db600b65c3e62b670ffe6dc8c459bec76cc2eecb9c462f33bee623a7b"
+    "sha256": "0418c00891c18803897d65e5eeb3b1397bf5c53ef663d5b794286ee38db5f773"
   },
   {
     "index": 84,
@@ -1532,7 +1538,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0084_categorical-filter-by-index.json.gz",
-    "sha256": "0461e39d95a2b4285098343304233420e9e5d6d148c7bfea68615bce68ab9647"
+    "sha256": "aac86a10fce02b1c4ba9ff2d01bbbaab12ccb033355757ddc07ec80ac023fb14"
   },
   {
     "index": 85,
@@ -1550,7 +1556,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0085_categorical-filter-by-index.json.gz",
-    "sha256": "11bb1e76970ee8f9c173ad78fe1a5c3bb06e73d4b28702a64faf5022aa6857d0"
+    "sha256": "9dbafbb98e5ddb9ceaca35f0ed21a85e6de5ecb087a6d2b6feebf593c3aa7b8d"
   },
   {
     "index": 86,
@@ -1568,7 +1574,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0086_categorical-filter-by-index.json.gz",
-    "sha256": "4ede89eb4545fd1d57c86fa9158f5eb950233f260fa79aa3026f3494073a160a"
+    "sha256": "8ed3e7476883f4b9e3432d53a2b27ae20dd1cc2cdc7dee1ca7c37d83f6457db4"
   },
   {
     "index": 87,
@@ -1586,7 +1592,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0087_categorical-filter-by-index.json.gz",
-    "sha256": "5535c3b5324c8a0a5d974ce03e75bbccff4f54d32d997e5ff2dc0725cd7b6087"
+    "sha256": "f56c7b3296e2e32431c5ec57c0595e86ee097b7f82c2ae2f26d6e20c95921936"
   },
   {
     "index": 88,
@@ -1604,7 +1610,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0088_categorical-filter-by-index.json.gz",
-    "sha256": "091a9d82bf6782831c8e5f2355f59c21a78c6452472a65eda199aaf306152768"
+    "sha256": "25e3c991f9a5a34ac40b5048fc35b95a97272e36b0c248857ddc88c8c4d70fb1"
   },
   {
     "index": 89,
@@ -1622,7 +1628,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0089_categorical-filter-by-index.json.gz",
-    "sha256": "b3aa8947bb83fe031e6405c620e708949a434b2aaabf93d78991d9e022a0fccd"
+    "sha256": "8fbaea04b02dc4eb4c6c450d7401c29d03b97ac7577956f03acd780e1c37c14c"
   },
   {
     "index": 90,
@@ -1640,7 +1646,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0090_categorical-filter-by-index.json.gz",
-    "sha256": "5131edcbf80f83b49b81ab50b1c0555e705c6b5fa94dbeae6a3586d8f2733b6d"
+    "sha256": "d80b0aa79299ae5ec04e0696c4b4bdf398eaca67e4554dba40e74375f88bde3f"
   },
   {
     "index": 91,
@@ -1658,7 +1664,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0091_categorical-filter-by-index.json.gz",
-    "sha256": "841acb1b262445caea727bec7a7390ab5e810dcf425cae098311144738a465f0"
+    "sha256": "44ae7d6f37d97d0bca1de4300f85ed19a0b274288626b061ea92960883c4e01b"
   },
   {
     "index": 92,
@@ -1676,7 +1682,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0092_categorical-filter-by-index.json.gz",
-    "sha256": "6bad0a8e21402b17049f58b7de8ce0ce5a6374abf09452899ac970a68392f826"
+    "sha256": "3cdfcb29de00593bbf01697aa0f055904d925b3835d05ae06e3614f8da8b79f8"
   },
   {
     "index": 93,
@@ -1694,7 +1700,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0093_categorical-filter-by-index.json.gz",
-    "sha256": "0e41891cfea464da789e5015bd95891beb717b97ad3b566625d3e8b06f8bcdbe"
+    "sha256": "4d7ebb4546b5d81ab385e05ca28b133b4324f34c9b97c65db2f401aca6a7e589"
   },
   {
     "index": 94,
@@ -1712,7 +1718,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0094_categorical-filter-by-index.json.gz",
-    "sha256": "4f1850308c34eb323e8a089e1e470325b9e44d8f0d2b62a743f9390d2170b51f"
+    "sha256": "765ee1d408b05c0ab7f49e0c42d294bf050358683ffb80cc0a645eab77fe5110"
   },
   {
     "index": 95,
@@ -1730,7 +1736,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0095_categorical-filter-by-index.json.gz",
-    "sha256": "0ec1f7c933d5fd6d5004943ec5167edc4533bdfe567d5da2427df66244af2669"
+    "sha256": "223396086bafe47c251ba78b12361fd0ab90d033bdf515358285aa8f53b44bf6"
   },
   {
     "index": 96,
@@ -1748,7 +1754,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0096_categorical-filter-by-index.json.gz",
-    "sha256": "dbe81b75a0ee544c19602399d3ae9a87a191c8691860bf24f042b7dda507b057"
+    "sha256": "12ff490991052e66fd380fdeb0925d15193efbda50e8075a6642c863763cd67a"
   },
   {
     "index": 97,
@@ -1766,7 +1772,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0097_categorical-filter-by-index.json.gz",
-    "sha256": "b0dceda0e518e511edbfed7ec214b46b541b260d73dd6ddfeb94953547da7a75"
+    "sha256": "2363709080aff8a28edcde78ae9d8d0540a68a1f10ccbf8e0c31728843c9ca91"
   },
   {
     "index": 98,
@@ -1784,7 +1790,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0098_categorical-filter-by-index.json.gz",
-    "sha256": "133a68809c950cae1c10b4778016e5219548201a114f4fe50412d4903999f8dc"
+    "sha256": "746a6978f8384f75fb5a04fbedd2011b9172494473f2227e4307cd00cf72f90c"
   },
   {
     "index": 99,
@@ -1802,7 +1808,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0099_categorical-filter-by-index.json.gz",
-    "sha256": "4e3600659ad07c4388bde442a269c25273f279b8bbb1ec5e78c8c031a57cf56d"
+    "sha256": "e4454486ec1b1122f240bb465db8e39c82191fb06ba3bb6c5aa9abb65a6f8c2d"
   },
   {
     "index": 100,
@@ -1820,7 +1826,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0100_categorical-filter-by-index.json.gz",
-    "sha256": "fd2711d896c84aeaeaad823644023bc68ec2a8e1bffb1b865cd0cfe60da9566d"
+    "sha256": "ac16a198271b4911338e43f174d36bb196b31e5e331f4bb9c0ac4d8401dd6982"
   },
   {
     "index": 101,
@@ -1838,7 +1844,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0101_categorical-filter-by-index.json.gz",
-    "sha256": "18ea4c625cdb7e7ffc523fd0b9b286207e534d591d1aaae9a77964f45e00b498"
+    "sha256": "8e5af552915381773701dfca8b235767f5b74d7a0a00a2ffdb08c39cb3fb20a4"
   },
   {
     "index": 102,
@@ -1856,7 +1862,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0102_categorical-filter-by-index.json.gz",
-    "sha256": "ee11d248f18e17f6390c4d07c247b8e8e1559bbaa8572be9810eb2e976c6b0cb"
+    "sha256": "a304dff62ba21cd49fb5b0fdf71cb0a9a08e15a13431b291f4617b4c7331abdd"
   },
   {
     "index": 103,
@@ -1874,7 +1880,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0103_categorical-filter-by-index.json.gz",
-    "sha256": "d076c4d32ce15f3e2cfe13551882a11ff1a4f9629f57b666fb3d0831b6b10afe"
+    "sha256": "0e2da230ce2e4f3fbf9dc898dd89de736ffefef2cfc8ece5391853f5f4c151cc"
   },
   {
     "index": 104,
@@ -1892,7 +1898,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0104_categorical-filter-by-index.json.gz",
-    "sha256": "d17c45c55f8205c6d188dea5107b7717b0a9e27f7cbc52bc361e67795531df17"
+    "sha256": "8b23c7ea13f65852574a6ba82070e336d5cb257a25e3004b6a3e920160a63839"
   },
   {
     "index": 105,
@@ -1910,7 +1916,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0105_categorical-filter-by-index.json.gz",
-    "sha256": "e847f8ca2a62f1a54c379cbc6fbb21ca2cb2db0683f46876b64be5d7b6c001c5"
+    "sha256": "48592f3e3b6281ec7a476003738848370f2fd9800433337b6ae1860a6486d222"
   },
   {
     "index": 106,
@@ -1928,7 +1934,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0106_categorical-filter-by-index.json.gz",
-    "sha256": "0300b8fa127ede8d6b450b0e05dff21867d3ac73f11d95d596dd0eea79ad7fc0"
+    "sha256": "28b9b9954e46fcdec4048d8b2ae75d25f8fa464b7679a15eadb53a193498ddb7"
   },
   {
     "index": 107,
@@ -1946,7 +1952,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0107_categorical-filter-by-index.json.gz",
-    "sha256": "d2389904f3c33eb5ed1a326126602520c80cae0cdeee7a6afccafae2ac757a70"
+    "sha256": "bb36e35ac7e453ffd8d1184482935318463256d2e4236005d9ae530782e1bbb8"
   },
   {
     "index": 108,
@@ -1964,7 +1970,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0108_categorical-filter-by-index.json.gz",
-    "sha256": "1faf0a162328c69046004cdaed03b279371c390d0fa5d3e3cc953a4eaa838c88"
+    "sha256": "eb245e8f1b8c245378dbe6294e77736b5e7ed7607422a1618cdb615dda602566"
   },
   {
     "index": 109,
@@ -1982,7 +1988,7 @@
       "2021"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0109_categorical-filter-by-index.json.gz",
-    "sha256": "2eb78916d8439e08f00101aba4ece738ada9b21fd27d7e6c3d958330fd95f2e3"
+    "sha256": "11e3913c26f140de8bea801e61cac01c91a7ad627b93f3b9e01a3df2bf972381"
   },
   {
     "index": 110,
@@ -2000,7 +2006,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0110_categorical-filter-by-index.json.gz",
-    "sha256": "de290ca574e2c3ea0d0077c10457d257769bc7b9400b247270d9b6d3177fc493"
+    "sha256": "1f01c3121ac7aa17f179df1311823463e03e36ff0e6dbce41bcb2bcd47a009e2"
   },
   {
     "index": 111,
@@ -2018,7 +2024,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0111_categorical-filter-by-index.json.gz",
-    "sha256": "e24d6772d559903b703f576e68029b2995b74db1e710d63ec818c94dbd816828"
+    "sha256": "422d699d5c774e55ade4332b0d59a8eebba2107caa443265152aa7d6a851287f"
   },
   {
     "index": 112,
@@ -2036,7 +2042,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0112_categorical-filter-by-index.json.gz",
-    "sha256": "fe3727f06af72eaad5aad9c9ac72189fb8b3a11f8b1b95b24f6cff76c0e3265c"
+    "sha256": "7f45ecb702158022a55fe6dc9f34393fed0da556cdb9e1b1d89db7d5d58492a6"
   },
   {
     "index": 113,
@@ -2054,7 +2060,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0113_categorical-filter-by-index.json.gz",
-    "sha256": "f90d87e70492994f8c988ee7c73e81757440266461e13816e3ee1101be6763f7"
+    "sha256": "57e04482c5c179061f4a047fd2580c63548e839d88459ac4a02844fdeb6d0359"
   },
   {
     "index": 114,
@@ -2077,7 +2083,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0114_categorical-filter-by-index.json.gz",
-    "sha256": "b5c339282559ef310c4ec4d2ace14cf560b9d68639639ebd706c191e0a9fe333"
+    "sha256": "147d59c99b3e63904dfacd970348057896df41355b4b92a7e9edcbcb42270978"
   },
   {
     "index": 115,
@@ -2095,7 +2101,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0115_categorical-filter-by-index.json.gz",
-    "sha256": "08af6fcebed4d4049651bff02e18434181f3f808e4bf9d5b51e92530f239baef"
+    "sha256": "8b09461e4e4aa80f6e74cfdc4ebefcd318166c63e50f6e75552bb6011796f940"
   },
   {
     "index": 116,
@@ -2113,7 +2119,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0116_categorical-filter-by-index.json.gz",
-    "sha256": "6ec94ac1700b47cf4b6bf2e3426a70bb7f6e2ba1c3e5ce35d70501478bd1dbeb"
+    "sha256": "b228d175891e5c27ee530a9b502f8d3f26068f7b992408b173ff947d624fd302"
   },
   {
     "index": 117,
@@ -2131,7 +2137,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0117_categorical-filter-by-index.json.gz",
-    "sha256": "77754955b300e49707fe906b026979693c3c3148160efbd0245467c72bc2e368"
+    "sha256": "0c1e2ed7d818704bf75ea0ee5db37150382fbed15d0cf7be3458a4c9d55e355e"
   },
   {
     "index": 118,
@@ -2149,7 +2155,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0118_categorical-filter-by-index.json.gz",
-    "sha256": "cb3204c421193e8e93eb6b91c7f2770653585a5ef08e6c358bf596f1cf46a716"
+    "sha256": "49c9301ce40fabcca8ca8eaf992825e621f130a046b9f7c6bc02673244fddf4b"
   },
   {
     "index": 119,
@@ -2167,7 +2173,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0119_categorical-filter-by-index.json.gz",
-    "sha256": "c8d69635ace79c8cdab9acc06de8a6e4959b73731039610c6a0fa25848d56e77"
+    "sha256": "07b64f1641d487e359c65b8b11188f44d0412fa4db051df9d067d853d62c302a"
   },
   {
     "index": 120,
@@ -2185,7 +2191,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0120_categorical-filter-by-index.json.gz",
-    "sha256": "10bdcdb04ce71f7d27fa5eeff4d63e9f7dfd551e54adb182cb77faaf064724d2"
+    "sha256": "4e4d74c24cd9ef0d07b78c600e1a16ee3d408ca19da4055c4c20ec637e011094"
   },
   {
     "index": 121,
@@ -2203,7 +2209,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0121_categorical-filter-by-index.json.gz",
-    "sha256": "4386d5a74d7b5a36b9331f2d0434fe9ad01215ad8c822426d31a044793332a76"
+    "sha256": "c00e2a11814703cd97b10dd6282022596fc94de87ceb0f8ccad5e31da7358804"
   },
   {
     "index": 122,
@@ -2221,7 +2227,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0122_categorical-filter-by-index.json.gz",
-    "sha256": "ab110a688ff316ad0b0de084f6526f0ff11d4f3f4032198b09967f2126a39358"
+    "sha256": "2c4d98868574b1102dc387bd53831149d7746372765a98cae9ec8104f400b1c0"
   },
   {
     "index": 123,
@@ -2239,7 +2245,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0123_categorical-filter-by-index.json.gz",
-    "sha256": "1f4d464b54f7185ad7c92304ab9982d0fb21e6d941c10cdd384c7d0bcd00bd66"
+    "sha256": "c0511b58365f5bb83cea555e1a6df399b20e7c5fafeb75a2411fb79c24d1de5f"
   },
   {
     "index": 124,
@@ -2257,7 +2263,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0124_categorical-filter-by-index.json.gz",
-    "sha256": "107a2f21322c76e1a8e6d8216f79847d862328386d5ac3245539adc6dd3b5eba"
+    "sha256": "052d93aeba6932aeccce9d816ac642f65d913bf253800cf8d47afc11df556725"
   },
   {
     "index": 125,
@@ -2275,7 +2281,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0125_categorical-filter-by-index.json.gz",
-    "sha256": "7cafbba121fb15fd0baca5247837e10d153b3af90d4c7811d5820694990374bd"
+    "sha256": "36bba65b5e3ea74f3f75647ee2b9d177e96d670c6cb132454539f9522ebc0333"
   },
   {
     "index": 126,
@@ -2293,7 +2299,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0126_categorical-filter-by-index.json.gz",
-    "sha256": "97712ea4e5473d9542c059ba284c3c8b4e158853bbc97c206bc769ab210416fd"
+    "sha256": "5e1ea3a58e3c99e4cb41945556d55f480f2962b708852777d729c5078ce7cbfe"
   },
   {
     "index": 127,
@@ -2311,7 +2317,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0127_categorical-filter-by-index.json.gz",
-    "sha256": "c5a2b5b214256cc5c4f6d86cf84f331565ba5502574c2372df070fcbb487c269"
+    "sha256": "c0e994df91b6d54b5bd9306d24e63bdc5a988af8d4ed35de14517f66aaacbb43"
   },
   {
     "index": 128,
@@ -2333,7 +2339,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0128_categorical-filter-by-index.json.gz",
-    "sha256": "304f11da0578a2b808899c64fa0d87593cc41a170acb736588f3317b55cff840"
+    "sha256": "56c4009196332d9a541b864be932bab821f80cbe0a19978aa119c003c7d4107b"
   },
   {
     "index": 129,
@@ -2351,7 +2357,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0129_categorical-filter-by-index.json.gz",
-    "sha256": "58ac053120436688aff4a5608d6f249a27be35853875e920ac29198c76962b65"
+    "sha256": "ccb4657c762e9a7d8abeb26baf7d1b91a3a5d62ce46d828e9365794c631fba83"
   },
   {
     "index": 130,
@@ -2369,7 +2375,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0130_categorical-filter-by-index.json.gz",
-    "sha256": "8e11a948a5fe13111cc25409df03d90b32c1a4a73418b285d0f7e783322168fd"
+    "sha256": "6848c114cf8ae1a50a4667f0a9ebe1d9f151f8d7bee4a0afca3db10bf46f75d6"
   },
   {
     "index": 131,
@@ -2387,7 +2393,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0131_categorical-filter-by-index.json.gz",
-    "sha256": "cc8c322d72331e04186c0c27056e53dbeca09de6b22609c82a8934112d335596"
+    "sha256": "a767b1c43b09ac38530f76d1ffc7e7e051b5307ea96dee351a69d70957b813b5"
   },
   {
     "index": 132,
@@ -2405,7 +2411,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0132_categorical-filter-by-index.json.gz",
-    "sha256": "6298a1949ca1e52008282c8e878de4e8f1b4a6f4d9db38050488dfdb2ac33e0e"
+    "sha256": "b1770f880fc3290f74fea276c8864dd8bc74395fd4e0df6bfdd743d6a77efa20"
   },
   {
     "index": 133,
@@ -2423,7 +2429,7 @@
       "2021 (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0133_categorical-filter-by-index.json.gz",
-    "sha256": "f3aee975afcb4060094e588c192548d105703fa98572b97c806cb842bf361795"
+    "sha256": "dd7bd6e6dd2abdbc29c9473fa23f227da5e90a91cca2a7e97a4ef383e23bc200"
   },
   {
     "index": 134,
@@ -2441,7 +2447,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0134_categorical-filter-by-index.json.gz",
-    "sha256": "c5e1e5cd02a2abae5832bc7d631601b0a77fc5131d40160a1dcf020bbad95e79"
+    "sha256": "c18eac40b2bdbb76a8fd391af82e56fc2a2a82b7859b67b5befdb4cae0d8e756"
   },
   {
     "index": 135,
@@ -2459,7 +2465,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0135_categorical-filter-by-index.json.gz",
-    "sha256": "8391e86c2fa65498664d7a1eb24912fa8baf8f76b3baca6e0c074894de89a6e6"
+    "sha256": "a7e23ff28e6d2a62e45a25d2827edebafb4b21f191d027f31326214710b1fa79"
   },
   {
     "index": 136,
@@ -2477,7 +2483,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0136_categorical-filter-by-index.json.gz",
-    "sha256": "1c2b339bd7137e47a7b50b3572b38e43343811e8dda280547e8a626422ab7258"
+    "sha256": "d62bafdc11336525c365754b7b5cbf8fc39e69be4c5e74e6cc1b88b03acf1015"
   },
   {
     "index": 137,
@@ -2500,7 +2506,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0137_categorical-filter-by-index.json.gz",
-    "sha256": "f8f7334a25cd36e4a99328ecece4376e74f7d0797210ee88abbfb194e9702095"
+    "sha256": "c99ff0e4c99e7e509140392b691ccb877973b344c310036f7bfd4d0505bd665b"
   },
   {
     "index": 138,
@@ -2518,7 +2524,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0138_categorical-filter-by-index.json.gz",
-    "sha256": "1276caeb5d2786c4f978453fb46639ed03894daf76e29b0ebdde1c70d25645a7"
+    "sha256": "865de4e6be8dea001a7df3bbe11a213c08d56c4bd6af4f49842c91713709f028"
   },
   {
     "index": 139,
@@ -2536,7 +2542,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0139_categorical-filter-by-index.json.gz",
-    "sha256": "a6fac3fcd451ec9fa147c3522004137d025870d4243dbbb86e66a31759d79d80"
+    "sha256": "a12fc2941d13b8b21caf26ae2557de6d409456969552ff24ebf01398f6088166"
   },
   {
     "index": 140,
@@ -2554,7 +2560,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0140_categorical-filter-by-index.json.gz",
-    "sha256": "211979b84f0ba0c3061851b1b3c065b3bc6f0ddc65ac8b4e6cd989e656d344b0"
+    "sha256": "de9f088f69f41a937211b425492070f372e3c1b984af78537eb16eddb30491ac"
   },
   {
     "index": 141,
@@ -2572,7 +2578,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0141_categorical-filter-by-index.json.gz",
-    "sha256": "3feaf93128913288387f6009eef819d41e27ddf687b5f9abb1b351932cb19e2d"
+    "sha256": "0d9dc1a2000de9e4129b4d5fade430a19a53f7584fc8b017ddcc2b130647ebf1"
   },
   {
     "index": 142,
@@ -2590,7 +2596,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0142_categorical-filter-by-index.json.gz",
-    "sha256": "91c7381aa98147fabc457b886b1589bc874b709baf230fc07a3b832d03c321d1"
+    "sha256": "5de464915c08847c636996e0f35ad6cfc434fca8f47173d35d401d3638b56204"
   },
   {
     "index": 143,
@@ -2608,7 +2614,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0143_categorical-filter-by-index.json.gz",
-    "sha256": "7e59939025fbcf1994538ae32c0f38903467187fcafa2120d8f0ec66efd40bf8"
+    "sha256": "08aab1e616df412152aeccf1bdeeda66a7642bedb0ed61b80f1d09dc07cd48f1"
   },
   {
     "index": 144,
@@ -2626,7 +2632,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0144_categorical-filter-by-index.json.gz",
-    "sha256": "c63fb2bb434d5735f7b938d83a3cfddc9d3ba5c89f187941428eca6ddfca8aec"
+    "sha256": "0c4c08ba2e765ffae27c73c050bfc0be1b5021c9d3adf5263c4b64403d984260"
   },
   {
     "index": 145,
@@ -2644,7 +2650,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0145_categorical-filter-by-index.json.gz",
-    "sha256": "01a31a9ad02012ee914dc07d8244d72dcd9d91859987d0c79ad77490359094f0"
+    "sha256": "14db5d0228c99d5297f99fefbfc8aad1735646d11026c315812db999f2fae6a5"
   },
   {
     "index": 146,
@@ -2662,7 +2668,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0146_categorical-filter-by-index.json.gz",
-    "sha256": "23c720546272c3dd90c6fd5284824a7dc2e341013155dd3e608bd52550bdfba3"
+    "sha256": "9fbc4e79dcce8d4b6584cb505387f2b4d2e1c70e5a87295cc671d9f0baf77054"
   },
   {
     "index": 147,
@@ -2680,7 +2686,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0147_categorical-filter-by-index.json.gz",
-    "sha256": "f36b5829d344c2dc09e73edca70853a4238fc266859c1f55517bd6528340bb94"
+    "sha256": "e8acea50eca727d5c58ba38460acdc73fc58feea8744db4a20389d573721fb04"
   },
   {
     "index": 148,
@@ -2698,7 +2704,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0148_categorical-filter-by-index.json.gz",
-    "sha256": "fc334811fb253ca3a5958a82ff97e519403864e0a50e4afc01c69370fa32093b"
+    "sha256": "c4c44ec9b97ce52eef4d3fde87995a6adf1c41418a39e0cdd820e22102326d06"
   },
   {
     "index": 149,
@@ -2716,7 +2722,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0149_categorical-filter-by-index.json.gz",
-    "sha256": "79b10a3745d29ac8d1392e534141182c7fd5e2e8b1d1de4e2b4c653e010fa0a5"
+    "sha256": "f17f0a3538452726bdfe99e64990d572eeac41689dcd574851eacf534ed021f0"
   },
   {
     "index": 150,
@@ -2734,7 +2740,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0150_categorical-filter-by-index.json.gz",
-    "sha256": "6bc8c7a967ba10089080fdb031ffdf53eba52170c5491c914e52f843e98449a7"
+    "sha256": "4ee3ae06400be50648d159b1c4c8d02064c7058c90120a71eb89fa5289efece8"
   },
   {
     "index": 151,
@@ -2752,7 +2758,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0151_categorical-filter-by-index.json.gz",
-    "sha256": "d99c0ff5de24c6e0b63566392cd12466e6eb297af4ca85ff5cb19af773955199"
+    "sha256": "bbd9175ad3ad46649fe7ddf1f7dd3e549116dcbf8069f3b5d1664adcd15192f8"
   },
   {
     "index": 152,
@@ -2770,7 +2776,7 @@
       "years"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0152_categorical-filter-by-index.json.gz",
-    "sha256": "0854d360c5c1c616d18518f6e21ee233f20209328e1c93dd23c40786851f82fa"
+    "sha256": "1d9016acae640f44b8602d4c4d6d8d4c3aa5101a8198f1165ec219613008c28a"
   },
   {
     "index": 153,
@@ -2788,7 +2794,7 @@
       "ըստ մարզի եւ տեսակի"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0153_categorical-filter-by-index.json.gz",
-    "sha256": "0a38d9d01484c6e0ad97196729bf1177b2bdd30b129238b19525620bb467b17d"
+    "sha256": "b09da5f99af18972f763f6b5dd3021fcd7b46c59de0b295cebbbbe5e03abedbd"
   },
   {
     "index": 154,
@@ -2806,7 +2812,7 @@
       "ըստ մարզի եւ տեսակի"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0154_categorical-filter-by-index.json.gz",
-    "sha256": "2a3f76f1cb5b79c535860bba47cc999fa13b3876e7548116db9059bc091307b2"
+    "sha256": "67eba668bd310778cf9c751b0756f36c8a1a25338a97992d531ae4d01335a895"
   },
   {
     "index": 155,
@@ -2824,7 +2830,7 @@
       "ըստ մարզի եւ տեսակի"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0155_categorical-filter-by-index.json.gz",
-    "sha256": "b461431bd31ad21690319da5dc6e0b58499953c2141c407f3dc4869068c1cf02"
+    "sha256": "0fa550501aa20feff8df3e35ff651fb7eb3d9baa9096bea42cfc78ede0b3bd8b"
   },
   {
     "index": 156,
@@ -2846,7 +2852,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0156_categorical-filter-by-index.json.gz",
-    "sha256": "cd7d10b872f7a7bb6a4b2d420f90a6a27c291ea62ab596b0fa5399f5014a2949"
+    "sha256": "4fe47203a4135938c06d092509b4e18f6665b86d8ac054def7de6647f9f3d5c8"
   },
   {
     "index": 157,
@@ -2864,7 +2870,7 @@
       "ըստ մարզի եւ տեսակի"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0157_categorical-filter-by-index.json.gz",
-    "sha256": "38e01db51a6c55095ece98a9e7decb33db5b327b52cb3a4f3bddf842dc72a1ea"
+    "sha256": "ff24a8df45e7d6c495084f6649ee2d4675de4ee50a72fe0e3a660e8c699a888a"
   },
   {
     "index": 158,
@@ -2882,7 +2888,7 @@
       "ըստ մարզի եւ տեսակի"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0158_categorical-filter-by-index.json.gz",
-    "sha256": "f06fb26437c9046fdcb533740c439a885efce7dda3b16f32d20b5b10d3ca2a2f"
+    "sha256": "b8dca1ecebd311a4736ee48d060ade495f64ab45c5c1bb38cdc7649f87163c6a"
   },
   {
     "index": 159,
@@ -2900,7 +2906,7 @@
       "ըստ մարզի եւ տեսակի"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0159_categorical-filter-by-index.json.gz",
-    "sha256": "f0681482bac8b7b48fc94e742aa46e36954d90d43a055daf40fb01ddcbea53b6"
+    "sha256": "100036f14bfa123aaa583f730142e5c176c6f8aa3992c535d0fbb174a9dfbbf6"
   },
   {
     "index": 160,
@@ -2918,7 +2924,7 @@
       "ըստ մարզի եւ տեսակի"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0160_categorical-filter-by-index.json.gz",
-    "sha256": "98f2445a69912592363b9810eb6745f8e726578027b6982dd756a974f4c8ca2e"
+    "sha256": "31e46e407836be2050b4e82b87d5f724b17dffebcd1d8174edcfca3f0b8a94dd"
   },
   {
     "index": 161,
@@ -2936,7 +2942,7 @@
       "ըստ մարզի եւ տեսակի"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0161_categorical-filter-by-index.json.gz",
-    "sha256": "a131bed34192c2bed9c20bac1b60bb793211b73ff3cdd18c018d442064938e59"
+    "sha256": "3afad26f5de4fec8cfbda2e519f23b6be10e441c90903ab83cdc895c9009d654"
   },
   {
     "index": 162,
@@ -2955,7 +2961,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0162_categorical-filter-by-index.json.gz",
-    "sha256": "cbe26d8bf361cc05d44dac931c29c6266b92119a647297c7014e02cbebe463c0"
+    "sha256": "8162b75e6f131d02ee0e2034b0a5723203214524baef76e4f8001d5a25433e3c"
   },
   {
     "index": 163,
@@ -2973,7 +2979,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0163_categorical-filter-by-index.json.gz",
-    "sha256": "63ed5f4d11dd637cf90cacbe47b399b7de60dd077fd1261307bf8a31251d058b"
+    "sha256": "772dfa5fd47c5d704081d2968cb7db4e08879137d9c3ad66b009661900a660c0"
   },
   {
     "index": 164,
@@ -2991,7 +2997,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0164_categorical-filter-by-index.json.gz",
-    "sha256": "97a06efc95d3ae454374ec13ea5a1adcb834d1c67f67b36aae64cad7839399e2"
+    "sha256": "cf013fa6ad0fcdf27202ee5f2e7d90cfc8c4a14a81596d4d446ce2ab7029403c"
   },
   {
     "index": 165,
@@ -3009,7 +3015,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0165_categorical-filter-by-index.json.gz",
-    "sha256": "c90f3765b6a767cdbf287a91ed2b9fe67065ec762bf240e4dfb2d07736a3bf51"
+    "sha256": "2ac27eec722357b00ec8f32213378369bd47d7bb50e3eb63cf02fe4f464ed800"
   },
   {
     "index": 166,
@@ -3027,7 +3033,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0166_categorical-filter-by-index.json.gz",
-    "sha256": "db23bf3d36f38373e68b8956c439e3b92010054dd15c05fe4f5ce424da4ae39c"
+    "sha256": "a6ae5ed8c1481565f4f93a7621866f0fac39c50113b35a1fa050dc6dbcd53354"
   },
   {
     "index": 167,
@@ -3045,7 +3051,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0167_categorical-filter-by-index.json.gz",
-    "sha256": "1e83d11434bdcbb8007e1b5f45050a89414ba6e6e3ea0651641adc41323eaf34"
+    "sha256": "c76db838cabac4bcb065e4e8f538afa594070b6c58634aca16e2a09920d9c803"
   },
   {
     "index": 168,
@@ -3063,7 +3069,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0168_categorical-filter-by-index.json.gz",
-    "sha256": "90d12a9935479288b38d78a7adf8a56053ce1bcb19ae36255a726590e7c6aed2"
+    "sha256": "12f87e94c2ff1d1f025c809be88516cd2b945751945dc14ce87365a1deb04a0d"
   },
   {
     "index": 169,
@@ -3081,7 +3087,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0169_categorical-filter-by-index.json.gz",
-    "sha256": "f83b55168e8ca3a5b024d5f082d801c55a4042d9fbb637adf6c94242357a9b34"
+    "sha256": "0e771b2f865368ac4468a78f8e8705161f831fe72d139cc2ffe976c792df6df6"
   },
   {
     "index": 170,
@@ -3099,7 +3105,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0170_categorical-filter-by-index.json.gz",
-    "sha256": "d0f1f5b5ed2fd9a00d8d0bbf2b1a677de41f564e58a219aa6eea1792bcc94d9c"
+    "sha256": "a96dd605d9013dc6499716fb7883fc398a0e83675db331f08476c97649e7dba8"
   },
   {
     "index": 171,
@@ -3117,7 +3123,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0171_categorical-filter-by-index.json.gz",
-    "sha256": "0d96c887061fbce531fb619b85b8577e2c4ccf35a4bdf384d8395cc4d58ddb7a"
+    "sha256": "e50d3a4a7018f84e7f6e712c95a39d88e9dbde53649328ee0563b5b3e9ca9330"
   },
   {
     "index": 172,
@@ -3135,7 +3141,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0172_categorical-filter-by-index.json.gz",
-    "sha256": "f2fc28f74892f311b9b1df468b6b84661abf0aa40476ed72e6094fcd6d33b19b"
+    "sha256": "725103a560cab8d0788625785446084a25bb3ca6d7ea3ab50ab91627f7ebebd3"
   },
   {
     "index": 173,
@@ -3153,7 +3159,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0173_categorical-filter-by-index.json.gz",
-    "sha256": "f1340dae1f459a84b9a077bd9848aed59bd8c4a625d1d513467a208badd160c7"
+    "sha256": "f15e24ce43d59e25d2e2dbd0205cc1651b40f5f3667b99810c0532b4b1a6e8d7"
   },
   {
     "index": 174,
@@ -3171,7 +3177,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0174_categorical-filter-by-index.json.gz",
-    "sha256": "7f4da8de81f9ce5a5abb3306bbe4a678c082fbdc0379eeacca12ae77e291bee5"
+    "sha256": "071ba3b98e93672caeabcc07914becd6dd4027644f3c0914a8eaf5032bb08b32"
   },
   {
     "index": 175,
@@ -3189,7 +3195,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0175_categorical-filter-by-index.json.gz",
-    "sha256": "b487609cd48177b93e8c0844298d4861fda57f917dfb4f0a13cca6488f375013"
+    "sha256": "ca1ba425731e3fdd24b4b642bf33e07dfaf9d54390f2442aaaad95204c1fef34"
   },
   {
     "index": 176,
@@ -3207,7 +3213,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0176_categorical-filter-by-index.json.gz",
-    "sha256": "a9a75ee97889127557d1d134bb6fb41486bc35a62346c6581d97d5c0526f4d3f"
+    "sha256": "1000a07c89c2e19fffc3e6ffdc8c227000e40eb25a3b8588e38e3fe08c25bc28"
   },
   {
     "index": 177,
@@ -3225,7 +3231,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0177_categorical-filter-by-index.json.gz",
-    "sha256": "fc33493bd9758c118468e75a717a409c0876b2231b78b1852a8e61ebe67a6abe"
+    "sha256": "fb02cda4b33bb978d836d0bbf4119a0b451d7b45ff7dd5d155f3e843407da500"
   },
   {
     "index": 178,
@@ -3243,7 +3249,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0178_categorical-filter-by-index.json.gz",
-    "sha256": "99826f552e62f3d01b39621e29b44e7566b2aa1ec32fa79fec1f018df8bab279"
+    "sha256": "81d31592c0aa602af5d614e81400f227360058d1fb8c28f0813f053bdfc2a299"
   },
   {
     "index": 179,
@@ -3261,7 +3267,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0179_categorical-filter-by-index.json.gz",
-    "sha256": "a1e5fc882214ceb3fa3b77dd784fe8ebcd4e181fae656045d3284fcf802478fa"
+    "sha256": "28e1807c2126109bf8c2c839fee9058666518daec731d5eb162eeb6db01166a3"
   },
   {
     "index": 180,
@@ -3279,7 +3285,7 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0180_categorical-filter-by-index.json.gz",
-    "sha256": "bd36e5825822e59d0d815103c3e924599c22688a9af497e2f0c3aae3b7eaf75a"
+    "sha256": "7e6e9da0f0653200bafd009d5ccc2f6466a0954edaba0c7fd50aee61e04435d7"
   },
   {
     "index": 181,
@@ -3297,6 +3303,220 @@
       "քարտեզ"
     ],
     "local_path": "data/raw/tableau/blog-page_78/commands/0181_categorical-filter-by-index.json.gz",
-    "sha256": "a677e6f80f6eebdd0d03d46a2232313109b67bdbc698f66f332f2f891d58021a"
+    "sha256": "e2f367a9e5e6036da02a16e665b1b506e1954cda8d9a7df66eb237cce4e069fa"
+  },
+  {
+    "index": 182,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"2021\", \"dashboard\": \"ՉՆ-դ (2)\"}",
+      "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՉՆ-դ (2)",
+    "rendered_worksheets": [
+      "2021"
+    ],
+    "local_path": "data/raw/tableau/blog-page_78/commands/0182_categorical-filter-by-index.json.gz",
+    "sha256": "7a5eb56444f3b9aed29d1a9b58a473f99b0dc54570a20b703aec9e38ddf43918"
+  },
+  {
+    "index": 183,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"2021\", \"dashboard\": \"ՉՆ-դ (2)\"}",
+      "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՉՆ-դ (2)",
+    "rendered_worksheets": [
+      "2021"
+    ],
+    "local_path": "data/raw/tableau/blog-page_78/commands/0183_categorical-filter-by-index.json.gz",
+    "sha256": "f79290023f7fa161fdbdceb3966c33ba145f205c2fd015753646defa7d022782"
+  },
+  {
+    "index": 184,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"2021\", \"dashboard\": \"ՉՆ-դ (2)\"}",
+      "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[]",
+      "filterUpdateType": "filter-all"
+    },
+    "dashboard_name": "ՉՆ-դ (2)",
+    "rendered_worksheets": [
+      "2021"
+    ],
+    "local_path": "data/raw/tableau/blog-page_78/commands/0184_categorical-filter-by-index.json.gz",
+    "sha256": "90d86b3238552a13b16e37fd3cc394e0a0a6534062f77ca28eb5bbb66613a7fe"
+  },
+  {
+    "index": 185,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"2021 (2)\", \"dashboard\": \"ՉՆ-դ (2)\"}",
+      "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F1:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՉՆ-դ (2)",
+    "rendered_worksheets": [
+      "2021 (2)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_78/commands/0185_categorical-filter-by-index.json.gz",
+    "sha256": "e66d987441dde109af84fb437f4d6bec10746b3780cd9f26280e4fafeb27f882"
+  },
+  {
+    "index": 186,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"2021 (2)\", \"dashboard\": \"ՉՆ-դ (2)\"}",
+      "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F1:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՉՆ-դ (2)",
+    "rendered_worksheets": [],
+    "local_path": "data/raw/tableau/blog-page_78/commands/0186_categorical-filter-by-index.json.gz",
+    "sha256": "df460b80c3b6eaf1de34884b65024c80ac59d8b9ed779eb0d9c771ed097be3ba"
+  },
+  {
+    "index": 187,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"2021 (2)\", \"dashboard\": \"ՉՆ-դ (2)\"}",
+      "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F1:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[]",
+      "filterUpdateType": "filter-all"
+    },
+    "dashboard_name": "ՉՆ-դ (2)",
+    "rendered_worksheets": [
+      "2021 (2)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_78/commands/0187_categorical-filter-by-index.json.gz",
+    "sha256": "d1d6bfe12c832fd4f82f9bb483ae06c5b3d94a79e6dec7468c67f2af03f16297"
+  },
+  {
+    "index": 188,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"years\", \"dashboard\": \"ՉՆ-դ (2)\"}",
+      "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F1:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՉՆ-դ (2)",
+    "rendered_worksheets": [
+      "years"
+    ],
+    "local_path": "data/raw/tableau/blog-page_78/commands/0188_categorical-filter-by-index.json.gz",
+    "sha256": "8e53212ac1d336b0575e1e85adfe1be2fa5c4b499135153d384c23d7524528cd"
+  },
+  {
+    "index": 189,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"years\", \"dashboard\": \"ՉՆ-դ (2)\"}",
+      "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F1:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՉՆ-դ (2)",
+    "rendered_worksheets": [
+      "years"
+    ],
+    "local_path": "data/raw/tableau/blog-page_78/commands/0189_categorical-filter-by-index.json.gz",
+    "sha256": "5f1c3293e1603a74398029151c533aa3e28f6b9303bf8aea47aed67f2deef945"
+  },
+  {
+    "index": 190,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"years\", \"dashboard\": \"ՉՆ-դ (2)\"}",
+      "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F1:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[]",
+      "filterUpdateType": "filter-all"
+    },
+    "dashboard_name": "ՉՆ-դ (2)",
+    "rendered_worksheets": [
+      "years"
+    ],
+    "local_path": "data/raw/tableau/blog-page_78/commands/0190_categorical-filter-by-index.json.gz",
+    "sha256": "5b513877c1eda34dfb531fdab2a5019932d56ac6668c5189770975fbf0d7d312"
+  },
+  {
+    "index": 191,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"ըստ մարզի եւ տեսակի\", \"dashboard\": \"ՉՆ-դ (2)\"}",
+      "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՉՆ-դ (2)",
+    "rendered_worksheets": [
+      "ըստ մարզի եւ տեսակի"
+    ],
+    "local_path": "data/raw/tableau/blog-page_78/commands/0191_categorical-filter-by-index.json.gz",
+    "sha256": "82c0221166d3503fc51760d3fb324cc4bc504f7d58c9aae80f6323008f6f335f"
+  },
+  {
+    "index": 192,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"ըստ մարզի եւ տեսակի\", \"dashboard\": \"ՉՆ-դ (2)\"}",
+      "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՉՆ-դ (2)",
+    "rendered_worksheets": [
+      "ըստ մարզի եւ տեսակի"
+    ],
+    "local_path": "data/raw/tableau/blog-page_78/commands/0192_categorical-filter-by-index.json.gz",
+    "sha256": "d2e432f482eb63d3d0c8a90ca6d64c8dbe9b9fabe7d28ff50eb3b1e8e3dca3d5"
+  },
+  {
+    "index": 193,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"ըստ մարզի եւ տեսակի\", \"dashboard\": \"ՉՆ-դ (2)\"}",
+      "globalFieldName": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[]",
+      "filterUpdateType": "filter-all"
+    },
+    "dashboard_name": "ՉՆ-դ (2)",
+    "rendered_worksheets": [
+      "ըստ մարզի եւ տեսակի"
+    ],
+    "local_path": "data/raw/tableau/blog-page_78/commands/0193_categorical-filter-by-index.json.gz",
+    "sha256": "e8aba080f2d84452ce77d72b09eb52d313e2f4a9a1e556ba9b1e4ae062240fa6"
   }
 ]

@@ -1,0 +1,45 @@
+{
+  "state_id": "filter_navigation_002_05_01_010",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+  "parent_state_id": "navigation_002",
+  "worksheet_count": 17,
+  "row_count": 64,
+  "target_worksheet_name": "female",
+  "selection": [
+    {
+      "column": "Հիվանդություն",
+      "caption": "Հիվանդություն",
+      "global_field_name": "[federated.150b46i0re5vuy10685nz085ss2y].[none:Հիվանդություն:nk]",
+      "value": "բերանի խոռոչի, կերակրափողի և ստամոքսի բջջի սահմաններից չտարածված (ներբջջային) կարցինոմաներ (in situ)"
+    }
+  ],
+  "changed_worksheets": [
+    "Top10 f",
+    "Top10 m",
+    "female",
+    "female -1",
+    "female -1-",
+    "female -2",
+    "female dif -1",
+    "female dif -2",
+    "male",
+    "male -1",
+    "male -1- ",
+    "male -2 ",
+    "male dif -1 ",
+    "male dif -2 ",
+    "marz",
+    "pie",
+    "year_sex"
+  ],
+  "commands": [
+    {
+      "index": 57,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0057_categorical-filter-by-index.json.gz",
+      "sha256": "cec25f78a95b590fe824968cbe90720cbfc0076ba1a6ad9bec6b6b820e4ec3d1"
+    }
+  ],
+  "command_index": 57
+}

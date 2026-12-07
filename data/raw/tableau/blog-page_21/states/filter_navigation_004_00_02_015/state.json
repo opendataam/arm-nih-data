@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_navigation_004_00_02_015",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
+  "parent_state_id": "navigation_004",
+  "worksheet_count": 1,
+  "row_count": 50,
+  "target_worksheet_name": "types and cures",
+  "selection": [
+    {
+      "column": "Հիվանդություն",
+      "caption": "Հիվանդություն",
+      "global_field_name": "[federated.1biy45s1baduz11259ep91npvafi].[none:Հիվանդություն:nk]",
+      "value": "գլխուղեղ,նյարդային hամակարգի այլ և չճշգրտված հատվածներ"
+    }
+  ],
+  "changed_worksheets": [
+    "types and cures"
+  ],
+  "commands": [
+    {
+      "index": 288,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0288_categorical-filter-by-index.json.gz",
+      "sha256": "49e2d1404992322fcfc74bcb92b1564b8fe82cf2322f51efe414de241ad68df2"
+    }
+  ],
+  "command_index": 288
+}

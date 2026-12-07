@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_01_01_000",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Dashboard 2",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 176,
+  "target_worksheet_name": "Bnakan ach",
+  "selection": [
+    {
+      "column": "Տեսակ",
+      "caption": "Տեսակ",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+      "value": "Կենդանի ծնվածների թվաքանակը*"
+    }
+  ],
+  "changed_worksheets": [
+    "Bnakan ach"
+  ],
+  "commands": [
+    {
+      "index": 2,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_12/commands/0002_categorical-filter-by-index.json.gz",
+      "sha256": "ee04af24d57837e438cf27864e65a70622ee7e53987e991ee19f3444459baf2c"
+    }
+  ],
+  "command_index": 2
+}

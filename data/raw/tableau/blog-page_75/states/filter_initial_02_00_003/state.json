@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_02_00_003",
+  "extraction_method": "filter_value",
+  "dashboard_name": "հոգեկան խանգ",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 1,
+  "target_worksheet_name": "մարզեր",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "caption": "Մարզ/Region",
+      "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+      "value": "Գեղարքունիք/Gegharqunik"
+    }
+  ],
+  "changed_worksheets": [
+    "մարզեր"
+  ],
+  "commands": [
+    {
+      "index": 3,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_75/commands/0003_categorical-filter-by-index.json.gz",
+      "sha256": "c1d63b6ac29d6ea4d7df3d1ce596d12332fb797b7191a851c2922f2d86643c78"
+    }
+  ],
+  "command_index": 3
+}

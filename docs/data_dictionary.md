@@ -20,8 +20,8 @@ Quick filters and parameters of every collected dashboard as published in its de
 | `domain_count` | INTEGER | Values that the control offers. |
 | `selected_count` | INTEGER | Values selected in the default state. |
 | `default_value` | VARCHAR | The selected value when exactly one value is selected in the default state; NULL otherwise. |
-| `expansion` | VARCHAR | expanded: every value was requested and has its own state unless it changes nothing \| all_selected: the filter publishes all values selected and is kept in that state \| not_expandable: an exclude or multi-column filter, a filter without a published domain, or a parameter that is not a list. |
-| `collected_value_count` | INTEGER | Values of an expanded control that are the default selection or select an additional state; NULL for other controls. It is lower than domain_count when a value changes no worksheet or the server did not accept it. |
+| `expansion` | VARCHAR | expanded: a parameter, or a filter that publishes a part of its values selected; every value was requested, filters of one worksheet in combination, and has its own state unless it changes nothing \| expanded_from_all: a filter that publishes all values selected; every value was requested alone, with every other control in its default state \| all_selected: all values are selected and nothing was expanded, because the filter offers one value or is an exclude or multi-column filter \| not_expandable: an exclude or multi-column filter, a filter without a published domain, or a parameter that is not a list. |
+| `collected_value_count` | INTEGER | Values of an expanded or expanded_from_all control that are the single default selection or select an additional state; NULL for other controls. It is lower than domain_count when a value changes no worksheet or the server did not accept it. |
 | `affected_worksheet_count` | INTEGER | Worksheets that Tableau declares as targets of the filter, or worksheets that changed with at least one value of the parameter. |
 
 ### `meta_language` (table, 3 rows)
@@ -78,7 +78,7 @@ The Blogger pages linked from the NIH Health Analytics Center section, with tril
 | `page_sha256` | VARCHAR |  |
 | `fetched_at` | TIMESTAMP WITH TIME ZONE |  |
 
-### `meta_state` (table, 297 rows)
+### `meta_state` (table, 978 rows)
 
 Initial, navigated, filter-value and parameter-value states. selection_json records the exact filter combination or parameter value; no state is silently treated as another.
 
@@ -123,7 +123,7 @@ Logical worksheets within a canonical Tableau workbook.
 | `name_en` | VARCHAR |  |
 | `name_ru` | VARCHAR |  |
 
-### `meta_worksheet_snapshot` (table, 832 rows)
+### `meta_worksheet_snapshot` (table, 6,331 rows)
 
 A worksheet in one dashboard state, with its normalized JSON snapshot, schema, checksum, filter definitions and parameter context.
 
@@ -175,7 +175,7 @@ Armenia and its 10 provinces plus Yerevan, with ISO 3166-2:AM codes where applic
 
 ## Lossless source cells
 
-### `raw_tableau_cell` (table, 167,414 rows)
+### `raw_tableau_cell` (table, 444,032 rows)
 
 Lossless typed dump of every Tableau worksheet cell. A row is one mark of one pane; columns that a pane does not have are not cells. row_num and col_num are zero-based positions in the worksheet JSON snapshot.
 
@@ -196,7 +196,7 @@ Lossless typed dump of every Tableau worksheet cell. A row is one mark of one pa
 
 ## Normalized observations
 
-### `observation` (table, 103,966 rows)
+### `observation` (table, 265,493 rows)
 
 Long-format field observations with Tableau value and formatted alias combined. Values and aggregations are not rescaled or recalculated.
 
@@ -221,7 +221,7 @@ Long-format field observations with Tableau value and formatted alias combined. 
 
 ## Filter states
 
-### `state_filter` (table, 419 rows)
+### `state_filter` (table, 1,100 rows)
 
 One selected value per quick filter of a filter_value state, or the parameter value of a parameter_value state.
 
@@ -239,7 +239,7 @@ One selected value per quick filter of a filter_value state, or the parameter va
 
 ## Translations
 
-### `translation` (table, 627 rows)
+### `translation` (table, 694 rows)
 
 Persistent Armenian-English-Russian translation memory. Machine translations are marked and are not represented as human-reviewed.
 
@@ -249,8 +249,8 @@ Persistent Armenian-English-Russian translation memory. Machine translations are
 | `hy` | VARCHAR |  |
 | `en` | VARCHAR |  |
 | `ru` | VARCHAR |  |
-| `method` | VARCHAR |  |
-| `reviewed` | BOOLEAN |  |
+| `method` | VARCHAR | manual_override: entry of overrides.csv \| source_alias_en: English alias published by Tableau \| model_translation: offline model translation \| google_en, google_ru: endpoint translation; methods are joined with +. |
+| `reviewed` | BOOLEAN | TRUE only when the translation file marks the entry as checked by a person. |
 
 ## Data quality
 
@@ -338,7 +338,7 @@ Only the initially published and directly navigated dashboard states, excluding 
 | `tableau_url` | VARCHAR |  |
 | `blog_url` | VARCHAR |  |
 
-### `v_filter_observation` (view, 26,687 rows)
+### `v_filter_observation` (view, 188,214 rows)
 
 Additional observations collected for every published filter value and their within-worksheet combinations, for every worksheet that the filter changes.
 
@@ -386,7 +386,7 @@ Additional observations collected for every published filter value and their wit
 | `tableau_url` | VARCHAR |  |
 | `blog_url` | VARCHAR |  |
 
-### `v_observation` (view, 103,966 rows)
+### `v_observation` (view, 265,493 rows)
 
 All collected field observations with trilingual labels, year, region, exact filter or parameter state and source lineage.
 
@@ -506,7 +506,7 @@ Coverage and collection counts for each NIH-linked dashboard page.
 | `first_year` | INTEGER |  |
 | `last_year` | INTEGER |  |
 
-### `v_state_filter` (view, 419 rows)
+### `v_state_filter` (view, 1,100 rows)
 
 Filter combinations and parameter values with English and Russian labels where translations are available; values without Armenian text are shown as published.
 

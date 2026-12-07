@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_02_00_001",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Dashboard 1",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 32,
+  "target_worksheet_name": "ըստ թվականների",
+  "selection": [
+    {
+      "column": "Արժեքը/Value",
+      "caption": "Արժեքը/Value",
+      "global_field_name": "[federated.1pz58770gihvlg1gs8xkr0h9vm13].[none:Արժեքը:nk]",
+      "value": "Կյանքում առաջին անգամ/Incidence of diseases"
+    }
+  ],
+  "changed_worksheets": [
+    "ըստ թվականների"
+  ],
+  "commands": [
+    {
+      "index": 13,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_20/commands/0013_categorical-filter-by-index.json.gz",
+      "sha256": "0ad85f33b2a17b9452965616c41f548603097029374188b19dd7c56c9d810a58"
+    }
+  ],
+  "command_index": 13
+}

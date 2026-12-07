@@ -1,26 +1,26 @@
 {
   "source_id": "blog-page_3",
   "format": 2,
-  "fetched_at": "2026-12-06T08:01:23.973269+00:00",
+  "fetched_at": "2026-12-06T10:47:13.530466+00:00",
   "tableau_url": "https://public.tableau.com/views/aah/Dashboard3_1",
   "workbook_last_published_at": "2026-08-20T13:33:35.748Z",
   "config_path": "data/raw/tableau/blog-page_3/config.json",
-  "config_sha256": "fba575336154ce04c34e86278fa18888b2c6ce1707c899a48a5f112d577033d1",
+  "config_sha256": "42088f6a84f5366ae23ebc18f1be0b021e2cb4321c4f983ad3d2827a6d9c8b52",
   "bootstrap_path": "data/raw/tableau/blog-page_3/bootstrap.txt",
-  "bootstrap_sha256": "b4b1ffade2129fd187bea6add12d4546a2e0ec35012afa9a453672c9c555636e",
+  "bootstrap_sha256": "36d99512323f33c6254cb0616707cecf75fdd63628fefe793b02119bbeaabf34",
   "commands_path": "data/raw/tableau/blog-page_3/commands.json",
-  "commands_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "commands_sha256": "d7b9fad87690200c8872cdd1bc47e70116215b14beb46c90c9b14f22b1e65c7b",
   "discovery_path": "data/raw/tableau/blog-page_3/discovery.json",
   "discovery_sha256": "e989b3583833692aaa4c86f74d4432d1c2595b4ec583184b880b986ea3f936e4",
   "response_headers": {
-    "x-tsi-request-id": "bae517b289e40abab44366a41561b7ed, axUWUt3TWJYTosriOZzA-AAAALI",
-    "x-b3-traceid": "46218209fc0a4a30a6c6d09e165bed6c"
+    "x-tsi-request-id": "7af54073c64e18077a48e85340e3cd26, axU9It3TWJYTosriOZxY-QAAAJA",
+    "x-b3-traceid": "1be12c00003b4e78a697b41ba26498d6"
   },
-  "state_count": 1,
-  "worksheet_count": 2,
-  "row_count": 44,
-  "cell_count": 286,
-  "command_count": 0,
+  "state_count": 12,
+  "worksheet_count": 13,
+  "row_count": 66,
+  "cell_count": 462,
+  "command_count": 12,
   "skipped_combination_count": 0,
   "states": [
     {
@@ -31,6 +31,325 @@
       "worksheet_count": 2,
       "row_count": 44,
       "missing_worksheets": []
+    },
+    {
+      "state_id": "filter_initial_01_00_000",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 3)",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 2,
+      "target_worksheet_name": "Տոկոս",
+      "selection": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "value": "Արագածոտն/Aragatsotn"
+        }
+      ],
+      "changed_worksheets": [
+        "Տոկոս"
+      ],
+      "commands": [
+        {
+          "index": 0,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_3/commands/0000_categorical-filter-by-index.json.gz",
+          "sha256": "5b3191ea8880a668777b5fab357776baa94aa35f906e3591ed42f3cdfca75430"
+        }
+      ],
+      "command_index": 0
+    },
+    {
+      "state_id": "filter_initial_01_00_001",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 3)",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 2,
+      "target_worksheet_name": "Տոկոս",
+      "selection": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "value": "Արարատ/Ararat"
+        }
+      ],
+      "changed_worksheets": [
+        "Տոկոս"
+      ],
+      "commands": [
+        {
+          "index": 1,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_3/commands/0001_categorical-filter-by-index.json.gz",
+          "sha256": "7cb2be5c025b2e0405726af1a15ab260707da1b34f439ee6ca0872c900d17742"
+        }
+      ],
+      "command_index": 1
+    },
+    {
+      "state_id": "filter_initial_01_00_002",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 3)",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 2,
+      "target_worksheet_name": "Տոկոս",
+      "selection": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "value": "Արմավիր/Armavir"
+        }
+      ],
+      "changed_worksheets": [
+        "Տոկոս"
+      ],
+      "commands": [
+        {
+          "index": 2,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_3/commands/0002_categorical-filter-by-index.json.gz",
+          "sha256": "087d989a13a00815bb8f956956c087918535d9a617fd82657b8965088e67ad7c"
+        }
+      ],
+      "command_index": 2
+    },
+    {
+      "state_id": "filter_initial_01_00_003",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 3)",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 2,
+      "target_worksheet_name": "Տոկոս",
+      "selection": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "value": "Գեղարքունիք/Gegharqunik"
+        }
+      ],
+      "changed_worksheets": [
+        "Տոկոս"
+      ],
+      "commands": [
+        {
+          "index": 3,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_3/commands/0003_categorical-filter-by-index.json.gz",
+          "sha256": "55cdd4505c40e719c85fea773d3b6095101493eb0366f0e0aa395e349737ac4a"
+        }
+      ],
+      "command_index": 3
+    },
+    {
+      "state_id": "filter_initial_01_00_004",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 3)",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 2,
+      "target_worksheet_name": "Տոկոս",
+      "selection": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "value": "Երևան/Yerevan"
+        }
+      ],
+      "changed_worksheets": [
+        "Տոկոս"
+      ],
+      "commands": [
+        {
+          "index": 4,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_3/commands/0004_categorical-filter-by-index.json.gz",
+          "sha256": "7199eca1665bbb2377c8176548bda6f41a7ea8d49a7428057e2e761c20e1b1b4"
+        }
+      ],
+      "command_index": 4
+    },
+    {
+      "state_id": "filter_initial_01_00_005",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 3)",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 2,
+      "target_worksheet_name": "Տոկոս",
+      "selection": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "value": "Լոռի/Lori"
+        }
+      ],
+      "changed_worksheets": [
+        "Տոկոս"
+      ],
+      "commands": [
+        {
+          "index": 5,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_3/commands/0005_categorical-filter-by-index.json.gz",
+          "sha256": "20c96223eadd2872d970a17ee280fa31efbbb249ca1cf918f873de2118e612cf"
+        }
+      ],
+      "command_index": 5
+    },
+    {
+      "state_id": "filter_initial_01_00_006",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 3)",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 2,
+      "target_worksheet_name": "Տոկոս",
+      "selection": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "value": "Կոտայք/Kotayk"
+        }
+      ],
+      "changed_worksheets": [
+        "Տոկոս"
+      ],
+      "commands": [
+        {
+          "index": 6,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_3/commands/0006_categorical-filter-by-index.json.gz",
+          "sha256": "58b837c7ae9fd6a5ee2a08a9c2645f82e389db1234e63941c71150428af59bf7"
+        }
+      ],
+      "command_index": 6
+    },
+    {
+      "state_id": "filter_initial_01_00_007",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 3)",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 2,
+      "target_worksheet_name": "Տոկոս",
+      "selection": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "value": "Շիրակ/Shirak"
+        }
+      ],
+      "changed_worksheets": [
+        "Տոկոս"
+      ],
+      "commands": [
+        {
+          "index": 7,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_3/commands/0007_categorical-filter-by-index.json.gz",
+          "sha256": "9635858bf72219c6686b955156be48e8f213b4bb4defd4544c13cb678d2dd293"
+        }
+      ],
+      "command_index": 7
+    },
+    {
+      "state_id": "filter_initial_01_00_008",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 3)",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 2,
+      "target_worksheet_name": "Տոկոս",
+      "selection": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "value": "Սյունիք/Syunik"
+        }
+      ],
+      "changed_worksheets": [
+        "Տոկոս"
+      ],
+      "commands": [
+        {
+          "index": 8,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_3/commands/0008_categorical-filter-by-index.json.gz",
+          "sha256": "811694cc6cd47a48e82ea3a546d8610abb3e66b3c1c1a50ce4c93d35147c357d"
+        }
+      ],
+      "command_index": 8
+    },
+    {
+      "state_id": "filter_initial_01_00_009",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 3)",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 2,
+      "target_worksheet_name": "Տոկոս",
+      "selection": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "value": "Վայոց Ձոր/Vayots Dzor"
+        }
+      ],
+      "changed_worksheets": [
+        "Տոկոս"
+      ],
+      "commands": [
+        {
+          "index": 9,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_3/commands/0009_categorical-filter-by-index.json.gz",
+          "sha256": "1632c06d78138234a3042022f290fc7ee33bfa8e4a28d82e35b269506bde6310"
+        }
+      ],
+      "command_index": 9
+    },
+    {
+      "state_id": "filter_initial_01_00_010",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 3)",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 2,
+      "target_worksheet_name": "Տոկոս",
+      "selection": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "value": "Տավուշ/Tavush"
+        }
+      ],
+      "changed_worksheets": [
+        "Տոկոս"
+      ],
+      "commands": [
+        {
+          "index": 10,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_3/commands/0010_categorical-filter-by-index.json.gz",
+          "sha256": "0999372ed7ea03490ed108535e39791f0ba5ec06142830ef33d90ea72dffc1ab"
+        }
+      ],
+      "command_index": 10
     }
   ],
   "worksheets": [
@@ -111,6 +430,622 @@
             "Տավուշ/Tavush"
           ],
           "all": true,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "Տոկոս"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_3",
+      "state_id": "filter_initial_01_00_000",
+      "worksheet_index": 1,
+      "worksheet_name": "Տոկոս",
+      "row_count": 2,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 16,
+      "columns": [
+        "Բնական Ճանապարհով Ծնունդներ-alias",
+        "Կեսարյան Վիրահատություններ-alias",
+        "Մարզ1-value",
+        "Մարզ1-alias",
+        "SUM(kapik)-alias",
+        "SUM(Ընդհանուր Ծնունդների Թիվը)-alias",
+        "Measure Names-alias",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_000/worksheets/001_Տոկոս.json",
+      "sha256": "535e844c179c1427f399fc543dc6b08f29a6e061b8a24c7d3a5f3978813d201d",
+      "filters": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "field_caption": "ըստ մարզի",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Արագածոտն/Aragatsotn"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "Տոկոս"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_3",
+      "state_id": "filter_initial_01_00_001",
+      "worksheet_index": 1,
+      "worksheet_name": "Տոկոս",
+      "row_count": 2,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 16,
+      "columns": [
+        "Բնական Ճանապարհով Ծնունդներ-alias",
+        "Կեսարյան Վիրահատություններ-alias",
+        "Մարզ1-value",
+        "Մարզ1-alias",
+        "SUM(kapik)-alias",
+        "SUM(Ընդհանուր Ծնունդների Թիվը)-alias",
+        "Measure Names-alias",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_001/worksheets/001_Տոկոս.json",
+      "sha256": "ca6ccb780598b86f6d3f0c5af4a4e625f9d28c164613c454c96e787407b36787",
+      "filters": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "field_caption": "ըստ մարզի",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Արարատ/Ararat"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "Տոկոս"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_3",
+      "state_id": "filter_initial_01_00_002",
+      "worksheet_index": 1,
+      "worksheet_name": "Տոկոս",
+      "row_count": 2,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 16,
+      "columns": [
+        "Բնական Ճանապարհով Ծնունդներ-alias",
+        "Կեսարյան Վիրահատություններ-alias",
+        "Մարզ1-value",
+        "Մարզ1-alias",
+        "SUM(kapik)-alias",
+        "SUM(Ընդհանուր Ծնունդների Թիվը)-alias",
+        "Measure Names-alias",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_002/worksheets/001_Տոկոս.json",
+      "sha256": "86c9370229e764abe6618b3b9c4d64f0193d63f1c490d677405a9f9095ea2664",
+      "filters": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "field_caption": "ըստ մարզի",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Արմավիր/Armavir"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "Տոկոս"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_3",
+      "state_id": "filter_initial_01_00_003",
+      "worksheet_index": 1,
+      "worksheet_name": "Տոկոս",
+      "row_count": 2,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 16,
+      "columns": [
+        "Բնական Ճանապարհով Ծնունդներ-alias",
+        "Կեսարյան Վիրահատություններ-alias",
+        "Մարզ1-value",
+        "Մարզ1-alias",
+        "SUM(kapik)-alias",
+        "SUM(Ընդհանուր Ծնունդների Թիվը)-alias",
+        "Measure Names-alias",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_003/worksheets/001_Տոկոս.json",
+      "sha256": "cba5c8cae6689de1561cfc81a8170bff1379d069bc6b5a314c36529cc4e9bb44",
+      "filters": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "field_caption": "ըստ մարզի",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Գեղարքունիք/Gegharqunik"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "Տոկոս"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_3",
+      "state_id": "filter_initial_01_00_004",
+      "worksheet_index": 1,
+      "worksheet_name": "Տոկոս",
+      "row_count": 2,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 16,
+      "columns": [
+        "Բնական Ճանապարհով Ծնունդներ-alias",
+        "Կեսարյան Վիրահատություններ-alias",
+        "Մարզ1-value",
+        "Մարզ1-alias",
+        "SUM(kapik)-alias",
+        "SUM(Ընդհանուր Ծնունդների Թիվը)-alias",
+        "Measure Names-alias",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_004/worksheets/001_Տոկոս.json",
+      "sha256": "b34443f13785c023aee09256e883b0148775a0f4330ee1fc26467d2c0873dffd",
+      "filters": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "field_caption": "ըստ մարզի",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Երևան/Yerevan"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "Տոկոս"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_3",
+      "state_id": "filter_initial_01_00_005",
+      "worksheet_index": 1,
+      "worksheet_name": "Տոկոս",
+      "row_count": 2,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 16,
+      "columns": [
+        "Բնական Ճանապարհով Ծնունդներ-alias",
+        "Կեսարյան Վիրահատություններ-alias",
+        "Մարզ1-value",
+        "Մարզ1-alias",
+        "SUM(kapik)-alias",
+        "SUM(Ընդհանուր Ծնունդների Թիվը)-alias",
+        "Measure Names-alias",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_005/worksheets/001_Տոկոս.json",
+      "sha256": "99ea70100cc528179c1f39b06ceccf8d2783418f589b4f1d6872ef19eb65aceb",
+      "filters": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "field_caption": "ըստ մարզի",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Լոռի/Lori"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "Տոկոս"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_3",
+      "state_id": "filter_initial_01_00_006",
+      "worksheet_index": 1,
+      "worksheet_name": "Տոկոս",
+      "row_count": 2,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 16,
+      "columns": [
+        "Բնական Ճանապարհով Ծնունդներ-alias",
+        "Կեսարյան Վիրահատություններ-alias",
+        "Մարզ1-value",
+        "Մարզ1-alias",
+        "SUM(kapik)-alias",
+        "SUM(Ընդհանուր Ծնունդների Թիվը)-alias",
+        "Measure Names-alias",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_006/worksheets/001_Տոկոս.json",
+      "sha256": "6c68b011a22a535ce7a7823d971202b82d26c61dc73cf1ecadd21fe91fc82ff1",
+      "filters": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "field_caption": "ըստ մարզի",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Կոտայք/Kotayk"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "Տոկոս"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_3",
+      "state_id": "filter_initial_01_00_007",
+      "worksheet_index": 1,
+      "worksheet_name": "Տոկոս",
+      "row_count": 2,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 16,
+      "columns": [
+        "Բնական Ճանապարհով Ծնունդներ-alias",
+        "Կեսարյան Վիրահատություններ-alias",
+        "Մարզ1-value",
+        "Մարզ1-alias",
+        "SUM(kapik)-alias",
+        "SUM(Ընդհանուր Ծնունդների Թիվը)-alias",
+        "Measure Names-alias",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_007/worksheets/001_Տոկոս.json",
+      "sha256": "f92c920f8512e11677c918a23b7ca98a53e4183a1623da2bff1fea8f01bbb93e",
+      "filters": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "field_caption": "ըստ մարզի",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Շիրակ/Shirak"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "Տոկոս"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_3",
+      "state_id": "filter_initial_01_00_008",
+      "worksheet_index": 1,
+      "worksheet_name": "Տոկոս",
+      "row_count": 2,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 16,
+      "columns": [
+        "Բնական Ճանապարհով Ծնունդներ-alias",
+        "Կեսարյան Վիրահատություններ-alias",
+        "Մարզ1-value",
+        "Մարզ1-alias",
+        "SUM(kapik)-alias",
+        "SUM(Ընդհանուր Ծնունդների Թիվը)-alias",
+        "Measure Names-alias",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_008/worksheets/001_Տոկոս.json",
+      "sha256": "0eb164f2ccb4958fcd85e4adbc2ed85af32004a5bcd8870fcfc3872554b194ad",
+      "filters": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "field_caption": "ըստ մարզի",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Սյունիք/Syunik"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "Տոկոս"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_3",
+      "state_id": "filter_initial_01_00_009",
+      "worksheet_index": 1,
+      "worksheet_name": "Տոկոս",
+      "row_count": 2,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 16,
+      "columns": [
+        "Բնական Ճանապարհով Ծնունդներ-alias",
+        "Կեսարյան Վիրահատություններ-alias",
+        "Մարզ1-value",
+        "Մարզ1-alias",
+        "SUM(kapik)-alias",
+        "SUM(Ընդհանուր Ծնունդների Թիվը)-alias",
+        "Measure Names-alias",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_009/worksheets/001_Տոկոս.json",
+      "sha256": "88b64c86b79d638913b95e8c33bc5d344d28a24cc931c28659884737f5aef628",
+      "filters": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "field_caption": "ըստ մարզի",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Վայոց Ձոր/Vayots Dzor"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "Տոկոս"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_3",
+      "state_id": "filter_initial_01_00_010",
+      "worksheet_index": 1,
+      "worksheet_name": "Տոկոս",
+      "row_count": 2,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 16,
+      "columns": [
+        "Բնական Ճանապարհով Ծնունդներ-alias",
+        "Կեսարյան Վիրահատություններ-alias",
+        "Մարզ1-value",
+        "Մարզ1-alias",
+        "SUM(kapik)-alias",
+        "SUM(Ընդհանուր Ծնունդների Թիվը)-alias",
+        "Measure Names-alias",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_010/worksheets/001_Տոկոս.json",
+      "sha256": "2a0280d1b7e0c335ce0e9e11c042a035612aca41d4821b8882eec827ff60f7c4",
+      "filters": [
+        {
+          "column": "Մարզ1",
+          "caption": "ըստ մարզի/by region",
+          "field_caption": "ըստ մարզի",
+          "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+          "domain_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Տավուշ/Tavush"
+          ],
+          "all": false,
           "exclude": false,
           "mode": "checklist",
           "domain_type": "database",

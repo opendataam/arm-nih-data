@@ -3,11 +3,13 @@
 `FakeTableau` speaks the part of the VizQL protocol that the collector uses: the bootstrap response and the
 `goto-sheet`, `categorical-filter-by-index` and `set-parameter-value` commands. Like the real server it sends only
 the zones that a command re-rendered and replaces the data dictionary with every response, so a worksheet decoded
-late or against the wrong dictionary gets wrong values.
+late or against the wrong dictionary gets wrong values. Like the real server it also returns a filter to "all" only
+when `filter-all` comes with an empty index list, and once a filter has been used it lists an additional empty member
+at the head of its domain, which shifts the position of every value.
 
 The workbook has two visible dashboards and a hidden one:
 
-Main    by sex   static; its quick filter publishes all values selected
+Main    by sex   depends on its own quick filter, which publishes all values selected
         share    depends on the region filter
         total    depends on the year parameter; published only as formatted text
         trend    depends on the region filter and on the year parameter
@@ -29,7 +31,10 @@ REGIONS = ["Երևան", "Լոռի", "Շիրակ"]
 CASES = {"Երևան": 100, "Լոռի": 200, "Շիրակ": 300}
 SHARES = {"Երևան": (0.5, "50,0%"), "Լոռի": (0.3, "30,0%"), "Շիրակ": (0.2, "20,0%")}
 YEARS = ["2023", "2024", "2025"]
+SEXES = ["Female", "Male"]
+SEX_CASES = {"Female": 10, "Male": 12}
 REGION_FILTER = "[ds].[Region Set]"
+SEX_FILTER = "[ds].[none:Sex:nk]"
 YEAR_PARAMETER = "[Parameters].[Year]"
 MAIN = ["by sex", "share", "total", "trend"]
 SHEETS = [
@@ -89,9 +94,13 @@ def viz_data(pool: Pool, panes: list[list[tuple]]) -> dict:
 
 
 class FakeTableau:
-    def __init__(self, refuse=(), forget_default: bool = False):
+    def __init__(self, refuse=(), forget_default: bool = False, forget_all: bool = False):
         self.dashboard = "Main"
         self.regions = [REGIONS[0]]
+        self.sexes = list(SEXES)
+        self.all_sexes = True
+        self.sex_domain = list(SEXES)
+        self.forget_all = forget_all
         self.year = YEARS[-1]
         self.generation = 0
         self.refuse = set(refuse)
@@ -103,8 +112,8 @@ class FakeTableau:
     def worksheet(self, name: str, pool: Pool) -> dict:
         year = int(self.year)
         if name == "by sex":
-            return viz_data(pool, [[("Sex", "cstring", "dimension", ["Female", "Male"], None),
-                                    ("Cases", "integer", "measure", [10, 12], None)]])
+            return viz_data(pool, [[("Sex", "cstring", "dimension", list(self.sexes), None),
+                                    ("Cases", "integer", "measure", [SEX_CASES[sex] for sex in self.sexes], None)]])
         if name == "share":
             return viz_data(pool, [[("Region", "cstring", "dimension", list(self.regions), None),
                                     ("Share", "real", "measure", [SHARES[region][0] for region in self.regions],
@@ -132,10 +141,12 @@ class FakeTableau:
             }]
         if name == "by sex":
             return [{
-                "caption": "Sex", "fieldCaption": "Sex", "name": ["ds", "none:Sex:nk"], "mode": "checklist", "all": True,
+                "caption": "Sex", "fieldCaption": "Sex", "name": ["ds", "none:Sex:nk"], "mode": "checklist", "all": self.all_sexes,
                 "targetSheets": ["by sex"],
+                # A filter on "all" marks no member; a partial selection marks its members.
                 "table": {"schema": [{"caption": "Sex", "name": ["ds", "none:Sex:nk"], "ordinal": 0}],
-                          "tuples": [{"t": [{"v": "Female"}]}, {"t": [{"v": "Male"}]}]},
+                          "tuples": [{"t": [{"v": sex}]} if self.all_sexes else {"s": sex in self.sexes, "t": [{"v": sex}]}
+                                     for sex in self.sex_domain]},
             }]
         return []
 
@@ -188,10 +199,22 @@ class FakeTableau:
             return self.respond(sheet["namesOfSubsheets"], self.dashboard == "Main", new_world=True)
         if name == "categorical-filter-by-index":
             visual = json.loads(fields["visualIdPresModel"])
-            # A command that names the domain column instead of the filter would add a second filter on the real server.
-            assert fields["globalFieldName"] == REGION_FILTER, fields["globalFieldName"]
             assert visual == {"worksheet": visual["worksheet"], "dashboard": self.dashboard}
-            assert fields["membershipTarget"] == "filter" and fields["filterUpdateType"] == "filter-replace"
+            assert fields["membershipTarget"] == "filter" and fields["filterUpdateType"] in ("filter-replace", "filter-all")
+            if fields["globalFieldName"] == SEX_FILTER:
+                if fields["filterUpdateType"] == "filter-all":
+                    # Without the empty index list the real server answers HTTP 500.
+                    assert fields["filterIndices"] == "[]", fields
+                    if not self.forget_all:
+                        self.sexes, self.all_sexes = list(SEXES), True
+                else:
+                    selection = [self.sex_domain[index] for index in json.loads(fields["filterIndices"])]
+                    if not self.refuse.intersection(selection):
+                        self.sexes, self.all_sexes = selection, False
+                self.sex_domain = [None, *SEXES]
+                return self.respond(["by sex"], False)
+            # A command that names the domain column instead of the filter would add a second filter on the real server.
+            assert fields["globalFieldName"] == REGION_FILTER and fields["filterUpdateType"] == "filter-replace", fields
             selection = [REGIONS[index] for index in json.loads(fields["filterIndices"])]
             forgotten = self.forget_default and selection == [REGIONS[0]]
             if not self.refuse.intersection(selection) and not forgotten:

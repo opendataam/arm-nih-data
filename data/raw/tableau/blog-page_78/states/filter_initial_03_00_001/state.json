@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_03_00_001",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 11,
+  "target_worksheet_name": "ըստ մարզի եւ տեսակի",
+  "selection": [
+    {
+      "column": "Արժեք",
+      "caption": "Արժեք/ Value",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:Արժեք:nk]",
+      "value": "հ. ա/ r. v."
+    }
+  ],
+  "changed_worksheets": [
+    "ըստ մարզի եւ տեսակի"
+  ],
+  "commands": [
+    {
+      "index": 192,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0192_categorical-filter-by-index.json.gz",
+      "sha256": "d2e432f482eb63d3d0c8a90ca6d64c8dbe9b9fabe7d28ff50eb3b1e8e3dca3d5"
+    }
+  ],
+  "command_index": 192
+}

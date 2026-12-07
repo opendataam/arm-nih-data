@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_00_01_006",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Cardiovascular diseases",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 14,
+  "target_worksheet_name": "Sheet 1",
+  "selection": [
+    {
+      "column": "թվականներ (group)",
+      "caption": "Թվական/Year",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[թվականներ (group)]",
+      "value": "2016"
+    }
+  ],
+  "changed_worksheets": [
+    "Sheet 1"
+  ],
+  "commands": [
+    {
+      "index": 22,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page/commands/0022_categorical-filter-by-index.json.gz",
+      "sha256": "ef1af194e498ff3484d38b40d74e217a85197fe68a8506498bef0e4f66a441be"
+    }
+  ],
+  "command_index": 22
+}

@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_navigation_004_00_02_020",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
+  "parent_state_id": "navigation_004",
+  "worksheet_count": 1,
+  "row_count": 50,
+  "target_worksheet_name": "types and cures",
+  "selection": [
+    {
+      "column": "Հիվանդություն",
+      "caption": "Հիվանդություն",
+      "global_field_name": "[federated.1biy45s1baduz11259ep91npvafi].[none:Հիվանդություն:nk]",
+      "value": "լիմֆոգրանուլոմատոզ"
+    }
+  ],
+  "changed_worksheets": [
+    "types and cures"
+  ],
+  "commands": [
+    {
+      "index": 293,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0293_categorical-filter-by-index.json.gz",
+      "sha256": "fd6494d6213f24a6938bce46ac665c76e81cb7d4abbe3ca6a740d999a14fe2fe"
+    }
+  ],
+  "command_index": 293
+}

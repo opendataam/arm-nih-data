@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_navigation_004_00_02_011",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
+  "parent_state_id": "navigation_004",
+  "worksheet_count": 1,
+  "row_count": 50,
+  "target_worksheet_name": "types and cures",
+  "selection": [
+    {
+      "column": "Հիվանդություն",
+      "caption": "Հիվանդություն",
+      "global_field_name": "[federated.1biy45s1baduz11259ep91npvafi].[none:Հիվանդություն:nk]",
+      "value": "բազմակի միելոմա և իմունոպրոլիֆերատիվ նորագոյացություններ"
+    }
+  ],
+  "changed_worksheets": [
+    "types and cures"
+  ],
+  "commands": [
+    {
+      "index": 284,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0284_categorical-filter-by-index.json.gz",
+      "sha256": "9a387040fc1b0f1cc35f54d61dabb47230a98967aadc65f4067c7e2b43a8c4e9"
+    }
+  ],
+  "command_index": 284
+}

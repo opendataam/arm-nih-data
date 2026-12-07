@@ -89,14 +89,17 @@ class BuildTest(unittest.TestCase):
             collect()
             build()
             self.assertEqual(self.query("SELECT extraction_method, count(*) FROM meta_state GROUP BY ALL ORDER BY 1"),
-                             [("filter_value", 2), ("initial", 1), ("navigation", 1), ("parameter_value", 2)])
+                             [("filter_value", 4), ("initial", 1), ("navigation", 1), ("parameter_value", 2)])
             manifest = read_json(config.CATALOG_DIR / "tableau.json")[0]
             self.assertEqual(self.query("SELECT count(*) FROM raw_tableau_cell"), [(manifest["cell_count"],)])
-            self.assertEqual(self.query("SELECT count(*) FROM meta_worksheet_snapshot"), [(13,)])
+            self.assertEqual(self.query("SELECT count(*) FROM meta_worksheet_snapshot"), [(15,)])
             self.assertEqual(self.query("SELECT status, count(*) FROM qc_summary WHERE status = 'ERROR' GROUP BY ALL"), [])
             self.assertEqual(self.query("SELECT count(*) FROM qc_collection_issue"), [(0,)])
             self.assertEqual(self.query("SELECT control, expansion, count(*) FROM meta_control GROUP BY ALL ORDER BY 1, 2"),
-                             [("filter", "all_selected", 1), ("filter", "expanded", 2), ("parameter", "expanded", 1)])
+                             [("filter", "expanded", 2), ("filter", "expanded_from_all", 1), ("parameter", "expanded", 1)])
+            expanded = ("2 partially selected quick filters, 1 quick filters with all values selected and 1 parameters expanded by value; "
+                        "0 filters kept with all values selected; 0 controls not expandable")
+            self.assertEqual(self.query("SELECT details FROM qc_summary WHERE check_name = 'expanded_controls'"), [(expanded,)])
             self.assertFalse(list(config.DATA_DIR.glob("*.building.duckdb")))
 
     def test_marks_of_different_panes_are_never_joined(self):
@@ -126,10 +129,17 @@ class BuildTest(unittest.TestCase):
             self.assertEqual(self.query("SELECT DISTINCT region_id FROM v_filter_observation WHERE worksheet_name = 'share' "
                                         "ORDER BY 1"), [("lori",), ("shirak",)])
             self.assertEqual(self.query("SELECT state_id, control, column_name, value, value_hy FROM state_filter ORDER BY 1"), [
+                ("filter_initial_00_00_000", "filter", "Sex", "Female", None),
+                ("filter_initial_00_00_001", "filter", "Sex", "Male", None),
                 ("filter_initial_01_001", "filter", "Region", REGIONS[1], REGIONS[1]),
                 ("filter_initial_01_002", "filter", "Region", REGIONS[2], REGIONS[2]),
                 ("parameter_initial_00_000", "parameter", "Year", "2023", None),
                 ("parameter_initial_00_001", "parameter", "Year", "2024", None)])
+            # A value of a filter that publishes all values selected is a state of its own and holds only the marks of that value.
+            self.assertEqual(self.query("""
+                SELECT state_id, sum(value_number) FROM v_filter_observation
+                WHERE worksheet_name = 'by sex' AND field_key = 'Cases' GROUP BY ALL ORDER BY 1"""),
+                             [("filter_initial_00_00_000", 10.0), ("filter_initial_00_00_001", 12.0)])
             # The year of a parameter is context of the snapshot, not the year of its observations.
             self.assertEqual(self.query("SELECT DISTINCT state_year FROM meta_state"), [(None,)])
             self.assertEqual(self.query("""
@@ -164,6 +174,19 @@ class BuildTest(unittest.TestCase):
             self.assertEqual(self.query("SELECT hy FROM qc_missing_translation ORDER BY 1"),
                              sorted([(REGIONS[1],), (REGIONS[2],), ("Ցուցանիշներ",)]))
             self.assertEqual(self.query("SELECT status FROM qc_summary WHERE check_name = 'russian_translation_coverage'"), [("WARN",)])
+
+    def test_override_is_marked_as_reviewed_only_when_its_file_says_so(self):
+        with workspace():
+            collect()
+            translations.OVERRIDES_PATH.parent.mkdir(parents=True)
+            with translations.OVERRIDES_PATH.open("w", encoding="utf-8", newline="") as stream:
+                writer = csv.DictWriter(stream, fieldnames=translations.FIELDS)
+                writer.writeheader()
+                for hy, en, reviewed in zip(REGIONS, ("Yerevan", "Lori", "Shirak"), ("true", "false", "")):
+                    writer.writerow({"text_id": "", "hy": hy, "en": en, "ru": en, "method": "manual_override", "reviewed": reviewed})
+            build()
+            self.assertEqual(self.query("SELECT en, method, reviewed FROM translation WHERE method = 'manual_override' ORDER BY en"),
+                             [("Lori", "manual_override", False), ("Shirak", "manual_override", False), ("Yerevan", "manual_override", True)])
 
     def test_pages_of_one_workbook_share_its_fields_and_worksheets(self):
         with workspace(("first", "second")):

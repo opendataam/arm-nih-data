@@ -1,9 +1,10 @@
 """Collect every published state of a Tableau Public view.
 
 For each visible dashboard tab the collector stores the default state, one state per value of every partially
-selected quick filter (with within-worksheet combinations) and one state per value of every list parameter.
-A filter or parameter state keeps every worksheet that the command re-rendered with different data, not only
-the worksheet that owns the control.
+selected quick filter (with within-worksheet combinations), one state per value of every quick filter that
+publishes all values selected (one filter at a time, every other control in its default state) and one state per
+value of every list parameter. A filter or parameter state keeps every worksheet that the command re-rendered with
+different data, not only the worksheet that owns the control.
 
 Every server response is written to an ordered command log. The decoded worksheets are a pure function of the
 bootstrap response and that log, so `replay` can rebuild and verify them without network access.
@@ -19,9 +20,19 @@ from itertools import product
 from pathlib import Path
 
 from . import config
-from .decode import FORMAT_VERSION, VizState, cell_count, filter_identity, is_expandable, serialize_table, table_signature
+from .decode import (
+    FORMAT_VERSION,
+    VizState,
+    cell_count,
+    filter_identity,
+    is_complete,
+    is_expandable,
+    selects_all,
+    serialize_table,
+    table_signature,
+)
 from .http import Client
-from .tableau import fetch_snapshot, parse_chunks, redact_text, redact_value, run_command
+from .tableau import fetch_snapshot, parse_chunks, redact_text, redact_value, run_command, stored_config
 from .utils import read_json, safe_name, sha256_file, utc_now, write_json
 
 log = logging.getLogger(__name__)
@@ -139,9 +150,26 @@ class Collector:
             "filterUpdateType": "filter-replace",
         }, purpose)
 
+    def select_all(self, worksheet: str, definition: dict, purpose: str) -> dict | None:
+        """Return one quick filter to "all"; None when the worksheet no longer lists the filter."""
+        if self.current_filter(worksheet, definition) is None:
+            return None
+        # The server accepts filter-all only together with an empty index list; without the list it answers HTTP 500.
+        return self.send("categorical-filter-by-index", {
+            "visualIdPresModel": json.dumps({"worksheet": worksheet, "dashboard": self.viz.dashboard}, ensure_ascii=False),
+            "globalFieldName": definition["global_field_name"],
+            "membershipTarget": "filter",
+            "filterIndices": "[]",
+            "filterUpdateType": "filter-all",
+        }, purpose)
+
     def selection(self, worksheet: str, definition: dict) -> list[str] | None:
         current = self.current_filter(worksheet, definition)
         return None if current is None else list(current["selection"])
+
+    def selects_all(self, worksheet: str, definition: dict) -> bool:
+        current = self.current_filter(worksheet, definition)
+        return current is not None and selects_all(current)
 
     # States
 
@@ -219,6 +247,7 @@ class Collector:
         }
         self.dashboards.append(dashboard)
         self.expand_filters(state_id, order, baseline, filters)
+        self.expand_complete_filters(state_id, order, baseline, filters)
         dependencies = self.expand_parameters(state_id, order, baseline, parameters)
         dashboard["parameter_worksheets"] = dependencies
         self.annotate_parameters({state["state_id"] for state in self.states[first_state:]}, parameters, dependencies)
@@ -272,6 +301,53 @@ class Collector:
                     raise CollectionError(f"{self.source_id} / {self.viz.dashboard}: cannot restore filter {item['column']!r} of {worksheet}")
             self.require_baseline(baseline, f"the filters of {worksheet}")
             log.info("%s / %s: collected %d filter combinations for %s", self.source_id, self.viz.dashboard, emitted, worksheet)
+
+    def expand_complete_filters(self, parent: str, order: dict[str, int], baseline: dict[str, str],
+                                definitions: dict[str, list[dict]]) -> None:
+        """Collect every value of each quick filter that publishes all values selected.
+
+        The values are selected one at a time and one filter at a time: combinations of such filters would multiply
+        to tens of thousands of states. Every other filter and parameter keeps its default state.
+        """
+        collected = set()
+        for worksheet, worksheet_index in order.items():
+            for position, item in enumerate(definitions.get(worksheet, [])):
+                identity = filter_identity(worksheet, item)
+                if not is_complete(item) or identity in collected:
+                    continue
+                collected.add(identity)
+                emitted = 0
+                for value_index, value in enumerate(item["values"]):
+                    state_id = f"filter_{parent}_{worksheet_index:02d}_{position:02d}_{value_index:03d}"
+                    selection = [{"column": item["column"], "caption": item["caption"], "global_field_name": item["global_field_name"],
+                                  "value": value}]
+                    entry = self.set_filter(worksheet, item, [value], "filter")
+                    reason = None
+                    if entry is None:
+                        reason = f"value {value!r} is absent from the current domain of {item['column']!r}"
+                    elif self.selection(worksheet, item) != [value]:
+                        reason = f"server selection {self.selection(worksheet, item)} differs from the requested value"
+                    if reason is not None:
+                        log.warning("%s / %s / %s: skipped %r: %s", self.source_id, self.viz.dashboard, worksheet, value, reason)
+                        self.skipped.append({"state_id": state_id, "dashboard_name": self.viz.dashboard, "worksheet_name": worksheet,
+                                             "selection": selection, "reason": reason})
+                        continue
+                    changed = self.changed_worksheets(baseline)
+                    self.save_state(state_id, "filter_value", sorted(set(changed) | {worksheet}), order, parent,
+                                    target_worksheet_name=worksheet, selection=selection, changed_worksheets=changed,
+                                    commands=[command_reference(entry)], command_index=entry["index"])
+                    emitted += 1
+                # The domain itself is not compared: once a worksheet is filtered the server can list an additional empty
+                # member. The filter has to select everything again and the data have to equal the default state.
+                if not self.selects_all(worksheet, item):
+                    entry = (self.select_all(worksheet, item, "restore") if item["all"]
+                             else self.set_filter(worksheet, item, list(item["selection"]), "restore"))
+                    if entry is None or not self.selects_all(worksheet, item):
+                        raise CollectionError(f"{self.source_id} / {self.viz.dashboard}: cannot restore filter {item['column']!r} "
+                                              f"of {worksheet} to all values")
+                self.require_baseline(baseline, f"filter {item['column']!r} of {worksheet}")
+                log.info("%s / %s: collected %d of %d values of filter %s of %s", self.source_id, self.viz.dashboard, emitted,
+                         len(item["values"]), item["column"], worksheet)
 
     def expand_parameters(self, parent: str, order: dict[str, int], baseline: dict[str, str], parameters: dict[str, dict]) -> dict[str, list[str]]:
         """Collect every other value of each list parameter; return the worksheets that depend on each parameter."""
@@ -381,7 +457,7 @@ def fetch_view(client: Client, source: dict) -> dict:
     initial, tableau_config, bootstrap, response_headers = fetch_snapshot(client.session, source["tableau_url"])
     client.mark()
     (output_dir / "initial.html").write_bytes(initial)
-    write_json(output_dir / "config.json", tableau_config)
+    write_json(output_dir / "config.json", stored_config(tableau_config))
     (output_dir / "bootstrap.txt").write_text(bootstrap, encoding="utf-8")
     collector = Collector(source, output_dir, LiveTransport(client, tableau_config))
     collector.collect(bootstrap)

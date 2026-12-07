@@ -1,0 +1,30 @@
+{
+  "state_id": "filter_navigation_003_00_03_003",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+  "parent_state_id": "navigation_003",
+  "worksheet_count": 2,
+  "row_count": 13,
+  "target_worksheet_name": "marz",
+  "selection": [
+    {
+      "column": "Տարիքային Խումբ",
+      "caption": "Տարիքային Խումբ",
+      "global_field_name": "[federated.083dxr80authxk13danut07wkm9k].[none:Տարիքային խումբ:nk]",
+      "value": "25-39"
+    }
+  ],
+  "changed_worksheets": [
+    "marz",
+    "year_sex"
+  ],
+  "commands": [
+    {
+      "index": 31,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_991/commands/0031_categorical-filter-by-index.json.gz",
+      "sha256": "a2b578bb25fe3f94630ebef13b8a05a51ce3bc945c826a12273787be0fc8ac58"
+    }
+  ],
+  "command_index": 31
+}

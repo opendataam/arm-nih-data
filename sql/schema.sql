@@ -118,8 +118,8 @@ COMMENT ON COLUMN meta_control.column_name IS 'Caption of the filter field or pa
 COMMENT ON COLUMN meta_control.domain_count IS 'Values that the control offers.';
 COMMENT ON COLUMN meta_control.selected_count IS 'Values selected in the default state.';
 COMMENT ON COLUMN meta_control.default_value IS 'The selected value when exactly one value is selected in the default state; NULL otherwise.';
-COMMENT ON COLUMN meta_control.expansion IS 'expanded: every value was requested and has its own state unless it changes nothing | all_selected: the filter publishes all values selected and is kept in that state | not_expandable: an exclude or multi-column filter, a filter without a published domain, or a parameter that is not a list.';
-COMMENT ON COLUMN meta_control.collected_value_count IS 'Values of an expanded control that are the default selection or select an additional state; NULL for other controls. It is lower than domain_count when a value changes no worksheet or the server did not accept it.';
+COMMENT ON COLUMN meta_control.expansion IS 'expanded: a parameter, or a filter that publishes a part of its values selected; every value was requested, filters of one worksheet in combination, and has its own state unless it changes nothing | expanded_from_all: a filter that publishes all values selected; every value was requested alone, with every other control in its default state | all_selected: all values are selected and nothing was expanded, because the filter offers one value or is an exclude or multi-column filter | not_expandable: an exclude or multi-column filter, a filter without a published domain, or a parameter that is not a list.';
+COMMENT ON COLUMN meta_control.collected_value_count IS 'Values of an expanded or expanded_from_all control that are the single default selection or select an additional state; NULL for other controls. It is lower than domain_count when a value changes no worksheet or the server did not accept it.';
 COMMENT ON COLUMN meta_control.affected_worksheet_count IS 'Worksheets that Tableau declares as targets of the filter, or worksheets that changed with at least one value of the parameter.';
 
 CREATE TABLE meta_worksheet (
@@ -236,6 +236,8 @@ CREATE TABLE translation (
     reviewed BOOLEAN NOT NULL DEFAULT FALSE
 );
 COMMENT ON TABLE translation IS 'Persistent Armenian-English-Russian translation memory. Machine translations are marked and are not represented as human-reviewed.';
+COMMENT ON COLUMN translation.method IS 'manual_override: entry of overrides.csv | source_alias_en: English alias published by Tableau | model_translation: offline model translation | google_en, google_ru: endpoint translation; methods are joined with +.';
+COMMENT ON COLUMN translation.reviewed IS 'TRUE only when the translation file marks the entry as checked by a person.';
 
 CREATE TABLE qc_missing_translation (
     hy VARCHAR PRIMARY KEY,

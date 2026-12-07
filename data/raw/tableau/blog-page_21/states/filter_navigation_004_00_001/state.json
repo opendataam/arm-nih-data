@@ -19,11 +19,11 @@
   ],
   "commands": [
     {
-      "index": 17,
+      "index": 213,
       "command": "categorical-filter-by-index",
-      "local_path": "data/raw/tableau/blog-page_21/commands/0017_categorical-filter-by-index.json.gz",
-      "sha256": "63f45a35e8f44a770c80a87027844eaac78887596077d30aa60119a65d959e7c"
+      "local_path": "data/raw/tableau/blog-page_21/commands/0213_categorical-filter-by-index.json.gz",
+      "sha256": "dbe0aa3f6a88e8409b1ae6469499768698b35e4edc5ff73dc98b6d51293eae0a"
     }
   ],
-  "command_index": 17
+  "command_index": 213
 }

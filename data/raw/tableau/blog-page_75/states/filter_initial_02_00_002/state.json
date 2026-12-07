@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_02_00_002",
+  "extraction_method": "filter_value",
+  "dashboard_name": "հոգեկան խանգ",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 1,
+  "target_worksheet_name": "մարզեր",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "caption": "Մարզ/Region",
+      "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+      "value": "Արմավիր/Armavir"
+    }
+  ],
+  "changed_worksheets": [
+    "մարզեր"
+  ],
+  "commands": [
+    {
+      "index": 2,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_75/commands/0002_categorical-filter-by-index.json.gz",
+      "sha256": "7840192f9889fa6d5523d831af022b707307d9d0c30752c8b3695c745f3d598e"
+    }
+  ],
+  "command_index": 2
+}

@@ -11,7 +11,7 @@
       "index": 0,
       "command": "goto-sheet",
       "local_path": "data/raw/tableau/blog-page_21/commands/0000_goto-sheet.json.gz",
-      "sha256": "d753e03bfa0b1445c33de755fc260d0c08aeda03ed200522407405aff51f1191"
+      "sha256": "b7dbdaa572224bbe1180e98579b58a4eb97aadec4e75ff5b6d9064898a022682"
     }
   ]
 }

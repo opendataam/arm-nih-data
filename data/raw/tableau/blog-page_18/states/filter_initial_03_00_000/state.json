@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_03_00_000",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Dashboard 1",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 3,
+  "target_worksheet_name": "տար",
+  "selection": [
+    {
+      "column": "Ընդ․",
+      "caption": "Total",
+      "global_field_name": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+      "value": "բ.ա./a.v."
+    }
+  ],
+  "changed_worksheets": [
+    "տար"
+  ],
+  "commands": [
+    {
+      "index": 0,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_18/commands/0000_categorical-filter-by-index.json.gz",
+      "sha256": "09c9b5c03f1e855c525844477d675ad8878fad5564d667681bb5130736e4932c"
+    }
+  ],
+  "command_index": 0
+}

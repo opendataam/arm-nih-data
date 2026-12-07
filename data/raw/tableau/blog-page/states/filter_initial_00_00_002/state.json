@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_00_00_002",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Cardiovascular diseases",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 32,
+  "target_worksheet_name": "Sheet 1",
+  "selection": [
+    {
+      "column": "Հիվանդություններ",
+      "caption": "Հիվանդություններ /diseases",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[Հիվանդություններ Set]",
+      "value": "Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ / Hypertensive diseases"
+    }
+  ],
+  "changed_worksheets": [
+    "Sheet 1"
+  ],
+  "commands": [
+    {
+      "index": 10,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page/commands/0010_categorical-filter-by-index.json.gz",
+      "sha256": "e14ccae0a8f23983ccadd53ef644fded3196a26127e585d18da6cfc86d618c36"
+    }
+  ],
+  "command_index": 10
+}

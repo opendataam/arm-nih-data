@@ -1,0 +1,13 @@
+{"format":2,"worksheet":"phase_map","columns":["Country-value","Country-alias","Մարզ-value","Մարզ-alias","Latitude (generated)-value","Latitude (generated)-alias","Longitude (generated)-value","Longitude (generated)-alias","AGG(մեկ շնչին բաժին ընկնող)-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"value"],[1,"alias"],[2,"value"],[2,"alias"],[3,"value"],[3,"alias"],[4,"alias"]],"fields":[{"key":"Country","caption":"Country","fn":"[federated.0ve6wfd0d1r3pl1cwv07308p9kdw].[none:Calculation_264586514012479499:nk]","role":"dimension","data_type":"cstring"},{"key":"Մարզ","caption":"Մարզ","fn":"[federated.0ve6wfd0d1r3pl1cwv07308p9kdw].[none:Մարզ:nk]","role":"dimension","data_type":"cstring"},{"key":"Latitude (generated)","caption":"Latitude (generated)","fn":"[federated.0ve6wfd0d1r3pl1cwv07308p9kdw].[Latitude (generated)]","role":"measure","data_type":"real"},{"key":"Longitude (generated)","caption":"Longitude (generated)","fn":"[federated.0ve6wfd0d1r3pl1cwv07308p9kdw].[Longitude (generated)]","role":"measure","data_type":"real"},{"key":"AGG(մեկ շնչին բաժին ընկնող)","caption":"AGG(մեկ շնչին բաժին ընկնող)","fn":"[federated.0ve6wfd0d1r3pl1cwv07308p9kdw].[usr:Calculation_97108906715967490:qk]","role":"measure","data_type":"real"}],"panes":[{"rows":11,"columns":[0,1,2,3,4,5,6,7,8],"x_fields":["[federated.0ve6wfd0d1r3pl1cwv07308p9kdw].[Longitude (generated)]"],"y_fields":["[federated.0ve6wfd0d1r3pl1cwv07308p9kdw].[Latitude (generated)]"]}],"row_pane":[0,0,0,0,0,0,0,0,0,0,0],"data":[
+["Armenia","Armenia","Տավուշ","Տավուշ",40.9694,"40,969",45.1214,"45,121",30.355795216432604],
+["Armenia","Armenia","Վայոց Ձոր","Վայոց Ձոր",39.7481,"39,748",45.4133,"45,413",31.0464731206535],
+["Armenia","Armenia","Սյունիք","Սյունիք",39.3517,"39,352",46.1555,"46,156",25.404487067528304],
+["Armenia","Armenia","Շիրակ","Շիրակ",40.8004,"40,800",43.8704,"43,870",21.6663551243054],
+["Armenia","Armenia","Կոտայք","Կոտայք",40.4104,"40,410",44.6952,"44,695",32.42306509768846],
+["Armenia","Armenia","Լոռի","Լոռի",40.9608,"40,961",44.4848,"44,485",30.040281286270226],
+["Armenia","Armenia","Երևան","Երևան",40.1665,"40,167",44.5088,"44,509",23.94000003613585],
+["Armenia","Armenia","Գեղարքունիք","Գեղարքունիք",40.3069,"40,307",45.4018,"45,402",22.626772147650247],
+["Armenia","Armenia","Արմավիր","Արմավիր",40.1503,"40,150",44.0413,"44,041",21.598681343665334],
+["Armenia","Armenia","Արարատ","Արարատ",39.9437,"39,944",44.8064,"44,806",23.930093250169826],
+["Armenia","Armenia","Արագածոտն","Արագածոտն",40.4617,"40,462",44.3015,"44,302",28.67087258896688]
+]}

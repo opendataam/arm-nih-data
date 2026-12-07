@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_navigation_004_00_02_031",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
+  "parent_state_id": "navigation_004",
+  "worksheet_count": 1,
+  "row_count": 50,
+  "target_worksheet_name": "types and cures",
+  "selection": [
+    {
+      "column": "Հիվանդություն",
+      "caption": "Հիվանդություն",
+      "global_field_name": "[federated.1biy45s1baduz11259ep91npvafi].[none:Հիվանդություն:nk]",
+      "value": "մաշկի մելանոմա"
+    }
+  ],
+  "changed_worksheets": [
+    "types and cures"
+  ],
+  "commands": [
+    {
+      "index": 304,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0304_categorical-filter-by-index.json.gz",
+      "sha256": "133a800fe7427fbc403ef0ca011347c76a6045cda5b1de352c53b77f68bfe042"
+    }
+  ],
+  "command_index": 304
+}

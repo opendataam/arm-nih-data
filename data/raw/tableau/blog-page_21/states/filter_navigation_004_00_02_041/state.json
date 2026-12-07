@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_navigation_004_00_02_041",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
+  "parent_state_id": "navigation_004",
+  "worksheet_count": 1,
+  "row_count": 20,
+  "target_worksheet_name": "types and cures",
+  "selection": [
+    {
+      "column": "Հիվանդություն",
+      "caption": "Հիվանդություն",
+      "global_field_name": "[federated.1biy45s1baduz11259ep91npvafi].[none:Հիվանդություն:nk]",
+      "value": "սեռական այլ և չճշտված օրգանների բջջի սահմաններից չտարածված (ներբջջային) կարցինոմա (in situ)"
+    }
+  ],
+  "changed_worksheets": [
+    "types and cures"
+  ],
+  "commands": [
+    {
+      "index": 314,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0314_categorical-filter-by-index.json.gz",
+      "sha256": "f8373edc912c8a25568197f561a1fb19be32a1c8195782df8874ab98fe2b31e6"
+    }
+  ],
+  "command_index": 314
+}

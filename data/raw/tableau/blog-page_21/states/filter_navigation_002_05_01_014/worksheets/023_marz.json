@@ -1,0 +1,13 @@
+{"format":2,"worksheet":"marz","columns":["Մարզ-value","Մարզ-alias","Latitude (generated)-value","Latitude (generated)-alias","Longitude (generated)-value","Longitude (generated)-alias","AGG(մեկ շնչին բաժին ընկնող)-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"value"],[1,"alias"],[2,"value"],[2,"alias"],[3,"alias"]],"fields":[{"key":"Մարզ","caption":"Մարզ","fn":"[federated.150b46i0re5vuy10685nz085ss2y].[none:Մարզ:nk]","role":"dimension","data_type":"cstring"},{"key":"Latitude (generated)","caption":"Latitude (generated)","fn":"[federated.150b46i0re5vuy10685nz085ss2y].[Latitude (generated)]","role":"measure","data_type":"real"},{"key":"Longitude (generated)","caption":"Longitude (generated)","fn":"[federated.150b46i0re5vuy10685nz085ss2y].[Longitude (generated)]","role":"measure","data_type":"real"},{"key":"AGG(մեկ շնչին բաժին ընկնող)","caption":"AGG(մեկ շնչին բաժին ընկնող)","fn":"[federated.150b46i0re5vuy10685nz085ss2y].[usr:Calculation_97108906713772032:qk]","role":"measure","data_type":"real"}],"panes":[{"rows":11,"columns":[0,1,2,3,4,5,6],"x_fields":["[federated.150b46i0re5vuy10685nz085ss2y].[Longitude (generated)]"],"y_fields":["[federated.150b46i0re5vuy10685nz085ss2y].[Latitude (generated)]"]}],"row_pane":[0,0,0,0,0,0,0,0,0,0,0],"data":[
+["Տավուշ","Տավուշ",40.9694,"40,969",45.1214,"45,121",4.32152117545376],
+["Վայոց Ձոր","Վայոց Ձոր",39.7481,"39,748",45.4133,"45,413",6.25],
+["Սյունիք","Սյունիք",39.3517,"39,352",46.1555,"46,156",5.1993067590987865],
+["Շիրակ","Շիրակ",40.8004,"40,800",43.8704,"43,870",4.2158516020236085],
+["Կոտայք","Կոտայք",40.4104,"40,410",44.6952,"44,695",6.559766763848397],
+["Լոռի","Լոռի",40.9608,"40,961",44.4848,"44,485",8.01781737193764],
+["Երևան","Երևան",40.1665,"40,167",44.5088,"44,509",5.466970387243736],
+["Գեղարքունիք","Գեղարքունիք",40.3069,"40,307",45.4018,"45,402",8.034026465028356],
+["Արմավիր","Արմավիր",40.1503,"40,150",44.0413,"44,041",7.006617360840794],
+["Արարատ","Արարատ",39.9437,"39,944",44.8064,"44,806",4.750593824228028],
+["Արագածոտն","Արագածոտն",40.4617,"40,462",44.3015,"44,302",6.8965517241379315]
+]}

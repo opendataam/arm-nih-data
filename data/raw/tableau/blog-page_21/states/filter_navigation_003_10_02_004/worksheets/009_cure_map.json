@@ -1,0 +1,13 @@
+{"format":2,"worksheet":"cure_map","columns":["Մարզ-value","Մարզ-alias","Latitude (generated)-value","Latitude (generated)-alias","Longitude (generated)-value","Longitude (generated)-alias","AGG(մեկ շնչին բաժին հասնող)-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"value"],[1,"alias"],[2,"value"],[2,"alias"],[3,"alias"]],"fields":[{"key":"Մարզ","caption":"Մարզ","fn":"[federated.1biy45s1baduz11259ep91npvafi].[none:Մարզ:nk]","role":"dimension","data_type":"cstring"},{"key":"Latitude (generated)","caption":"Latitude (generated)","fn":"[federated.1biy45s1baduz11259ep91npvafi].[Latitude (generated)]","role":"measure","data_type":"real"},{"key":"Longitude (generated)","caption":"Longitude (generated)","fn":"[federated.1biy45s1baduz11259ep91npvafi].[Longitude (generated)]","role":"measure","data_type":"real"},{"key":"AGG(մեկ շնչին բաժին հասնող)","caption":"AGG(մեկ շնչին բաժին հասնող)","fn":"[federated.1biy45s1baduz11259ep91npvafi].[usr:Calculation_97108906715799553:qk]","role":"measure","data_type":"real"}],"panes":[{"rows":11,"columns":[0,1,2,3,4,5,6],"x_fields":["[federated.1biy45s1baduz11259ep91npvafi].[Longitude (generated)]"],"y_fields":["[federated.1biy45s1baduz11259ep91npvafi].[Latitude (generated)]"]}],"row_pane":[0,0,0,0,0,0,0,0,0,0,0],"data":[
+["Տավուշ","Տավուշ",40.9694,"40,969",45.1214,"45,121",11.235955056179776],
+["Վայոց Ձոր","Վայոց Ձոր",39.7481,"39,748",45.4133,"45,413",12.5],
+["Սյունիք","Սյունիք",39.3517,"39,352",46.1555,"46,156",4.332755632582322],
+["Շիրակ","Շիրակ",40.8004,"40,800",43.8704,"43,870",5.480607082630692],
+["Կոտայք","Կոտայք",40.4104,"40,410",44.6952,"44,695",12.390670553935859],
+["Լոռի","Լոռի",40.9608,"40,961",44.4848,"44,485",10.244988864142538],
+["Երևան","Երևան",40.1665,"40,167",44.5088,"44,509",6.924829157175399],
+["Գեղարքունիք","Գեղարքունիք",40.3069,"40,307",45.4018,"45,402",6.61625708884688],
+["Արմավիր","Արմավիր",40.1503,"40,150",44.0413,"44,041",5.06033476060724],
+["Արարատ","Արարատ",39.9437,"39,944",44.8064,"44,806",10.292953285827394],
+["Արագածոտն","Արագածոտն",40.4617,"40,462",44.3015,"44,302",3.8314176245210727]
+]}

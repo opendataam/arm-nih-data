@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_01_00_009",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Dashboard 3)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "target_worksheet_name": "Տոկոս",
+  "selection": [
+    {
+      "column": "Մարզ1",
+      "caption": "ըստ մարզի/by region",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+      "value": "Վայոց Ձոր/Vayots Dzor"
+    }
+  ],
+  "changed_worksheets": [
+    "Տոկոս"
+  ],
+  "commands": [
+    {
+      "index": 9,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_3/commands/0009_categorical-filter-by-index.json.gz",
+      "sha256": "1632c06d78138234a3042022f290fc7ee33bfa8e4a28d82e35b269506bde6310"
+    }
+  ],
+  "command_index": 9
+}

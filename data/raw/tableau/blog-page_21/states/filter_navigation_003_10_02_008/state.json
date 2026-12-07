@@ -1,0 +1,35 @@
+{
+  "state_id": "filter_navigation_003_10_02_008",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+  "parent_state_id": "navigation_003",
+  "worksheet_count": 7,
+  "row_count": 17,
+  "target_worksheet_name": "cure_patients",
+  "selection": [
+    {
+      "column": "Հիվանդություն",
+      "caption": "Հիվանդություն",
+      "global_field_name": "[federated.1biy45s1baduz11259ep91npvafi].[none:Հիվանդություն:nk]",
+      "value": "արգանդի վզիկ"
+    }
+  ],
+  "changed_worksheets": [
+    "cure_diff",
+    "cure_diff -1",
+    "cure_diff -2",
+    "cure_map",
+    "cure_patients",
+    "cure_patients -1",
+    "cure_patients -2"
+  ],
+  "commands": [
+    {
+      "index": 174,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0174_categorical-filter-by-index.json.gz",
+      "sha256": "2078020d40de64d0c7847cefa1a5d1a92edee6441192c6e74bb931e7a883d79e"
+    }
+  ],
+  "command_index": 174
+}

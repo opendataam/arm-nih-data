@@ -1,26 +1,26 @@
 {
   "source_id": "blog-page_28",
   "format": 2,
-  "fetched_at": "2026-12-06T08:01:47.685068+00:00",
+  "fetched_at": "2026-12-06T10:47:37.579665+00:00",
   "tableau_url": "https://public.tableau.com/views/Snucum2024/Dashboard1",
   "workbook_last_published_at": "2025-08-27T08:29:39.933Z",
   "config_path": "data/raw/tableau/blog-page_28/config.json",
-  "config_sha256": "c6cd9c9e6b2b70dddb5a79dec6303569920cd0ee1998df3ced19bf13d155331a",
+  "config_sha256": "cc69dd707c41c0121400ee1848f9216254c61a7191e748e3cefb97e90a361209",
   "bootstrap_path": "data/raw/tableau/blog-page_28/bootstrap.txt",
-  "bootstrap_sha256": "10417fe9c44d842f0a863e13c7ac25d742855c82aae378b40f26311420593818",
+  "bootstrap_sha256": "ce61af49c86980cd262301de8c75f53080b0473269417b745086c833b2730cbe",
   "commands_path": "data/raw/tableau/blog-page_28/commands.json",
-  "commands_sha256": "4d4b13ba11810ceb5801347bb1a1b961535760fbb84b584c2dfdbded1dae82f4",
+  "commands_sha256": "682736bd3909a207212da5022d941101cec2a7b1e7f04c568bb234a01e588b93",
   "discovery_path": "data/raw/tableau/blog-page_28/discovery.json",
   "discovery_sha256": "f9133aadb1cae0ab2721a53e7aeecb1638464aaa237b32141bf219b67f539df2",
   "response_headers": {
-    "x-tsi-request-id": "535c32d108d5d869ce5f75dbfb3285d1, axUWW0xS5JSxAPbmXMfhxQAAAFQ",
-    "x-b3-traceid": "a5ba00ca3d7d452c9b363244bfd96576"
+    "x-tsi-request-id": "980044d50d2a41da23b020b9aa346fad, axU9Nu-8HTx3oFmzMyjNHgAAAKg",
+    "x-b3-traceid": "3746226594d84367a33c052194c45ffe"
   },
-  "state_count": 12,
-  "worksheet_count": 20,
-  "row_count": 330,
-  "cell_count": 1868,
-  "command_count": 13,
+  "state_count": 14,
+  "worksheet_count": 22,
+  "row_count": 344,
+  "cell_count": 1952,
+  "command_count": 16,
   "skipped_combination_count": 0,
   "states": [
     {
@@ -56,7 +56,7 @@
           "index": 0,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_28/commands/0000_categorical-filter-by-index.json.gz",
-          "sha256": "122f783436de48dfa93db22b0998e74c357a146d1e7042a4eaf6e97648940b2b"
+          "sha256": "7e6e1396abe3c0297d48e6c0de93e7b53cf63f7842a8294fce13d5162cbfa312"
         }
       ],
       "command_index": 0
@@ -85,7 +85,7 @@
           "index": 2,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_28/commands/0002_categorical-filter-by-index.json.gz",
-          "sha256": "df97f6ac9b4819cfc9850f86cd09fa080191e3831317b1942e19636ffa25dcaf"
+          "sha256": "7f9e1ae7ee259c8a5a9e92a88785034ea0edb63bd32a94f189bdc49f51f5cd2f"
         }
       ],
       "command_index": 2
@@ -114,7 +114,7 @@
           "index": 3,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_28/commands/0003_categorical-filter-by-index.json.gz",
-          "sha256": "271fb1d093f668262f4ae46bcb9c642181faf545de49baf090a7a651b69d3afe"
+          "sha256": "1368838cbf0f40a0deaf7c02e7b049c9e0952a1ca81be6bd171957da636db617"
         }
       ],
       "command_index": 3
@@ -143,7 +143,7 @@
           "index": 4,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_28/commands/0004_categorical-filter-by-index.json.gz",
-          "sha256": "c56ed6ea4899eb5d174676d5cec641a17fb4d29dc36706318702503c5d55c0e1"
+          "sha256": "5e033af1449c5b928666db009786a78a8b9b2c6acad10a4158974d99293fabf7"
         }
       ],
       "command_index": 4
@@ -172,7 +172,7 @@
           "index": 5,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_28/commands/0005_categorical-filter-by-index.json.gz",
-          "sha256": "0c3102b4704a9177835965c9ff7fcf614b7cba49fbc05ced7444b0832ade0379"
+          "sha256": "067dc305320c45566bdfe83d5a9cb0bf5f8942296796f0576d394d7391dae441"
         }
       ],
       "command_index": 5
@@ -201,7 +201,7 @@
           "index": 6,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_28/commands/0006_categorical-filter-by-index.json.gz",
-          "sha256": "69db79d407db0e56f09eac53729cd52fe4b3e396b9661964363c3e2bfa97622c"
+          "sha256": "cc5979562a733d200c97c0e94581e05ff9f07ddf2919855e202a5cbbf6e86d44"
         }
       ],
       "command_index": 6
@@ -230,7 +230,7 @@
           "index": 7,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_28/commands/0007_categorical-filter-by-index.json.gz",
-          "sha256": "631fc9e3bf5bd7aea0c789c203f5b80be1498d7b8defe4695d8f39aedc4db0ed"
+          "sha256": "7f644be613222f3cfd5b0217a84125f8fce8ca0842331f9d38c7cbcbf237ab05"
         }
       ],
       "command_index": 7
@@ -259,7 +259,7 @@
           "index": 8,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_28/commands/0008_categorical-filter-by-index.json.gz",
-          "sha256": "5d8619d10d4512b381cdf23c9b198f77c82c5454423b6b0123bcdbfd503437a9"
+          "sha256": "45eee91b7a6413b06ec8245d641de581c95d7c197896078362cd8ccb717c0482"
         }
       ],
       "command_index": 8
@@ -288,7 +288,7 @@
           "index": 9,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_28/commands/0009_categorical-filter-by-index.json.gz",
-          "sha256": "c87cbacefbb48bde039836511684bf4d4136a4cf16ed926c8443adb556346d2f"
+          "sha256": "08e0018f4e0bfaf4d042e7af206b74e6de48faaa691d66d9390b4ca07205c996"
         }
       ],
       "command_index": 9
@@ -317,7 +317,7 @@
           "index": 10,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_28/commands/0010_categorical-filter-by-index.json.gz",
-          "sha256": "d9ed343cc55d3b36eeeca9753eba51da5c297469a4179419bc9b0c64d2476c55"
+          "sha256": "9aed1cd9b0c2b69585d3ff92104af0420827c735541439dad7fb4c3afb3bec09"
         }
       ],
       "command_index": 10
@@ -346,10 +346,68 @@
           "index": 11,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_28/commands/0011_categorical-filter-by-index.json.gz",
-          "sha256": "b728c44f810c931b1a234c61d9dca5df7469df26a6d7070514f9c0dce519858d"
+          "sha256": "c6f6f5ad0cb548f1edd26c642fa8e1b97d84b278976cb602cc67f0c410ed04ba"
         }
       ],
       "command_index": 11
+    },
+    {
+      "state_id": "filter_initial_05_00_000",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 1",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 7,
+      "target_worksheet_name": "ՀՀ սնուցում",
+      "selection": [
+        {
+          "column": "սեռ",
+          "caption": null,
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]",
+          "value": "աղջիկ"
+        }
+      ],
+      "changed_worksheets": [
+        "ՀՀ սնուցում"
+      ],
+      "commands": [
+        {
+          "index": 13,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_28/commands/0013_categorical-filter-by-index.json.gz",
+          "sha256": "2805be28d6a902247c065098a088121885bbed5ec88ecf2b992b796b6eb84d5c"
+        }
+      ],
+      "command_index": 13
+    },
+    {
+      "state_id": "filter_initial_05_00_001",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 1",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 7,
+      "target_worksheet_name": "ՀՀ սնուցում",
+      "selection": [
+        {
+          "column": "սեռ",
+          "caption": null,
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]",
+          "value": "տղա"
+        }
+      ],
+      "changed_worksheets": [
+        "ՀՀ սնուցում"
+      ],
+      "commands": [
+        {
+          "index": 14,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_28/commands/0014_categorical-filter-by-index.json.gz",
+          "sha256": "10f35c51376a2fe8158d86f44b8d73caf552e924c5adb54f1213de957cbb8422"
+        }
+      ],
+      "command_index": 14
     }
   ],
   "worksheets": [
@@ -1183,6 +1241,96 @@
           "domain_type": "database",
           "target_sheets": [
             "սնւցւմը "
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_28",
+      "state_id": "filter_initial_05_00_000",
+      "worksheet_index": 5,
+      "worksheet_name": "ՀՀ սնուցում",
+      "row_count": 7,
+      "column_count": 6,
+      "pane_count": 1,
+      "cell_count": 42,
+      "columns": [
+        "սեռ-value",
+        "սեռ-alias",
+        "Measure Names-value",
+        "Measure Names-alias",
+        "Measure Values-value",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_05_00_000/worksheets/005_ՀՀ_սնուցում.json",
+      "sha256": "9f83ea4a977e3b7d6eef57934e67549cf86cd9bc26cdc787d12794e715c22978",
+      "filters": [
+        {
+          "column": "սեռ",
+          "caption": null,
+          "field_caption": "սեռ",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]",
+          "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]",
+          "column_count": 1,
+          "values": [
+            "աղջիկ",
+            "տղա"
+          ],
+          "selection": [
+            "աղջիկ"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "relevant",
+          "target_sheets": [
+            "ՀՀ սնուցում"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_28",
+      "state_id": "filter_initial_05_00_001",
+      "worksheet_index": 5,
+      "worksheet_name": "ՀՀ սնուցում",
+      "row_count": 7,
+      "column_count": 6,
+      "pane_count": 1,
+      "cell_count": 42,
+      "columns": [
+        "սեռ-value",
+        "սեռ-alias",
+        "Measure Names-value",
+        "Measure Names-alias",
+        "Measure Values-value",
+        "Measure Values-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_05_00_001/worksheets/005_ՀՀ_սնուցում.json",
+      "sha256": "31a79c0790b9140e6985d213c79d06427bea76efb012131cacf7e3a697416881",
+      "filters": [
+        {
+          "column": "սեռ",
+          "caption": null,
+          "field_caption": "սեռ",
+          "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]",
+          "domain_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]",
+          "column_count": 1,
+          "values": [
+            "աղջիկ",
+            "տղա"
+          ],
+          "selection": [
+            "տղա"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "radiolist",
+          "domain_type": "relevant",
+          "target_sheets": [
+            "ՀՀ սնուցում"
           ]
         }
       ],

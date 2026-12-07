@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_00_00_005",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Cardiovascular diseases",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 32,
+  "target_worksheet_name": "Sheet 1",
+  "selection": [
+    {
+      "column": "Հիվանդություններ",
+      "caption": "Հիվանդություններ /diseases",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[Հիվանդություններ Set]",
+      "value": "սրտամկանի կրկնակի ինֆարկտ/ Subsequent myocardial infarction"
+    }
+  ],
+  "changed_worksheets": [
+    "Sheet 1"
+  ],
+  "commands": [
+    {
+      "index": 13,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page/commands/0013_categorical-filter-by-index.json.gz",
+      "sha256": "818cfabf4bdf34f4e9ce46184e9a5b5cf2e11205d4ed183cad59436725e69948"
+    }
+  ],
+  "command_index": 13
+}

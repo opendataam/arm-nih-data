@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "index": 0,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"ՆՅ մարզեր\", \"dashboard\": \"ՆՅ–դ\"}",
+      "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[ընդ․ Set]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՆՅ–դ",
+    "rendered_worksheets": [
+      "ՆՅ",
+      "ՆՅ մահ",
+      "ՆՅ մարզեր"
+    ],
+    "local_path": "data/raw/tableau/blog-page_15/commands/0000_categorical-filter-by-index.json.gz",
+    "sha256": "6e6eedf7379d833f665970b8fe9bb9563298b319c25616f70556fdd8554c4643"
+  },
+  {
+    "index": 1,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"ՆՅ մարզեր\", \"dashboard\": \"ՆՅ–դ\"}",
+      "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[ընդ․ Set]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՆՅ–դ",
+    "rendered_worksheets": [
+      "ՆՅ մարզեր"
+    ],
+    "local_path": "data/raw/tableau/blog-page_15/commands/0001_categorical-filter-by-index.json.gz",
+    "sha256": "aa86f8a19ef1b7d37370c30fd951f42432b81c0052c07c412bf7ff9afd1e0148"
+  },
+  {
+    "index": 2,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"ՆՅ մարզեր\", \"dashboard\": \"ՆՅ–դ\"}",
+      "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[ընդ․ Set]",
+      "membershipTarget": "filter",
+      "filterIndices": "[]",
+      "filterUpdateType": "filter-all"
+    },
+    "dashboard_name": "ՆՅ–դ",
+    "rendered_worksheets": [
+      "ՆՅ մարզեր"
+    ],
+    "local_path": "data/raw/tableau/blog-page_15/commands/0002_categorical-filter-by-index.json.gz",
+    "sha256": "540da0917fe39a44de5ab7768596b864cfc8c50dc2ea29686f92887d5f8250a1"
+  }
+]

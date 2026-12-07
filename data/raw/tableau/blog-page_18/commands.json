@@ -1,1 +1,59 @@
-[]
+[
+  {
+    "index": 0,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"տար\", \"dashboard\": \"Dashboard 1\"}",
+      "globalFieldName": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 1",
+    "rendered_worksheets": [
+      "Ըստ մարզերի",
+      "Մահեր",
+      "Վնասվ",
+      "տար"
+    ],
+    "local_path": "data/raw/tableau/blog-page_18/commands/0000_categorical-filter-by-index.json.gz",
+    "sha256": "09c9b5c03f1e855c525844477d675ad8878fad5564d667681bb5130736e4932c"
+  },
+  {
+    "index": 1,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"տար\", \"dashboard\": \"Dashboard 1\"}",
+      "globalFieldName": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 1",
+    "rendered_worksheets": [
+      "տար"
+    ],
+    "local_path": "data/raw/tableau/blog-page_18/commands/0001_categorical-filter-by-index.json.gz",
+    "sha256": "17b266499f79dbc9d2213523d61cc953feb804279c5e28c3b233ab2a93fcf853"
+  },
+  {
+    "index": 2,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"տար\", \"dashboard\": \"Dashboard 1\"}",
+      "globalFieldName": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[]",
+      "filterUpdateType": "filter-all"
+    },
+    "dashboard_name": "Dashboard 1",
+    "rendered_worksheets": [
+      "տար"
+    ],
+    "local_path": "data/raw/tableau/blog-page_18/commands/0002_categorical-filter-by-index.json.gz",
+    "sha256": "7f9dfb6b9781d48545441fef94d7572be35b5cf711144f2839fa4698f42ded0c"
+  }
+]

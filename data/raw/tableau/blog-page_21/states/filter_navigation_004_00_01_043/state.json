@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_navigation_004_00_01_043",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
+  "parent_state_id": "navigation_004",
+  "worksheet_count": 1,
+  "row_count": 20,
+  "target_worksheet_name": "types and cures",
+  "selection": [
+    {
+      "column": "Հմդ 10",
+      "caption": "Հմդ 10",
+      "global_field_name": "[federated.1biy45s1baduz11259ep91npvafi].[none:ՀՄԴ 10:nk]",
+      "value": "D05"
+    }
+  ],
+  "changed_worksheets": [
+    "types and cures"
+  ],
+  "commands": [
+    {
+      "index": 268,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0268_categorical-filter-by-index.json.gz",
+      "sha256": "44e57297739ce3c3ef63b3cbf142be774e3a55380f1b8c97f1f92a703c337177"
+    }
+  ],
+  "command_index": 268
+}

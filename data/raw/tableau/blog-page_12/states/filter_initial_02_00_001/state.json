@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_02_00_001",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Dashboard 2",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 16,
+  "target_worksheet_name": "Bnakan ach (2)",
+  "selection": [
+    {
+      "column": "Տեսակ",
+      "caption": "Տեսակ",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+      "value": "Մահացածների թվաքանակը*"
+    }
+  ],
+  "changed_worksheets": [
+    "Bnakan ach (2)"
+  ],
+  "commands": [
+    {
+      "index": 8,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_12/commands/0008_categorical-filter-by-index.json.gz",
+      "sha256": "8aba7b8751d9c3f4267f6d148d3d8526ada339397f9f49efd6e4c55aa36e4bf3"
+    }
+  ],
+  "command_index": 8
+}

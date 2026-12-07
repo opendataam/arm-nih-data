@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_05_00_000",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Dashboard 1",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 7,
+  "target_worksheet_name": "ՀՀ սնուցում",
+  "selection": [
+    {
+      "column": "սեռ",
+      "caption": null,
+      "global_field_name": "[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]",
+      "value": "աղջիկ"
+    }
+  ],
+  "changed_worksheets": [
+    "ՀՀ սնուցում"
+  ],
+  "commands": [
+    {
+      "index": 13,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_28/commands/0013_categorical-filter-by-index.json.gz",
+      "sha256": "2805be28d6a902247c065098a088121885bbed5ec88ecf2b992b796b6eb84d5c"
+    }
+  ],
+  "command_index": 13
+}

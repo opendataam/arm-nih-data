@@ -1,26 +1,26 @@
 {
   "source_id": "blog-page_75",
   "format": 2,
-  "fetched_at": "2026-12-06T07:57:28.696960+00:00",
+  "fetched_at": "2026-12-06T10:42:18.242848+00:00",
   "tableau_url": "https://public.tableau.com/views/_16552922360100/sheet3",
   "workbook_last_published_at": "2026-08-11T07:32:39.360Z",
   "config_path": "data/raw/tableau/blog-page_75/config.json",
-  "config_sha256": "ef9fa006b9d1a1b58e5d7ff38e1c5fade4c5fa0237d7f5c32a537a09d3abc200",
+  "config_sha256": "c6cd0475c9a25fb938e37640231745e97c671139c20ca1478a554b50973ac3c3",
   "bootstrap_path": "data/raw/tableau/blog-page_75/bootstrap.txt",
-  "bootstrap_sha256": "8c1afc677facbf0b24ad7f9274cb222eabcdf5529afa3ac9116ee619eda4180a",
+  "bootstrap_sha256": "8efda256046cef98c82587cec3ae98655b25bd422dc7e67f8d258f410a4a593b",
   "commands_path": "data/raw/tableau/blog-page_75/commands.json",
-  "commands_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "commands_sha256": "bd44b44a2180ab56c93a5a653b534e77406a6232daa6a533c657081d6a5ebef7",
   "discovery_path": "data/raw/tableau/blog-page_75/discovery.json",
   "discovery_sha256": "b627ff27ed3dde17cdc912a827bd2d1cbd9257373abe276329d6dc766f6e8940",
   "response_headers": {
-    "x-tsi-request-id": "ed7baece6f54f9d22af0704dbf56ef2f, axUVZ28AN4pelPXaO4HeNAAAAJ0",
-    "x-b3-traceid": "c57121b0986b47a3aab9f2d25d83dcfe"
+    "x-tsi-request-id": "a8dd32327d299eb4dbbf422ae1a2559d, axU7--g5oZwJ63rz9hL4fgAAAFM",
+    "x-b3-traceid": "ea2b83060f44422093bbcca629229199"
   },
-  "state_count": 1,
-  "worksheet_count": 3,
-  "row_count": 171,
-  "cell_count": 1000,
-  "command_count": 0,
+  "state_count": 12,
+  "worksheet_count": 14,
+  "row_count": 182,
+  "cell_count": 1088,
+  "command_count": 12,
   "skipped_combination_count": 0,
   "states": [
     {
@@ -31,6 +31,325 @@
       "worksheet_count": 3,
       "row_count": 171,
       "missing_worksheets": []
+    },
+    {
+      "state_id": "filter_initial_02_00_000",
+      "extraction_method": "filter_value",
+      "dashboard_name": "հոգեկան խանգ",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "target_worksheet_name": "մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "value": "Արագածոտն/Aragatsotn"
+        }
+      ],
+      "changed_worksheets": [
+        "մարզեր"
+      ],
+      "commands": [
+        {
+          "index": 0,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_75/commands/0000_categorical-filter-by-index.json.gz",
+          "sha256": "3888e88c835c8a2f8f3f1b2f89f54340447d1eccec88515531c761de624584fe"
+        }
+      ],
+      "command_index": 0
+    },
+    {
+      "state_id": "filter_initial_02_00_001",
+      "extraction_method": "filter_value",
+      "dashboard_name": "հոգեկան խանգ",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "target_worksheet_name": "մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "value": "Արարատ/Ararat"
+        }
+      ],
+      "changed_worksheets": [
+        "մարզեր"
+      ],
+      "commands": [
+        {
+          "index": 1,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_75/commands/0001_categorical-filter-by-index.json.gz",
+          "sha256": "ad10c447a239bae84096a9e1f7953f1e201a94f9a7f33498471481efae85def3"
+        }
+      ],
+      "command_index": 1
+    },
+    {
+      "state_id": "filter_initial_02_00_002",
+      "extraction_method": "filter_value",
+      "dashboard_name": "հոգեկան խանգ",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "target_worksheet_name": "մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "value": "Արմավիր/Armavir"
+        }
+      ],
+      "changed_worksheets": [
+        "մարզեր"
+      ],
+      "commands": [
+        {
+          "index": 2,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_75/commands/0002_categorical-filter-by-index.json.gz",
+          "sha256": "7840192f9889fa6d5523d831af022b707307d9d0c30752c8b3695c745f3d598e"
+        }
+      ],
+      "command_index": 2
+    },
+    {
+      "state_id": "filter_initial_02_00_003",
+      "extraction_method": "filter_value",
+      "dashboard_name": "հոգեկան խանգ",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "target_worksheet_name": "մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "value": "Գեղարքունիք/Gegharqunik"
+        }
+      ],
+      "changed_worksheets": [
+        "մարզեր"
+      ],
+      "commands": [
+        {
+          "index": 3,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_75/commands/0003_categorical-filter-by-index.json.gz",
+          "sha256": "c1d63b6ac29d6ea4d7df3d1ce596d12332fb797b7191a851c2922f2d86643c78"
+        }
+      ],
+      "command_index": 3
+    },
+    {
+      "state_id": "filter_initial_02_00_004",
+      "extraction_method": "filter_value",
+      "dashboard_name": "հոգեկան խանգ",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "target_worksheet_name": "մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "value": "Երևան/Yerevan"
+        }
+      ],
+      "changed_worksheets": [
+        "մարզեր"
+      ],
+      "commands": [
+        {
+          "index": 4,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_75/commands/0004_categorical-filter-by-index.json.gz",
+          "sha256": "22f1d504cc7dc7f5399765d785a5656692f2116b005c2c518bb5164a57ce3879"
+        }
+      ],
+      "command_index": 4
+    },
+    {
+      "state_id": "filter_initial_02_00_005",
+      "extraction_method": "filter_value",
+      "dashboard_name": "հոգեկան խանգ",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "target_worksheet_name": "մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "value": "Լոռի/Lori"
+        }
+      ],
+      "changed_worksheets": [
+        "մարզեր"
+      ],
+      "commands": [
+        {
+          "index": 5,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_75/commands/0005_categorical-filter-by-index.json.gz",
+          "sha256": "6a22526a227d26553fff925ce3a08242dbd5bc9e8473da497f3ff48d32a82a4c"
+        }
+      ],
+      "command_index": 5
+    },
+    {
+      "state_id": "filter_initial_02_00_006",
+      "extraction_method": "filter_value",
+      "dashboard_name": "հոգեկան խանգ",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "target_worksheet_name": "մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "value": "Կոտայք/Kotayk"
+        }
+      ],
+      "changed_worksheets": [
+        "մարզեր"
+      ],
+      "commands": [
+        {
+          "index": 6,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_75/commands/0006_categorical-filter-by-index.json.gz",
+          "sha256": "97e43a99de91419953df6be00141e6627ffa68abeefecdc70b71e7a05c7d6a4b"
+        }
+      ],
+      "command_index": 6
+    },
+    {
+      "state_id": "filter_initial_02_00_007",
+      "extraction_method": "filter_value",
+      "dashboard_name": "հոգեկան խանգ",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "target_worksheet_name": "մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "value": "Շիրակ/Shirak"
+        }
+      ],
+      "changed_worksheets": [
+        "մարզեր"
+      ],
+      "commands": [
+        {
+          "index": 7,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_75/commands/0007_categorical-filter-by-index.json.gz",
+          "sha256": "33b403fbf6db898fe2085dd82ef527f5f6b9804c6763c7950db502f6630e9c44"
+        }
+      ],
+      "command_index": 7
+    },
+    {
+      "state_id": "filter_initial_02_00_008",
+      "extraction_method": "filter_value",
+      "dashboard_name": "հոգեկան խանգ",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "target_worksheet_name": "մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "value": "Սյունիք/Syunik"
+        }
+      ],
+      "changed_worksheets": [
+        "մարզեր"
+      ],
+      "commands": [
+        {
+          "index": 8,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_75/commands/0008_categorical-filter-by-index.json.gz",
+          "sha256": "4feac0c6abbddbf01c4d6446cda56979776c39543cbac5da1968eaad91a123b5"
+        }
+      ],
+      "command_index": 8
+    },
+    {
+      "state_id": "filter_initial_02_00_009",
+      "extraction_method": "filter_value",
+      "dashboard_name": "հոգեկան խանգ",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "target_worksheet_name": "մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "value": "Վայոց Ձոր/Vayots Dzor"
+        }
+      ],
+      "changed_worksheets": [
+        "մարզեր"
+      ],
+      "commands": [
+        {
+          "index": 9,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_75/commands/0009_categorical-filter-by-index.json.gz",
+          "sha256": "a60a85880a5993ccc3b752edad677efc7a792f65383c95f60458d46c57392ab2"
+        }
+      ],
+      "command_index": 9
+    },
+    {
+      "state_id": "filter_initial_02_00_010",
+      "extraction_method": "filter_value",
+      "dashboard_name": "հոգեկան խանգ",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 1,
+      "target_worksheet_name": "մարզեր",
+      "selection": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "value": "Տավուշ/Tavush"
+        }
+      ],
+      "changed_worksheets": [
+        "մարզեր"
+      ],
+      "commands": [
+        {
+          "index": 10,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_75/commands/0010_categorical-filter-by-index.json.gz",
+          "sha256": "34cbf0ff415623d6f2b8f1d9c66e279163ed293d86d7f2adf38ed812327bbe45"
+        }
+      ],
+      "command_index": 10
     }
   ],
   "worksheets": [
@@ -137,6 +456,622 @@
             "Տավուշ/Tavush"
           ],
           "all": true,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_75",
+      "state_id": "filter_initial_02_00_000",
+      "worksheet_index": 2,
+      "worksheet_name": "մարզեր",
+      "row_count": 1,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 8,
+      "columns": [
+        "Հիվանդություն-alias",
+        "Մարզ-value",
+        "Մարզ-alias",
+        "ընդ․ բ.ա.-alias",
+        "ընդ․ հ.ա.-alias",
+        "կ․ա․ա  բ.ա.-alias",
+        "կ․ա․ա  հ.ա.-alias",
+        "SUM(ընդ․ բ.ա.)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_000/worksheets/002_մարզեր.json",
+      "sha256": "038b22b3e01edde1a3aa1626661596a856235db47a10bf49cd9872a19931150c",
+      "filters": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Արագածոտն/Aragatsotn"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_75",
+      "state_id": "filter_initial_02_00_001",
+      "worksheet_index": 2,
+      "worksheet_name": "մարզեր",
+      "row_count": 1,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 8,
+      "columns": [
+        "Հիվանդություն-alias",
+        "Մարզ-value",
+        "Մարզ-alias",
+        "ընդ․ բ.ա.-alias",
+        "ընդ․ հ.ա.-alias",
+        "կ․ա․ա  բ.ա.-alias",
+        "կ․ա․ա  հ.ա.-alias",
+        "SUM(ընդ․ բ.ա.)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_001/worksheets/002_մարզեր.json",
+      "sha256": "3a04f6b6092400fef887353a86593f5ccfcfbecd30aeb897351cfdc3a017ccf5",
+      "filters": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Արարատ/Ararat"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_75",
+      "state_id": "filter_initial_02_00_002",
+      "worksheet_index": 2,
+      "worksheet_name": "մարզեր",
+      "row_count": 1,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 8,
+      "columns": [
+        "Հիվանդություն-alias",
+        "Մարզ-value",
+        "Մարզ-alias",
+        "ընդ․ բ.ա.-alias",
+        "ընդ․ հ.ա.-alias",
+        "կ․ա․ա  բ.ա.-alias",
+        "կ․ա․ա  հ.ա.-alias",
+        "SUM(ընդ․ բ.ա.)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_002/worksheets/002_մարզեր.json",
+      "sha256": "b0caa2b2b04bee3ffe9b48d828531196afe6730b7e6079abf9b65f2d3a8fafe5",
+      "filters": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Արմավիր/Armavir"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_75",
+      "state_id": "filter_initial_02_00_003",
+      "worksheet_index": 2,
+      "worksheet_name": "մարզեր",
+      "row_count": 1,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 8,
+      "columns": [
+        "Հիվանդություն-alias",
+        "Մարզ-value",
+        "Մարզ-alias",
+        "ընդ․ բ.ա.-alias",
+        "ընդ․ հ.ա.-alias",
+        "կ․ա․ա  բ.ա.-alias",
+        "կ․ա․ա  հ.ա.-alias",
+        "SUM(ընդ․ բ.ա.)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_003/worksheets/002_մարզեր.json",
+      "sha256": "efba356cd3cd2dcf881f42f3b8158255f7fc0191fbdffedaa51353e1400f7ae2",
+      "filters": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Գեղարքունիք/Gegharqunik"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_75",
+      "state_id": "filter_initial_02_00_004",
+      "worksheet_index": 2,
+      "worksheet_name": "մարզեր",
+      "row_count": 1,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 8,
+      "columns": [
+        "Հիվանդություն-alias",
+        "Մարզ-value",
+        "Մարզ-alias",
+        "ընդ․ բ.ա.-alias",
+        "ընդ․ հ.ա.-alias",
+        "կ․ա․ա  բ.ա.-alias",
+        "կ․ա․ա  հ.ա.-alias",
+        "SUM(ընդ․ բ.ա.)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_004/worksheets/002_մարզեր.json",
+      "sha256": "dff8a4ff83fb2f2c7385f120c8b871e744b90f664c727e31e08db21472162ad9",
+      "filters": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Երևան/Yerevan"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_75",
+      "state_id": "filter_initial_02_00_005",
+      "worksheet_index": 2,
+      "worksheet_name": "մարզեր",
+      "row_count": 1,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 8,
+      "columns": [
+        "Հիվանդություն-alias",
+        "Մարզ-value",
+        "Մարզ-alias",
+        "ընդ․ բ.ա.-alias",
+        "ընդ․ հ.ա.-alias",
+        "կ․ա․ա  բ.ա.-alias",
+        "կ․ա․ա  հ.ա.-alias",
+        "SUM(ընդ․ բ.ա.)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_005/worksheets/002_մարզեր.json",
+      "sha256": "59fa08c42bcfada5aa8f6c709890da5cd07d00d6000ebfd394a483f40e42a66f",
+      "filters": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Լոռի/Lori"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_75",
+      "state_id": "filter_initial_02_00_006",
+      "worksheet_index": 2,
+      "worksheet_name": "մարզեր",
+      "row_count": 1,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 8,
+      "columns": [
+        "Հիվանդություն-alias",
+        "Մարզ-value",
+        "Մարզ-alias",
+        "ընդ․ բ.ա.-alias",
+        "ընդ․ հ.ա.-alias",
+        "կ․ա․ա  բ.ա.-alias",
+        "կ․ա․ա  հ.ա.-alias",
+        "SUM(ընդ․ բ.ա.)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_006/worksheets/002_մարզեր.json",
+      "sha256": "3bef3195b4dcf1f904a7011bd13185951a32d7782b30bf85cd197a976f3ac3be",
+      "filters": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Կոտայք/Kotayk"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_75",
+      "state_id": "filter_initial_02_00_007",
+      "worksheet_index": 2,
+      "worksheet_name": "մարզեր",
+      "row_count": 1,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 8,
+      "columns": [
+        "Հիվանդություն-alias",
+        "Մարզ-value",
+        "Մարզ-alias",
+        "ընդ․ բ.ա.-alias",
+        "ընդ․ հ.ա.-alias",
+        "կ․ա․ա  բ.ա.-alias",
+        "կ․ա․ա  հ.ա.-alias",
+        "SUM(ընդ․ բ.ա.)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_007/worksheets/002_մարզեր.json",
+      "sha256": "eec3ced22e6c2f1ffc6354e796bb15c71bf24204ef3bca88c0be887da629a3ef",
+      "filters": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Շիրակ/Shirak"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_75",
+      "state_id": "filter_initial_02_00_008",
+      "worksheet_index": 2,
+      "worksheet_name": "մարզեր",
+      "row_count": 1,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 8,
+      "columns": [
+        "Հիվանդություն-alias",
+        "Մարզ-value",
+        "Մարզ-alias",
+        "ընդ․ բ.ա.-alias",
+        "ընդ․ հ.ա.-alias",
+        "կ․ա․ա  բ.ա.-alias",
+        "կ․ա․ա  հ.ա.-alias",
+        "SUM(ընդ․ բ.ա.)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_008/worksheets/002_մարզեր.json",
+      "sha256": "004e5b9e02432888df1116031bcb812cedd8b7395748dcb7e931502678c70ccf",
+      "filters": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Սյունիք/Syunik"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_75",
+      "state_id": "filter_initial_02_00_009",
+      "worksheet_index": 2,
+      "worksheet_name": "մարզեր",
+      "row_count": 1,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 8,
+      "columns": [
+        "Հիվանդություն-alias",
+        "Մարզ-value",
+        "Մարզ-alias",
+        "ընդ․ բ.ա.-alias",
+        "ընդ․ հ.ա.-alias",
+        "կ․ա․ա  բ.ա.-alias",
+        "կ․ա․ա  հ.ա.-alias",
+        "SUM(ընդ․ բ.ա.)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_009/worksheets/002_մարզեր.json",
+      "sha256": "35199afe64951864b4902eac86c765de71c83c229fee62bb7382cfe46de84ec3",
+      "filters": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Վայոց Ձոր/Vayots Dzor"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "մարզեր"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_75",
+      "state_id": "filter_initial_02_00_010",
+      "worksheet_index": 2,
+      "worksheet_name": "մարզեր",
+      "row_count": 1,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 8,
+      "columns": [
+        "Հիվանդություն-alias",
+        "Մարզ-value",
+        "Մարզ-alias",
+        "ընդ․ բ.ա.-alias",
+        "ընդ․ հ.ա.-alias",
+        "կ․ա․ա  բ.ա.-alias",
+        "կ․ա․ա  հ.ա.-alias",
+        "SUM(ընդ․ բ.ա.)-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_010/worksheets/002_մարզեր.json",
+      "sha256": "ad4c69254fb8cabdc54a043c9cd2ae59881e0f57e8e8c342953aa18a39f20e5e",
+      "filters": [
+        {
+          "column": "Մարզ",
+          "caption": "Մարզ/Region",
+          "field_caption": "Մարզ",
+          "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "domain_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+          "column_count": 1,
+          "values": [
+            "Արագածոտն/Aragatsotn",
+            "Արարատ/Ararat",
+            "Արմավիր/Armavir",
+            "Գեղարքունիք/Gegharqunik",
+            "Երևան/Yerevan",
+            "Լոռի/Lori",
+            "Կոտայք/Kotayk",
+            "Շիրակ/Shirak",
+            "Սյունիք/Syunik",
+            "Վայոց Ձոր/Vayots Dzor",
+            "Տավուշ/Tavush"
+          ],
+          "selection": [
+            "Տավուշ/Tavush"
+          ],
+          "all": false,
           "exclude": false,
           "mode": "checklist",
           "domain_type": "database",

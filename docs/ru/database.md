@@ -48,7 +48,7 @@
 |---|---|
 | `v_observation` | полный слой с подписями источника/книги/панели/листа/поля, переводами, панелью (pane), годом, регионом, filter JSON, parameter JSON и URL |
 | `v_default_observation` | только `initial` и `navigation`; для воспроизведения опубликованных начальных панелей |
-| `v_filter_observation` | только `filter_value`; различайте комбинации через `filter_json` или `v_state_filter` |
+| `v_filter_observation` | только `filter_value`: комбинации частично выбранных фильтров и отдельные значения фильтров, опубликованных с выбором «все»; различайте их через `filter_json` или `v_state_filter` |
 | `v_parameter_observation` | только `parameter_value`; выбранное значение — в `parameter_json` |
 | `v_state_filter` | значения фильтров и параметров с переведёнными подписями столбцов и значений |
 | `v_source_inventory` | количество записей и диапазон лет по страницам |
@@ -67,6 +67,6 @@ LIMIT 50;
 
 ## Переводы и качество
 
-`translation` — постоянная память армянский–английский–русский. `manual_override` — ручная терминология, `source_alias_en` — официальный alias Tableau, `model_translation` — офлайн-перевод из `model_translations.csv`, `google_en`/`google_ru` — результат Google endpoint, если он использован. Машинный перевод имеет `reviewed=false`.
+`translation` — постоянная память армянский–английский–русский. `manual_override` — терминологическая правка из `overrides.csv`, `source_alias_en` — официальный alias Tableau, `model_translation` — офлайн-перевод из `model_translations.csv`, `google_en`/`google_ru` — результат Google endpoint, если он использован. `reviewed` читается из файлов переводов и равен `true` только для записи, проверенной человеком; пока не проверена ни одна.
 
 В итоговой сборке `qc_missing_translation` пуста, как и `qc_collection_issue` — перечень находок смысловых проверок сохранённого сбора. `qc_summary` проверяет полноту источников, точное количество ячеек, выравнивание панелей, состав листов, применённый выбор, эффект и покрытие значений фильтров и параметров, пропущенные комбинации, диапазон лет, переводы и наблюдения. Полное описание объектов и столбцов — [словарь данных](../data_dictionary.md).

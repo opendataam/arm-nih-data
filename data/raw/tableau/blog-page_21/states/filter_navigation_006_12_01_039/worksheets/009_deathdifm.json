@@ -1,0 +1,2 @@
+{"format":2,"worksheet":"deathdifm","columns":[],"column_fields":[],"fields":[{"key":"AGG(difference)","caption":"AGG(difference)","fn":"[federated.14dxtoa0s9neqs12z78f018qy9ud].[usr:Calculation_1481359602049024:qk]","role":"measure","data_type":"real"},{"key":"AGG(Difference indicator)","caption":"AGG(Difference indicator)","fn":"[federated.14dxtoa0s9neqs12z78f018qy9ud].[usr:Calculation_376613554349576197:nk]","role":"measure","data_type":"cstring"}],"panes":[{"rows":0,"columns":[],"x_fields":[],"y_fields":[]}],"row_pane":[],"data":[
+]}

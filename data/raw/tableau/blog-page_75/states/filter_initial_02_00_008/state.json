@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_02_00_008",
+  "extraction_method": "filter_value",
+  "dashboard_name": "հոգեկան խանգ",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 1,
+  "target_worksheet_name": "մարզեր",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "caption": "Մարզ/Region",
+      "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+      "value": "Սյունիք/Syunik"
+    }
+  ],
+  "changed_worksheets": [
+    "մարզեր"
+  ],
+  "commands": [
+    {
+      "index": 8,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_75/commands/0008_categorical-filter-by-index.json.gz",
+      "sha256": "4feac0c6abbddbf01c4d6446cda56979776c39543cbac5da1968eaad91a123b5"
+    }
+  ],
+  "command_index": 8
+}

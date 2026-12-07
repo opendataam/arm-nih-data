@@ -28,7 +28,7 @@
       "index": 67,
       "command": "categorical-filter-by-index",
       "local_path": "data/raw/tableau/blog-page_78/commands/0067_categorical-filter-by-index.json.gz",
-      "sha256": "9a2a0d865afae47e3f4081a863f4d5365f24702c0becdb9843b36f5f5657b6f0"
+      "sha256": "c70604d8a41520da3de1b0637f4d3b8d2ade6f4c598c3222d48482af4608aeaf"
     }
   ],
   "command_index": 67

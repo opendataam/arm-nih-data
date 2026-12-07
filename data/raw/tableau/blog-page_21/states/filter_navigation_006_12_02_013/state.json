@@ -1,0 +1,44 @@
+{
+  "state_id": "filter_navigation_006_12_02_013",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Չարորակ նորագոյացություններից  մահացությունների վերլուծություն",
+  "parent_state_id": "navigation_006",
+  "worksheet_count": 16,
+  "row_count": 39,
+  "target_worksheet_name": "deathfmy1",
+  "selection": [
+    {
+      "column": "Տարիքային Խումբ",
+      "caption": "Տարիքային Խումբ",
+      "global_field_name": "[federated.14dxtoa0s9neqs12z78f018qy9ud].[none:Տարիքային խումբ:nk]",
+      "value": "60-64"
+    }
+  ],
+  "changed_worksheets": [
+    "death10m",
+    "death10m (2)",
+    "deathagesex\\",
+    "deathdiff",
+    "deathdiff (2)",
+    "deathdiff (3)",
+    "deathdifm",
+    "deathdifm (2)",
+    "deathdifm (3)",
+    "deathfmy1",
+    "deathfmy1 (2)",
+    "deathfmy1 (3)",
+    "deathmy1 ",
+    "deathmy1 (2)",
+    "deathmy1 (3)",
+    "deathpie"
+  ],
+  "commands": [
+    {
+      "index": 598,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0598_categorical-filter-by-index.json.gz",
+      "sha256": "897c2a735c075aa46b0bbb5bec337db08d1b616609965349f2c71517f85f839c"
+    }
+  ],
+  "command_index": 598
+}

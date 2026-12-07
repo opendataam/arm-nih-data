@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_03_01_000",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՇԴ-Դ",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 22,
+  "target_worksheet_name": "մարզեր (3)",
+  "selection": [
+    {
+      "column": "Ընդ․",
+      "caption": "Ընդ․",
+      "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+      "value": "բ․ա․"
+    }
+  ],
+  "changed_worksheets": [
+    "մարզեր (3)"
+  ],
+  "commands": [
+    {
+      "index": 8,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_7/commands/0008_categorical-filter-by-index.json.gz",
+      "sha256": "7f63844f088f4285bcbba33fc4a920608791e44494ff702338475a8c891e26c5"
+    }
+  ],
+  "command_index": 8
+}

@@ -1,0 +1,9 @@
+{"format":2,"worksheet":"ՀՀ սնուցում","columns":["սեռ-value","սեռ-alias","Measure Names-value","Measure Names-alias","Measure Values-value","Measure Values-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"value"],[1,"alias"],[2,"value"],[2,"alias"]],"fields":[{"key":"սեռ","caption":"սեռ","fn":"[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]","role":"dimension","data_type":"cstring"},{"key":"Measure Names","caption":"Measure Names","fn":"[federated.0pncvda121fxf91f0chzg1tys7b1].[:Measure Names]","role":"dimension","data_type":"cstring"},{"key":"Measure Values","caption":"Measure Values","fn":"[federated.0pncvda121fxf91f0chzg1tys7b1].[Multiple Values]","role":"measure","data_type":"real"}],"panes":[{"rows":7,"columns":[0,1,2,3,4,5],"x_fields":["[federated.0pncvda121fxf91f0chzg1tys7b1].[none:0-2 տ:nk]","[federated.0pncvda121fxf91f0chzg1tys7b1].[:Measure Names]"],"y_fields":["[federated.0pncvda121fxf91f0chzg1tys7b1].[Multiple Values]"]}],"row_pane":[0,0,0,0,0,0,0],"data":[
+["աղջիկ","աղջիկներ","[federated.0pncvda121fxf91f0chzg1tys7b1].[sum:Ծայրահեղ անհանգստացնող քաշ:qk]","Ծայրահեղ Անհանգստացնող Քաշ",8063,"8,063"],
+["աղջիկ","աղջիկներ","[federated.0pncvda121fxf91f0chzg1tys7b1].[sum:Անհանգստացնող քաշ:qk]","Անհանգստացնող Քաշ",2928,"2,928"],
+["աղջիկ","աղջիկներ","[federated.0pncvda121fxf91f0chzg1tys7b1].[sum:Ծայրահեղ թերքաշություն:qk]","Ծայրահեղ Թերքաշություն",387,"387"],
+["աղջիկ","աղջիկներ","[federated.0pncvda121fxf91f0chzg1tys7b1].[sum:Թերքաշություն:qk]","Թերքաշություն",901,"901"],
+["աղջիկ","աղջիկներ","[federated.0pncvda121fxf91f0chzg1tys7b1].[sum:Ծայրահեղ Բարձրահասակություն:qk]","Ծայրահեղ Բարձրահասակություն",1147,"1,147"],
+["աղջիկ","աղջիկներ","[federated.0pncvda121fxf91f0chzg1tys7b1].[sum:Ծայրահեղ թերաճություն:qk]","Ծայրահեղ Թերաճություն",2729,"2,729"],
+["աղջիկ","աղջիկներ","[federated.0pncvda121fxf91f0chzg1tys7b1].[sum:Թերաճություն:qk]","Թերաճություն",2659,"2,659"]
+]}

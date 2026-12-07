@@ -32,6 +32,10 @@ def embedded_english(value) -> str | None:
     return None
 
 
+def is_reviewed(value) -> bool:
+    return str(value or "").strip().casefold() in ("1", "true", "yes")
+
+
 def read_csv(path) -> dict[str, dict]:
     if not path.exists():
         return {}
@@ -74,7 +78,8 @@ def translation_map() -> dict[str, dict]:
             "en": override.get("en"),
             "ru": override.get("ru"),
             "method": "manual_override",
-            "reviewed": "true",
+            # An override is a correction, not proof of review: the file says whether a person has checked the entry.
+            "reviewed": "true" if is_reviewed(override.get("reviewed")) else "false",
         }
     return records
 

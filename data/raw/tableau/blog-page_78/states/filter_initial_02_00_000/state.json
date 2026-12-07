@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_02_00_000",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 32,
+  "target_worksheet_name": "years",
+  "selection": [
+    {
+      "column": "Արժեք",
+      "caption": "Արժեք/ Value",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F1:nk]",
+      "value": "Կյանքում առաջին անգամ/Incidence of diseases"
+    }
+  ],
+  "changed_worksheets": [
+    "years"
+  ],
+  "commands": [
+    {
+      "index": 188,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0188_categorical-filter-by-index.json.gz",
+      "sha256": "8e53212ac1d336b0575e1e85adfe1be2fa5c4b499135153d384c23d7524528cd"
+    }
+  ],
+  "command_index": 188
+}

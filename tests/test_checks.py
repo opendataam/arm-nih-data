@@ -1,7 +1,7 @@
 import copy
 import unittest
 
-from fake_tableau import REGIONS, YEAR_PARAMETER, collect, workspace
+from fake_tableau import REGIONS, SEX_FILTER, YEAR_PARAMETER, collect, workspace
 
 from arm_nih_data import config
 from arm_nih_data.checks import collection_report
@@ -41,7 +41,7 @@ class CollectionReportTest(unittest.TestCase):
         self.assertEqual([(item["state_id"], item["control"], item["worksheet_name"], item["column_name"], item["domain_count"],
                            item["selected_count"], item["default_value"], item["expansion"], item["collected_value_count"],
                            item["affected_worksheet_count"]) for item in controls], [
-            ("initial", "filter", "by sex", "Sex", 2, 2, None, "all_selected", None, 1),
+            ("initial", "filter", "by sex", "Sex", 2, 2, None, "expanded_from_all", 2, 1),
             ("initial", "filter", "share", "Region", 3, 1, REGIONS[0], "expanded", 3, 2),
             ("initial", "filter", "trend", "Region", 3, 1, REGIONS[0], "expanded", 3, 2),
             ("initial", "parameter", None, "Year", 3, 1, "2025", "expanded", 3, 2),
@@ -68,6 +68,40 @@ class CollectionReportTest(unittest.TestCase):
         self.snapshot("filter_initial_01_002", "share")["filters"][0]["selection"] = ["Atlantis"]
         self.assertEqual(found(self.report()[1]), [("value_coverage", "ERROR", "initial", "share")] * 2)
 
+    def test_value_of_an_all_selected_filter_without_a_state_is_an_error(self):
+        state = next(item for item in self.manifest["states"] if item["state_id"] == "filter_initial_00_00_001")
+        drop_state(self.manifest, "filter_initial_00_00_001")
+        controls, issues = self.report()
+        self.assertEqual(found(issues), [("value_coverage", "ERROR", "initial", "by sex")])
+        self.assertIn("1 of 2 values", issues[0]["details"])
+        self.assertEqual([item["collected_value_count"] for item in controls if item["column_name"] == "Sex"], [1])
+        self.discovery["skipped_combinations"].append({"state_id": state["state_id"], "dashboard_name": "Main",
+                                                       "worksheet_name": "by sex", "selection": state["selection"], "reason": "refused"})
+        self.assertEqual(self.report()[1], [])
+
+    def test_state_of_an_all_selected_filter_outside_the_published_domain_is_an_error(self):
+        state = next(item for item in self.manifest["states"] if item["state_id"] == "filter_initial_00_00_001")
+        state["selection"][0]["value"] = "Other"
+        self.snapshot("filter_initial_00_00_001", "by sex")["filters"][0]["selection"] = ["Other"]
+        self.assertEqual(found(self.report()[1]), [("value_coverage", "ERROR", "initial", "by sex")] * 2)
+
+    def test_values_of_an_all_selected_filter_are_counted_apart_from_the_combinations_of_its_worksheet(self):
+        # Move the all-selected filter and its states to the worksheet that also owns the partially selected filter.
+        filters = self.discovery["dashboards"][0]["filters"]
+        filters["share"].extend(filters.pop("by sex"))
+        for state in self.manifest["states"]:
+            if [item["global_field_name"] for item in state.get("selection") or []] == [SEX_FILTER]:
+                state["target_worksheet_name"] = "share"
+        controls, issues = self.report()
+        self.assertEqual([issue for issue in issues if issue["check_name"] == "value_coverage"], [])
+        self.assertEqual([(item["column_name"], item["expansion"], item["collected_value_count"]) for item in controls
+                          if item["worksheet_name"] == "share"], [("Region", "expanded", 3), ("Sex", "expanded_from_all", 2)])
+        drop_state(self.manifest, "filter_initial_00_00_000")
+        drop_state(self.manifest, "filter_initial_01_001")
+        issues = [issue for issue in self.report()[1] if issue["check_name"] == "value_coverage"]
+        self.assertEqual(found(issues), [("value_coverage", "ERROR", "initial", "share")] * 2)
+        self.assertEqual(sorted("combinations" in issue["details"] for issue in issues), [False, True])
+
     def test_parameter_value_needs_a_state_or_a_recorded_command(self):
         drop_state(self.manifest, "parameter_initial_00_000")
         controls, issues = self.report()
@@ -84,8 +118,8 @@ class CollectionReportTest(unittest.TestCase):
         self.assertEqual(found(self.report()[1]), [("worksheet_composition", "ERROR", "initial", "map")])
 
     def test_dashboard_worksheet_that_was_not_rendered_is_a_warning(self):
-        self.manifest["worksheets"].remove(self.snapshot("initial", "by sex"))
-        self.assertEqual(found(self.report()[1]), [("worksheet_composition", "WARN", "initial", "by sex")])
+        self.manifest["worksheets"].remove(self.snapshot("navigation_001", "map"))
+        self.assertEqual(found(self.report()[1]), [("worksheet_composition", "WARN", "navigation_001", "map")])
 
     def test_additional_state_must_stay_inside_its_default_state(self):
         self.manifest["worksheets"].remove(self.snapshot("initial", "trend"))
@@ -94,6 +128,8 @@ class CollectionReportTest(unittest.TestCase):
         self.assertEqual([issue for issue in issues if issue[1] == "ERROR"], [
             ("worksheet_composition", "ERROR", state_id, "trend") for state_id in
             ("filter_initial_01_001", "filter_initial_01_002", "parameter_initial_00_000", "parameter_initial_00_001")])
+        # The states of the filter of another worksheet do not hold the removed worksheet and stay valid.
+        self.assertFalse([issue for issue in issues if issue[2].startswith("filter_initial_00_")])
 
     def test_worksheet_index_is_the_same_in_every_state_of_a_dashboard(self):
         self.snapshot("filter_initial_01_001", "trend")["worksheet_index"] = 0

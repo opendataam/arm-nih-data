@@ -8,10 +8,10 @@
   "missing_worksheets": [],
   "commands": [
     {
-      "index": 8,
+      "index": 120,
       "command": "goto-sheet",
-      "local_path": "data/raw/tableau/blog-page_21/commands/0008_goto-sheet.json.gz",
-      "sha256": "094227df54fd3078f5969938b415cd751e623bfa4df8348c3f01b9bc842bdcfb"
+      "local_path": "data/raw/tableau/blog-page_21/commands/0120_goto-sheet.json.gz",
+      "sha256": "298a233894b4c4d3820d8c4fc4a15ba78305af14ea4a159a3318bb95ed5b5083"
     }
   ]
 }

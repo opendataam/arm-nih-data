@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_01_00_007",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Cardiovascular diseases",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 7,
+  "target_worksheet_name": "Sheet 2",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "caption": "Մարզ",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[Մարզ Set]",
+      "value": "Շիրակ/ Shirak"
+    }
+  ],
+  "changed_worksheets": [
+    "Sheet 2"
+  ],
+  "commands": [
+    {
+      "index": 40,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page/commands/0040_categorical-filter-by-index.json.gz",
+      "sha256": "d8589887c847842cb7422a21827ed2a38e53577887fc475072f3dd3b78f95328"
+    }
+  ],
+  "command_index": 40
+}

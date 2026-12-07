@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_01_00_009",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Cardiovascular diseases",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 7,
+  "target_worksheet_name": "Sheet 2",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "caption": "Մարզ",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[Մարզ Set]",
+      "value": "Վայոց ձոր/ Vayots Dzor"
+    }
+  ],
+  "changed_worksheets": [
+    "Sheet 2"
+  ],
+  "commands": [
+    {
+      "index": 42,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page/commands/0042_categorical-filter-by-index.json.gz",
+      "sha256": "c99021867c2cc2a4a0dd8ba921b30bacf385c370c83d0fa6033e902c729b58c0"
+    }
+  ],
+  "command_index": 42
+}
