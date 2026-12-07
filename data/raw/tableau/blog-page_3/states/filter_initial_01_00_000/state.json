@@ -5,6 +5,9 @@
   "parent_state_id": "initial",
   "worksheet_count": 1,
   "row_count": 2,
+  "dashboard_texts": [
+    "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+  ],
   "target_worksheet_name": "Տոկոս",
   "selection": [
     {

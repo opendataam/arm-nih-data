@@ -30,6 +30,11 @@
       "parent_state_id": null,
       "worksheet_count": 9,
       "row_count": 220,
+      "dashboard_texts": [
+        "* Մանկական ուռուցքաբան, Ուռուցքաբան, Ուռուցքաբան վիրաբույժ\nՃառագայթային ուռուցքաբան, Հակաուռուցքային քիմիոթերապևտ",
+        "* Մանկական սրտաբան ,Սրտաբան / Էլեկտրասրտագրող\nՍրտաբան ռեանիմատոլոգ\nՍրտային վիրաբույժ / Ինտերվենցիոն սրտաբան",
+        "Պատվաստումներում երեխաների ընդգրկվածության կշիռը (%), մարզեր, 2025"
+      ],
       "missing_worksheets": []
     }
   ],
@@ -55,6 +60,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_19/states/initial/worksheets/000_Pnev_rota_hep_b.json",
       "sha256": "5fed3101ba7073323cef967d4bb2dae0998478b39ccca8176890e6bfe32851a1",
+      "title": "Պնևմո-3 /Պնևմակոկային վարակ/\nՌոտա-2 /Ռոտավիրուսային վարակ/\nՎՀԲ /Վիրուսային հեպատիտ Բ/",
       "filters": [],
       "parameters": []
     },
@@ -78,6 +84,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_19/states/initial/worksheets/001_mortality.json",
       "sha256": "47c7618c2bbe11135649bca9464ec6cba00285303555b5c1ec0adfd643381f7d",
+      "title": "Բնակչության մահացությունը բոլոր հիվանդություններից,\nՄանկական մահացությունը բոլոր հիվանդություններից, 1000 ծնվածների հաշվով, մարզեր, 2025",
       "filters": [],
       "parameters": []
     },
@@ -102,6 +109,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_19/states/initial/worksheets/002_ԱԿԴՖ_Տուբ_ԿԿԽ.json",
       "sha256": "142d42df328fae2c5badc4bbd99cb65fe0f4b4c331594ec97c9b53f5d2b5c111",
+      "title": "ԲՑԺ /Տուբերկուլյոզ/\nԱԿԴՓ/ՎՀԲ/ՀԻԲ/ԻՊՊ-3 /Կապույտ հազ. դիֆթերիա. փայտացում. վիրուսային հեպատիտ Բ. հեմոֆիլիուս ինֆլուենզա Բ. ինակտիվացված պոլիոմիելիտ/\nԿԿԽ-1 /Կարմրուկ. կարմրախտ. խոզուկ/",
       "filters": [],
       "parameters": []
     },
@@ -125,6 +133,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_19/states/initial/worksheets/003_Ընտանեկ_2.json",
       "sha256": "0529482ef6b08942a05ebc10e99382597ea263a4d471cf4b39a0396313e571b8",
+      "title": " Կցագրված բնակչությունը և ընտանեկան բժիշկների, թերապևտների թիվը մարզերում.2025",
       "filters": [],
       "parameters": []
     },
@@ -149,6 +158,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_19/states/initial/worksheets/004_ԹՔՕՀ.json",
       "sha256": "8568b6f0d3b862b8fbc2ca083187193b033fe099704152e3ca9fbc3f19031401",
+      "title": "ԹՔՕՀ տարածվածությունը և թոքաբանների թիվը ․2025",
       "filters": [],
       "parameters": []
     },
@@ -172,6 +182,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_19/states/initial/worksheets/005_դիաբետ.json",
       "sha256": "cf58241075251be58b69b4cc865903a4e4f20dc745bde1d8f4c7855a8c642c60",
+      "title": "Շաքարային դիաբետով  հիվանդների   և ներզատաբանների թիվը մարզերում",
       "filters": [],
       "parameters": []
     },
@@ -195,6 +206,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_19/states/initial/worksheets/006_հոսպ.json",
       "sha256": "fbff98cf5e9fc7aed790287fb69577ab5377adfba5f6e1b807220a3aa5d3e4b6",
+      "title": "Մահճակալների  թիվը  և հոսպիտալացումը մարզերում,2025",
       "filters": [],
       "parameters": []
     },
@@ -218,6 +230,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_19/states/initial/worksheets/007_նորագոյ.json",
       "sha256": "bbaed8b041dcdfe31043d86598ac8bab08d0beaf085e308e492e25869436e47c",
+      "title": "ՉՆ հիվան.-ների տարածվածությունը  և ուռացքաբանների  թիվը մարզերում\n",
       "filters": [],
       "parameters": []
     },
@@ -241,6 +254,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_19/states/initial/worksheets/008_սրտանոթային.json",
       "sha256": "adb74f18726e1f86cad6c6cf72d22f384b8f4b67d8cd048c37bed366c8030c53",
+      "title": "Արյան շրջանառության համակարգի հիվան.-ների տարածվածությունը եւ սրտաբանների թիվը մարզերում,2025",
       "filters": [],
       "parameters": []
     }

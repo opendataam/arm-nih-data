@@ -8,13 +8,13 @@ The database is `data/arm_nih_data.duckdb`. Its design separates source lineage,
 |---|---|
 | `meta_language` | Armenian, English and Russian language codes |
 | `meta_workbook` | Canonical Tableau repository slug, workbook title, publication timestamp and size |
-| `meta_source` | The NIH-linked pages, trilingual titles, URLs and page checksums |
+| `meta_source` | The NIH-linked pages, trilingual titles, the year that the title states, URLs and page checksums |
 | `meta_snapshot` | Collection timestamp, config/bootstrap/command-log paths and checksums, state, worksheet, cell and command counts, and the number convention of text-formatted values |
-| `meta_state` | Initial, navigation, filter-value or parameter-value state, parent state, dashboard title and `selection_json` |
+| `meta_state` | Initial, navigation, filter-value or parameter-value state, parent state, dashboard title, `selection_json`, the texts of the dashboard as published and the year of the period that they state |
 | `state_filter` | One row per selected filter value of a `filter_value` state or per parameter value of a `parameter_value` state, as published and with its translation key |
 | `meta_control` | One row per quick filter of a worksheet and per parameter of a dashboard in its default state: size of the domain, default selection, whether it was expanded into states and how many values were collected |
 | `meta_worksheet` | Logical worksheet within a canonical workbook |
-| `meta_worksheet_snapshot` | Worksheet in one state, with columns, row, pane and cell counts, filters, parameter context, JSON path and SHA-256 |
+| `meta_worksheet_snapshot` | Worksheet in one state, with its title as published and the year that the title states, columns, row, pane and cell counts, filters, parameter context, JSON path and SHA-256 |
 
 `source_id + state_id` identifies a state. `worksheet_index` identifies a worksheet within the dashboard of that state: it is the position of the worksheet among the dashboard's worksheets ordered by name and stays the same in every state of the dashboard. In `raw_tableau_cell`, `row_num` and `col_num` are zero-based positions in the worksheet JSON snapshot.
 
@@ -36,17 +36,17 @@ A worksheet snapshot is a mark table. Tableau renders a worksheet as one or more
 - `alias_text` retains the formatted display value;
 - `text_raw` is the source text selected for display;
 - `label_hy` is the Armenian-containing label used for translation;
-- `period_year` and `region_id` provide conservative analytical context.
+- `period_year` and `region_id` provide conservative analytical context; `period_year_basis` names the statement that gives the year.
 
 A numeric Tableau value remains numeric. A number published only as formatted text is parsed strictly and by the convention of its source: workbooks differ, so the convention is detected from the strings of the source that can be read in one way only and is recorded in `meta_snapshot.number_format`. `dot` reads `27,754` as 27754 and `4.94` as 4.94; `comma` reads `1 560` as 1560 and `28,82` as 28.82; in a `mixed` source only plain integers are parsed. Percent-formatted strings, age ranges, dates with separators and other mixed strings are not converted. No scaling or unit conversion is applied.
 
-A year is recognized only in an explicit year field or quick filter. A single unambiguous year in a row is propagated to its other fields. A single recognized region is propagated the same way; if several regions occur in one row, no row-level region is inferred. Filter combinations remain available even when a row has no region label. A year selected through a dashboard parameter is not propagated to `period_year`, because some worksheets show the preceding years relative to it; read it from `parameter_json`.
+A year is taken from the most specific statement that the source publishes, in this order: a year field of the mark or a field named by a year (a single unambiguous year in a row is propagated to its other fields), the year selected by a quick filter, the single year in the title of the worksheet in that state, the year of a period stated in a text of the dashboard, the single year in the title of the page. `period_year_basis` records which one was used: `mark`, `filter`, `worksheet_title`, `dashboard_text` or `source_title`. A title with a range or several years gives no year. A single recognized region is propagated like a year of the mark; if several regions occur in one row, no row-level region is inferred. Filter combinations remain available even when a row has no region label. A year selected through a dashboard parameter is not propagated to `period_year` by itself, because some worksheets show the preceding years relative to it; read it from `parameter_json`. The title of a worksheet that names the selected year changes with the parameter and dates the observations of that state.
 
 ## Analytical views
 
 | view | use |
 |---|---|
-| `v_observation` | Complete analytical layer with source/workbook/dashboard/worksheet/field labels, English/Russian translations, pane, year, region, filter JSON, parameter JSON and source URLs |
+| `v_observation` | Complete analytical layer with source/workbook/dashboard/worksheet/field labels, the worksheet title, English/Russian translations, pane, year and its basis, region, filter JSON, parameter JSON and source URLs |
 | `v_default_observation` | Only `initial` and `navigation` states; appropriate for reproducing published default dashboards |
 | `v_filter_observation` | Only additional `filter_value` states: combinations of partially selected filters and single values of filters published with all values selected; use `filter_json` or `v_state_filter` to tell them apart |
 | `v_parameter_observation` | Only additional `parameter_value` states; `parameter_json` gives the selected value |
@@ -69,4 +69,4 @@ LIMIT 50;
 
 `translation` is the persistent Armenian–English–Russian memory. `manual_override` is a terminology correction from `overrides.csv`, `source_alias_en` is an official Tableau alias, `model_translation` is an offline machine translation retained in `model_translations.csv`, and `google_en`/`google_ru` would indicate a completed Google endpoint translation. `reviewed` is read from the translation files and is `true` only for an entry that a person has checked; no entry has been checked yet.
 
-`qc_missing_translation` is empty in the final build, and so is `qc_collection_issue`, which lists the findings of the semantic checks of the stored collection. `qc_summary` checks source coverage, exact raw-cell counts, pane alignment, worksheet composition, applied selections, the effect and coverage of filter and parameter values, skipped combinations, year domain, translation coverage and observation counts. The full object/column reference is in [the data dictionary](../data_dictionary.md).
+`qc_missing_translation` is empty in the final build, and so is `qc_collection_issue`, which lists the findings of the semantic checks of the stored collection. `qc_summary` checks source coverage, exact raw-cell counts, pane alignment, worksheet composition, applied selections, the effect and coverage of filter and parameter values, skipped combinations, year domain, the evidence of the years, translation coverage and observation counts. `qc_title_year_conflict` lists the worksheet snapshots whose title states another year than their marks or filter; it is empty in the final build. The full object/column reference is in [the data dictionary](../data_dictionary.md).

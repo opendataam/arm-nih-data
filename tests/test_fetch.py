@@ -1,10 +1,10 @@
 import json
 import unittest
 
-from fake_tableau import REGION_FILTER, REGIONS, SEX_FILTER, SEXES, YEAR_PARAMETER, FakeTableau, collect, workspace
+from fake_tableau import REGION_FILTER, REGIONS, SEX_FILTER, SEXES, TITLES, YEAR_PARAMETER, FakeTableau, collect, workspace
 
 from arm_nih_data import config, fetch, tableau
-from arm_nih_data.utils import read_json, write_json
+from arm_nih_data.utils import read_json, sha256_file, write_json
 
 
 def manifests() -> list[dict]:
@@ -13,6 +13,17 @@ def manifests() -> list[dict]:
 
 def worksheet_names(manifest: dict, state_id: str) -> list[str]:
     return [record["worksheet_name"] for record in manifest["worksheets"] if record["state_id"] == state_id]
+
+
+def stored_files() -> dict[str, str]:
+    return {str(path.relative_to(config.TABLEAU_DIR)): sha256_file(path) for path in sorted(config.TABLEAU_DIR.rglob("*")) if path.is_file()}
+
+
+def break_first_response(source_id: str) -> None:
+    path = config.TABLEAU_DIR / source_id / "commands" / "0000_categorical-filter-by-index.json.gz"
+    payload = fetch.read_gzip_json(path)
+    payload["vqlCmdResponse"]["layoutStatus"]["isWorldNew"] = True
+    fetch.write_gzip_json(path, payload)
 
 
 def table(manifest: dict, state_id: str, worksheet: str) -> list[list]:
@@ -85,6 +96,26 @@ class CollectionTest(unittest.TestCase):
             self.assertEqual(sex_commands, [("filter-replace", "[0]"), ("filter-replace", "[2]"), ("filter-all", "[]")])
             self.assertEqual(server.sex_domain, [None, *SEXES])
 
+    def test_exclude_filter_shows_one_value_when_every_other_value_is_excluded(self):
+        with workspace():
+            server = collect(factory=lambda: FakeTableau(exclude_sex=True))[0]
+            manifest = manifests()[0]
+            commands = [(fields["filterUpdateType"], fields["filterIndices"]) for name, fields in server.requests
+                        if name == "categorical-filter-by-index" and fields["globalFieldName"] == SEX_FILTER]
+            # Naming a value of an exclude filter removes it, so the collector names every other member of the current domain.
+            self.assertEqual(commands, [("filter-replace", "[1]"), ("filter-replace", "[0, 1]"), ("filter-all", "[]")])
+            self.assertEqual(len(manifest["states"]), 8)
+            state = next(item for item in manifest["states"] if item["state_id"] == "filter_initial_00_00_001")
+            self.assertEqual(state["selection"], [{"column": "Sex", "caption": "Sex", "global_field_name": SEX_FILTER, "value": "Male"}])
+            self.assertEqual(table(manifest, "filter_initial_00_00_000", "by sex"), [["Female", 10]])
+            self.assertEqual(table(manifest, "filter_initial_00_00_001", "by sex"), [["Male", 12]])
+            reported = {record["state_id"]: (record["filters"][0]["exclude"], record["filters"][0]["all"], record["filters"][0]["selection"])
+                        for record in manifest["worksheets"] if record["worksheet_name"] == "by sex"}
+            self.assertEqual(reported, {"initial": (True, True, SEXES), "filter_initial_00_00_000": (True, False, [None, "Male"]),
+                                        "filter_initial_00_00_001": (True, False, [None, "Female"])})
+            self.assertEqual(read_json(config.TABLEAU_DIR / "page" / "discovery.json")["skipped_combinations"], [])
+            fetch.replay_all()
+
     def test_refused_value_of_a_filter_that_publishes_all_values_is_recorded(self):
         with workspace():
             server = collect(factory=lambda: FakeTableau(refuse={"Male"}))[0]
@@ -121,6 +152,25 @@ class CollectionTest(unittest.TestCase):
             self.assertEqual(context[("initial", "share")], [])
             discovery = read_json(config.TABLEAU_DIR / "page" / "discovery.json")
             self.assertEqual(discovery["dashboards"][0]["parameter_worksheets"], {YEAR_PARAMETER: ["total", "trend"]})
+
+    def test_titles_and_dashboard_texts_are_stored_with_their_state(self):
+        with workspace():
+            collect()
+            manifest = manifests()[0]
+            titles = {(record["state_id"], record["worksheet_name"]): record["title"] for record in manifest["worksheets"]}
+            # The title follows the parameter and comes back with the default value.
+            self.assertEqual([titles[(state_id, "total")] for state_id in ("initial", "parameter_initial_00_000", "parameter_initial_00_001")],
+                             ["Total, 2025", "Total, 2023", "Total, 2024"])
+            # A title that a command did not send again is the title that the dashboard showed before.
+            self.assertEqual(titles[("filter_initial_01_002", "share")], TITLES["share"])
+            self.assertEqual(titles[("filter_initial_01_002", "trend")], "Cases, 2010-2025")
+            self.assertEqual(titles[("navigation_001", "map")], "")
+            texts = {state["state_id"]: state["dashboard_texts"] for state in manifest["states"]}
+            self.assertEqual(texts["initial"], ["Demo dashboard", "Source: demo data"])
+            self.assertEqual(texts["filter_initial_01_002"], texts["initial"])
+            self.assertEqual(texts["navigation_001"], ["Period: 01/01/2024-01/09/2024"])
+            self.assertEqual(read_json(config.TABLEAU_DIR / "page" / "states" / "navigation_001" / "state.json")["dashboard_texts"],
+                             texts["navigation_001"])
 
     def test_defaults_are_restored_before_the_next_control_and_dashboard(self):
         with workspace():
@@ -192,10 +242,7 @@ class ReplayTest(unittest.TestCase):
     def test_changed_response_is_detected(self):
         with workspace():
             collect()
-            path = config.TABLEAU_DIR / "page" / "commands" / "0000_categorical-filter-by-index.json.gz"
-            payload = fetch.read_gzip_json(path)
-            payload["vqlCmdResponse"]["layoutStatus"]["isWorldNew"] = True
-            fetch.write_gzip_json(path, payload)
+            break_first_response("page")
             with self.assertRaises(fetch.CollectionError):
                 fetch.replay_all()
 
@@ -207,6 +254,48 @@ class ReplayTest(unittest.TestCase):
             write_json(config.TABLEAU_DIR / "page" / "manifest.json", manifest)
             with self.assertRaises(fetch.CollectionError):
                 fetch.replay_all()
+
+
+class RedecodeTest(unittest.TestCase):
+    def test_stored_responses_are_decoded_again_into_the_same_collection(self):
+        with workspace(("first", "second")):
+            collect()
+            before = manifests()
+            files = stored_files()
+            fetch.redecode_all()
+            self.assertEqual(manifests(), before)
+            self.assertEqual(stored_files(), files)
+            self.assertEqual(sorted(path.name for path in config.TABLEAU_DIR.iterdir()), ["first", "second"])
+            fetch.replay_all()
+
+    def test_decoder_change_is_applied_to_the_stored_responses(self):
+        with workspace(("first", "second")):
+            collect()
+            before = manifests()
+            # The source as an older decoder left it: no titles in its manifest.
+            stale = read_json(config.TABLEAU_DIR / "second" / "manifest.json")
+            for record in stale["worksheets"]:
+                del record["title"]
+            write_json(config.TABLEAU_DIR / "second" / "manifest.json", stale)
+            write_json(config.CATALOG_DIR / "tableau.json", [before[0], stale])
+            with self.assertRaisesRegex(fetch.CollectionError, "run redecode"):
+                fetch.replay_all(["second"])
+            fetch.redecode_all(["second"])
+            self.assertEqual(manifests(), before)
+            self.assertEqual(read_json(config.TABLEAU_DIR / "second" / "manifest.json"), before[1])
+            fetch.replay_all()
+
+    def test_changed_response_stops_the_decoding_and_keeps_the_stored_source(self):
+        with workspace():
+            collect()
+            before = manifests()
+            break_first_response("page")
+            files = stored_files()
+            with self.assertRaises(fetch.CollectionError):
+                fetch.redecode_all()
+            self.assertEqual(manifests(), before)
+            self.assertEqual(stored_files(), files)
+            self.assertEqual(sorted(path.name for path in config.TABLEAU_DIR.iterdir()), ["page"])
 
 
 if __name__ == "__main__":

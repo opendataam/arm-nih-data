@@ -5,5 +5,10 @@
   "parent_state_id": null,
   "worksheet_count": 6,
   "row_count": 25,
+  "dashboard_texts": [
+    "Մարզային տվյալներ",
+    "ՀՀ տվյալներ",
+    "Մարզային տվյալները դիտելու համար փոխեք անջատիչի դիրքը\n"
+  ],
   "missing_worksheets": []
 }

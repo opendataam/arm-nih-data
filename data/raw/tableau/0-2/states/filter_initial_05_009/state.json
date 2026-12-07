@@ -5,6 +5,10 @@
   "parent_state_id": "initial",
   "worksheet_count": 1,
   "row_count": 4,
+  "dashboard_texts": [
+    "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025",
+    "* 9 ամսականում կատարվում է արյան մեջ հեմոգլոբինի մակարդակի պարտադիր չափում"
+  ],
   "target_worksheet_name": "սակ մարզեր",
   "selection": [
     {

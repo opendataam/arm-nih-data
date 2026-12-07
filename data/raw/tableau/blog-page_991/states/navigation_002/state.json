@@ -5,13 +5,23 @@
   "parent_state_id": null,
   "worksheet_count": 1,
   "row_count": 104,
+  "dashboard_texts": [
+    "Հիվանդություն",
+    "ՀՄԴ 10",
+    "Ընդամենը",
+    "Մասնաբաժին",
+    "Սեռ",
+    "▲ մարզ",
+    "▼ մարզ",
+    "▲ տարիքային խումբ"
+  ],
   "missing_worksheets": [],
   "commands": [
     {
       "index": 1,
       "command": "goto-sheet",
       "local_path": "data/raw/tableau/blog-page_991/commands/0001_goto-sheet.json.gz",
-      "sha256": "231f7ce6328e2811e538ca427f2b085a4d20f4dc9e99f66e4ceec56029bd3adb"
+      "sha256": "a5cc389815b5ad32892df04f1fca706ede1a5ec9d597bb670e7541ef97f2dbb7"
     }
   ]
 }

@@ -1,7 +1,7 @@
 import copy
 import unittest
 
-from fake_tableau import REGIONS, SEX_FILTER, YEAR_PARAMETER, collect, workspace
+from fake_tableau import REGIONS, SEX_FILTER, YEAR_PARAMETER, FakeTableau, collect, workspace
 
 from arm_nih_data import config
 from arm_nih_data.checks import collection_report
@@ -101,6 +101,22 @@ class CollectionReportTest(unittest.TestCase):
         issues = [issue for issue in self.report()[1] if issue["check_name"] == "value_coverage"]
         self.assertEqual(found(issues), [("value_coverage", "ERROR", "initial", "share")] * 2)
         self.assertEqual(sorted("combinations" in issue["details"] for issue in issues), [False, True])
+
+    def test_exclude_filter_is_checked_by_the_values_that_it_shows(self):
+        with workspace():
+            collect(factory=lambda: FakeTableau(exclude_sex=True))
+            manifest, discovery, commands = (read_json(config.TABLEAU_DIR / "page" / name)
+                                             for name in ("manifest.json", "discovery.json", "commands.json"))
+        controls, issues = collection_report(manifest, discovery, commands)
+        self.assertEqual(issues, [])
+        self.assertEqual([(item["expansion"], item["domain_count"], item["selected_count"], item["collected_value_count"])
+                          for item in controls if item["column_name"] == "Sex"], [("expanded_from_all", 2, 2, 2)])
+        # The state of Female has to exclude Male; a worksheet that excludes Female instead shows another value.
+        record = next(item for item in manifest["worksheets"]
+                      if item["state_id"] == "filter_initial_00_00_000" and item["worksheet_name"] == "by sex")
+        record["filters"][0]["selection"] = [None, "Female"]
+        self.assertEqual(found(collection_report(manifest, discovery, commands)[1]),
+                         [("selection_applied", "ERROR", "filter_initial_00_00_000", "by sex")])
 
     def test_parameter_value_needs_a_state_or_a_recorded_command(self):
         drop_state(self.manifest, "parameter_initial_00_000")

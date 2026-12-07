@@ -9,7 +9,7 @@
     "dashboard_name": "Ծանոթագրություն",
     "rendered_worksheets": [],
     "local_path": "data/raw/tableau/blog-page_991/commands/0000_goto-sheet.json.gz",
-    "sha256": "287cc586e566cad654ca792a0b6133b3ba6280ff45c60e709734fbac4a3e1803"
+    "sha256": "6788cc4f27b7d49dbc2860ce8b22b6eba1bcbeb52717c62757e083fb77f9eb90"
   },
   {
     "index": 1,
@@ -23,7 +23,7 @@
       "Firsttime_Main table"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0001_goto-sheet.json.gz",
-    "sha256": "231f7ce6328e2811e538ca427f2b085a4d20f4dc9e99f66e4ceec56029bd3adb"
+    "sha256": "a5cc389815b5ad32892df04f1fca706ede1a5ec9d597bb670e7541ef97f2dbb7"
   },
   {
     "index": 2,
@@ -39,7 +39,7 @@
       "Firsttime_Main table"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0002_set-parameter-value.json.gz",
-    "sha256": "a8e34e1b6164017dba61f4f5848138ecb4f5bc50bc7599f91319aec9b9fd636c"
+    "sha256": "5edbd1548cbe9c2349c5d5d829e644de13f9d76efbe1ba6f728c646727aa2919"
   },
   {
     "index": 3,
@@ -55,7 +55,7 @@
       "Firsttime_Main table"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0003_set-parameter-value.json.gz",
-    "sha256": "0fae91c7e1dbd7d02751a926008b181631717ba2a54e3eaffffa9f44d4456bfe"
+    "sha256": "ae71bb7a3a0f57bcce5cc4fc1aaf1346b291ab103584f7cc12009e7d9c866778"
   },
   {
     "index": 4,
@@ -71,7 +71,7 @@
       "Firsttime_Main table"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0004_set-parameter-value.json.gz",
-    "sha256": "95539c1aa369edb5b57d39ba46741ab9488e9913edd31d8d5906d8060dd6a758"
+    "sha256": "c913b2fe5478174113e905bd6b8d449946329ba3e35c7e8824636e13b24ff31e"
   },
   {
     "index": 5,
@@ -87,7 +87,7 @@
       "Firsttime_Main table"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0005_set-parameter-value.json.gz",
-    "sha256": "606d8f4833a6c012421f550c33d374ecab502d3d285c7702d283ebe94bbb7476"
+    "sha256": "5c97b698a5ad6551fe7d44282f708aeff2f6781ccdf4fca26f02990c8d40853f"
   },
   {
     "index": 6,
@@ -103,7 +103,7 @@
       "Firsttime_Main table"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0006_set-parameter-value.json.gz",
-    "sha256": "28b0940eb05bc39b52c53d5a9de8ac7c3e2dbb2c559dcddf17ed51b902ca7493"
+    "sha256": "b047e8a44c670652b82680a96bdde5306fd446d3802e93ea5564a9b17923a49b"
   },
   {
     "index": 7,
@@ -119,7 +119,7 @@
       "Firsttime_Main table"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0007_set-parameter-value.json.gz",
-    "sha256": "b534ebb557d60542d49ccdcb61fcb79a96122f2f59cc383426b8d891ecf1556d"
+    "sha256": "7096b0973d14646bdb1d681e5b14e10d6fc44955fec92d10b7d044fcacc98133"
   },
   {
     "index": 8,
@@ -135,7 +135,7 @@
       "year_sex"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0008_goto-sheet.json.gz",
-    "sha256": "3e59107ae9f04aa58cd2de19663af0329368f1f7f023731043f70344aa0ae5d6"
+    "sha256": "285124ce24698823e51c0e95e3a9b1c1d9deaaf870f73b618337db9f0092f3cb"
   },
   {
     "index": 9,
@@ -154,7 +154,7 @@
       "year_sex"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0009_categorical-filter-by-index.json.gz",
-    "sha256": "92a728e9bbb0b9724d1d20933a9df908f0ac90f2230b23c4e865b10712b05edc"
+    "sha256": "b37a94c4434a57026084ec0fa7aac8cc96882485c68e873a2af2cbbf28289a87"
   },
   {
     "index": 10,
@@ -173,7 +173,7 @@
       "year_sex"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0010_categorical-filter-by-index.json.gz",
-    "sha256": "92594161ffa9847b417de1762cd0df15cddddc97f17e3e6ff7dcc84ebb0a7978"
+    "sha256": "8d3949c32f141dfc903fa90dbd8a4217ec332469849cbc25cff25d518cf648a9"
   },
   {
     "index": 11,
@@ -192,7 +192,7 @@
       "year_sex"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0011_categorical-filter-by-index.json.gz",
-    "sha256": "d486bba49fbc8315428736ce04308d0e1b305d36d40f803846e2eca3c322932c"
+    "sha256": "4abb74119bd760e7ec15579a24c60ede96e8dffe1ceafd43dc35274662c0f21e"
   },
   {
     "index": 12,
@@ -211,7 +211,7 @@
       "year_sex"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0012_categorical-filter-by-index.json.gz",
-    "sha256": "922db07827e703f3ae4646afffa17aa0759a0861b045752f0fe4de311ccd5949"
+    "sha256": "cc1b1327becef106082db0f1007616e11057d790c889bd6e27a57d6a2c43577c"
   },
   {
     "index": 13,
@@ -231,7 +231,7 @@
       "year_sex"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0013_categorical-filter-by-index.json.gz",
-    "sha256": "2daad7a8441b18a1d74c449a4569d7306d6e6d49bdadb944317db8a2f9c87166"
+    "sha256": "d395991b5ea521f178e363196d32edadc06c1ec8b1f1654581e81c395d7c4a67"
   },
   {
     "index": 14,
@@ -250,7 +250,7 @@
       "year_sex"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0014_categorical-filter-by-index.json.gz",
-    "sha256": "85ed001cb3bfd0098d2c1c481b0aa633c55060f6d5de08fbae1c8f7ee723d010"
+    "sha256": "98560f3509aa179bceee04bfaa9a107f618c25842b6b7a56e2b17c8f05a53fe0"
   },
   {
     "index": 15,
@@ -269,7 +269,7 @@
       "year_sex"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0015_categorical-filter-by-index.json.gz",
-    "sha256": "4a0ad6efa8c3f5b554e833a3e22f86a552a9b7423f7932bd937741eeca166d6c"
+    "sha256": "2631c6e258af3912ec198f3402a209a4e77bb0c10c1c810fdce416c1e3fbbb16"
   },
   {
     "index": 16,
@@ -288,7 +288,7 @@
       "year_sex"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0016_categorical-filter-by-index.json.gz",
-    "sha256": "12d841390eccda549fac89da6ec2452d6ffa4d83092bb67c305f9bfa8d5c4d2b"
+    "sha256": "d0fb2490490879091201e15925bb08fc2e312f8effb36b978e809d247b113a35"
   },
   {
     "index": 17,
@@ -307,7 +307,7 @@
       "year_sex"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0017_categorical-filter-by-index.json.gz",
-    "sha256": "e07460bd9baeadb98c0ea62942afa7c1e630c2e19f4713d977fab4a6f0785c8c"
+    "sha256": "3e333c07e1fc2e0a6bf770d18608092bca8f8bf9ddb0cac4d58c329968b46782"
   },
   {
     "index": 18,
@@ -327,7 +327,7 @@
       "year_sex"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0018_categorical-filter-by-index.json.gz",
-    "sha256": "f9f239a868c5edca82d11f2dd20dbdf290791579fa4f61521f68de7164d7eb1e"
+    "sha256": "d125de1e1ee6c40a3c340b839aef5ebcd66bc97f1a06ffc2ef0cde830975bd2d"
   },
   {
     "index": 19,
@@ -346,7 +346,7 @@
       "year_sex"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0019_categorical-filter-by-index.json.gz",
-    "sha256": "9a51905297ea3ca2454c5466e2613dc367567288890b913bdb25eda2dec4853c"
+    "sha256": "85a21c6378b67821cc3642eddb2fa77e1b8fcd375aeea0ea831bc1b9b836be00"
   },
   {
     "index": 20,
@@ -365,7 +365,7 @@
       "year_sex"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0020_categorical-filter-by-index.json.gz",
-    "sha256": "52b9ac3bab7372c487d612de65f3f9f86538b59f9183a1c731000382589d695e"
+    "sha256": "d21a2a0ad02df956bac6870abfe0bc23781558c2b5a0ae2aad8ad10940461834"
   },
   {
     "index": 21,
@@ -384,7 +384,7 @@
       "year_sex"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0021_categorical-filter-by-index.json.gz",
-    "sha256": "3edcfc658c82c51cc4403820672c1aa7e668660acf113e8d4d70e0d624a539e4"
+    "sha256": "23c96705e20ad68d210091d0e1b366fa85565f4985fa501122f0fdac0cad386f"
   },
   {
     "index": 22,
@@ -403,7 +403,7 @@
       "year_sex"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0022_categorical-filter-by-index.json.gz",
-    "sha256": "7c0a51a021901386e39cf6c33d90341971424e35119d58f6b7b1078a35e6a91e"
+    "sha256": "db589b4d3a7c0de71a66d1221bfe5fa61a0f028c1c79fc4bf4b4a5c66433b688"
   },
   {
     "index": 23,
@@ -422,10 +422,329 @@
       "year_sex"
     ],
     "local_path": "data/raw/tableau/blog-page_991/commands/0023_categorical-filter-by-index.json.gz",
-    "sha256": "646e99746186fab293101267f7ecf659b937cad0a94332c9c73f994fa979ee2f"
+    "sha256": "61bd2e0f52f21a39bcbebbc25db821a1df699bcbcf9678b1ec322f8f0cc6d4da"
   },
   {
     "index": 24,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն\"}",
+      "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0024_categorical-filter-by-index.json.gz",
+    "sha256": "0501cf55f04bf0a4b75f76ce5f32e374dc2d71375b1c2a3d84a9e89e623b1dd7"
+  },
+  {
+    "index": 25,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն\"}",
+      "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0025_categorical-filter-by-index.json.gz",
+    "sha256": "a92bbed5164aeb6cd4cb9a72ac57b8fbad639bb76cde5911226c698d8343ca65"
+  },
+  {
+    "index": 26,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն\"}",
+      "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "pie"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0026_categorical-filter-by-index.json.gz",
+    "sha256": "2f745099ac4c1b7edc8c5c746a4705abbf6d48f5e079adfde0e6f8b5dbac545a"
+  },
+  {
+    "index": 27,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն\"}",
+      "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0027_categorical-filter-by-index.json.gz",
+    "sha256": "038f210d6f353a4159252bf103a87b4308235fc400deedfaa43f797c535e96fb"
+  },
+  {
+    "index": 28,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն\"}",
+      "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0028_categorical-filter-by-index.json.gz",
+    "sha256": "6370f2b04051258f46b237f3dc44e4562dc477eba590c5385066032255920a7a"
+  },
+  {
+    "index": 29,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն\"}",
+      "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0029_categorical-filter-by-index.json.gz",
+    "sha256": "63586278321fb2c6425acdedcb8649b7e25597f2b9074815eb6aa48da9352dca"
+  },
+  {
+    "index": 30,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն\"}",
+      "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0030_categorical-filter-by-index.json.gz",
+    "sha256": "89bffb390ae6f3e10f2bc11ece2b2d7c7ac0aeaa5725abd0f640ab31526f3707"
+  },
+  {
+    "index": 31,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն\"}",
+      "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0031_categorical-filter-by-index.json.gz",
+    "sha256": "05ac5643edfd00092217ad262af7d50e429813c4e017f1975482cca2245cddce"
+  },
+  {
+    "index": 32,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն\"}",
+      "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0032_categorical-filter-by-index.json.gz",
+    "sha256": "a96e7898980d1cc0e8caff747a5d8d7bf6d017eeafb18c9284d27d2e1bb65de6"
+  },
+  {
+    "index": 33,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն\"}",
+      "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0033_categorical-filter-by-index.json.gz",
+    "sha256": "4335f8fbdc551a5eb11d58d20f39a696c3e4e4dfec05a839e9d9e61c6915cc42"
+  },
+  {
+    "index": 34,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն\"}",
+      "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0034_categorical-filter-by-index.json.gz",
+    "sha256": "8cdd3a8d46b719d55939d5565fc77ac695125579148aaf62f7d05d963e553ccd"
+  },
+  {
+    "index": 35,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն\"}",
+      "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0035_categorical-filter-by-index.json.gz",
+    "sha256": "5c5bf23eaf5b63ce0192bd077d88c482f8c50654bff56151e8bec26ffa126831"
+  },
+  {
+    "index": 36,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն\"}",
+      "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0036_categorical-filter-by-index.json.gz",
+    "sha256": "3db88384460eb5a786a46f269087f2a62c60f56b34a05db7e133c8c3878fc7bb"
+  },
+  {
+    "index": 37,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն\"}",
+      "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0037_categorical-filter-by-index.json.gz",
+    "sha256": "6808db9b54eceeb0e25497a5ccbd8fe1609bccbf5ef0c2fd12c8461c3b9aff06"
+  },
+  {
+    "index": 38,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն\"}",
+      "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0038_categorical-filter-by-index.json.gz",
+    "sha256": "7c7f0cf8601eb336a46574191382e2251fc40b033623f5fe2203997f9ba0549a"
+  },
+  {
+    "index": 39,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"marz\", \"dashboard\": \"Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն\"}",
+      "globalFieldName": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[]",
+      "filterUpdateType": "filter-all"
+    },
+    "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+    "rendered_worksheets": [
+      "marz",
+      "pie",
+      "year_sex"
+    ],
+    "local_path": "data/raw/tableau/blog-page_991/commands/0039_categorical-filter-by-index.json.gz",
+    "sha256": "ff49cc931e8dc17eb532f79c2796e36b852dcc187a17595efc0c94abe6a1e6ae"
+  },
+  {
+    "index": 40,
     "command": "categorical-filter-by-index",
     "purpose": "filter",
     "form": {
@@ -437,13 +756,15 @@
     },
     "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
     "rendered_worksheets": [
-      "marz"
+      "marz",
+      "pie",
+      "year_sex"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0024_categorical-filter-by-index.json.gz",
-    "sha256": "1d7daac375819ccb629c132d79a8a959bf745fd86f0c2916089e1f57d36439fd"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0040_categorical-filter-by-index.json.gz",
+    "sha256": "c913eb7b4c252f253ea48475b8f3ab0c03e1ef2468145f5db255368a23dc4c88"
   },
   {
-    "index": 25,
+    "index": 41,
     "command": "categorical-filter-by-index",
     "purpose": "filter",
     "form": {
@@ -457,11 +778,11 @@
     "rendered_worksheets": [
       "marz"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0025_categorical-filter-by-index.json.gz",
-    "sha256": "11fe7ed67832330a808b6c84a54cdb7d39f0df620ed34a0e22221478ee35db8b"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0041_categorical-filter-by-index.json.gz",
+    "sha256": "2d2699d88ad33d6c812a1eda4f315ff10024a40840aff7cfb21ad2440c00deb3"
   },
   {
-    "index": 26,
+    "index": 42,
     "command": "categorical-filter-by-index",
     "purpose": "filter",
     "form": {
@@ -475,11 +796,11 @@
     "rendered_worksheets": [
       "marz"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0026_categorical-filter-by-index.json.gz",
-    "sha256": "2415a0867be05023b5174c695381885c78660c8993f3646ed514d6430b30dd1c"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0042_categorical-filter-by-index.json.gz",
+    "sha256": "2f06a24153437ed0eed6ac5d0b98af5c522f6fcec7d635e0426893d40d337404"
   },
   {
-    "index": 27,
+    "index": 43,
     "command": "categorical-filter-by-index",
     "purpose": "restore",
     "form": {
@@ -493,11 +814,11 @@
     "rendered_worksheets": [
       "marz"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0027_categorical-filter-by-index.json.gz",
-    "sha256": "e2c52105e8dee0866b2bc54f72ab4a0f9c642a805db96a1e3f569040644b621d"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0043_categorical-filter-by-index.json.gz",
+    "sha256": "ae079feccc29eb6115bf7ec88597e6f1603bb662d7363a76430cd1ddc10c9c78"
   },
   {
-    "index": 28,
+    "index": 44,
     "command": "categorical-filter-by-index",
     "purpose": "filter",
     "form": {
@@ -512,11 +833,11 @@
       "marz",
       "year_sex"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0028_categorical-filter-by-index.json.gz",
-    "sha256": "e90c6caf30925d7d17952657489711904403e4e478cb3df997ec427105c62776"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0044_categorical-filter-by-index.json.gz",
+    "sha256": "81b665d17f16bd4f3ea75e8451ac308fd9ed7d476f271cb9f5fec766609814a1"
   },
   {
-    "index": 29,
+    "index": 45,
     "command": "categorical-filter-by-index",
     "purpose": "filter",
     "form": {
@@ -531,11 +852,11 @@
       "marz",
       "year_sex"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0029_categorical-filter-by-index.json.gz",
-    "sha256": "444234a8ace80278ff77c452b53f49474023698b70097e5c4eb7f0cf095e87d7"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0045_categorical-filter-by-index.json.gz",
+    "sha256": "05938db81c5be30be51be11982c071b9c04d2a9f8091e9832547c7891679df6f"
   },
   {
-    "index": 30,
+    "index": 46,
     "command": "categorical-filter-by-index",
     "purpose": "filter",
     "form": {
@@ -550,11 +871,11 @@
       "marz",
       "year_sex"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0030_categorical-filter-by-index.json.gz",
-    "sha256": "3ad4a038201ff0342e3ca8fc2ccc9f366f6898f6cb46ea26e09fafb6845ea5da"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0046_categorical-filter-by-index.json.gz",
+    "sha256": "419b63f65e6e1838966cfe1e63b72d89335736d47aa5fa52bbc6ee6865d9d5a4"
   },
   {
-    "index": 31,
+    "index": 47,
     "command": "categorical-filter-by-index",
     "purpose": "filter",
     "form": {
@@ -569,11 +890,11 @@
       "marz",
       "year_sex"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0031_categorical-filter-by-index.json.gz",
-    "sha256": "a2b578bb25fe3f94630ebef13b8a05a51ce3bc945c826a12273787be0fc8ac58"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0047_categorical-filter-by-index.json.gz",
+    "sha256": "efbc15b0b860db94a5fe7ac952d2917aee7207b3dc1e5319a5bf24fd86319af0"
   },
   {
-    "index": 32,
+    "index": 48,
     "command": "categorical-filter-by-index",
     "purpose": "filter",
     "form": {
@@ -589,11 +910,11 @@
       "pie",
       "year_sex"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0032_categorical-filter-by-index.json.gz",
-    "sha256": "3c9041cd037f72a85ec6197072ee89ab549c306f6b2704ca211ad517e7d187dc"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0048_categorical-filter-by-index.json.gz",
+    "sha256": "76ae8e79a26e287e45a9b867f2d2eb23550403964482cff9aecd0ea139fafbc5"
   },
   {
-    "index": 33,
+    "index": 49,
     "command": "categorical-filter-by-index",
     "purpose": "filter",
     "form": {
@@ -608,11 +929,11 @@
       "marz",
       "year_sex"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0033_categorical-filter-by-index.json.gz",
-    "sha256": "28b3cbe274d5f7a1d1b26ddcf6ed5649155846b0be612a81e97a6ae2e7f24133"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0049_categorical-filter-by-index.json.gz",
+    "sha256": "8836cb5d867a773d08d43d82c7cdd39af5aba87481af1974ebbc5b1c66df56e7"
   },
   {
-    "index": 34,
+    "index": 50,
     "command": "categorical-filter-by-index",
     "purpose": "filter",
     "form": {
@@ -627,11 +948,11 @@
       "marz",
       "year_sex"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0034_categorical-filter-by-index.json.gz",
-    "sha256": "666631e5314f807baa4b20a09977185fef4503e065b87a964303abf03488e304"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0050_categorical-filter-by-index.json.gz",
+    "sha256": "df31d61515300d4199421ca92a5208379e4f7050b1c84d45316490f29b8351a5"
   },
   {
-    "index": 35,
+    "index": 51,
     "command": "categorical-filter-by-index",
     "purpose": "filter",
     "form": {
@@ -646,11 +967,11 @@
       "marz",
       "year_sex"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0035_categorical-filter-by-index.json.gz",
-    "sha256": "a9d78749960df46c623fe30060fff4a55cd49a3fd28dbadbb08bf8b04bd75981"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0051_categorical-filter-by-index.json.gz",
+    "sha256": "308ddcbb6bea97189da1327527833bfbc1f481743ed84b0812e42e6dc4a133d8"
   },
   {
-    "index": 36,
+    "index": 52,
     "command": "categorical-filter-by-index",
     "purpose": "restore",
     "form": {
@@ -665,11 +986,11 @@
       "marz",
       "year_sex"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0036_categorical-filter-by-index.json.gz",
-    "sha256": "9aa6fa9c972586bc7cc0007d18fa45036e4b93f8ad0c1427ca90f26ed858ec23"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0052_categorical-filter-by-index.json.gz",
+    "sha256": "15a4b44d162158b6941039c187636139600a7fe36bb5e6820bac83841c23283f"
   },
   {
-    "index": 37,
+    "index": 53,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -683,11 +1004,11 @@
       "pie",
       "year_sex"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0037_set-parameter-value.json.gz",
-    "sha256": "f0816f8f37d582a1bee98cfcef2210e20ee433d2c90958300dd9a8d71436ee74"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0053_set-parameter-value.json.gz",
+    "sha256": "26f929cc3e10292c4fc5bf6e4ba833024168399c7dcc76e0d4f55f8f51be1f56"
   },
   {
-    "index": 38,
+    "index": 54,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -700,11 +1021,11 @@
       "marz",
       "year_sex"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0038_set-parameter-value.json.gz",
-    "sha256": "63cb49246468cf02ef14a417888a8a0f22e6a9a3b19aed1747f4c880c7e5e4ba"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0054_set-parameter-value.json.gz",
+    "sha256": "d7c137a34821ca1afb3b6a3110e0690724b1f0886d6dd9cab4af8bfb9b91ba3b"
   },
   {
-    "index": 39,
+    "index": 55,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -717,11 +1038,11 @@
       "marz",
       "year_sex"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0039_set-parameter-value.json.gz",
-    "sha256": "2897e485a0717935106aca10f62b47f76d5d8dc7a1bcff3b1d37a9c5d8824a75"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0055_set-parameter-value.json.gz",
+    "sha256": "64057b596496ad5f4fa8770408133a970d72ae3d763e3bfc7ed14160762c6270"
   },
   {
-    "index": 40,
+    "index": 56,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -734,11 +1055,11 @@
       "marz",
       "year_sex"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0040_set-parameter-value.json.gz",
-    "sha256": "479c257b8b9f395e20ed0865877ddcecb92d782575573b5d2459ac91511fadc9"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0056_set-parameter-value.json.gz",
+    "sha256": "f7925b6720f94af20e78e9f40af2bcc3ca3649d46d34d27465fb1cb6b9641f2a"
   },
   {
-    "index": 41,
+    "index": 57,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -751,11 +1072,11 @@
       "marz",
       "year_sex"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0041_set-parameter-value.json.gz",
-    "sha256": "d00dca3e569b962679ea6cdd74dadbf64312ba22e29daa74f3e84851bd88b2a5"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0057_set-parameter-value.json.gz",
+    "sha256": "95df284894f9f2bf5342361e9f788baa01a0875856120a2d720566d727fe2690"
   },
   {
-    "index": 42,
+    "index": 58,
     "command": "set-parameter-value",
     "purpose": "restore",
     "form": {
@@ -768,11 +1089,11 @@
       "marz",
       "year_sex"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0042_set-parameter-value.json.gz",
-    "sha256": "1824a8afb9848f5190fa820ca9a024d22bcb87de317c97e77eef7ac9a2b16782"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0058_set-parameter-value.json.gz",
+    "sha256": "dd9f29324fa95a94e75fc5fdebe15f721d372408cdbbe533e182f4b95aaeae2f"
   },
   {
-    "index": 43,
+    "index": 59,
     "command": "goto-sheet",
     "purpose": "navigation",
     "form": {
@@ -782,11 +1103,11 @@
     "rendered_worksheets": [
       "TOtal_CVD"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0043_goto-sheet.json.gz",
-    "sha256": "f773135bd695333d428f125be814c9d806e2b9f92a31aab16c1f594b2d783131"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0059_goto-sheet.json.gz",
+    "sha256": "90e75a349f0c1891656b58335219821022b678177acfec73aa1949ef4a6c8df3"
   },
   {
-    "index": 44,
+    "index": 60,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -798,11 +1119,11 @@
     "rendered_worksheets": [
       "TOtal_CVD"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0044_set-parameter-value.json.gz",
-    "sha256": "4f15dfad6e7667c8074eebd184c1e2cbf60f063900ac3164d4d74f5d2df4faf8"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0060_set-parameter-value.json.gz",
+    "sha256": "3e511bfc5837b5a90bbe218d90bc4b7e7c15b77131aa65526f9303a5059b3168"
   },
   {
-    "index": 45,
+    "index": 61,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -814,11 +1135,11 @@
     "rendered_worksheets": [
       "TOtal_CVD"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0045_set-parameter-value.json.gz",
-    "sha256": "570506d0444a52209483b05c8426d5be6f01ecc64ec49840d087195adc0b3875"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0061_set-parameter-value.json.gz",
+    "sha256": "8262e59f82707b903a9a9106229c5b8bdd0a2434708f08261988fb854b445457"
   },
   {
-    "index": 46,
+    "index": 62,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -830,11 +1151,11 @@
     "rendered_worksheets": [
       "TOtal_CVD"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0046_set-parameter-value.json.gz",
-    "sha256": "9679d56358eead9e9caa97a0d9bbecc3f33acb95316c188dc1e7c677c8bf0a14"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0062_set-parameter-value.json.gz",
+    "sha256": "e4d506d6481fa22c65e78fde84e5dc5bc7768cd21448e1dfb065d50673f804fc"
   },
   {
-    "index": 47,
+    "index": 63,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -846,11 +1167,11 @@
     "rendered_worksheets": [
       "TOtal_CVD"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0047_set-parameter-value.json.gz",
-    "sha256": "b6e6e81c4a48acc714add7fd25568708024d9840fbf3dba77e1e3e39e42b7e20"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0063_set-parameter-value.json.gz",
+    "sha256": "66a0ce3769085e3bb5aed1ab08e1f6519a76a17e3fb194e94bc2b297e5a4be96"
   },
   {
-    "index": 48,
+    "index": 64,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -862,11 +1183,11 @@
     "rendered_worksheets": [
       "TOtal_CVD"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0048_set-parameter-value.json.gz",
-    "sha256": "d4fa88ec9ff85cee936ff2a1c8490942c11c4346e21c9e872e806601602b2f2e"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0064_set-parameter-value.json.gz",
+    "sha256": "2f867e68b49e577fd4e5d2534294a528c19182456185b5b7834bcc6f77372e83"
   },
   {
-    "index": 49,
+    "index": 65,
     "command": "set-parameter-value",
     "purpose": "restore",
     "form": {
@@ -878,11 +1199,11 @@
     "rendered_worksheets": [
       "TOtal_CVD"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0049_set-parameter-value.json.gz",
-    "sha256": "722e0e1f6d37eaaac90f5cd659c7a37666b3070b5e9ef376c4ae58fa0466de0a"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0065_set-parameter-value.json.gz",
+    "sha256": "fdfc3f6472f90cea86c64bbe41a1cace062f667210290d4169afa6c77f1e4ce9"
   },
   {
-    "index": 50,
+    "index": 66,
     "command": "goto-sheet",
     "purpose": "navigation",
     "form": {
@@ -905,11 +1226,11 @@
       "cure_patients -1",
       "cure_patients -2"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0050_goto-sheet.json.gz",
-    "sha256": "3a4f5971247f3ceb32900d831a5ae1b205d8f7f47cc265cd56340698c9d687cc"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0066_goto-sheet.json.gz",
+    "sha256": "da5fced22585c01e3126daab31c8ccb2cddb4694c04a5c03e967407e1bb2e858"
   },
   {
-    "index": 51,
+    "index": 67,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -931,11 +1252,11 @@
       "cure_patients -1",
       "cure_patients -2"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0051_set-parameter-value.json.gz",
-    "sha256": "f43658c4bcf5639befdb0989f7a6b581ef28dc200fb2f92ef46667c69649c6a3"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0067_set-parameter-value.json.gz",
+    "sha256": "a100c9f4870a0590dcdafc46cc4e98a07c5523cb1e00eb41c80a263f5805b74d"
   },
   {
-    "index": 52,
+    "index": 68,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -953,11 +1274,11 @@
       "cure_patients",
       "cure_patients -1"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0052_set-parameter-value.json.gz",
-    "sha256": "6befd0c735526d2c5112da66f82dcb65aef4de8bfdadd7e8fe10d10c2e8fd4ee"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0068_set-parameter-value.json.gz",
+    "sha256": "e4788edc02896e0829d8b67a604e9747de870e1c0e8f5c47dc6889b5041844e0"
   },
   {
-    "index": 53,
+    "index": 69,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -979,11 +1300,11 @@
       "cure_patients -1",
       "cure_patients -2"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0053_set-parameter-value.json.gz",
-    "sha256": "d19bf07055c69576a5c9be700f92aaeb35d79adf4dce11518ecf1f6eb0702297"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0069_set-parameter-value.json.gz",
+    "sha256": "18070f9d87f294643641c66b5bdf3bb2be8e7a8c6fb959c43880dd110a4384a4"
   },
   {
-    "index": 54,
+    "index": 70,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1005,11 +1326,11 @@
       "cure_patients -1",
       "cure_patients -2"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0054_set-parameter-value.json.gz",
-    "sha256": "7ff638ccefd82cef58b2fc837c0077a9a812eaecef68121e1f09c7c30722caf9"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0070_set-parameter-value.json.gz",
+    "sha256": "c3b5122cbeef859f04e41449f9340d7bb7e54e6020f713fb1c0de105eecfb81f"
   },
   {
-    "index": 55,
+    "index": 71,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1031,11 +1352,11 @@
       "cure_patients -1",
       "cure_patients -2"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0055_set-parameter-value.json.gz",
-    "sha256": "ccb7a17af2e9078f650a9663fd4ee17c935051a5371f40f187c97e7415db6602"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0071_set-parameter-value.json.gz",
+    "sha256": "b4e5d6a258da782a521fed524839420237aa6016a4eff95da51ecf569754c542"
   },
   {
-    "index": 56,
+    "index": 72,
     "command": "set-parameter-value",
     "purpose": "restore",
     "form": {
@@ -1057,11 +1378,11 @@
       "cure_patients -1",
       "cure_patients -2"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0056_set-parameter-value.json.gz",
-    "sha256": "ce5aaaf015b9f672876bbe5d617ccea817d6b83d823a0c8b4cd6441a9164dffc"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0072_set-parameter-value.json.gz",
+    "sha256": "6974fc25fa09c144df1d26e5c04774b3bdf390cb8e335cda1f4bbe43bcdd3a7e"
   },
   {
-    "index": 57,
+    "index": 73,
     "command": "goto-sheet",
     "purpose": "navigation",
     "form": {
@@ -1071,11 +1392,11 @@
     "rendered_worksheets": [
       "deathstotal"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0057_goto-sheet.json.gz",
-    "sha256": "6ca40cd75b71a06004af4d03447ee4adb98c527750e4eee42a7cfdb2ee1b697e"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0073_goto-sheet.json.gz",
+    "sha256": "1bec3522948dcd93eca64c8a0182b351e5faf8b1d7a4e0409e5a46896ad99e8c"
   },
   {
-    "index": 58,
+    "index": 74,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1087,11 +1408,11 @@
     "rendered_worksheets": [
       "deathstotal"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0058_set-parameter-value.json.gz",
-    "sha256": "d5a0461c7b5f7fcab0204e4491e40de4e13f223a97f326c976d5985875e0be59"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0074_set-parameter-value.json.gz",
+    "sha256": "7771772d8b3ca68a24d3078665b7f428161fa00ab732fe2e3f2871c43f9ab7b7"
   },
   {
-    "index": 59,
+    "index": 75,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1103,11 +1424,11 @@
     "rendered_worksheets": [
       "deathstotal"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0059_set-parameter-value.json.gz",
-    "sha256": "f3446948154fea0260587dfb0382919124f2f20d8b26c47b52e579cc461ab5b7"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0075_set-parameter-value.json.gz",
+    "sha256": "c6764b7c01aff54e10d53477fff002d516e57064cf0ec07fdc78a4f2a65a64e3"
   },
   {
-    "index": 60,
+    "index": 76,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1119,11 +1440,11 @@
     "rendered_worksheets": [
       "deathstotal"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0060_set-parameter-value.json.gz",
-    "sha256": "90c4caa91311f0b074de78b313f5afb4a29bbaf199c37f17606609dd15a80133"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0076_set-parameter-value.json.gz",
+    "sha256": "72c580d6aa209c1e119c059deac60d08809763b0163422ba5aca5541f3b45cad"
   },
   {
-    "index": 61,
+    "index": 77,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1135,11 +1456,11 @@
     "rendered_worksheets": [
       "deathstotal"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0061_set-parameter-value.json.gz",
-    "sha256": "fd5c796e72bd8c84f5e267a0d58b72f584e31ce0d69d4a00abe03bc4c914b641"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0077_set-parameter-value.json.gz",
+    "sha256": "97ab1501780e4fb88c2431a070d5403838efd10b1f6901582ac23acbb13f08c4"
   },
   {
-    "index": 62,
+    "index": 78,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1151,11 +1472,11 @@
     "rendered_worksheets": [
       "deathstotal"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0062_set-parameter-value.json.gz",
-    "sha256": "b62c8ce50c3756d78b3b6aaee8444b586b09ddd4ad3386dbe2fd4f9e057fbfdf"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0078_set-parameter-value.json.gz",
+    "sha256": "d415ade40e5089f89069533c4a79f5a2ee3914dc3587491957f67b18d5ca815b"
   },
   {
-    "index": 63,
+    "index": 79,
     "command": "set-parameter-value",
     "purpose": "restore",
     "form": {
@@ -1167,11 +1488,11 @@
     "rendered_worksheets": [
       "deathstotal"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0063_set-parameter-value.json.gz",
-    "sha256": "bee77c8f3e811be6c93fcc7440c3ea000aeee562da871de7bf41506e31d72307"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0079_set-parameter-value.json.gz",
+    "sha256": "d1c27b6c4d379cb18b34ab45fa69ec6e08d0f8ffa152279ad5e9c21e63af40b0"
   },
   {
-    "index": 64,
+    "index": 80,
     "command": "goto-sheet",
     "purpose": "navigation",
     "form": {
@@ -1183,11 +1504,11 @@
       "deaths_years",
       "deathstable"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0064_goto-sheet.json.gz",
-    "sha256": "beb14996ff6cf5f508ddcd719f7e264b8917b1c81acb81f3d7237548f1b30f78"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0080_goto-sheet.json.gz",
+    "sha256": "371017d8fa716ffb0f2db0151d9a34071c49ffc92bfa7d91c69f1ead7871cdf9"
   },
   {
-    "index": 65,
+    "index": 81,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1200,11 +1521,11 @@
       "deathage",
       "deathstable"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0065_set-parameter-value.json.gz",
-    "sha256": "27cb2640b25c4dd4157d2962e0319fe96c231e99194ef6ac31580b03f82114d5"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0081_set-parameter-value.json.gz",
+    "sha256": "cd7e24f75965fd6a08c07ac234ad4505a4885f1bb895375884044680bcbc0409"
   },
   {
-    "index": 66,
+    "index": 82,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1217,11 +1538,11 @@
       "deathage",
       "deathstable"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0066_set-parameter-value.json.gz",
-    "sha256": "bb8a07ad628f50047db104c1189f2a6b4abfb50d82d3b5cbd4b60427666dfd42"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0082_set-parameter-value.json.gz",
+    "sha256": "6a9997d65cd9bf5e4470db258f1ad171a40f0510fb711883c60a048713d1776e"
   },
   {
-    "index": 67,
+    "index": 83,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1234,11 +1555,11 @@
       "deathage",
       "deathstable"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0067_set-parameter-value.json.gz",
-    "sha256": "35f20f220a2edc915e0172fb2cddfb6c2b00ceafa0e9f81c010b0852afaa099c"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0083_set-parameter-value.json.gz",
+    "sha256": "4ac8758271915ca859cdfe9f5e85bf5672253290bc92183701815da73975e8cf"
   },
   {
-    "index": 68,
+    "index": 84,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1251,11 +1572,11 @@
       "deathage",
       "deathstable"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0068_set-parameter-value.json.gz",
-    "sha256": "3ce0888927a434e4339f6cc5b7b162397d79dbf81bbe6f66d7c3a0efdde71bbe"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0084_set-parameter-value.json.gz",
+    "sha256": "576d69ee92de84cfb1ee5bb8251907d69b469348b310cfb4024f921c8e05cd7b"
   },
   {
-    "index": 69,
+    "index": 85,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1268,11 +1589,11 @@
       "deathage",
       "deathstable"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0069_set-parameter-value.json.gz",
-    "sha256": "6321c2b789ec88bb2024195f58f08fc07e3a1de94fda71848125c3dd9d9b8295"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0085_set-parameter-value.json.gz",
+    "sha256": "6e6a7b6f63a4abf33be861e785ecdcba70226a1de18cbdc19806ad372d18d242"
   },
   {
-    "index": 70,
+    "index": 86,
     "command": "set-parameter-value",
     "purpose": "restore",
     "form": {
@@ -1285,11 +1606,11 @@
       "deathage",
       "deathstable"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0070_set-parameter-value.json.gz",
-    "sha256": "a9e2b60b1a7681f9562f6154ae6456d57f85697a1213bffbb90f605bc107e4b6"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0086_set-parameter-value.json.gz",
+    "sha256": "dbe47df3a0e5c1d2725c70b0f345cb2b14b54c22815f80a768a427246ebfd44f"
   },
   {
-    "index": 71,
+    "index": 87,
     "command": "goto-sheet",
     "purpose": "navigation",
     "form": {
@@ -1299,11 +1620,11 @@
     "rendered_worksheets": [
       "Hospit_maintable"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0071_goto-sheet.json.gz",
-    "sha256": "2106a27f07c6a6903c22d424001a4803c9bbf6fac57c59877fd543af58b5cd05"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0087_goto-sheet.json.gz",
+    "sha256": "7fc110f715109b43437110d69c2be3bd27415d2e654e07e78f83cbdd0a8ddeb7"
   },
   {
-    "index": 72,
+    "index": 88,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1315,11 +1636,11 @@
     "rendered_worksheets": [
       "Hospit_maintable"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0072_set-parameter-value.json.gz",
-    "sha256": "1b502a90dfab3b24a2ac1b71d8cd8e6bf1474dad61080edd792b59c990ecd4c6"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0088_set-parameter-value.json.gz",
+    "sha256": "d9b95dcfb1aee0951f76f621e667ba0530f32c7e5810366f1cac50c895135f03"
   },
   {
-    "index": 73,
+    "index": 89,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1331,11 +1652,11 @@
     "rendered_worksheets": [
       "Hospit_maintable"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0073_set-parameter-value.json.gz",
-    "sha256": "d2bb6396114bde0cf9752cfbeff78ee175da3206b5437dd53beb76de6595528c"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0089_set-parameter-value.json.gz",
+    "sha256": "96cb9287d415604fa1578555b054f65ba6a6168585dfe6d31d26cb11a095895b"
   },
   {
-    "index": 74,
+    "index": 90,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1347,11 +1668,11 @@
     "rendered_worksheets": [
       "Hospit_maintable"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0074_set-parameter-value.json.gz",
-    "sha256": "5e3eb24bbcacf1617ccc2b5038707019c70054f1edef78da8a7f5aa027dae2cd"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0090_set-parameter-value.json.gz",
+    "sha256": "42ce02d3155f37af0cbca9acf33c976ead90367dd368907eea787d15c1091253"
   },
   {
-    "index": 75,
+    "index": 91,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1363,11 +1684,11 @@
     "rendered_worksheets": [
       "Hospit_maintable"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0075_set-parameter-value.json.gz",
-    "sha256": "d0e782012ccfe2d278d91e04b057b9e522765126d255f894a5f178011dab4f22"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0091_set-parameter-value.json.gz",
+    "sha256": "1a135fb44f99794519b9d57be5ea0321836fe4efcf74c59c1cc24b8da756bc21"
   },
   {
-    "index": 76,
+    "index": 92,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1379,11 +1700,11 @@
     "rendered_worksheets": [
       "Hospit_maintable"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0076_set-parameter-value.json.gz",
-    "sha256": "918bfd039dacbe83382d50f82d3952aa27a3962058d520cca1abd4a7e187ab70"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0092_set-parameter-value.json.gz",
+    "sha256": "126269493a5d271021f6099c93b9091ac6a1a1dc685291901501e4b03b2a9102"
   },
   {
-    "index": 77,
+    "index": 93,
     "command": "set-parameter-value",
     "purpose": "restore",
     "form": {
@@ -1395,11 +1716,11 @@
     "rendered_worksheets": [
       "Hospit_maintable"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0077_set-parameter-value.json.gz",
-    "sha256": "3e5fe40a85df3176c962f908d61c96cc03bc103a49dfd9cd723a0a3e9510bb46"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0093_set-parameter-value.json.gz",
+    "sha256": "588ff0d71ad605ff01b7af06384dd937d636fb9bc93749fee4019986f60f0e47"
   },
   {
-    "index": 78,
+    "index": 94,
     "command": "goto-sheet",
     "purpose": "navigation",
     "form": {
@@ -1411,11 +1732,11 @@
       "hospit_deathvscure",
       "hospit_map"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0078_goto-sheet.json.gz",
-    "sha256": "0e6359c8bdc8d094fbbeabef04b70e566f5ccfff6fcc5124d40d5c975f99d212"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0094_goto-sheet.json.gz",
+    "sha256": "10fb6d812fc18ba5df363258d32ff6cfdbd612fc2dead17f75c16ca6e253576a"
   },
   {
-    "index": 79,
+    "index": 95,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1428,11 +1749,11 @@
       "hospit_deathvscure",
       "hospit_map"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0079_set-parameter-value.json.gz",
-    "sha256": "e024a4f99112181c7ea0e5a39374d06147becdb99ad7d75ac61dd6cb243755e8"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0095_set-parameter-value.json.gz",
+    "sha256": "56466149f82eda40328d1abe714b6f014772d91f814c0c8ff2eff26659fa884f"
   },
   {
-    "index": 80,
+    "index": 96,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1445,11 +1766,11 @@
       "hospit_deathvscure",
       "hospit_map"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0080_set-parameter-value.json.gz",
-    "sha256": "c4a37c77a773bf2062dc6fd40d61e537c21618576f03f0c8ce40eacc540484f4"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0096_set-parameter-value.json.gz",
+    "sha256": "95b6ed31d8d3b736dcc11c78585fc6c23673745bfee1bfe2775816d2074918ac"
   },
   {
-    "index": 81,
+    "index": 97,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1463,11 +1784,11 @@
       "hospit_deathvscure",
       "hospit_map"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0081_set-parameter-value.json.gz",
-    "sha256": "99d4f184917855610768187316a579858ccef65408c384c2bca2a161b7a4ecba"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0097_set-parameter-value.json.gz",
+    "sha256": "7c0c3d7e15ff003c8733ad9702b9807505dc7c6871d0d0ae132565790b86213f"
   },
   {
-    "index": 82,
+    "index": 98,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1480,11 +1801,11 @@
       "hospit_deathvscure",
       "hospit_map"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0082_set-parameter-value.json.gz",
-    "sha256": "4265839fda38d999d00cab22807f15b24476bc3e47eecb5ea0025e16ddfa186f"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0098_set-parameter-value.json.gz",
+    "sha256": "a8961d23934c41eaa3e787ff4f0774dd2b5d9717edcb8b9c0ee0b1ed02dab216"
   },
   {
-    "index": 83,
+    "index": 99,
     "command": "set-parameter-value",
     "purpose": "parameter",
     "form": {
@@ -1497,11 +1818,11 @@
       "hospit_deathvscure",
       "hospit_map"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0083_set-parameter-value.json.gz",
-    "sha256": "d5ddd2159afbd3fcff7e59eab91bb8beeebec19b76c577ee476a795824fdaf0d"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0099_set-parameter-value.json.gz",
+    "sha256": "fd79b314901b1d8b6b5f2e9b214373a29fcc1ca9bd0e33fdacb1c4c0d2e55a2e"
   },
   {
-    "index": 84,
+    "index": 100,
     "command": "set-parameter-value",
     "purpose": "restore",
     "form": {
@@ -1515,7 +1836,7 @@
       "hospit_deathvscure",
       "hospit_map"
     ],
-    "local_path": "data/raw/tableau/blog-page_991/commands/0084_set-parameter-value.json.gz",
-    "sha256": "1ef41a9a922d4f96febf3eec0366ecb8b090c69e73c7b89d8a8b2d93d68ed8c4"
+    "local_path": "data/raw/tableau/blog-page_991/commands/0100_set-parameter-value.json.gz",
+    "sha256": "c450d33dd3a9bdec00fb29324cc37c1aafbff3cc7d794233592513b73825a3ef"
   }
 ]

@@ -30,6 +30,9 @@
       "parent_state_id": null,
       "worksheet_count": 9,
       "row_count": 243,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025"
+      ],
       "missing_worksheets": []
     },
     {
@@ -39,6 +42,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 7,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025"
+      ],
       "target_worksheet_name": "ՀՀ ընտ",
       "selection": [
         {
@@ -68,6 +74,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025"
+      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
@@ -97,6 +106,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025"
+      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
@@ -126,6 +138,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025"
+      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
@@ -155,6 +170,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025"
+      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
@@ -184,6 +202,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025"
+      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
@@ -213,6 +234,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025"
+      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
@@ -242,6 +266,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025"
+      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
@@ -271,6 +298,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025"
+      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
@@ -300,6 +330,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025"
+      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
@@ -329,6 +362,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 8,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025"
+      ],
       "target_worksheet_name": "սնւցւմը ",
       "selection": [
         {
@@ -358,6 +394,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 7,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025"
+      ],
       "target_worksheet_name": "ՀՀ սնուցում",
       "selection": [
         {
@@ -387,6 +426,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 7,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025"
+      ],
       "target_worksheet_name": "ՀՀ սնուցում",
       "selection": [
         {
@@ -426,6 +468,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/000_hh_iravicjhak.json",
       "sha256": "289d00885b0bb4bb712713a5ba1cfe24ae424767e6c78c48c8e2904bf03a3b72",
+      "title": "Թերաճության կարգավիճակը ըստ մարզերի",
       "filters": [],
       "parameters": []
     },
@@ -449,6 +492,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/001_marzes.json",
       "sha256": "feacf93a3ff7f8cd4c7874ba28f4de81d6ebd266f6f693c12a5c118738c629f6",
+      "title": "Թերաճության կարգավիճակը ըստ մարզերի",
       "filters": [],
       "parameters": []
     },
@@ -470,6 +514,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/002_marzes_arancq.json",
       "sha256": "637c06bce88db6483a65b5d09b80f3f3d2aeaac3795daa1d62dd7359b2e5ddc4",
+      "title": "Թերաճություն եւ թերքաշությունը համեմություն ըստ մարզերի",
       "filters": [],
       "parameters": []
     },
@@ -493,6 +538,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/003_sn_gr.json",
       "sha256": "44c92aa738b9006ecc162af962db61205dcf3912f55754def8a4d5cf3875ef6c",
+      "title": "Երեխաների սնուցման կարգավիճակը ըստ տարիքի(ամիսներով), ՀՀ",
       "filters": [],
       "parameters": []
     },
@@ -515,6 +561,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/004_ՀՀ_ընտ.json",
       "sha256": "369f02cb399c817ebb547e9beec15ee7da2ca10d581a95bb690a50e4846ecbf6",
+      "title": "",
       "filters": [
         {
           "column": "ա/ի",
@@ -560,6 +607,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/005_ՀՀ_սնուցում.json",
       "sha256": "de2fda840205667d536006d9eaab068f1e150c05a1ce5d41e1948facbe493948",
+      "title": "",
       "filters": [
         {
           "column": "սեռ",
@@ -605,6 +653,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/006_հասակ_տոկոս_2.json",
       "sha256": "c62bde41baefeaa0bf15fd4b883afba81e05b73945977066f99b6b8ee6bb5b77",
+      "title": "Թերաճության ցուցանիշը (%)վաղ տարիքի երեխաների մոտ, ՀՀ",
       "filters": [],
       "parameters": []
     },
@@ -625,6 +674,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/007_սնւցւմը.json",
       "sha256": "af3bfdef72e1d7441fe29c7e6ef51ea26d65cd9e808111e9553140d56aef31d7",
+      "title": "0-2 տարեկան երեխաների սնուցման կարգավիճակը մարզերում",
       "filters": [
         {
           "column": "Մարզ",
@@ -678,6 +728,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/initial/worksheets/008_քաշ_տոկոս.json",
       "sha256": "45ef74510605ddeb1e81c9c287f2b3f29290081b95b9a2e75fb6e5d766c6317f",
+      "title": "Թերսնուցման ցուցանիշը (% ) վաղ տարիքի երեխաների մոտ, ՀՀ",
       "filters": [],
       "parameters": []
     },
@@ -700,6 +751,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_04_000/worksheets/004_ՀՀ_ընտ.json",
       "sha256": "c76448c469dd2688e0d0eaf0f44bb786ba272ae2e2b2721db74a69b2085fbb93",
+      "title": "",
       "filters": [
         {
           "column": "ա/ի",
@@ -743,6 +795,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_000/worksheets/007_սնւցւմը.json",
       "sha256": "c25340d43c218028ccf30190b8dfa2afedf0bb9b311f709b5a2baa63d0cd6705",
+      "title": "0-2 տարեկան երեխաների սնուցման կարգավիճակը մարզերում",
       "filters": [
         {
           "column": "Մարզ",
@@ -795,6 +848,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_001/worksheets/007_սնւցւմը.json",
       "sha256": "0797059b66ccfba9164dcf6b46beb95b5992c97e06c4447852f6289b85d9279c",
+      "title": "0-2 տարեկան երեխաների սնուցման կարգավիճակը մարզերում",
       "filters": [
         {
           "column": "Մարզ",
@@ -847,6 +901,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_002/worksheets/007_սնւցւմը.json",
       "sha256": "49449d16f6a099a792b6df9b5b09e6933bc53d621a67864a1680575b27b3c81f",
+      "title": "0-2 տարեկան երեխաների սնուցման կարգավիճակը մարզերում",
       "filters": [
         {
           "column": "Մարզ",
@@ -899,6 +954,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_003/worksheets/007_սնւցւմը.json",
       "sha256": "49e8797243aae17d5bb19d72626d57d87c2c0c92ed52066a8d98efb08b9c56d8",
+      "title": "0-2 տարեկան երեխաների սնուցման կարգավիճակը մարզերում",
       "filters": [
         {
           "column": "Մարզ",
@@ -951,6 +1007,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_004/worksheets/007_սնւցւմը.json",
       "sha256": "2bca6cdf63f9e754a05458e6102944b6dc6b37cb80ae9a47f5dced9895cd8c8b",
+      "title": "0-2 տարեկան երեխաների սնուցման կարգավիճակը մարզերում",
       "filters": [
         {
           "column": "Մարզ",
@@ -1003,6 +1060,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_005/worksheets/007_սնւցւմը.json",
       "sha256": "4cb90304ecaf729113b64e747ead0e984ebf99d4eb02a44994acb85eb464d6a4",
+      "title": "0-2 տարեկան երեխաների սնուցման կարգավիճակը մարզերում",
       "filters": [
         {
           "column": "Մարզ",
@@ -1055,6 +1113,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_006/worksheets/007_սնւցւմը.json",
       "sha256": "54e97bbdd7bf12f4072ff09c5d82f234ee07ab0cae3c80c1e9d26f30e249391e",
+      "title": "0-2 տարեկան երեխաների սնուցման կարգավիճակը մարզերում",
       "filters": [
         {
           "column": "Մարզ",
@@ -1107,6 +1166,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_007/worksheets/007_սնւցւմը.json",
       "sha256": "5d472d2274dcdee7fd0d63158d4320c8274819783f761c3c1305dfe67edde7f3",
+      "title": "0-2 տարեկան երեխաների սնուցման կարգավիճակը մարզերում",
       "filters": [
         {
           "column": "Մարզ",
@@ -1159,6 +1219,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_008/worksheets/007_սնւցւմը.json",
       "sha256": "b55b615cec7dc0db5f575d1258d8feb11477a7fb68fcec15ad0b63071f0fd45a",
+      "title": "0-2 տարեկան երեխաների սնուցման կարգավիճակը մարզերում",
       "filters": [
         {
           "column": "Մարզ",
@@ -1211,6 +1272,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_07_009/worksheets/007_սնւցւմը.json",
       "sha256": "a93fca557b64b0bc252bfb2042b5a61cb73bb93c79b816e64d117d154b8729e0",
+      "title": "0-2 տարեկան երեխաների սնուցման կարգավիճակը մարզերում",
       "filters": [
         {
           "column": "Մարզ",
@@ -1265,6 +1327,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_05_00_000/worksheets/005_ՀՀ_սնուցում.json",
       "sha256": "9f83ea4a977e3b7d6eef57934e67549cf86cd9bc26cdc787d12794e715c22978",
+      "title": "",
       "filters": [
         {
           "column": "սեռ",
@@ -1310,6 +1373,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_28/states/filter_initial_05_00_001/worksheets/005_ՀՀ_սնուցում.json",
       "sha256": "31a79c0790b9140e6985d213c79d06427bea76efb012131cacf7e3a697416881",
+      "title": "",
       "filters": [
         {
           "column": "սեռ",

@@ -30,6 +30,9 @@
       "parent_state_id": null,
       "worksheet_count": 4,
       "row_count": 81,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n\n"
+      ],
       "missing_worksheets": []
     },
     {
@@ -39,6 +42,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 3,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n\n"
+      ],
       "target_worksheet_name": "տար",
       "selection": [
         {
@@ -68,6 +74,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 3,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n\n"
+      ],
       "target_worksheet_name": "տար",
       "selection": [
         {
@@ -110,6 +119,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_18/states/initial/worksheets/000_Ըստ_մարզերի.json",
       "sha256": "8db057a75ebe4a5085e3af3b2228037a8e669a826e785713697f56ab21837bd1",
+      "title": "Վնասվածքներ, թունավորումներ և արտաքին պատճառների ներգործության որոշ այլ հետևանքներ  մարզերում, \nInjuries, poisoning and some other consequences of exposure to external causes in the regions, 2025․",
       "filters": [],
       "parameters": []
     },
@@ -133,6 +143,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_18/states/initial/worksheets/001_Մահեր.json",
       "sha256": "6d6c7bdd4f68ac2505a50b467a1688afd83640345aa21bbe7b7cd8fc0fab819a",
+      "title": "Վնասվածքներ, թունավորումներ և արտաքին պատճառների ներգործության որոշ այլ հետևանքով մահերը ըստ տարիների,\nInjuries, poisoning and some other deaths due to external causes by year, 2010-2025",
       "filters": [],
       "parameters": []
     },
@@ -155,6 +166,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_18/states/initial/worksheets/002_Վնասվ.json",
       "sha256": "673e93feba53cdd952b256f0e2ba299e76e032e19e82f45017fee748123555f4",
+      "title": "Արտահիվանդանոցային կազմակերպություններում գրանցված վնասվածքների և թունավորումների թիվը,\nThe number of injuries and poisonings registered in outpatient facilities, 2010-2025\n",
       "filters": [],
       "parameters": []
     },
@@ -179,6 +191,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_18/states/initial/worksheets/003_տար.json",
       "sha256": "1757377712b70ef74555f8333455cc230946049b84e33adfb3c3d701bccbf4fe",
+      "title": "Արտահիվանդանոցային կազմակերպություններում գրանցված վնասվածքների եվ թունավորումների թիվը(1000 բն․ հաշվարկով), \nThe number of injuries and poisonings registered in outpatient facilities (per 1000 residents), 2025",
       "filters": [
         {
           "column": "Ընդ․",
@@ -227,6 +240,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_18/states/filter_initial_03_00_000/worksheets/003_տար.json",
       "sha256": "fb292a0ebf2de685f951822408d5b13de9cfc2e20aabece87a70fdf02bf612b6",
+      "title": "Արտահիվանդանոցային կազմակերպություններում գրանցված վնասվածքների եվ թունավորումների թիվը(1000 բն․ հաշվարկով), \nThe number of injuries and poisonings registered in outpatient facilities (per 1000 residents), 2025",
       "filters": [
         {
           "column": "Ընդ․",
@@ -274,6 +288,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_18/states/filter_initial_03_00_001/worksheets/003_տար.json",
       "sha256": "871f3a4d4d3afaeb2c228ec7cfd6d20d84a3f61e5069b6187ee4d078cad26369",
+      "title": "Արտահիվանդանոցային կազմակերպություններում գրանցված վնասվածքների եվ թունավորումների թիվը(1000 բն․ հաշվարկով), \nThe number of injuries and poisonings registered in outpatient facilities (per 1000 residents), 2025",
       "filters": [
         {
           "column": "Ընդ․",

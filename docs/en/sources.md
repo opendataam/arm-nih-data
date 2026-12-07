@@ -22,19 +22,20 @@ The authoritative entry point is the Armenian National Institute of Health's [He
 | `blog-page_28` | Nutritional status, ages 0–2 | Regional, sex and month-of-age indicators, including stunting and underweight |
 | `0-2` | Blood tests, ages 0–2 | Haemoglobin testing and anemia categories nationally and by region |
 
-`period_year` is absent where a dashboard does not expose an explicit year. The age-in-months fields in the child nutrition workbooks are not interpreted as calendar years.
+`period_year` is absent where neither the marks, a quick filter, the worksheet title, a dashboard text nor the page title states one year. The age-in-months fields in the child nutrition workbooks are not interpreted as calendar years.
 
 ## Collection method
 
 1. `catalog` saves the NIH page, Blogger pages feed and each linked Blogger page. It extracts the Tableau embed and records source URLs and checksums.
 2. `fetch` starts a Tableau Public guest session using the current `startSession` protocol and saves configuration plus the chunked bootstrap response. The collector sends the VizQL commands itself and does not depend on a scraping library.
-3. Every visible dashboard tab is opened. Initial and navigation states are stored separately, each with all worksheets of its dashboard.
+3. Every visible dashboard tab is opened. Initial and navigation states are stored separately, each with all worksheets of its dashboard. The title of every worksheet and the texts of the dashboard are stored with each state: a title can change with a filter or parameter.
 4. For every partially selected quick filter, the collector visits every published value. Multiple partial filters on one worksheet are visited as their Cartesian combinations, so pairs such as region × neoplasm are not reduced to the last selected value. A filter state stores the worksheet that owns the filter and every other worksheet that the selection re-rendered with different data; a filter shared by several worksheets is collected once. The server's own filter definition must confirm the requested selection, otherwise the combination is skipped and listed in `discovery.json`.
-5. For every dashboard list parameter — the year selector of the new Oncology and CVD workbooks — every other value is collected as a `parameter_value` state with all worksheets that changed.
-6. After each filter or parameter loop the default selection is restored and compared with the default state; collection stops if they differ, so one selection never leaks into the next state.
-7. Worksheets are decoded pane by pane. A Tableau worksheet consists of panes, each with its own marks and columns; values are aligned only inside a pane, and panes are stacked as rows rather than joined by position.
-8. Every server response — bootstrap, navigation, filter, parameter and restore commands — is kept in order in `commands.json` and `commands/*.json.gz`. `make replay` decodes them again without network access and compares every state and worksheet checksum.
-9. Each source is published atomically only after all its commands succeed. Worksheet JSON files have row, column, pane and cell counts and SHA-256 in `data/catalog/tableau.json`.
+5. For every quick filter that shows all values — an include filter with every value selected or an exclude filter with nothing excluded — each value is collected alone, one filter at a time, with every other control in its default state. An exclude filter shows one value when every other value is excluded.
+6. For every dashboard list parameter — the year selector of the new Oncology and CVD workbooks — every other value is collected as a `parameter_value` state with all worksheets that changed.
+7. After each filter or parameter loop the default selection is restored and compared with the default state; collection stops if they differ, so one selection never leaks into the next state.
+8. Worksheets are decoded pane by pane. A Tableau worksheet consists of panes, each with its own marks and columns; values are aligned only inside a pane, and panes are stacked as rows rather than joined by position.
+9. Every server response — bootstrap, navigation, filter, parameter and restore commands — is kept in order in `commands.json` and `commands/*.json.gz`. `make replay` decodes them again without network access and compares every state and worksheet checksum; `make redecode` writes the decoded states again from them after a decoder change.
+10. Each source is published atomically only after all its commands succeed. Worksheet JSON files have row, column, pane and cell counts and SHA-256 in `data/catalog/tableau.json`.
 
 The new Oncology and CVD workbooks open on navigation screens with no worksheets. This is a valid empty initial state, not a failed extraction; the analytical tabs are present as `navigation` states.
 

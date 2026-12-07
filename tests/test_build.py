@@ -5,7 +5,17 @@ import duckdb
 from fake_tableau import REGIONS, collect, source_record, workspace
 
 from arm_nih_data import config, translations
-from arm_nih_data.build import build, number_format, observation_number, region_id, row_year, state_year
+from arm_nih_data.build import (
+    build,
+    inherited_year,
+    number_format,
+    observation_number,
+    period_year,
+    region_id,
+    row_year,
+    state_year,
+    stated_year,
+)
 from arm_nih_data.utils import read_json, sha256_file, write_json
 
 
@@ -62,6 +72,15 @@ class ContextTest(unittest.TestCase):
         self.assertEqual(row_year("Year", "Year", 20245, None, None), None)
         self.assertEqual(row_year("Year", "Year", "2020-2024", None, 2023), 2023)
 
+    def test_column_named_by_a_year_dates_its_value(self):
+        self.assertEqual(row_year("2010թ", "2010թ", 224.0, None, None), 2010)
+        self.assertEqual(row_year("2025", "2025", 1236.0, None, None), 2025)
+        self.assertEqual(row_year("sum:2024թ․", "SUM(2024թ․)", None, None, 2020), 2024)
+        # A name that only contains a year, or a range of years, states no year of the value.
+        self.assertEqual(row_year("Plan 2025", "Plan 2025", 5, None, None), None)
+        self.assertEqual(row_year("2020-2025", "2020-2025", 5, None, 2023), 2023)
+        self.assertEqual(row_year("20255", "20255", 5, None, None), None)
+
     def test_region_is_recognized_from_exact_labels(self):
         self.assertEqual(region_id("Երևան"), "yerevan")
         self.assertEqual(region_id(None, "Լոռի / Lori"), "lori")
@@ -74,6 +93,30 @@ class ContextTest(unittest.TestCase):
         self.assertIsNone(state_year({"extraction_method": "parameter_value", "selection": selection}))
         self.assertIsNone(state_year({"extraction_method": "filter_value", "selection": [{"value": REGIONS[0]}]}))
         self.assertIsNone(state_year({"extraction_method": "initial"}))
+
+    def test_title_states_a_year_only_when_it_names_exactly_one(self):
+        self.assertEqual(stated_year("Մահերը ԱՇՀՀ–ից մարզերում\nDeaths from CSD in regions, 2025\n\n"), 2025)
+        self.assertEqual(stated_year("Բուժման տեսակները 2023թ․"), 2023)
+        self.assertEqual(stated_year("Թերապևտների թիվը մարզերում.2025"), 2025)
+        self.assertEqual(stated_year("Հիվանդացություն, 2025\nIncidence, 2025"), 2025)
+        for title in ("Deaths from CSD, 2010-2025", "Ըստ տարիների, 2010-2024\nBy year, 2010-2025", "per 100000 residents",
+                      "Sheet 20251", "", None):
+            self.assertIsNone(stated_year(title), title)
+
+    def test_dashboard_text_gives_a_year_only_as_a_period_within_one_year(self):
+        self.assertEqual(period_year(["տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025"]), 2025)
+        self.assertEqual(period_year(["Notes", "Period: 1.1.2024 – 30.6.2024"]), 2024)
+        # The year of publication, a range of years and a period over two years are not the year of the data.
+        for texts in (["Երևան 2026թ․"], ["2020-2025թթ․"], ["01/07/2024-30/06/2025"],
+                      ["01/01/2024-01/09/2024", "01/01/2025-01/09/2025"], [], None):
+            self.assertIsNone(period_year(texts), texts)
+
+    def test_most_specific_statement_gives_the_year(self):
+        self.assertEqual(inherited_year(2021, 2025, 2024, 2022), (2021, "filter"))
+        self.assertEqual(inherited_year(None, 2025, 2024, 2022), (2025, "worksheet_title"))
+        self.assertEqual(inherited_year(None, None, 2024, 2022), (2024, "dashboard_text"))
+        self.assertEqual(inherited_year(None, None, None, 2022), (2022, "source_title"))
+        self.assertEqual(inherited_year(None, None, None, None), (None, None))
 
 
 class BuildTest(unittest.TestCase):
@@ -146,6 +189,59 @@ class BuildTest(unittest.TestCase):
                 SELECT DISTINCT json_extract_string(parameter_json, '$[0].value') FROM v_parameter_observation ORDER BY 1"""),
                              [("2023",), ("2024",)])
             self.assertEqual(self.query("SELECT count(*) FROM v_default_observation WHERE state_id LIKE 'parameter%'"), [(0,)])
+
+    def test_year_comes_from_the_most_specific_published_statement(self):
+        with workspace():
+            collect()
+            build()
+            self.assertEqual(self.query("""
+                SELECT worksheet_name, extraction_method, period_year, period_year_basis, count(*) FROM v_observation
+                GROUP BY ALL ORDER BY 1, 2, 3"""), [
+                ("by sex", "filter_value", None, None, 4), ("by sex", "initial", None, None, 4),
+                ("map", "navigation", 2024, "dashboard_text", 12),
+                ("share", "filter_value", 2025, "worksheet_title", 4), ("share", "initial", 2025, "worksheet_title", 2),
+                ("total", "initial", 2025, "worksheet_title", 1),
+                ("total", "parameter_value", 2023, "worksheet_title", 1), ("total", "parameter_value", 2024, "worksheet_title", 1),
+                ("trend", "filter_value", 2024, "mark", 4), ("trend", "filter_value", 2025, "mark", 4),
+                ("trend", "initial", 2024, "mark", 2), ("trend", "initial", 2025, "mark", 2),
+                ("trend", "parameter_value", 2022, "mark", 2), ("trend", "parameter_value", 2023, "mark", 4),
+                ("trend", "parameter_value", 2024, "mark", 2)])
+            self.assertEqual(self.query("SELECT DISTINCT title_text, title_year FROM meta_worksheet_snapshot ORDER BY 1 NULLS FIRST"), [
+                (None, None), ("Cases by sex", None), ("Cases, 2010-2025", None), ("Share of cases by region, 2025", 2025),
+                ("Total, 2023", 2023), ("Total, 2024", 2024), ("Total, 2025", 2025)])
+            self.assertEqual(self.query("SELECT DISTINCT dashboard_texts_json, text_year FROM meta_state ORDER BY 1"), [
+                ('["Demo dashboard", "Source: demo data"]', None), ('["Period: 01/01/2024-01/09/2024"]', 2024)])
+            self.assertEqual(self.query("SELECT DISTINCT worksheet_title FROM v_observation WHERE worksheet_name = 'share'"),
+                             [("Share of cases by region, 2025",)])
+            evidence = ("41 observations with a year: 20 from a year field of the mark, 0 from a year filter, 9 from the worksheet title, "
+                        "12 from a dashboard text and 0 from the page title; 8 without a year; "
+                        "0 worksheet snapshots whose title states another year than their marks or filter")
+            self.assertEqual(self.query("SELECT status, details FROM qc_summary WHERE check_name = 'year_evidence'"), [("PASS", evidence)])
+
+    def test_page_title_dates_what_nothing_more_specific_dates(self):
+        with workspace():
+            write_json(config.CATALOG_DIR / "sources.json", [{**source_record("page"), "title_hy": "Ցուցանիշներ (2022թ․)"}])
+            collect()
+            build()
+            self.assertEqual(self.query("SELECT title_year FROM meta_source"), [(2022,)])
+            self.assertEqual(self.query("""
+                SELECT DISTINCT worksheet_name, period_year, period_year_basis FROM v_observation
+                WHERE worksheet_name IN ('by sex', 'map', 'share') ORDER BY 1"""),
+                             [("by sex", 2022, "source_title"), ("map", 2024, "dashboard_text"), ("share", 2025, "worksheet_title")])
+
+    def test_title_that_contradicts_the_marks_is_reported_and_not_used(self):
+        with workspace():
+            collect()
+            manifests = read_json(config.CATALOG_DIR / "tableau.json")
+            for record in manifests[0]["worksheets"]:
+                if (record["state_id"], record["worksheet_name"]) == ("initial", "trend"):
+                    record["title"] = "Cases, 2020"
+            write_json(config.CATALOG_DIR / "tableau.json", manifests)
+            build()
+            self.assertEqual(self.query("SELECT state_id, title_year, first_year, last_year FROM qc_title_year_conflict"),
+                             [("initial", 2020, 2024, 2025)])
+            self.assertEqual(self.query("SELECT status FROM qc_summary WHERE check_name = 'year_evidence'"), [("WARN",)])
+            self.assertEqual(self.query("SELECT DISTINCT period_year_basis FROM v_observation WHERE worksheet_name = 'trend'"), [("mark",)])
 
     def test_text_numbers_follow_the_convention_of_the_source(self):
         with workspace():
@@ -238,6 +334,16 @@ class BuildTest(unittest.TestCase):
             collect()
             write_json(config.CATALOG_DIR / "sources.json", [source_record("page"), source_record("new")])
             with self.assertRaisesRegex(RuntimeError, "does not match the source catalogue"):
+                build()
+
+    def test_collection_decoded_without_titles_is_refused(self):
+        with workspace():
+            collect()
+            manifests = read_json(config.CATALOG_DIR / "tableau.json")
+            for record in manifests[0]["worksheets"]:
+                del record["title"]
+            write_json(config.CATALOG_DIR / "tableau.json", manifests)
+            with self.assertRaisesRegex(RuntimeError, "run redecode"):
                 build()
 
     def test_snapshot_of_an_older_format_is_refused(self):

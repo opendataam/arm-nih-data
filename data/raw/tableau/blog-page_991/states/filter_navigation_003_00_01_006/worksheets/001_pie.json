@@ -1,0 +1,17 @@
+{"format":2,"worksheet":"pie","columns":["Calculation1-alias","Սեռը-alias","SUM(Պացիենտ)-alias","AGG(MAX(1))-value","AGG(MAX(1))-alias","YEAR(Տարեթիվ)-value","YEAR(Տարեթիվ)-alias","SUM(Պացիենտ)-[federated.083dxr80authxk13danut07wkm9k].[pcto:sum:Պացիենտ:qk]-alias"],"column_fields":[[0,"alias"],[1,"alias"],[2,"alias"],[3,"value"],[3,"alias"],[4,"value"],[4,"alias"],[5,"alias"]],"fields":[{"key":"Calculation1","caption":"Calculation1","fn":"[federated.083dxr80authxk13danut07wkm9k].[none:Calculation_0953552967925760:nk]","role":"dimension","data_type":"cstring"},{"key":"Սեռը","caption":"Սեռը","fn":"[federated.083dxr80authxk13danut07wkm9k].[none:Սեռը:nk]","role":"dimension","data_type":"cstring"},{"key":"SUM(Պացիենտ)","caption":"SUM(Պացիենտ)","fn":"[federated.083dxr80authxk13danut07wkm9k].[sum:Պացիենտ:qk]","role":"measure","data_type":"integer"},{"key":"AGG(MAX(1))","caption":"AGG(MAX(1))","fn":"[federated.083dxr80authxk13danut07wkm9k].[usr:Calculation_1595681682364780545:qk]","role":"measure","data_type":"integer"},{"key":"YEAR(Տարեթիվ)","caption":"YEAR(Տարեթիվ)","fn":"[federated.083dxr80authxk13danut07wkm9k].[yr:Տարեթիվ:ok]","role":"dimension","data_type":"integer"},{"key":"SUM(Պացիենտ)-[federated.083dxr80authxk13danut07wkm9k].[pcto:sum:Պացիենտ:qk]","caption":"SUM(Պացիենտ)","fn":"[federated.083dxr80authxk13danut07wkm9k].[pcto:sum:Պացիենտ:qk]","role":"measure","data_type":"real"}],"panes":[{"rows":10,"columns":[0,1,2,3,4,5,6,7],"x_fields":["[federated.083dxr80authxk13danut07wkm9k].[yr:Տարեթիվ:ok]"],"y_fields":["[federated.083dxr80authxk13danut07wkm9k].[usr:Calculation_1595681682364780545:qk]"]},{"rows":5,"columns":[2,3,4,5,6],"x_fields":["[federated.083dxr80authxk13danut07wkm9k].[yr:Տարեթիվ:ok]"],"y_fields":["[federated.083dxr80authxk13danut07wkm9k].[usr:Calculation_1595681682364780545:qk]"]}],"row_pane":[0,0,0,0,0,0,0,0,0,0,1,1,1,1,1],"data":[
+["♂","արական",556,1,1,2021,"2021",0.5045372050816697],
+["♀","իգական",546,1,1,2021,"2021",0.49546279491833034],
+["♂","արական",576,1,1,2022,"2022",0.5165919282511211],
+["♀","իգական",539,1,1,2022,"2022",0.4834080717488789],
+["♂","արական",615,1,1,2023,"2023",0.4760061919504644],
+["♀","իգական",677,1,1,2023,"2023",0.5239938080495357],
+["♂","արական",599,1,1,2024,"2024",0.48306451612903234],
+["♀","իգական",641,1,1,2024,"2024",0.5169354838709678],
+["♂","արական",795,1,1,2025,"2025",0.4698581560283688],
+["♀","իգական",897,1,1,2025,"2025",0.5301418439716312],
+[null,null,1102,1,1,2021,"2021",null],
+[null,null,1115,1,1,2022,"2022",null],
+[null,null,1292,1,1,2023,"2023",null],
+[null,null,1240,1,1,2024,"2024",null],
+[null,null,1692,1,1,2025,"2025",null]
+]}

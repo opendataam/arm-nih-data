@@ -30,6 +30,10 @@
       "parent_state_id": null,
       "worksheet_count": 6,
       "row_count": 134,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025",
+        "* 9 ամսականում կատարվում է արյան մեջ հեմոգլոբինի մակարդակի պարտադիր չափում"
+      ],
       "missing_worksheets": []
     },
     {
@@ -39,6 +43,10 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 4,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025",
+        "* 9 ամսականում կատարվում է արյան մեջ հեմոգլոբինի մակարդակի պարտադիր չափում"
+      ],
       "target_worksheet_name": "սակ մարզեր",
       "selection": [
         {
@@ -68,6 +76,10 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 4,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025",
+        "* 9 ամսականում կատարվում է արյան մեջ հեմոգլոբինի մակարդակի պարտադիր չափում"
+      ],
       "target_worksheet_name": "սակ մարզեր",
       "selection": [
         {
@@ -97,6 +109,10 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 4,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025",
+        "* 9 ամսականում կատարվում է արյան մեջ հեմոգլոբինի մակարդակի պարտադիր չափում"
+      ],
       "target_worksheet_name": "սակ մարզեր",
       "selection": [
         {
@@ -126,6 +142,10 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 4,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025",
+        "* 9 ամսականում կատարվում է արյան մեջ հեմոգլոբինի մակարդակի պարտադիր չափում"
+      ],
       "target_worksheet_name": "սակ մարզեր",
       "selection": [
         {
@@ -155,6 +175,10 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 4,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025",
+        "* 9 ամսականում կատարվում է արյան մեջ հեմոգլոբինի մակարդակի պարտադիր չափում"
+      ],
       "target_worksheet_name": "սակ մարզեր",
       "selection": [
         {
@@ -184,6 +208,10 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 4,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025",
+        "* 9 ամսականում կատարվում է արյան մեջ հեմոգլոբինի մակարդակի պարտադիր չափում"
+      ],
       "target_worksheet_name": "սակ մարզեր",
       "selection": [
         {
@@ -213,6 +241,10 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 4,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025",
+        "* 9 ամսականում կատարվում է արյան մեջ հեմոգլոբինի մակարդակի պարտադիր չափում"
+      ],
       "target_worksheet_name": "սակ մարզեր",
       "selection": [
         {
@@ -242,6 +274,10 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 4,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025",
+        "* 9 ամսականում կատարվում է արյան մեջ հեմոգլոբինի մակարդակի պարտադիր չափում"
+      ],
       "target_worksheet_name": "սակ մարզեր",
       "selection": [
         {
@@ -271,6 +307,10 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 4,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025",
+        "* 9 ամսականում կատարվում է արյան մեջ հեմոգլոբինի մակարդակի պարտադիր չափում"
+      ],
       "target_worksheet_name": "սակ մարզեր",
       "selection": [
         {
@@ -300,6 +340,10 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 4,
+      "dashboard_texts": [
+        "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025",
+        "* 9 ամսականում կատարվում է արյան մեջ հեմոգլոբինի մակարդակի պարտադիր չափում"
+      ],
       "target_worksheet_name": "սակ մարզեր",
       "selection": [
         {
@@ -342,6 +386,7 @@
       ],
       "local_path": "data/raw/tableau/0-2/states/initial/worksheets/000_hem_gr.json",
       "sha256": "d54346e4a53570d6938181bcf38fd9fefe0e192177799feea222a3347c4bb0e1",
+      "title": "Արյան հետազոտություն ըստ տարիքի (ամսիների)",
       "filters": [],
       "parameters": []
     },
@@ -361,6 +406,7 @@
       ],
       "local_path": "data/raw/tableau/0-2/states/initial/worksheets/001_hh_anemia.json",
       "sha256": "8bc96db231cc989335c15df641c74d584a9b062955327020c2fc2b43eb8345d8",
+      "title": "Սուր անեմիայի բաշխվածությունը, 0-2 տարեկան երեխաների շրջանում ըստ մարզերի",
       "filters": [],
       "parameters": []
     },
@@ -380,6 +426,7 @@
       ],
       "local_path": "data/raw/tableau/0-2/states/initial/worksheets/002_անեմիա_տոկոս_2.json",
       "sha256": "f64338d70d424309116d5b8825a4959d2d1ab1ccd96673703b438497d6b6635d",
+      "title": "Սակավարյունության ցուցանիշը(%) 0-2 տարեկան երեխաների շրջանում ըստ հեմոգլոբինի մակարդակի, ՀՀ",
       "filters": [],
       "parameters": []
     },
@@ -402,6 +449,7 @@
       ],
       "local_path": "data/raw/tableau/0-2/states/initial/worksheets/003_անեմիա_քարտեզ.json",
       "sha256": "2b8882ceea299f85b6def30d6841e36cd9c09f85fa8bda4907b2e10b754d3cf1",
+      "title": "Սուր անեմիան  0-2 տարեկան երեխաների շրջանում ըստ մարզերի",
       "filters": [],
       "parameters": []
     },
@@ -425,6 +473,7 @@
       ],
       "local_path": "data/raw/tableau/0-2/states/initial/worksheets/004_սակ_ՀՀ.json",
       "sha256": "ca45f5486390cc92aad8f2020b2f2e83e77d9331c2e6d9229a00f3061e7a30c7",
+      "title": "Սակավարյունության մակարդակը 0-2 տարեկան երեխաների շրջանում, ՀՀ",
       "filters": [],
       "parameters": []
     },
@@ -445,6 +494,7 @@
       ],
       "local_path": "data/raw/tableau/0-2/states/initial/worksheets/005_սակ_մարզեր.json",
       "sha256": "e1d45410e4af0d4b6760398082e471e63d91d3b7139880a1c46c6457467b4ddb",
+      "title": "Սակավարյունության տարածվածությունը 0-2 տարեկան երեխաների շրջանում ըստ մարզերի",
       "filters": [
         {
           "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
@@ -497,6 +547,7 @@
       ],
       "local_path": "data/raw/tableau/0-2/states/filter_initial_05_000/worksheets/005_սակ_մարզեր.json",
       "sha256": "5b95fff8181e32f9d8d38d71f7872c0663297dbd8e16304fa0ea3ddb276a9359",
+      "title": "Սակավարյունության տարածվածությունը 0-2 տարեկան երեխաների շրջանում ըստ մարզերի",
       "filters": [
         {
           "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
@@ -549,6 +600,7 @@
       ],
       "local_path": "data/raw/tableau/0-2/states/filter_initial_05_001/worksheets/005_սակ_մարզեր.json",
       "sha256": "ce3d6f8d0da3bfd507e2957f0e981a0aeeaf6f3beb77f041ddccab92c8b88517",
+      "title": "Սակավարյունության տարածվածությունը 0-2 տարեկան երեխաների շրջանում ըստ մարզերի",
       "filters": [
         {
           "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
@@ -601,6 +653,7 @@
       ],
       "local_path": "data/raw/tableau/0-2/states/filter_initial_05_002/worksheets/005_սակ_մարզեր.json",
       "sha256": "35e79937e42a0c1a256cfd322f15ea0e9baed4f9971d7af86b7c61a783ddf5ba",
+      "title": "Սակավարյունության տարածվածությունը 0-2 տարեկան երեխաների շրջանում ըստ մարզերի",
       "filters": [
         {
           "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
@@ -653,6 +706,7 @@
       ],
       "local_path": "data/raw/tableau/0-2/states/filter_initial_05_003/worksheets/005_սակ_մարզեր.json",
       "sha256": "5ba42f28fa3650cb73cab5253dfcc641cefad497595aa27967b7c701e2f9dd87",
+      "title": "Սակավարյունության տարածվածությունը 0-2 տարեկան երեխաների շրջանում ըստ մարզերի",
       "filters": [
         {
           "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
@@ -705,6 +759,7 @@
       ],
       "local_path": "data/raw/tableau/0-2/states/filter_initial_05_005/worksheets/005_սակ_մարզեր.json",
       "sha256": "92e8277af15d928ea53ee233d3538438f7177a1418a37ea6f8f00df70676376e",
+      "title": "Սակավարյունության տարածվածությունը 0-2 տարեկան երեխաների շրջանում ըստ մարզերի",
       "filters": [
         {
           "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
@@ -757,6 +812,7 @@
       ],
       "local_path": "data/raw/tableau/0-2/states/filter_initial_05_006/worksheets/005_սակ_մարզեր.json",
       "sha256": "a7549a89953714c545546984cf3e6d85c4162d0207a2eafcf40a31b304c3aa4b",
+      "title": "Սակավարյունության տարածվածությունը 0-2 տարեկան երեխաների շրջանում ըստ մարզերի",
       "filters": [
         {
           "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
@@ -809,6 +865,7 @@
       ],
       "local_path": "data/raw/tableau/0-2/states/filter_initial_05_007/worksheets/005_սակ_մարզեր.json",
       "sha256": "695bae6305c297c3ce828a8d193e2d36229b3c0e9eb228cc0251484c0397e640",
+      "title": "Սակավարյունության տարածվածությունը 0-2 տարեկան երեխաների շրջանում ըստ մարզերի",
       "filters": [
         {
           "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
@@ -861,6 +918,7 @@
       ],
       "local_path": "data/raw/tableau/0-2/states/filter_initial_05_008/worksheets/005_սակ_մարզեր.json",
       "sha256": "59cedccdd35080e766508654688d42e3ea9e1de1577b99bf6efef330f42bfc6e",
+      "title": "Սակավարյունության տարածվածությունը 0-2 տարեկան երեխաների շրջանում ըստ մարզերի",
       "filters": [
         {
           "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
@@ -913,6 +971,7 @@
       ],
       "local_path": "data/raw/tableau/0-2/states/filter_initial_05_009/worksheets/005_սակ_մարզեր.json",
       "sha256": "e10a9448052287468e2d3e46933c605d3424858411f9b7ed90eac78396ea1923",
+      "title": "Սակավարյունության տարածվածությունը 0-2 տարեկան երեխաների շրջանում ըստ մարզերի",
       "filters": [
         {
           "column": "Մարզ (Սակավարյունություն Մարզեր 2)",
@@ -965,6 +1024,7 @@
       ],
       "local_path": "data/raw/tableau/0-2/states/filter_initial_05_010/worksheets/005_սակ_մարզեր.json",
       "sha256": "6bbe86fabac37e05e120191d84ff3762bcfb56c83f5bb4b99824d41a9b89c358",
+      "title": "Սակավարյունության տարածվածությունը 0-2 տարեկան երեխաների շրջանում ըստ մարզերի",
       "filters": [
         {
           "column": "Մարզ (Սակավարյունություն Մարզեր 2)",

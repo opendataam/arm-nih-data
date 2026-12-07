@@ -16,7 +16,7 @@ The module is pure: it performs no network or file access.
 
 from itertools import product
 
-from .decode import filter_identity, is_complete, is_expandable, selects_all
+from .decode import filter_identity, is_complete, is_expandable, selects_all, shown_values
 
 ERROR = "ERROR"
 WARN = "WARN"
@@ -111,7 +111,7 @@ def collection_report(manifest: dict, discovery: dict, commands: list[dict]) -> 
             if record is None:
                 issue("selection_applied", ERROR, "filter state does not hold the worksheet that owns the filter", state_id, target)
             else:
-                reported = {item["global_field_name"]: item["selection"] for item in record["filters"]}
+                reported = {item["global_field_name"]: shown_values(item) for item in record["filters"]}
                 for name, value in selected.items():
                     if reported.get(name) != [value]:
                         issue("selection_applied", ERROR, f"filter {name} reports {reported.get(name)!r}, the state selects {value!r}",

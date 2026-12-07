@@ -5,6 +5,16 @@
   "parent_state_id": "navigation_008",
   "worksheet_count": 1,
   "row_count": 96,
+  "dashboard_texts": [
+    "Հիվանդություն",
+    "ՀՄԴ 10",
+    "Ընդամենը",
+    " Մասնաբաժին",
+    "Դուրսգրումներ",
+    "Մահեր",
+    "▲ մարզ",
+    "▼ մարզ"
+  ],
   "selection": [
     {
       "column": "Ընտրել տարին",
@@ -18,11 +28,11 @@
   ],
   "commands": [
     {
-      "index": 74,
+      "index": 90,
       "command": "set-parameter-value",
-      "local_path": "data/raw/tableau/blog-page_991/commands/0074_set-parameter-value.json.gz",
-      "sha256": "5e3eb24bbcacf1617ccc2b5038707019c70054f1edef78da8a7f5aa027dae2cd"
+      "local_path": "data/raw/tableau/blog-page_991/commands/0090_set-parameter-value.json.gz",
+      "sha256": "42ce02d3155f37af0cbca9acf33c976ead90367dd368907eea787d15c1091253"
     }
   ],
-  "command_index": 74
+  "command_index": 90
 }

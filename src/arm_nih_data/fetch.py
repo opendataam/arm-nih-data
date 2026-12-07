@@ -2,12 +2,13 @@
 
 For each visible dashboard tab the collector stores the default state, one state per value of every partially
 selected quick filter (with within-worksheet combinations), one state per value of every quick filter that
-publishes all values selected (one filter at a time, every other control in its default state) and one state per
-value of every list parameter. A filter or parameter state keeps every worksheet that the command re-rendered with
+shows all values (one filter at a time, every other control in its default state; an exclude filter shows one
+value when every other value is excluded) and one state per value of every list parameter. A filter or parameter state keeps every worksheet that the command re-rendered with
 different data, not only the worksheet that owns the control.
 
 Every server response is written to an ordered command log. The decoded worksheets are a pure function of the
-bootstrap response and that log, so `replay` can rebuild and verify them without network access.
+bootstrap response and that log, so `replay` can rebuild and verify them without network access, and `redecode`
+can write them again after a decoder change.
 """
 
 import copy
@@ -27,8 +28,9 @@ from .decode import (
     filter_identity,
     is_complete,
     is_expandable,
-    selects_all,
     serialize_table,
+    shown_values,
+    shows_all,
     table_signature,
 )
 from .http import Client
@@ -150,6 +152,25 @@ class Collector:
             "filterUpdateType": "filter-replace",
         }, purpose)
 
+    def show_only(self, worksheet: str, definition: dict, value: str, purpose: str) -> dict | None:
+        """Make one quick filter show a single value; None when the value is absent from the current domain.
+
+        An include filter selects the value. An exclude filter excludes every other value: selecting the value
+        itself would remove it and keep the others.
+        """
+        current = self.current_filter(worksheet, definition)
+        if current is None or value not in current["values"]:
+            return None
+        if not current["exclude"]:
+            return self.set_filter(worksheet, definition, [value], purpose)
+        return self.send("categorical-filter-by-index", {
+            "visualIdPresModel": json.dumps({"worksheet": worksheet, "dashboard": self.viz.dashboard}, ensure_ascii=False),
+            "globalFieldName": definition["global_field_name"],
+            "membershipTarget": "filter",
+            "filterIndices": json.dumps([index for index, item in enumerate(current["values"]) if item != value]),
+            "filterUpdateType": "filter-replace",
+        }, purpose)
+
     def select_all(self, worksheet: str, definition: dict, purpose: str) -> dict | None:
         """Return one quick filter to "all"; None when the worksheet no longer lists the filter."""
         if self.current_filter(worksheet, definition) is None:
@@ -167,9 +188,13 @@ class Collector:
         current = self.current_filter(worksheet, definition)
         return None if current is None else list(current["selection"])
 
-    def selects_all(self, worksheet: str, definition: dict) -> bool:
+    def shown(self, worksheet: str, definition: dict) -> list[str] | None:
         current = self.current_filter(worksheet, definition)
-        return current is not None and selects_all(current)
+        return None if current is None else shown_values(current)
+
+    def shows_all(self, worksheet: str, definition: dict) -> bool:
+        current = self.current_filter(worksheet, definition)
+        return current is not None and shows_all(current)
 
     # States
 
@@ -195,6 +220,7 @@ class Collector:
                 "columns": table["columns"],
                 "local_path": self.path(path),
                 "sha256": sha256_file(path),
+                "title": self.viz.titles.get(name, ""),
                 "filters": copy.deepcopy(self.viz.filters.get(name, [])),
                 "parameters": [],
             })
@@ -205,6 +231,7 @@ class Collector:
             "parent_state_id": parent_state_id,
             "worksheet_count": len(records),
             "row_count": sum(record["row_count"] for record in records),
+            "dashboard_texts": self.viz.dashboard_texts(),
             **extra,
         }
         self.states.append(state)
@@ -304,9 +331,9 @@ class Collector:
 
     def expand_complete_filters(self, parent: str, order: dict[str, int], baseline: dict[str, str],
                                 definitions: dict[str, list[dict]]) -> None:
-        """Collect every value of each quick filter that publishes all values selected.
+        """Collect every value of each quick filter that shows all values.
 
-        The values are selected one at a time and one filter at a time: combinations of such filters would multiply
+        The values are shown one at a time and one filter at a time: combinations of such filters would multiply
         to tens of thousands of states. Every other filter and parameter keeps its default state.
         """
         collected = set()
@@ -321,12 +348,12 @@ class Collector:
                     state_id = f"filter_{parent}_{worksheet_index:02d}_{position:02d}_{value_index:03d}"
                     selection = [{"column": item["column"], "caption": item["caption"], "global_field_name": item["global_field_name"],
                                   "value": value}]
-                    entry = self.set_filter(worksheet, item, [value], "filter")
+                    entry = self.show_only(worksheet, item, value, "filter")
                     reason = None
                     if entry is None:
                         reason = f"value {value!r} is absent from the current domain of {item['column']!r}"
-                    elif self.selection(worksheet, item) != [value]:
-                        reason = f"server selection {self.selection(worksheet, item)} differs from the requested value"
+                    elif self.shown(worksheet, item) != [value]:
+                        reason = f"server selection {self.shown(worksheet, item)} differs from the requested value"
                     if reason is not None:
                         log.warning("%s / %s / %s: skipped %r: %s", self.source_id, self.viz.dashboard, worksheet, value, reason)
                         self.skipped.append({"state_id": state_id, "dashboard_name": self.viz.dashboard, "worksheet_name": worksheet,
@@ -338,11 +365,11 @@ class Collector:
                                     commands=[command_reference(entry)], command_index=entry["index"])
                     emitted += 1
                 # The domain itself is not compared: once a worksheet is filtered the server can list an additional empty
-                # member. The filter has to select everything again and the data have to equal the default state.
-                if not self.selects_all(worksheet, item):
+                # member. The filter has to show everything again and the data have to equal the default state.
+                if not self.shows_all(worksheet, item):
                     entry = (self.select_all(worksheet, item, "restore") if item["all"]
                              else self.set_filter(worksheet, item, list(item["selection"]), "restore"))
-                    if entry is None or not self.selects_all(worksheet, item):
+                    if entry is None or not self.shows_all(worksheet, item):
                         raise CollectionError(f"{self.source_id} / {self.viz.dashboard}: cannot restore filter {item['column']!r} "
                                               f"of {worksheet} to all values")
                 self.require_baseline(baseline, f"filter {item['column']!r} of {worksheet}")
@@ -516,25 +543,33 @@ def download_all(source_ids: list[str] | None = None) -> None:
              sum(manifests[source["source_id"]]["row_count"] for source in selected))
 
 
-def replay_view(source: dict) -> dict:
-    """Decode a stored source again from its raw responses and compare every state and worksheet checksum."""
+def replayed(source: dict, output_dir: Path) -> Collector:
+    """Run the collector over the stored responses of a source; the command log has to be reproduced exactly."""
     source_dir = config.TABLEAU_DIR / source["source_id"]
-    stored = read_json(source_dir / "manifest.json")
-    output_dir = config.TABLEAU_DIR / f"{source['source_id']}.replay"
     shutil.rmtree(output_dir, ignore_errors=True)
     output_dir.mkdir(parents=True)
+    for name in ("initial.html", "config.json", "bootstrap.txt"):
+        shutil.copy2(source_dir / name, output_dir / name)
+    transport = ReplayTransport(source_dir)
+    collector = Collector(source, output_dir, transport)
+    collector.collect((source_dir / "bootstrap.txt").read_text(encoding="utf-8"))
+    if transport.position != len(transport.entries):
+        raise CollectionError(f"{source['source_id']}: replay used {transport.position} of {len(transport.entries)} commands")
+    if collector.commands != read_json(source_dir / "commands.json"):
+        raise CollectionError(f"{source['source_id']}: replayed command log differs from the stored one")
+    return collector
+
+
+def replay_view(source: dict) -> dict:
+    """Decode a stored source again from its raw responses and compare every state and worksheet checksum."""
+    stored = read_json(config.TABLEAU_DIR / source["source_id"] / "manifest.json")
+    output_dir = config.TABLEAU_DIR / f"{source['source_id']}.replay"
     try:
-        shutil.copy2(source_dir / "config.json", output_dir / "config.json")
-        transport = ReplayTransport(source_dir)
-        collector = Collector(source, output_dir, transport)
-        collector.collect((source_dir / "bootstrap.txt").read_text(encoding="utf-8"))
-        if transport.position != len(transport.entries):
-            raise CollectionError(f"{source['source_id']}: replay used {transport.position} of {len(transport.entries)} commands")
+        collector = replayed(source, output_dir)
         for key, value in (("states", collector.states), ("worksheets", collector.worksheets)):
             if value != stored[key]:
-                raise CollectionError(f"{source['source_id']}: replayed {key} differ from the stored manifest")
-        if collector.commands != read_json(source_dir / "commands.json"):
-            raise CollectionError(f"{source['source_id']}: replayed command log differs from the stored one")
+                raise CollectionError(f"{source['source_id']}: replayed {key} differ from the stored manifest; "
+                                      "after a decoder change run redecode")
     finally:
         shutil.rmtree(output_dir, ignore_errors=True)
     return stored
@@ -545,4 +580,38 @@ def replay_all(source_ids: list[str] | None = None) -> None:
     for index, source in enumerate(selected, 1):
         manifest = replay_view(source)
         log.info("[%d/%d] %s: %d states and %d worksheet snapshots reproduced from %d raw responses", index, len(selected),
+                 source["source_id"], manifest["state_count"], manifest["worksheet_count"], manifest["command_count"] + 1)
+
+
+def redecode_view(source: dict) -> dict:
+    """Write the decoded states and the manifest of a stored source again from its raw responses.
+
+    This applies a decoder change without collecting the source again: the page, the configuration, the bootstrap
+    and every command response are kept byte for byte, and so are the collection time and the response headers.
+    """
+    final_dir = config.TABLEAU_DIR / source["source_id"]
+    stored = read_json(final_dir / "manifest.json")
+    output_dir = config.TABLEAU_DIR / f"{source['source_id']}.replay"
+    try:
+        collector = replayed(source, output_dir)
+        manifest = collector.manifest(source, stored["response_headers"], stored["fetched_at"])
+        write_json(output_dir / "manifest.json", manifest)
+        previous_dir = config.TABLEAU_DIR / f"{source['source_id']}.previous"
+        shutil.rmtree(previous_dir, ignore_errors=True)
+        final_dir.rename(previous_dir)
+        output_dir.rename(final_dir)
+        shutil.rmtree(previous_dir, ignore_errors=True)
+    finally:
+        shutil.rmtree(output_dir, ignore_errors=True)
+    return manifest
+
+
+def redecode_all(source_ids: list[str] | None = None) -> None:
+    sources, selected = select_sources(source_ids)
+    manifests = {record["source_id"]: record for record in read_json(config.CATALOG_DIR / "tableau.json", [])}
+    for index, source in enumerate(selected, 1):
+        manifest = redecode_view(source)
+        manifests[source["source_id"]] = manifest
+        write_collection(manifests, sources)
+        log.info("[%d/%d] %s: %d states and %d worksheet snapshots decoded again from %d raw responses", index, len(selected),
                  source["source_id"], manifest["state_count"], manifest["worksheet_count"], manifest["command_count"] + 1)

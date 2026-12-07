@@ -5,6 +5,14 @@
   "parent_state_id": "navigation_006",
   "worksheet_count": 1,
   "row_count": 376,
+  "dashboard_texts": [
+    "Հիվանդություն",
+    "ՀՄԴ 10",
+    "Ընդամենը",
+    "Մասնաբաժին",
+    "Սեռ",
+    "▲ տարիքային խումբ"
+  ],
   "selection": [
     {
       "column": "Ընտրել տարին",
@@ -18,11 +26,11 @@
   ],
   "commands": [
     {
-      "index": 59,
+      "index": 75,
       "command": "set-parameter-value",
-      "local_path": "data/raw/tableau/blog-page_991/commands/0059_set-parameter-value.json.gz",
-      "sha256": "f3446948154fea0260587dfb0382919124f2f20d8b26c47b52e579cc461ab5b7"
+      "local_path": "data/raw/tableau/blog-page_991/commands/0075_set-parameter-value.json.gz",
+      "sha256": "c6764b7c01aff54e10d53477fff002d516e57064cf0ec07fdc78a4f2a65a64e3"
     }
   ],
-  "command_index": 59
+  "command_index": 75
 }

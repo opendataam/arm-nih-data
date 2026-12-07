@@ -3,7 +3,7 @@ PY ?= $(if $(wildcard $(VENV)/bin/python),$(VENV)/bin/python,python3)
 UV := $(shell command -v uv 2>/dev/null)
 RUN = PYTHONPATH=src $(PY) -m arm_nih_data
 
-.PHONY: help install all catalog fetch replay build translate docs notebook lab snapshot decompress qc lint test clean
+.PHONY: help install all catalog fetch replay redecode build translate docs notebook lab snapshot decompress qc lint test clean
 
 help:
 	@echo "make install   create $(VENV) and install the package"
@@ -11,6 +11,7 @@ help:
 	@echo "make catalog   collect NIH and Blogger source manifests"
 	@echo "make fetch     download every catalogued Tableau view"
 	@echo "make replay    decode the stored raw Tableau responses again and compare checksums; no network access"
+	@echo "make redecode  write the decoded states and manifests again from the stored raw responses; no network access"
 	@echo "make build     rebuild data/arm_nih_data.duckdb from local snapshots"
 	@echo "make translate update the persistent hy/en/ru translation memory"
 	@echo "make docs      generate inventories and the data dictionary"
@@ -40,6 +41,9 @@ fetch:
 
 replay:
 	$(RUN) replay
+
+redecode:
+	$(RUN) redecode
 
 build:
 	$(RUN) build

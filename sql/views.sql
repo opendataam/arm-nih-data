@@ -3,10 +3,10 @@ SELECT o.source_id, o.state_id, s.extraction_method, s.selection_json AS filter_
        w.workbook_id, w.tableau_name AS workbook_name,
        src.title_hy AS source_title_hy, src.title_en AS source_title_en, src.title_ru AS source_title_ru,
        s.dashboard_hy, s.dashboard_en, s.dashboard_ru,
-       o.worksheet_index, ws.worksheet_id, ws.worksheet_name,
+       o.worksheet_index, ws.worksheet_id, ws.worksheet_name, snap.title_text AS worksheet_title,
        o.row_num, o.pane_index, o.field_key, f.field_caption, f.field_role,
        f.label_hy AS field_label_hy, f.label_en AS field_label_en, f.label_ru AS field_label_ru,
-       o.period_year, o.region_id, r.name_hy AS region_hy, r.name_en AS region_en, r.name_ru AS region_ru,
+       o.period_year, o.period_year_basis, o.region_id, r.name_hy AS region_hy, r.name_en AS region_en, r.name_ru AS region_ru,
        o.value_kind, o.value_number, o.value_text, o.value_bool, o.alias_text, o.text_raw,
        o.label_hy, t.en AS label_en, t.ru AS label_ru,
        snap.local_path AS snapshot_file, src.tableau_url, src.blog_url
@@ -21,6 +21,8 @@ LEFT JOIN dim_region r USING (region_id)
 LEFT JOIN translation t ON t.hy = o.label_hy;
 COMMENT ON VIEW v_observation IS 'All collected field observations with trilingual labels, year, region, exact filter or parameter state and source lineage.';
 COMMENT ON COLUMN v_observation.filter_json IS 'Selection that defines the state: quick-filter values of a filter_value state or the parameter value of a parameter_value state.';
+COMMENT ON COLUMN v_observation.worksheet_title IS 'Title of the worksheet in this state as published; it often names the indicator, the unit and the year. Not translated.';
+COMMENT ON COLUMN v_observation.period_year_basis IS 'mark | filter | worksheet_title | dashboard_text | source_title: where period_year comes from, see observation.period_year_basis.';
 COMMENT ON COLUMN v_observation.parameter_json IS 'Dashboard parameters that the worksheet depends on and their value in this snapshot, including the published default.';
 
 CREATE VIEW v_default_observation AS
@@ -72,6 +74,16 @@ SELECT w.workbook_id, w.tableau_name, w.last_published_at,
         WHERE s.workbook_id = w.workbook_id) AS observations
 FROM meta_workbook w;
 COMMENT ON VIEW v_workbook_inventory IS 'Logical workbook coverage after shared-link resolution and consolidation of pages sharing a workbook.';
+
+CREATE VIEW qc_title_year_conflict AS
+SELECT snap.source_id, snap.state_id, snap.worksheet_index, snap.title_text, snap.title_year,
+       min(o.period_year) AS first_year, max(o.period_year) AS last_year
+FROM meta_worksheet_snapshot snap
+JOIN observation o USING (source_id, state_id, worksheet_index)
+WHERE snap.title_year IS NOT NULL AND o.period_year_basis IN ('mark', 'filter')
+GROUP BY ALL
+HAVING min(o.period_year) <> snap.title_year OR max(o.period_year) <> snap.title_year;
+COMMENT ON VIEW qc_title_year_conflict IS 'Worksheet snapshots whose title states one year while their marks or the year filter of their state give another; the year of the mark or filter is kept.';
 
 CREATE VIEW qc_summary AS
 SELECT 'source_pages' AS check_name,
@@ -148,6 +160,19 @@ UNION ALL
 SELECT 'year_domain', CASE WHEN count(*) = 0 THEN 'PASS' ELSE 'ERROR' END,
        count(*)::VARCHAR || ' derived years outside 2000-2100'
 FROM observation WHERE period_year < 2000 OR period_year > 2100
+UNION ALL
+SELECT 'year_evidence',
+       CASE WHEN count(*) FILTER (WHERE (period_year IS NULL) <> (period_year_basis IS NULL)) > 0 THEN 'ERROR'
+            WHEN (SELECT count(*) FROM qc_title_year_conflict) > 0 THEN 'WARN' ELSE 'PASS' END,
+       count(period_year)::VARCHAR || ' observations with a year: ' ||
+       count(*) FILTER (WHERE period_year_basis = 'mark')::VARCHAR || ' from a year field of the mark, ' ||
+       count(*) FILTER (WHERE period_year_basis = 'filter')::VARCHAR || ' from a year filter, ' ||
+       count(*) FILTER (WHERE period_year_basis = 'worksheet_title')::VARCHAR || ' from the worksheet title, ' ||
+       count(*) FILTER (WHERE period_year_basis = 'dashboard_text')::VARCHAR || ' from a dashboard text and ' ||
+       count(*) FILTER (WHERE period_year_basis = 'source_title')::VARCHAR || ' from the page title; ' ||
+       count(*) FILTER (WHERE period_year IS NULL)::VARCHAR || ' without a year; ' ||
+       (SELECT count(*) FROM qc_title_year_conflict)::VARCHAR || ' worksheet snapshots whose title states another year than their marks or filter'
+FROM observation
 UNION ALL
 SELECT 'observation_values', 'PASS',
        count(*)::VARCHAR || ' observations, including ' || count(o.value_number)::VARCHAR || ' numeric values'

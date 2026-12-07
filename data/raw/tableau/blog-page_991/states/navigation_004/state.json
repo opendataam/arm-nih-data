@@ -5,13 +5,21 @@
   "parent_state_id": null,
   "worksheet_count": 1,
   "row_count": 56,
+  "dashboard_texts": [
+    "Հիվանդություն",
+    "ՀՄԴ 10",
+    "Ընդամենը",
+    "Մասնաբաժին",
+    "▲ մարզ",
+    "▼ մարզ"
+  ],
   "missing_worksheets": [],
   "commands": [
     {
-      "index": 43,
+      "index": 59,
       "command": "goto-sheet",
-      "local_path": "data/raw/tableau/blog-page_991/commands/0043_goto-sheet.json.gz",
-      "sha256": "f773135bd695333d428f125be814c9d806e2b9f92a31aab16c1f594b2d783131"
+      "local_path": "data/raw/tableau/blog-page_991/commands/0059_goto-sheet.json.gz",
+      "sha256": "90e75a349f0c1891656b58335219821022b678177acfec73aa1949ef4a6c8df3"
     }
   ]
 }

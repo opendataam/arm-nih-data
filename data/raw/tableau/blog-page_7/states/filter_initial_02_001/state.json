@@ -5,6 +5,9 @@
   "parent_state_id": "initial",
   "worksheet_count": 1,
   "row_count": 22,
+  "dashboard_texts": [
+    "բ․ա․-բացարձակ արժեք\nհ․ա․-հարաբերական արժեք"
+  ],
   "target_worksheet_name": "մարզեր (2)",
   "selection": [
     {

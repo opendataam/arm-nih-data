@@ -30,6 +30,7 @@
       "parent_state_id": null,
       "worksheet_count": 6,
       "row_count": 495,
+      "dashboard_texts": [],
       "missing_worksheets": []
     },
     {
@@ -39,6 +40,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 11,
+      "dashboard_texts": [],
       "target_worksheet_name": "mah map",
       "selection": [
         {
@@ -68,6 +70,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 11,
+      "dashboard_texts": [],
       "target_worksheet_name": "mah map",
       "selection": [
         {
@@ -97,6 +100,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 11,
+      "dashboard_texts": [],
       "target_worksheet_name": "mah map",
       "selection": [
         {
@@ -126,6 +130,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 22,
+      "dashboard_texts": [],
       "target_worksheet_name": "sex mortlity",
       "selection": [
         {
@@ -155,6 +160,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 22,
+      "dashboard_texts": [],
       "target_worksheet_name": "sex mortlity",
       "selection": [
         {
@@ -184,6 +190,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 22,
+      "dashboard_texts": [],
       "target_worksheet_name": "sex mortlity",
       "selection": [
         {
@@ -213,6 +220,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 32,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -242,6 +250,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 32,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -271,6 +280,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 32,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -300,6 +310,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 32,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -329,6 +340,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 32,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -358,6 +370,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 32,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -387,6 +400,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 32,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -416,6 +430,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 14,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -445,6 +460,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 14,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -474,6 +490,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 14,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -503,6 +520,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 14,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -532,6 +550,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 14,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -561,6 +580,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 14,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -590,6 +610,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 14,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -619,6 +640,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 14,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -648,6 +670,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 14,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -677,6 +700,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 14,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -706,6 +730,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 14,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -735,6 +760,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 14,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -764,6 +790,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 14,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -793,6 +820,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 14,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -822,6 +850,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 14,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -851,6 +880,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 14,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 1",
       "selection": [
         {
@@ -880,6 +910,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 7,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 2",
       "selection": [
         {
@@ -909,6 +940,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 7,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 2",
       "selection": [
         {
@@ -938,6 +970,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 7,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 2",
       "selection": [
         {
@@ -967,6 +1000,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 7,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 2",
       "selection": [
         {
@@ -996,6 +1030,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 7,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 2",
       "selection": [
         {
@@ -1025,6 +1060,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 7,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 2",
       "selection": [
         {
@@ -1054,6 +1090,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 7,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 2",
       "selection": [
         {
@@ -1083,6 +1120,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 7,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 2",
       "selection": [
         {
@@ -1112,6 +1150,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 7,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 2",
       "selection": [
         {
@@ -1141,6 +1180,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 7,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 2",
       "selection": [
         {
@@ -1170,6 +1210,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 7,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 2",
       "selection": [
         {
@@ -1199,6 +1240,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 64,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 3",
       "selection": [
         {
@@ -1228,6 +1270,7 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 64,
+      "dashboard_texts": [],
       "target_worksheet_name": "Sheet 3",
       "selection": [
         {
@@ -1275,6 +1318,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/initial/worksheets/000_Sheet_1.json",
       "sha256": "a554dfd993ba1b80c6bd2bac77fa1e6a5cb685d1bfbb4207988f66dd9394f3c2",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -1385,6 +1429,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/initial/worksheets/001_Sheet_2.json",
       "sha256": "fac45619d748b086e865d76f20fe9d8817679d28a4a950bc450547816e3a3e46",
+      "title": "ԱՇՀՀ տարածվածությունը (ընդամենը) և հիվանդացությունը(կյանքում առաջին անգամ ախտորոշված) ըստ մարզերի (հ․ա․)\nPrevalence (total) and incidence (diagnosed for the first time in life) of  CSD by regions (r.v.), 2025\n\n\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -1453,6 +1498,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/initial/worksheets/002_Sheet_3.json",
       "sha256": "6d03f374fbc1acd96f076c08585700ed92f9885030a83da2ea5ebc20851fab30",
+      "title": "Մահացությունը  ԱՇՀՀ–ից \nDeaths from CSD, 2010-2025",
       "filters": [
         {
           "column": "ընդամենը",
@@ -1501,6 +1547,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/initial/worksheets/003_Sheet_4.json",
       "sha256": "fb85f470aa130ebc33b56262a13202929d3c596ce4e59325722f502422802d37",
+      "title": "Մահերը ԱՇՀՀ–ից (%)\nDeaths from CSD(%), 2025\n\n",
       "filters": [],
       "parameters": []
     },
@@ -1525,6 +1572,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/initial/worksheets/004_mah_map.json",
       "sha256": "efb09b38c19cc700c84f4e3d092204c25edf84c267f7fdb4c97bf0776d505771",
+      "title": "Մահերը ԱՇՀՀ–ից մարզերում\nDeaths from CSD in regions, 2025\n\n",
       "filters": [
         {
           "column": "Պատճառներ",
@@ -1574,6 +1622,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/initial/worksheets/005_sex_mortlity.json",
       "sha256": "f7d87c8baa20252104049bf5643387a60c5853261de85a4490f4b6aa159308ae",
+      "title": "Մահերը ԱՇՀՀ–ից մարզերում\nDeaths from CSD in regions, 2025\n\n",
       "filters": [
         {
           "column": "Պատճառներ",
@@ -1623,6 +1672,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_04_001/worksheets/004_mah_map.json",
       "sha256": "6731da0a3182782b57be61ae3d72347a6d462ad8249f381701326f3d6a7d9e62",
+      "title": "Մահերը ԱՇՀՀ–ից մարզերում\nDeaths from CSD in regions, 2025\n\n",
       "filters": [
         {
           "column": "Պատճառներ",
@@ -1672,6 +1722,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_04_002/worksheets/004_mah_map.json",
       "sha256": "d313fa8bb058974c25740e97fbd01289c14326da1d2c7c18c2fa7eae709fe4db",
+      "title": "Մահերը ԱՇՀՀ–ից մարզերում\nDeaths from CSD in regions, 2025\n\n",
       "filters": [
         {
           "column": "Պատճառներ",
@@ -1721,6 +1772,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_04_003/worksheets/004_mah_map.json",
       "sha256": "fd2cebccbfd9785dd1e1785a5f2074bcff5e978b20805382951927db19aba4ac",
+      "title": "Մահերը ԱՇՀՀ–ից մարզերում\nDeaths from CSD in regions, 2025\n\n",
       "filters": [
         {
           "column": "Պատճառներ",
@@ -1770,6 +1822,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_05_000/worksheets/005_sex_mortlity.json",
       "sha256": "e19f9a975dcb0cf8a24c663a674dba7f65a5d5072b8f90ea497c4243aab13c80",
+      "title": "Մահերը ԱՇՀՀ–ից մարզերում\nDeaths from CSD in regions, 2025\n\n",
       "filters": [
         {
           "column": "Պատճառներ",
@@ -1819,6 +1872,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_05_001/worksheets/005_sex_mortlity.json",
       "sha256": "52538f6b399c95c865c515ee4bcaf9538bc632124a9f3d6c7b3be4f64a6fdd68",
+      "title": "Մահերը ԱՇՀՀ–ից մարզերում\nDeaths from CSD in regions, 2025\n\n",
       "filters": [
         {
           "column": "Պատճառներ",
@@ -1868,6 +1922,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_05_002/worksheets/005_sex_mortlity.json",
       "sha256": "cb662f0ad985cf2c760b77b0ea5ccaee3c5b795986ec47b990921e0dfb1678e2",
+      "title": "Մահերը ԱՇՀՀ–ից մարզերում\nDeaths from CSD in regions, 2025\n\n",
       "filters": [
         {
           "column": "Պատճառներ",
@@ -1919,6 +1974,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_00_000/worksheets/000_Sheet_1.json",
       "sha256": "98acdbc1be5c308b352d341329fc232a8e2493ad28389abfd57261c4c3050763",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -2026,6 +2082,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_00_001/worksheets/000_Sheet_1.json",
       "sha256": "6d21d69ce275befa1a9c52e9ee41047cf83788650f7af3fa0753c51df02a7e2e",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -2133,6 +2190,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_00_002/worksheets/000_Sheet_1.json",
       "sha256": "04b3d2600360f425d5e0c3e62e26ae4cde3774d98e73f78671a094aed52c36f7",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -2240,6 +2298,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_00_003/worksheets/000_Sheet_1.json",
       "sha256": "65136276f321ea83f4e8aaa732ca4c61f642bea994979c065f63c0dba64424a2",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -2347,6 +2406,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_00_004/worksheets/000_Sheet_1.json",
       "sha256": "4d842fecc67614931d7300c2154e660c28f2acc8dd5b6d1df1d90f9a7127e7cc",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -2454,6 +2514,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_00_005/worksheets/000_Sheet_1.json",
       "sha256": "637172597e542949517f424a30f88a0fc66b15f4862bb2c937d8b6e821015453",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -2561,6 +2622,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_00_006/worksheets/000_Sheet_1.json",
       "sha256": "2b9ca9f1c73120eaddb693a60dc4ce128b0088b11427d81f2976ebefd300487f",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -2668,6 +2730,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_01_000/worksheets/000_Sheet_1.json",
       "sha256": "16d46cb7925338f72699fe52612858f5f352ba162c8ebd3fb929cb9048c91376",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -2765,6 +2828,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_01_001/worksheets/000_Sheet_1.json",
       "sha256": "6915680c79eb8fed1baf0da4447a22f612bb6417ef373ed3cb01da358ade0c00",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -2862,6 +2926,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_01_002/worksheets/000_Sheet_1.json",
       "sha256": "c5a9b43a67fdaddef7b4a0c04636ea73f28c26b7e83689469e7f7f7c6da586f9",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -2959,6 +3024,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_01_003/worksheets/000_Sheet_1.json",
       "sha256": "b20f392ffe89fe6ebfb6e1413d195f10cf3ba0cd66aa7c32f48319ff5662cd11",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -3056,6 +3122,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_01_004/worksheets/000_Sheet_1.json",
       "sha256": "ba973e13a9c6e09ce0200d27e6ef6bc75ee57fb049647b11d48098ea6635a86f",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -3153,6 +3220,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_01_005/worksheets/000_Sheet_1.json",
       "sha256": "f832f8e4f9d95563bf9708647a9ecca5eab980fd9ccc70669b1e6234c1284546",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -3250,6 +3318,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_01_006/worksheets/000_Sheet_1.json",
       "sha256": "2ba9bdff9ffc4328e038d0c01e7fe1ad2ec7daeb62e9d0ac61ebc3e277fadf80",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -3347,6 +3416,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_01_007/worksheets/000_Sheet_1.json",
       "sha256": "0df155a1f7c5c1a8098b0fcfbe03bb8ddff5a7f641169dbb655463de8b38b3ed",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -3444,6 +3514,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_01_008/worksheets/000_Sheet_1.json",
       "sha256": "2e3fd3907ba9f0796ffc782ba7cf471903bce229a1f404fdffb168e953ab32c6",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -3541,6 +3612,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_01_009/worksheets/000_Sheet_1.json",
       "sha256": "ee8bb627f9b1521641d21d299892c9f5ff4a73aa9ea0b91bf9ffca381ce39116",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -3638,6 +3710,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_01_010/worksheets/000_Sheet_1.json",
       "sha256": "79fa09cff539acf8e7d7525f5f0c2cb1fffbd338aa4f0d5cd78a9ad19ba502d8",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -3735,6 +3808,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_01_011/worksheets/000_Sheet_1.json",
       "sha256": "29ef4a22f323c0de5e4f1a5e78639799c3cc7d286db411a1fe3570b3474c1e21",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -3832,6 +3906,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_01_012/worksheets/000_Sheet_1.json",
       "sha256": "b83cf71bacc87f1edd377cf597c80c1a978231cb68e54b1be5344d03e82f7702",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -3929,6 +4004,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_01_013/worksheets/000_Sheet_1.json",
       "sha256": "d97294eff71be96b8f863403d8f8182b6298a6e7bc6e03cd79bc283b479cf9de",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -4026,6 +4102,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_01_014/worksheets/000_Sheet_1.json",
       "sha256": "5b0039b66d1775bb37f1b0dcd1bebc84628243e0d6205e81439f7b2706e51678",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -4123,6 +4200,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_00_01_015/worksheets/000_Sheet_1.json",
       "sha256": "1eb903fe4c5fecb7f07318e85e4c60b14d0bbbe91c7d981186c8c264311420ee",
+      "title": "ԱՇՀՀ տարածվածության (ընդամենը  գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) \nPrevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025",
       "filters": [
         {
           "column": "Հիվանդություններ",
@@ -4219,6 +4297,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_01_00_000/worksheets/001_Sheet_2.json",
       "sha256": "74a64b44edf32912cffb0c40eabac3792c868a0d355002b11b99abc4b31a934b",
+      "title": "ԱՇՀՀ տարածվածությունը (ընդամենը) և հիվանդացությունը(կյանքում առաջին անգամ ախտորոշված) ըստ մարզերի (հ․ա․)\nPrevalence (total) and incidence (diagnosed for the first time in life) of  CSD by regions (r.v.), 2025\n\n\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -4276,6 +4355,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_01_00_001/worksheets/001_Sheet_2.json",
       "sha256": "2dc69173aa07ce4ec187038f4dc9b62ec2a059b9f703a033ddc0880ada17dd97",
+      "title": "ԱՇՀՀ տարածվածությունը (ընդամենը) և հիվանդացությունը(կյանքում առաջին անգամ ախտորոշված) ըստ մարզերի (հ․ա․)\nPrevalence (total) and incidence (diagnosed for the first time in life) of  CSD by regions (r.v.), 2025\n\n\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -4333,6 +4413,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_01_00_002/worksheets/001_Sheet_2.json",
       "sha256": "c944586041e911f4da200e4a8c2f14dfcb94c48bf10e2a8c493bcaab3fd3b939",
+      "title": "ԱՇՀՀ տարածվածությունը (ընդամենը) և հիվանդացությունը(կյանքում առաջին անգամ ախտորոշված) ըստ մարզերի (հ․ա․)\nPrevalence (total) and incidence (diagnosed for the first time in life) of  CSD by regions (r.v.), 2025\n\n\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -4390,6 +4471,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_01_00_003/worksheets/001_Sheet_2.json",
       "sha256": "d65d3635882936dab5a36b6eccb1f2c79bca048f31e52dfea37f9d1b485d2013",
+      "title": "ԱՇՀՀ տարածվածությունը (ընդամենը) և հիվանդացությունը(կյանքում առաջին անգամ ախտորոշված) ըստ մարզերի (հ․ա․)\nPrevalence (total) and incidence (diagnosed for the first time in life) of  CSD by regions (r.v.), 2025\n\n\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -4447,6 +4529,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_01_00_004/worksheets/001_Sheet_2.json",
       "sha256": "48b4f6ef6876e15ba8f76d1d7dca55a4a687a3c4f5202597d3a33c9a7cbba3d1",
+      "title": "ԱՇՀՀ տարածվածությունը (ընդամենը) և հիվանդացությունը(կյանքում առաջին անգամ ախտորոշված) ըստ մարզերի (հ․ա․)\nPrevalence (total) and incidence (diagnosed for the first time in life) of  CSD by regions (r.v.), 2025\n\n\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -4504,6 +4587,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_01_00_005/worksheets/001_Sheet_2.json",
       "sha256": "73ec7caaa89e6174cf13e285f12b1c35698517a94f01ec8981538e5bded4daf8",
+      "title": "ԱՇՀՀ տարածվածությունը (ընդամենը) և հիվանդացությունը(կյանքում առաջին անգամ ախտորոշված) ըստ մարզերի (հ․ա․)\nPrevalence (total) and incidence (diagnosed for the first time in life) of  CSD by regions (r.v.), 2025\n\n\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -4561,6 +4645,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_01_00_006/worksheets/001_Sheet_2.json",
       "sha256": "19256244977e58cec13011c44015209ff4a34fc39d9a1944e63a3a689e8260b1",
+      "title": "ԱՇՀՀ տարածվածությունը (ընդամենը) և հիվանդացությունը(կյանքում առաջին անգամ ախտորոշված) ըստ մարզերի (հ․ա․)\nPrevalence (total) and incidence (diagnosed for the first time in life) of  CSD by regions (r.v.), 2025\n\n\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -4618,6 +4703,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_01_00_007/worksheets/001_Sheet_2.json",
       "sha256": "8a0af52ad9e2c0a54cde93288f429a4df9b458cb7680a71bb40530877cfe7548",
+      "title": "ԱՇՀՀ տարածվածությունը (ընդամենը) և հիվանդացությունը(կյանքում առաջին անգամ ախտորոշված) ըստ մարզերի (հ․ա․)\nPrevalence (total) and incidence (diagnosed for the first time in life) of  CSD by regions (r.v.), 2025\n\n\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -4675,6 +4761,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_01_00_008/worksheets/001_Sheet_2.json",
       "sha256": "96f45eab9538f5ed10bc4e3a2711d0c92e4252d32614c0d35851ff5339f18573",
+      "title": "ԱՇՀՀ տարածվածությունը (ընդամենը) և հիվանդացությունը(կյանքում առաջին անգամ ախտորոշված) ըստ մարզերի (հ․ա․)\nPrevalence (total) and incidence (diagnosed for the first time in life) of  CSD by regions (r.v.), 2025\n\n\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -4732,6 +4819,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_01_00_009/worksheets/001_Sheet_2.json",
       "sha256": "54d534c1bb657fca8d561a4ad8c52b9a05f6c3dbd534b4be4028a3f15bdc11eb",
+      "title": "ԱՇՀՀ տարածվածությունը (ընդամենը) և հիվանդացությունը(կյանքում առաջին անգամ ախտորոշված) ըստ մարզերի (հ․ա․)\nPrevalence (total) and incidence (diagnosed for the first time in life) of  CSD by regions (r.v.), 2025\n\n\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -4789,6 +4877,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_01_00_010/worksheets/001_Sheet_2.json",
       "sha256": "7089f47c4d4268304785b7a233a58d6c1467233525f7f028599f231b0453be70",
+      "title": "ԱՇՀՀ տարածվածությունը (ընդամենը) և հիվանդացությունը(կյանքում առաջին անգամ ախտորոշված) ըստ մարզերի (հ․ա․)\nPrevalence (total) and incidence (diagnosed for the first time in life) of  CSD by regions (r.v.), 2025\n\n\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -4847,6 +4936,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_02_00_000/worksheets/002_Sheet_3.json",
       "sha256": "8f08105bbc11b0a6e1036f6e00d58741513c78f3e5f638ad13e542da9d643d40",
+      "title": "Մահացությունը  ԱՇՀՀ–ից \nDeaths from CSD, 2010-2025",
       "filters": [
         {
           "column": "ընդամենը",
@@ -4896,6 +4986,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page/states/filter_initial_02_00_001/worksheets/002_Sheet_3.json",
       "sha256": "e9f618dd0de6c42f13fd992008bc4dfa123ebcbca756d3dd4012eaae0a50eba3",
+      "title": "Մահացությունը  ԱՇՀՀ–ից \nDeaths from CSD, 2010-2025",
       "filters": [
         {
           "column": "ընդամենը",
