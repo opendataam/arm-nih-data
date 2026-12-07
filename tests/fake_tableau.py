@@ -8,6 +8,8 @@ when `filter-all` comes with an empty index list, and once a filter has been use
 at the head of its domain, which shifts the position of every value. With `exclude_sex` the sex filter is published
 in exclude mode with nothing excluded: the members that a command names disappear. Like the real server it sends the title of a
 worksheet again only when the title changed, and the text zones of a dashboard only when the dashboard opens.
+With `relative` the Main dashboard has two more worksheets that depend on the year parameter and state no year:
+`count` shows the selected year and `count -1` the year before it.
 
 The workbook has two visible dashboards and a hidden one:
 
@@ -100,7 +102,10 @@ def viz_data(pool: Pool, panes: list[list[tuple]]) -> dict:
 
 
 class FakeTableau:
-    def __init__(self, refuse=(), forget_default: bool = False, forget_all: bool = False, exclude_sex: bool = False):
+    def __init__(self, refuse=(), forget_default: bool = False, forget_all: bool = False, exclude_sex: bool = False,
+                 relative: bool = False):
+        self.main = [*MAIN, "count", "count -1"] if relative else MAIN
+        self.sheets = [{**sheet, "namesOfSubsheets": self.main} if sheet["sheet"] == "Main" else sheet for sheet in SHEETS]
         self.dashboard = "Main"
         self.regions = [REGIONS[0]]
         self.sexes = list(SEXES)
@@ -132,6 +137,9 @@ class FakeTableau:
             base = sum(CASES[region] for region in self.regions)
             return viz_data(pool, [[("Year", "integer", "dimension", [year - 1, year], None),
                                     ("Cases", "integer", "measure", [base + year - 2001, base + year - 2000], None)]])
+        if name in ("count", "count -1"):
+            shown = year - 1 if name == "count -1" else year
+            return viz_data(pool, [[("Count", "integer", "measure", [1000 + (shown - 2000) ** 2], None)]])
         if name == "map":
             return viz_data(pool, [
                 [("Region", "cstring", "dimension", REGIONS, None), ("Cases", "integer", "measure", [100, 200, 300], None)],
@@ -189,10 +197,10 @@ class FakeTableau:
 
     def bootstrap(self) -> str:
         pool = Pool(self.generation)
-        worksheets = {name: {"presModelHolder": {"genVizDataPresModel": self.worksheet(name, pool)}} for name in MAIN}
+        worksheets = {name: {"presModelHolder": {"genVizDataPresModel": self.worksheet(name, pool)}} for name in self.main}
         info = {"sheetName": "Main", "worldUpdate": {"applicationPresModel": {
-            "workbookPresModel": {"sheetsInfo": SHEETS, "dashboardPresModel": {
-                "sheetPath": {"sheetName": "Main"}, "zones": self.zones(MAIN, None, True, opened=True)}},
+            "workbookPresModel": {"sheetsInfo": self.sheets, "dashboardPresModel": {
+                "sheetPath": {"sheetName": "Main"}, "zones": self.zones(self.main, None, True, opened=True)}},
             "dataDictionary": {"dataSegments": {}},
         }}}
         data = {"secondaryInfo": {"presModelMap": {
@@ -215,7 +223,7 @@ class FakeTableau:
     def send(self, name: str, fields: dict[str, str]) -> dict:
         self.requests.append((name, dict(fields)))
         if name == "goto-sheet":
-            sheet = next(item for item in SHEETS if item["windowId"] == fields["windowId"])
+            sheet = next(item for item in self.sheets if item["windowId"] == fields["windowId"])
             self.dashboard = sheet["sheet"]
             return self.respond(sheet["namesOfSubsheets"], self.dashboard == "Main", new_world=True)
         if name == "categorical-filter-by-index":
@@ -246,7 +254,7 @@ class FakeTableau:
         if name == "set-parameter-value":
             assert fields["globalFieldName"] == YEAR_PARAMETER and fields["valueString"] in YEARS
             self.year = fields["valueString"]
-            return self.respond(["total", "trend"], True)
+            return self.respond(["total", "trend", *self.main[len(MAIN):]], True)
         raise AssertionError(f"Unexpected command {name}")
 
 

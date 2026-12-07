@@ -1,6 +1,9 @@
 text_id,hy,en,ru,method,reviewed
 translation_114f6f431e797a31,% of Total Պացիենտ along Table (Across),% of total patients along table (across),% от общего числа пациентов по таблице (поперёк),manual_override,false
 translation_7fc9853d97415d2b,(էսենցիալ) առաջնային զարկերակային գերճնշում,Essential (primary) arterial hypertension,Эссенциальная (первичная) артериальная гипертензия,model_translation,false
+translation_8d041c4eb2f004ed,* 9 ամսականում կատարվում է արյան մեջ հեմոգլոբինի մակարդակի պարտադիր չափում,"* At 9 months of age, mandatory measurement of the blood hemoglobin level is performed",* В возрасте 9 месяцев проводится обязательное измерение уровня гемоглобина в крови,model_translation,false
+translation_b00b2a8e7f7b0d9d,"* Մանկական ուռուցքաբան, Ուռուցքաբան, Ուռուցքաբան վիրաբույժ Ճառագայթային ուռուցքաբան, Հակաուռուցքային քիմիոթերապևտ","* Paediatric oncologist, oncologist, surgical oncologist, radiation oncologist, antitumour chemotherapist","* Детский онколог, онколог, онколог-хирург, радиационный онколог, противоопухолевый химиотерапевт",model_translation,false
+translation_f843ac8e41be2ae5,"* Մանկական սրտաբան ,Սրտաբան / Էլեկտրասրտագրող Սրտաբան ռեանիմատոլոգ Սրտային վիրաբույժ / Ինտերվենցիոն սրտաբան","* Paediatric cardiologist, cardiologist / electrocardiography specialist, cardiologist-resuscitator, cardiac surgeon / interventional cardiologist","* Детский кардиолог, кардиолог / специалист по электрокардиографии, кардиолог-реаниматолог, кардиохирург / интервенционный кардиолог",model_translation,false
 translation_95f1ae2bdc3ebc9b,0 – 14 տարեկան ներառյալ/ From 0 to 14 years old inclusive,From 0 to 14 years old inclusive,В возрасте 0-14 лет включительно,model_translation+source_alias_en,false
 translation_ef7a1945cc904b51,0-14 տարեկան երեխաներ,Children aged 0-14 years,Дети в возрасте 0-14 лет,model_translation,false
 translation_71a8ade4094429cf,0-2 Տ (Մարզեր),0-2 years (regions),0-2 года (регионы),model_translation,false
@@ -8,6 +11,7 @@ translation_95c8e17e8f19d969,0-2 Տարեկան,0-2 years,0-2 года,model_tra
 translation_bb22f05535695988,0-2 Տարեկան (Սակավարյունություն Մարզեր),"0-2 years (anemia, regions)","0-2 года (анемия, регионы)",model_translation,false
 translation_0c7244361b5d7a2a,0-2 տարեկան երեխաների հեմոգլոբինի հետազոտության արդյունքները Hemoglobin testing results among children aged 0-2 years,Hemoglobin testing results in children aged 0-2 years,Результаты исследования гемоглобина у детей в возрасте 0-2 лет,manual_override,false
 translation_91557dbc37d65559,0-2 տարեկան երեխաների սնուցման կարգավիճակը Nutritional status among children aged 0-2 years,Nutritional status of children aged 0-2 years,Состояние питания детей в возрасте 0-2 лет,manual_override,false
+translation_77c94032470a4c0d,0-2 տարեկան երեխաների սնուցման կարգավիճակը մարզերում,Nutritional status of children aged 0-2 years in the regions,Состояние питания детей в возрасте 0-2 лет в регионах,model_translation,false
 translation_981a4e4ea76bcf63,1-ին եռմս.,1st trimester,1-й триместр,manual_override,false
 translation_3afacb6034449adb,15 տարեկան և բարձր/ 15 years and older,15 years and older,15 лет и старше,model_translation+source_alias_en,false
 translation_ac5803c905171b39,15-17 տարեկան երեխաներ,Children aged 15-17 years,Дети в возрасте 15-17 лет,model_translation,false
@@ -145,7 +149,16 @@ translation_430b86fff9452e3b,[Top 1 Մարզ],[Top 1 region],[Регион с м
 translation_ee26da7b6ce30bb0,[Top 1 Տարիքային խումբ],[Top 1 age group],[Ведущая возрастная группа],model_translation,false
 translation_a2ff10e7b5330b42,hr (մաՐԶ) (sex) (2),hr (region) (sex) (2),hr (регион) (пол) (2),model_translation,false
 translation_d5852fd573693a94,"ԱԿԴՖ,Տուբ․ԿԿԽ","DPT, tuberculosis, MMR","АКДС, туберкулёз, MMR",model_translation,false
+translation_44b3b4086683b4eb,"ԱՇՀՀ տարածվածության (ընդամենը գրանցված) և հիվանդացության (կյանքում առաջին անգամ ախտորոշված) դեպքերը (բ․ա․) Prevalence (only registered) and incidence (diagnosed for the first time in life) of CSD (r. v.), 2010-2025","Prevalence (total registered) and incidence (diagnosed for the first time in life) of diseases of the circulatory system (absolute value), 2010-2025","Болезни системы кровообращения: распространённость (всего зарегистрировано) и заболеваемость (диагноз установлен впервые в жизни), число случаев (абсолютное значение), 2010-2025",model_translation,false
+translation_fa18cf93ca2ab57b,"ԱՇՀՀ տարածվածությունը (ընդամենը) և հիվանդացությունը(կյանքում առաջին անգամ ախտորոշված) ըստ մարզերի (հ․ա․) Prevalence (total) and incidence (diagnosed for the first time in life) of CSD by regions (r.v.), 2025","Prevalence (total) and incidence (diagnosed for the first time in life) of diseases of the circulatory system by regions (relative value), 2025","Болезни системы кровообращения: распространённость (всего) и заболеваемость (диагноз установлен впервые в жизни) по регионам (относительное значение), 2025",model_translation,false
 translation_5e7fef8a8ee91129,Աթերոսկլերոզ,Atherosclerosis,Атеросклероз,model_translation,false
+translation_d5996dd46da551d9,Ախտորոշումներն ըստ սեռի 2020թ․,"Diagnoses by sex, 2020","Диагнозы по полу, 2020 г.",model_translation,false
+translation_40a197633da362ad,Ախտորոշումներն ըստ սեռի 2021թ․,"Diagnoses by sex, 2021","Диагнозы по полу, 2021 г.",model_translation,false
+translation_4ffbaf2614c2a1ae,Ախտորոշումներն ըստ սեռի 2022թ․,"Diagnoses by sex, 2022","Диагнозы по полу, 2022 г.",model_translation,false
+translation_4e522f3b0dd4515d,Ախտորոշումներն ըստ սեռի 2023թ․,"Diagnoses by sex, 2023","Диагнозы по полу, 2023 г.",model_translation,false
+translation_9016a39886a604f3,Ախտորոշումներն ըստ սեռի 2024թ․,"Diagnoses by sex, 2024","Диагнозы по полу, 2024 г.",model_translation,false
+translation_1a85f96b477ba93c,Ախտորոշումներն ըստ սեռի 2025թ․,"Diagnoses by sex, 2025","Диагнозы по полу, 2025 г.",model_translation,false
+translation_5499e3c0f56cd739,Ախտորոշումներն ըստ սեռի և տարիների,Diagnoses by sex and year,Диагнозы по полу и годам,model_translation,false
 translation_602a9b82d0991a51,Ամիս,Month,Месяц,model_translation,false
 translation_9b324e21c2a0a7ee,Այլ,Other,Другие,model_translation,false
 translation_59f5e84c1f3fbb48,Այլ (33),Other (33),Другое (33),model_translation,false
@@ -170,6 +183,12 @@ translation_fe87b1d9ac46880f,Աորտալ փականի ռևմատիկ հիվան
 translation_ae513cbeb1dd51e0,Աորտայի անևրիզմա և շերտազատում,Aortic aneurysm and dissection,Аневризма и расслоение аорты,model_translation,false
 translation_b743d8dc1a38a89b,Աորտայի փականի ոչ ռևմատիկ ախտահարումներ,Nonrheumatic aortic valve disorders,Неревматические поражения аортального клапана,model_translation,false
 translation_a9247b1e359b49d5,Աչքի և հավելյալ ապարատի չարորակ նորագոյացություններ,Malignant neoplasms of the eye and adnexa,Злокачественные новообразования глаза и его придаточного аппарата,model_translation,false
+translation_04ac8f28d26fe578,Առավել տարածված հիվանդությունները՝ ըստ բուժման տեսակի 2020թ․,"Most common diseases by treatment type, 2020","Наиболее распространённые заболевания по видам лечения, 2020 г.",model_translation,false
+translation_0aecc74de2955cae,Առավել տարածված հիվանդությունները՝ ըստ բուժման տեսակի 2021թ․,"Most common diseases by treatment type, 2021","Наиболее распространённые заболевания по видам лечения, 2021 г.",model_translation,false
+translation_ac6c91be573f9995,Առավել տարածված հիվանդությունները՝ ըստ բուժման տեսակի 2022թ․,"Most common diseases by treatment type, 2022","Наиболее распространённые заболевания по видам лечения, 2022 г.",model_translation,false
+translation_ae3145c68151c47f,Առավել տարածված հիվանդությունները՝ ըստ բուժման տեսակի 2023թ․,"Most common diseases by treatment type, 2023","Наиболее распространённые заболевания по видам лечения, 2023 г.",model_translation,false
+translation_97da1e77b5814069,Առավել տարածված հիվանդությունները՝ ըստ բուժման տեսակի 2024թ․,"Most common diseases by treatment type, 2024","Наиболее распространённые заболевания по видам лечения, 2024 г.",model_translation,false
+translation_9e78302458027918,Առավել տարածված հիվանդությունները՝ ըստ բուժման տեսակի 2025թ․,"Most common diseases by treatment type, 2025","Наиболее распространённые заболевания по видам лечения, 2025 г.",model_translation,false
 translation_443729979c4aabb7,Ավշային անոթների և ավշային հանգույցների այլ` ոչ վարակիչ հիվանդություններ,Other noninfective disorders of lymphatic vessels and nodes,Другие неинфекционные болезни лимфатических сосудов и узлов,model_translation,false
 translation_90b440cd2402e085,Ավշային հանգույցների երկրորդային (մետաստատիկ) և չճշտված չարորակ նորագոյացություններ,Secondary (metastatic) and unspecified malignant neoplasms of lymph nodes,Вторичные (метастатические) и неуточнённые злокачественные новообразования лимфатических узлов,model_translation,false
 translation_9f4cad38545036d6,Ավշային և արյունաստեղծ հյուսվածքների Lymphatic and hematopoietic tissues,Lymphatic and haematopoietic tissues,Лимфатическая и кроветворная ткань,manual_override,false
@@ -196,13 +215,18 @@ translation_2628aaa4fbd1b934,Արմավիր,Armavir,Армавир,model_transla
 translation_2664f47a1f819014,Արմավիր Armavir,Armavir,Армавир,model_translation,false
 translation_151710bf0f48367e,Արմավիր/ Armavir,Armavir,Армавир,model_translation+source_alias_en,false
 translation_f7e59b0e702ad9b3,Արմավիր/Armavir,Armavir,Армавир,model_translation+source_alias_en,false
+translation_9aa75fa23564d639,Արյան հետազոտություն ըստ տարիքի (ամսիների),Blood test by age (in months),Анализ крови по возрасту (в месяцах),model_translation,false
 translation_2830dca48f346b2f,Արյան հետազոտությունները 0-2 տարեկան երեխաների շրջանում,Blood tests in children aged 0-2 years,Анализы крови у детей в возрасте 0-2 лет,manual_override,false
 translation_16ee1a42d61a9dbf,Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ / Hypertensive diseases,Hypertensive diseases,Гипертензивные болезни,model_translation+source_alias_en,false
 translation_891b8681c7c10cbf,Արյան ճնշման բարձրացումով բնորոշվող հիվանդություններ I10-I15/ Hypertensive diseases,Hypertensive diseases,Гипертензивные болезни (I10-I15),model_translation+source_alias_en,false
 translation_0ae71a2a20bfe462,Արյան շրջանառության համակարգի այլ և չճշտված խանգարումներ,Other and unspecified disorders of the circulatory system,Другие и неуточнённые расстройства системы кровообращения,model_translation,false
+translation_17e2124b9a2bb34d,"Արյան շրջանառության համակարգի հիվան.-ների տարածվածությունը եւ սրտաբանների թիվը մարզերում,2025","Prevalence of diseases of the circulatory system and number of cardiologists in the regions, 2025","Распространённость болезней системы кровообращения и число кардиологов в регионах, 2025",model_translation,false
 translation_8580ac517cf50629,Արյան շրջանառության համակարգի հիվանդություններ / Diseases of the circulatory system,Diseases of the circulatory system,Болезни системы кровообращения,model_translation+source_alias_en,false
 translation_39d89d2cdadc723e,Արյան շրջանառության համակարգի հիվանդություններ I00-I99,Diseases of the circulatory system (I00-I99),Болезни системы кровообращения (I00-I99),model_translation,false
 translation_45ff22ee017849de,Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system,Diseases of the circulatory system,Болезни системы кровообращения (I00-I99),model_translation+source_alias_en,false
+translation_a76a58b44dc91146,"Արտահիվանդանոցային կազմակերպություններում գրանցված վնասվածքների եվ թունավորումների թիվը(1000 բն․ հաշվարկով), The number of injuries and poisonings registered in outpatient facilities (per 1000 residents), 2025","The number of injuries and poisonings registered in outpatient facilities (per 1,000 residents), 2025","Число травм и отравлений, зарегистрированных в амбулаторно-поликлинических организациях (на 1000 населения), 2025",model_translation,false
+translation_5f94211303fb1578,"Արտահիվանդանոցային կազմակերպություններում գրանցված վնասվածքների և թունավորումների թիվը, The number of injuries and poisonings registered in outpatient facilities, 2010-2025","The number of injuries and poisonings registered in outpatient facilities, 2010-2025","Число травм и отравлений, зарегистрированных в амбулаторно-поликлинических организациях, 2010-2025",model_translation,false
+translation_66e022531541b531,ԲՑԺ /Տուբերկուլյոզ/ ԱԿԴՓ/ՎՀԲ/ՀԻԲ/ԻՊՊ-3 /Կապույտ հազ. դիֆթերիա. փայտացում. վիրուսային հեպատիտ Բ. հեմոֆիլիուս ինֆլուենզա Բ. ինակտիվացված պոլիոմիելիտ/ ԿԿԽ-1 /Կարմրուկ. կարմրախտ. խոզուկ/,"BCG (tuberculosis), DTP/HepB/Hib/IPV-3 (pertussis, diphtheria, tetanus, viral hepatitis B, Haemophilus influenzae type b, inactivated polio vaccine), MMR-1 (measles, rubella, mumps)","БЦЖ (туберкулёз), АКДС/ВГВ/Хиб/ИПВ-3 (коклюш, дифтерия, столбняк, вирусный гепатит B, гемофильная инфекция типа b, инактивированная полиомиелитная вакцина), КПК-1 (корь, краснуха, эпидемический паротит)",model_translation,false
 translation_73c71891c3f23d1e,Բազմակի միելոմա և չարորակ պլազմաբջջային նորագոյացություններ,Multiple myeloma and malignant plasma cell neoplasms,Множественная миелома и злокачественные плазмоклеточные новообразования,model_translation,false
 translation_39235fdab3041d7d,Բազմակի տեղակայումներով ինքնուրույն ծագած (առաջնակի) չարորակ նորագոյացություններ,Malignant neoplasms of independent (primary) multiple sites,Злокачественные новообразования самостоятельных (первичных) множественных локализаций,model_translation,false
 translation_d1ef546084353625,Բարակ աղիքի չարորակ նորագոյացություններ,Malignant neoplasms of the small intestine,Злокачественные новообразования тонкой кишки,model_translation,false
@@ -213,9 +237,24 @@ translation_a470dcd8cb71a459,Բնական Ճանապարհով Ծնունդնե�
 translation_5c67f3f2813f520e,Բնական Ճանապարհով Ծնունդներ/ Natural Births,Natural Births,Роды естественным путём,model_translation+source_alias_en,false
 translation_2f857be87b0a233b,Բնական աճ,Natural growth,Естественный прирост,model_translation,false
 translation_91a282fb66c75f50,Բնական աճ/ Natural growth,Natural growth,Естественный прирост,model_translation+source_alias_en,false
+translation_ed333d901fe6ae18,"Բնակչության բնական շարժն ըստ մարզերի Natural movement of RA population, by regions","Natural movement of RA population, by regions",Естественное движение населения РА по регионам,model_translation,false
+translation_a5297bee1c24f5eb,"Բնակչության մահացությունը բոլոր հիվանդություններից, Մանկական մահացությունը բոլոր հիվանդություններից, 1000 ծնվածների հաշվով, մարզեր, 2025","Population mortality from all diseases, infant mortality from all diseases, per 1,000 births, regions, 2025","Смертность населения от всех болезней, младенческая смертность от всех болезней, на 1000 родившихся, регионы, 2025",model_translation,false
 translation_cf593d2ad79c1528,Բոլոր տարիքային խմբերում/In all age groups,In all age groups,Во всех возрастных группах,model_translation+source_alias_en,false
+translation_e6f1189fc7f72f3e,Բուժհաստատություններ ըստ տեսակի,Health facilities by type,Медицинские учреждения по типам,model_translation,false
 translation_9a87a2551bf75d5b,Բուժման Տեսակ,Treatment type,Вид лечения,model_translation,false
+translation_3ea9e1fe40b0ca2b,Բուժման տեսակները 2020թ․,"Treatment types, 2020","Виды лечения, 2020 г.",model_translation,false
+translation_902e7a0070f2d9a9,Բուժման տեսակները 2021թ․,"Treatment types, 2021","Виды лечения, 2021 г.",model_translation,false
+translation_f03128b6030da243,Բուժման տեսակները 2022թ․,"Treatment types, 2022","Виды лечения, 2022 г.",model_translation,false
+translation_916b9e36f9d58955,Բուժման տեսակները 2023թ․,"Treatment types, 2023","Виды лечения, 2023 г.",model_translation,false
+translation_629210ce4f13da9d,Բուժման տեսակները 2024թ․,"Treatment types, 2024","Виды лечения, 2024 г.",model_translation,false
+translation_3207d3512f4234a9,Բուժման տեսակները 2025թ․,"Treatment types, 2025","Виды лечения, 2025 г.",model_translation,false
 translation_9d0a354784a09cdb,Բուժում ստացող պացիենտներ,Patients receiving treatment,"Пациенты, получающие лечение",manual_override,false
+translation_abcc4983a7296131,Բուժում ստացող պացիենտները՝ ըստ մարզերի 2020թ․ (100հզ բնակչի հաշվով),"Patients receiving treatment by region, 2020 (per 100,000 population)","Пациенты, получающие лечение, по регионам, 2020 г. (на 100 000 населения)",model_translation,false
+translation_d699b726466e73ae,Բուժում ստացող պացիենտները՝ ըստ մարզերի 2021թ․ (100հզ բնակչի հաշվով),"Patients receiving treatment by region, 2021 (per 100,000 population)","Пациенты, получающие лечение, по регионам, 2021 г. (на 100 000 населения)",model_translation,false
+translation_98bdf1b857d86d14,Բուժում ստացող պացիենտները՝ ըստ մարզերի 2022թ․ (100հզ բնակչի հաշվով),"Patients receiving treatment by region, 2022 (per 100,000 population)","Пациенты, получающие лечение, по регионам, 2022 г. (на 100 000 населения)",model_translation,false
+translation_4d1cc848fa37e41d,Բուժում ստացող պացիենտները՝ ըստ մարզերի 2023թ․ (100հզ բնակչի հաշվով),"Patients receiving treatment by region, 2023 (per 100,000 population)","Пациенты, получающие лечение, по регионам, 2023 г. (на 100 000 населения)",model_translation,false
+translation_4d23ad75c5ac8591,Բուժում ստացող պացիենտները՝ ըստ մարզերի 2024թ․ (100հզ բնակչի հաշվով),"Patients receiving treatment by region, 2024 (per 100,000 population)","Пациенты, получающие лечение, по регионам, 2024 г. (на 100 000 населения)",model_translation,false
+translation_a604a76807f37588,Բուժում ստացող պացիենտները՝ ըստ մարզերի 2025թ․ (100հզ բնակչի հաշվով),"Patients receiving treatment by region, 2025 (per 100,000 population)","Пациенты, получающие лечение, по регионам, 2025 г. (на 100 000 населения)",model_translation,false
 translation_c011f8cfeef6b1b5,Բուժում ստացող պացիենտների վերլուծություն,Analysis of patients receiving treatment,"Анализ пациентов, получающих лечение",manual_override,false
 translation_f6135bbf5bcde1e2,Գեղարքունիք,Gegharkunik,Гегаркуник,model_translation,false
 translation_92ae6126ccc603b4,Գեղարքունիք Gegharqunik,Gegharkunik,Гегаркуник,model_translation,false
@@ -226,6 +265,7 @@ translation_c76c06119048059e,Գերճնշումային սրտային և երի
 translation_2bf859a54c78c595,Գլխուղեղանոթային այլ հիվանդություններ,Other cerebrovascular diseases,Другие цереброваскулярные болезни,model_translation,false
 translation_da1d31d72c31fa80,Գլխուղեղի չարորակ նորագոյացություններ,Malignant neoplasms of the brain,Злокачественные новообразования головного мозга,model_translation,false
 translation_01de7282283f6ac0,Դասի այլ հիվանդություններ,Other diseases of the class,Другие болезни этого класса,model_translation,false
+translation_fbe1774f6b4e0ec7,Դուրսգրումներ,Discharges,Выписки,model_translation,false
 translation_a31bfaa4474ac485,Դռներակի թրոմբոզ,Portal vein thrombosis,Тромбоз воротной вены,model_translation,false
 translation_788084507933cdb2,Ենթաոստայնային (սուբարախնոիդալ) արյունազեղում,Subarachnoid haemorrhage,Субарахноидальное кровоизлияние,model_translation,false
 translation_f23d31853173868f,Ենթաստամոքսային գեղձի չարորակ նորագոյացություններ,Malignant neoplasms of the pancreas,Злокачественные новообразования поджелудочной железы,model_translation,false
@@ -234,6 +274,7 @@ translation_42a915f2e8ade54f,Եռամյա միջին ցուցանիշ,Three-year
 translation_51cfda3d1633ee48,Եռփեղկ փականի ոչ ռևմատիկ ախտահարումներ,Nonrheumatic tricuspid valve disorders,Неревматические поражения трёхстворчатого клапана,model_translation,false
 translation_8b442fde2f350f76,Երակների այլ ախտահարումներ,Other disorders of veins,Другие поражения вен,model_translation,false
 translation_938bdc958161367b,Երակների վարիկոզ լայնացում` այլ տեղակայումներով,Varicose veins at other sites,Варикозное расширение вен других локализаций,model_translation,false
+translation_ae13859d10789768,"Երեխաների սնուցման կարգավիճակը ըստ տարիքի(ամիսներով), ՀՀ","Nutritional status of children by age (in months), Republic of Armenia","Состояние питания детей по возрасту (в месяцах), РА",model_translation,false
 translation_a39a6875fae66a25,Երեւան,Yerevan,Ереван,model_translation,false
 translation_7842716a94a82dfd,Երիկամային տիպի գերճնշումային հիվանդություն,Hypertensive renal disease,Гипертензивная болезнь почек,model_translation,false
 translation_78af32a97611f8b9,Երիկամների ավազանների չարորակ նորագոյացություններ,Malignant neoplasms of the renal pelvis,Злокачественные новообразования почечных лоханок,model_translation,false
@@ -242,6 +283,7 @@ translation_c9822e03a3444fc6,Երկրորդային գերճնշում,Secondary
 translation_376a4b220438f91f,Երկփեղկ (միտրալ) փականի ռևմատիկ հիվանդություններ,Rheumatic mitral valve diseases,Ревматические болезни митрального клапана,model_translation,false
 translation_8dd4d9038112ea74,Երկփեղկ փականի ոչ ռևմատիկ ախտահարում,Nonrheumatic mitral valve disorders,Неревматическое поражение митрального клапана,model_translation,false
 translation_349ff2fa0d914155,Երևան,Yerevan,Ереван,model_translation,false
+translation_5fe44a34d1ca01bc,Երևան 2026թ․,"Yerevan, 2026","Ереван, 2026 г.",model_translation,false
 translation_4fadd3e6fa262eff,Երևան Yerevan,Yerevan,Ереван,model_translation,false
 translation_c0bcf63170faa91c,Երևան/ Yerevan,Yerevan,Ереван,model_translation+source_alias_en,false
 translation_ced3c457a9ae399b,Երևան/Yerevan,Yerevan,Ереван,model_translation+source_alias_en,false
@@ -263,9 +305,14 @@ translation_dbe1b35c1656ea06,Ընտրել տարին,Select year,Выбрать 
 translation_8b7acec30b7557e4,Ըստ բուժման տեսակների հաշվետվություն,Report by treatment type,Отчёт по видам лечения,manual_override,false
 translation_d08ac4d63eebfdb4,Ըստ մարզերի,By region,По регионам,model_translation,false
 translation_eab8b83d21bdac01,ԹՔՕՀ,Chronic obstructive pulmonary disease,Хроническая обструктивная болезнь лёгких,model_translation,false
+translation_95a19d22a7cc0d9c,ԹՔՕՀ տարածվածությունը և թոքաբանների թիվը ․2025,"Prevalence of chronic obstructive pulmonary disease and number of pulmonologists, 2025","Распространённость хронической обструктивной болезни лёгких и число пульмонологов, 2025",model_translation,false
 translation_00d5913b853e3069,Թեթև Անեմիա,Mild anemia,Лёгкая анемия,model_translation,false
 translation_2dcfd5098cc1ca78,Թեթև անեմիա,Mild anemia,Лёгкая анемия,model_translation,false
+translation_d83e04aa6687c6d3,Թերաճության կարգավիճակը ըստ մարզերի,Stunting status by region,Статус задержки роста по регионам,model_translation,false
+translation_31c5090db6d1d5ac,"Թերաճության ցուցանիշը (%)վաղ տարիքի երեխաների մոտ, ՀՀ","Stunting rate (%) among young children, Republic of Armenia","Показатель задержки роста (%) у детей раннего возраста, РА",model_translation,false
 translation_458e73b083a45d08,Թերաճություն,Stunting,Задержка роста,manual_override,false
+translation_d42cf5dec04ee2d0,Թերաճություն եւ թերքաշությունը համեմություն ըստ մարզերի,Stunting and underweight: comparison by region,Задержка роста и недостаточный вес: сравнение по регионам,model_translation,false
+translation_523888a8b76be611,"Թերսնուցման ցուցանիշը (% ) վաղ տարիքի երեխաների մոտ, ՀՀ","Undernutrition rate (%) among young children, Republic of Armenia","Показатель недостаточности питания (%) у детей раннего возраста, РА",model_translation,false
 translation_bbdc3b27554f07dd,Թերքաշություն,Underweight,Недостаточный вес,manual_override,false
 translation_afca2394157379f2,Թութք,Mumps,Эпидемический паротит,model_translation,false
 translation_57f54b6a27d6b6bf,Թոքային անոթների այլ հիվանդություններ,Other diseases of pulmonary vessels,Другие болезни лёгочных сосудов,model_translation,false
@@ -277,6 +324,7 @@ translation_303dd5583ea8b431,Թվական,Year,Год,model_translation,false
 translation_dd2444f46560ce0a,Թ․,Year,Год,model_translation,false
 translation_5f225f66113c0642,Ժողովրդագրական ցուցանիշներ Demographics,Demographic indicators,Демографические показатели,manual_override,false
 translation_e66782660c1f21ae,Ժողովրդագրական ցուցանիշներ/ Demographics,Demographic indicators,Демографические показатели,manual_override,false
+translation_f9d44af29d0af1a4,Ժողովրդագրություն Demographics,Demographics,Демография,model_translation,false
 translation_a2533926bf5a1d3e,"Ինսուլտ` չճշտված, որպես արյունազեղում կամ ինֆարկտ","Stroke, not specified as haemorrhage or infarction","Инсульт, не уточнённый как кровоизлияние или инфаркт",model_translation,false
 translation_969a7948c4d9bc0c,"Ինսուլտ` չճշտված, որպես արյունազեղում կամ ինֆարկտ՝ արյունազեղում կամ ինֆարկտ","Stroke, not specified as haemorrhage or infarction","Инсульт, не уточнённый как кровоизлияние или инфаркт",model_translation,false
 translation_a4263c40b5270595,Ինսուլտ` չճշտված` որպես արյունազեղում կամ ինֆարկտ,"Stroke, not specified as haemorrhage or infarction","Инсульт, не уточнённый как кровоизлияние или инфаркт",model_translation,false
@@ -301,8 +349,13 @@ translation_e81f0e2a6efbe0d4,Ծայրահեղ թերաճություն,Severe st
 translation_80da6dd57042c975,Ծայրահեղ թերքաշություն,Severe underweight,Выраженный недостаток веса,model_translation,false
 translation_b44147387b61d9f3,Ծայրամասային անոթների այլ հիվանդություններ,Other diseases of peripheral vessels,Другие болезни периферических сосудов,model_translation,false
 translation_56f469a23e921b0a,Ծանոթագրություն,Notes,Примечания,manual_override,false
+translation_ab80bb153904a027,"Ծանոթագրություն Վերլուծական վահանակների շարքը ներկայացնում է Հայաստանի Հանրապետությունում 2020-2025թթ․ դրությամբ սրտանոթային համակարգի հիվանդությունների ըստ նոզոլոգիաների վերաբերյալ վիճակագրական համապարփակ պատկեր՝ հիմնված պաշտոնական վարչական հաշվետվությունների և մահացությունների տվյալների վրա։ Վերլուծության նպատակն է ապահովել տվյալահեն պատկերացում՝սրտանոթային հիվանդությունների տարածվածության, առաջին անգամ ախտորոշման դեպքերի, ընդհանուր տարածվածության, հոսպիտալացման, մահացության դեպքերի և այլ տվյալների վերաբերյալ։ Վահանակները կառուցվել են արտահիվանդանոցային և հիվանդանոցային բժշկական օգնություն իրականացնող հաստատությունների կողմից տրամադրված ՀՀ ԱՆ վարչական վիճակագրական տարեկան հաշվետվությունների հիման վրա Վերլուծական համակարգը ներառում է հետևյալ հիմնական ուղղությունները․ Կյանքում առաջին անգամ ախտորոշումների վերլուծություն Ներկայացվում է նոր գրանցված դեպքերի դինամիկան՝ ըստ տարիների, սեռի, տարիքային խմբերի և այլ հասանելի ցուցանիշների։ Հսկողության տակ գտնվող պացիենտների վերլուծություն Վերլուծվում է հաշվառման մեջ գտնվող և բուժում ստացող պացիենտների կառուցվածքը և փոփոխությունները ժամանակի ընթացքում։ Վահանակների նպատակը ոչ միայն տվյալների ներկայացումն է, այլև առողջապահական քաղաքականության մշակման, կանխարգելիչ ծրագրերի պլանավորման և կառավարչական որոշումների կայացման աջակցումը։ Յուրաքանչյուր վերլուծական վահանակից հնարավոր է տողի մակարդակով տեսնել դետալացված վերլուծություն՝ ըստ տվյալ տողում առկա տեղեկատվության։ Տողերում առկա գունավորված մարզային անունները համապատասխանաբար ցույց են տալիս տվյալի ամենաշատ (կարմիր) և ամենաքիչ (կանաչ) տարածվածությունը։","Note. The series of analytical dashboards presents a comprehensive statistical picture of cardiovascular diseases by nosology in the Republic of Armenia as of 2020-2025, based on official administrative reports and mortality data. The purpose of the analysis is to provide a data-driven understanding of the prevalence of cardiovascular diseases, first-time diagnosis cases, overall prevalence, hospitalizations, deaths and other data. The dashboards are built on the basis of the annual administrative statistical reports of the Ministry of Health of the Republic of Armenia submitted by facilities providing outpatient and inpatient medical care. The analytical system covers the following main areas. Analysis of first-time diagnoses: the dynamics of newly registered cases are presented by year, sex, age group and other available indicators. Analysis of patients under follow-up: the structure of patients who are registered and receiving treatment and its changes over time are analysed. The purpose of the dashboards is not only to present data but also to support health policy development, the planning of preventive programmes and managerial decision-making. From each analytical dashboard, a detailed row-level analysis can be viewed based on the information contained in the given row. The coloured region names in the rows indicate, respectively, the highest (red) and lowest (green) prevalence of the given indicator.","Примечание. Серия аналитических панелей представляет всестороннюю статистическую картину заболеваний сердечно-сосудистой системы по нозологиям в Республике Армения по состоянию на 2020-2025 гг., основанную на данных официальной административной отчётности и данных о смертности. Цель анализа — обеспечить основанное на данных представление о распространённости сердечно-сосудистых заболеваний, случаях впервые установленного диагноза, общей распространённости, госпитализации, случаях смерти и других данных. Панели построены на основе годовых административных статистических отчётов Министерства здравоохранения РА, представленных учреждениями, оказывающими амбулаторную и стационарную медицинскую помощь. Аналитическая система включает следующие основные направления. Анализ впервые диагностированных случаев: представлена динамика вновь зарегистрированных случаев по годам, полу, возрастным группам и другим доступным показателям. Анализ пациентов, находящихся под наблюдением: анализируются структура пациентов, состоящих на учёте и получающих лечение, и её изменения во времени. Цель панелей — не только представление данных, но и поддержка разработки политики здравоохранения, планирования профилактических программ и принятия управленческих решений. Из каждой аналитической панели можно перейти к детализированному анализу на уровне строки — по информации, содержащейся в данной строке. Выделенные цветом названия регионов в строках показывают соответственно наибольшую (красный) и наименьшую (зелёный) распространённость показателя.",model_translation,false
+translation_d77740e5ae1e3fd8,"Ծանոթագրություն Վերլուծական վահանակների շարքը ներկայացնում է Հայաստանի Հանրապետությունում չարորակ նորագոյացությունների վերաբերյալ վիճակագրական համապարփակ պատկեր՝ հիմնված պաշտոնական վարչական հաշվետվությունների և մահացությունների տվյալների վրա։ Վերլուծության նպատակն է ապահովել տվյալահեն պատկերացում՝ չարորակ նորագոյացությունների ըստ տեսակների տարածվածության, առաջին անգամ ախտորոշման դեպքերի, բուժման գործընթացների, բուժման տեսակների բաշխվածության և հիվանդության հայտնաբերման փուլերի վերաբերյալ։ Վահանակները կառուցվել են հետևյալ ՀՀ ԱՆ վարչական տարեկան վիճակագրական հաշվետվությունների հիման վրա։ Վերլուծական համակարգը ներառում է հետևյալ հիմնական ուղղությունները․ Կյանքում առաջին անգամ ախտորոշումների վերլուծություն Ներկայացվում է նոր գրանցված դեպքերի դինամիկան՝ ըստ տարիների, սեռի, տարիքային խմբերի և այլ հասանելի ցուցանիշների։ Բուժում ստացող պացիենտների վերլուծություն Վերլուծվում է հաշվառման մեջ գտնվող և բուժում ստացող պացիենտների կառուցվածքը և փոփոխությունները ժամանակի ընթացքում։ Ըստ բուժման տեսակների հաշվետվություն Ներկայացվում է բուժման մեթոդների (վիրահատական, քիմիաթերապիա, ճառագայթային և այլն) բաշխվածությունը և հարաբերակցությունը։ Չարորակ նորագոյացությունների հիվանդության փուլերը Վերլուծվում է հիվանդության փուլային կառուցվածքը՝ հնարավորություն տալով գնահատել վաղ ախտորոշման մակարդակը։ Վահանակների նպատակը ոչ միայն տվյալների ներկայացումն է, այլև առողջապահական քաղաքականության մշակման, կանխարգելիչ ծրագրերի պլանավորման և կառավարչական որոշումների կայացման աջակցումը։ Վերլուծական գործիքը թույլ է տալիս ինտերակտիվ ձևով ուսումնասիրել ցուցանիշները, համեմատել տարիները, բացահայտել միտումները և գնահատել չարորակ նորագոյացությունների բեռը հանրապետությունում։","Note. The series of analytical dashboards presents a comprehensive statistical picture of malignant neoplasms in the Republic of Armenia, based on official administrative reports and mortality data. The purpose of the analysis is to provide a data-driven understanding of the prevalence of malignant neoplasms by type, first-time diagnosis cases, treatment processes, the distribution of treatment types and the stages at which the disease is detected. The dashboards are built on the basis of the following annual administrative statistical reports of the Ministry of Health of the Republic of Armenia. The analytical system covers the following main areas. Analysis of first-time diagnoses: the dynamics of newly registered cases are presented by year, sex, age group and other available indicators. Analysis of patients receiving treatment: the structure of patients who are registered and receiving treatment and its changes over time are analysed. Report by treatment type: the distribution and ratio of treatment methods (surgery, chemotherapy, radiotherapy, etc.) are presented. Stages of malignant neoplasms: the stage structure of the disease is analysed, making it possible to assess the level of early diagnosis. The purpose of the dashboards is not only to present data but also to support health policy development, the planning of preventive programmes and managerial decision-making. The analytical tool makes it possible to explore the indicators interactively, compare years, identify trends and assess the burden of malignant neoplasms in the republic.","Примечание. Серия аналитических панелей представляет всестороннюю статистическую картину злокачественных новообразований в Республике Армения, основанную на данных официальной административной отчётности и данных о смертности. Цель анализа — обеспечить основанное на данных представление о распространённости злокачественных новообразований по видам, случаях впервые установленного диагноза, процессах лечения, распределении видов лечения и стадиях выявления заболевания. Панели построены на основе следующих годовых административных статистических отчётов Министерства здравоохранения РА. Аналитическая система включает следующие основные направления. Анализ впервые диагностированных случаев: представлена динамика вновь зарегистрированных случаев по годам, полу, возрастным группам и другим доступным показателям. Анализ пациентов, получающих лечение: анализируются структура пациентов, состоящих на учёте и получающих лечение, и её изменения во времени. Отчёт по видам лечения: представлены распределение и соотношение методов лечения (хирургическое, химиотерапия, лучевая терапия и др.). Стадии злокачественных новообразований: анализируется структура заболевания по стадиям, что позволяет оценить уровень ранней диагностики. Цель панелей — не только представление данных, но и поддержка разработки политики здравоохранения, планирования профилактических программ и принятия управленческих решений. Аналитический инструмент позволяет в интерактивном режиме изучать показатели, сравнивать годы, выявлять тенденции и оценивать бремя злокачественных новообразований в республике.",model_translation,false
 translation_67d92bc304319cee,Ծննդօգնություն Childbirth assistance,Childbirth assistance,Акушерская помощь,manual_override,false
 translation_55de90ebbed8a36f,Ծննդօգնություն Obstetrics,Obstetrics,Акушерство,manual_override,false
+translation_1985f444458c01aa,"Ծնունդների և կեսարյան հատումների թիվը, Number of births and caesarean sections, 2025","Number of births and caesarean sections, 2025","Число родов и кесаревых сечений, 2025",model_translation,false
+translation_43daaf41489729d1,Կադրային ներուժ,Workforce capacity,Кадровый потенциал,model_translation,false
+translation_0b10a2394653649a,Կադրային ներուժ՝ ըստ սեռի,Workforce capacity by sex,Кадровый потенциал по полу,model_translation,false
 translation_e0745d6187a2c603,Կանանց այլ և չճշտված սեռական օրգանների չարորակ նորագոյացություններ,Malignant neoplasms of other and unspecified female genital organs,Злокачественные новообразования других и неуточнённых женских половых органов,model_translation,false
 translation_fd0e40fe57ea7904,Կապոշիի սարկոմա,Kaposi sarcoma,Саркома Капоши,model_translation,false
 translation_2c31c4d0b53e89a5,Կարդիոմիոպաթիա,Cardiomyopathy,Кардиомиопатия,model_translation,false
@@ -310,6 +363,7 @@ translation_2c57a7330997e8c4,Կենդանի ծնվածների թվաքանակ�
 translation_13d0965968bf44cc,Կենդանի ծնվածների թվաքանակը/ Number of live births,Number of live births,Число живорождённых,model_translation+source_alias_en,false
 translation_092666229bf89f04,Կեսարյան Վիրահատություններ,Caesarean sections,Кесаревы сечения,model_translation,false
 translation_2e9e860990305f24,Կեսարյան Վիրահատություններ/ Caesarean sections,Caesarean sections,Кесаревы сечения,model_translation+source_alias_en,false
+translation_84f916f56ba300fe,"Կեսարյան հատումների և ծնունդների թիվը ըստ մարզերի The number of caesarean sections and births by regions, 2025","The number of caesarean sections and births by regions, 2025","Число кесаревых сечений и родов по регионам, 2025",model_translation,false
 translation_818c269cbd3dd93f,Կեսարյան վիրահատությունների թիվը/Number of caesarean section,Number of caesarean section,Число кесаревых сечений,model_translation+source_alias_en,false
 translation_01c247ad89ca8046,Կերակրափողի երակների վարիկոզ լայնացում,Varicose veins of the oesophagus,Варикозное расширение вен пищевода,model_translation,false
 translation_c3df5146c2e912ef,Կերակրափողի չարորակ նորագոյացություններ,Malignant neoplasms of the oesophagus,Злокачественные новообразования пищевода,model_translation,false
@@ -318,6 +372,18 @@ translation_8c8a297df52222b2,Կյանքում առաջին անգամ,First-time
 translation_49d5dd55d9073127,Կյանքում առաջին անգամ ախտորոշումներ,First-time diagnoses,Впервые диагностированные случаи,manual_override,false
 translation_e93f49f3b394dfb1,Կյանքում առաջին անգամ ախտորոշումների վերլուծություն,Analysis of first-time diagnoses,Анализ впервые диагностированных случаев,manual_override,false
 translation_343b745c1e22df3f,Կյանքում առաջին անգամ գրանցված վնասվածքների և թունավորումների թիվը/ The number of injuries and poisoning reported for the first time in life,The number of injuries and poisoning reported for the first time in life,"Число травм и отравлений, зарегистрированных впервые в жизни",model_translation+source_alias_en,false
+translation_6512ee45c4779eba,Կյանքում առաջին անգամ հաշվառված պացիենտներն ըստ մարզերի 2020թ․ (100հզ բնակչի հաշվով),"Patients registered for the first time in life by region, 2020 (per 100,000 population)","Пациенты, впервые в жизни взятые на учёт, по регионам, 2020 г. (на 100 000 населения)",model_translation,false
+translation_ffa57084d96f22d8,Կյանքում առաջին անգամ հաշվառված պացիենտներն ըստ մարզերի 2021թ․ (100հզ բնակչի հաշվով),"Patients registered for the first time in life by region, 2021 (per 100,000 population)","Пациенты, впервые в жизни взятые на учёт, по регионам, 2021 г. (на 100 000 населения)",model_translation,false
+translation_0e6f5d6df11dc3f5,Կյանքում առաջին անգամ հաշվառված պացիենտներն ըստ մարզերի 2022թ․ (100հզ բնակչի հաշվով),"Patients registered for the first time in life by region, 2022 (per 100,000 population)","Пациенты, впервые в жизни взятые на учёт, по регионам, 2022 г. (на 100 000 населения)",model_translation,false
+translation_e6430ee8cc7cc339,Կյանքում առաջին անգամ հաշվառված պացիենտներն ըստ մարզերի 2023թ․ (100հզ բնակչի հաշվով),"Patients registered for the first time in life by region, 2023 (per 100,000 population)","Пациенты, впервые в жизни взятые на учёт, по регионам, 2023 г. (на 100 000 населения)",model_translation,false
+translation_f3738903c52fa5c6,Կյանքում առաջին անգամ հաշվառված պացիենտներն ըստ մարզերի 2024թ․ (100հզ բնակչի հաշվով),"Patients registered for the first time in life by region, 2024 (per 100,000 population)","Пациенты, впервые в жизни взятые на учёт, по регионам, 2024 г. (на 100 000 населения)",model_translation,false
+translation_8ecfb2130ec89956,Կյանքում առաջին անգամ հաշվառված պացիենտներն ըստ մարզերի 2025թ․ (100հզ բնակչի հաշվով),"Patients registered for the first time in life by region, 2025 (per 100,000 population)","Пациенты, впервые в жизни взятые на учёт, по регионам, 2025 г. (на 100 000 населения)",model_translation,false
+translation_1e05ef37055e34a0,Կյանքում առաջին անգամ հաստատված պացիենտներն ըստ մարզերի 2020թ․ (100հզ բնակչի հաշվով),"Patients with a diagnosis confirmed for the first time in life by region, 2020 (per 100,000 population)","Пациенты с впервые в жизни подтверждённым диагнозом по регионам, 2020 г. (на 100 000 населения)",model_translation,false
+translation_ea68858ff7869643,Կյանքում առաջին անգամ հաստատված պացիենտներն ըստ մարզերի 2021թ․ (100հզ բնակչի հաշվով),"Patients with a diagnosis confirmed for the first time in life by region, 2021 (per 100,000 population)","Пациенты с впервые в жизни подтверждённым диагнозом по регионам, 2021 г. (на 100 000 населения)",model_translation,false
+translation_9fc6ece74d5808c1,Կյանքում առաջին անգամ հաստատված պացիենտներն ըստ մարզերի 2022թ․ (100հզ բնակչի հաշվով),"Patients with a diagnosis confirmed for the first time in life by region, 2022 (per 100,000 population)","Пациенты с впервые в жизни подтверждённым диагнозом по регионам, 2022 г. (на 100 000 населения)",model_translation,false
+translation_310b93e47c6d32bd,Կյանքում առաջին անգամ հաստատված պացիենտներն ըստ մարզերի 2023թ․ (100հզ բնակչի հաշվով),"Patients with a diagnosis confirmed for the first time in life by region, 2023 (per 100,000 population)","Пациенты с впервые в жизни подтверждённым диагнозом по регионам, 2023 г. (на 100 000 населения)",model_translation,false
+translation_6eec53fc7a1eef37,Կյանքում առաջին անգամ հաստատված պացիենտներն ըստ մարզերի 2024թ․ (100հզ բնակչի հաշվով),"Patients with a diagnosis confirmed for the first time in life by region, 2024 (per 100,000 population)","Пациенты с впервые в жизни подтверждённым диагнозом по регионам, 2024 г. (на 100 000 населения)",model_translation,false
+translation_6ecec47ea0a0c997,Կյանքում առաջին անգամ հաստատված պացիենտներն ըստ մարզերի 2025թ․ (100հզ բնակչի հաշվով),"Patients with a diagnosis confirmed for the first time in life by region, 2025 (per 100,000 population)","Пациенты с впервые в жизни подтверждённым диагнозом по регионам, 2025 г. (на 100 000 населения)",model_translation,false
 translation_b5955be5aff9cf2f,Կյանքում առաջին անգամ/Incidence of diseases,Incidence of diseases,Заболеваемость (впервые диагностированные случаи),manual_override,false
 translation_9cc13686c486ded0,Կյանքում առաջ․ անգամ,First time in life,Впервые в жизни,model_translation,false
 translation_34ffa9508e0cf937,Կյանքում արաջին անգամ,First time in life,Впервые в жизни,model_translation,false
@@ -329,13 +395,18 @@ translation_25716e23660a67aa,Կոտայք/ Kotayq,Kotayq,Котайк,model_tran
 translation_8718e3d48e1158b9,Կոտայք/Kotayk,Kotayk,Котайк,model_translation+source_alias_en,false
 translation_2c8baeb9c4f906dc,Կրծքագեղձ/ Breast,Breast,Молочная железа,model_translation+source_alias_en,false
 translation_6a323a0b69153aa1,Կրծքագեղձի չարորակ նորագոյացություններ,Malignant neoplasms of the breast,Злокачественные новообразования молочной железы,model_translation,false
+translation_d99a7d77ed7acbfa,"Կրծքագեղձի քաղցկեղի տարածվածությունը և հիվանդացությունը Breast cancer prevalence and incidence, 2010-2025","Breast cancer prevalence and incidence, 2010-2025","Рак молочной железы: распространённость и заболеваемость, 2010-2025",model_translation,false
 translation_126d480f3aaf3a5c,Կրծքագեղձի/ Breast,Breast,Молочная железа,manual_override,false
 translation_6073e27c07d5fe89,Կրծքահեղձուկ (ստենոկարդիա),Angina pectoris,Стенокардия,model_translation,false
+translation_a1572db92eda8033,"Կցագրված բնակչությունը և ընտանեկան բժիշկների, թերապևտների թիվը մարզերում.2025","Attached population and number of family physicians and general practitioners in the regions, 2025","Прикреплённое население и число семейных врачей, терапевтов в регионах, 2025",model_translation,false
 translation_347140eb7f6075ff,ՀՀ,Armenia,Армения,manual_override,false
 translation_0452c58ec90a3671,ՀՀ ԱՎԾ տվյալներ,RA National Statistical Service data,Данные Национальной статистической службы РА,model_translation,false
 translation_ea6e52335d12746d,ՀՀ ընտ,"Armenia, selected","Армения, выбранное",model_translation,false
 translation_91b4667bae494680,ՀՀ սնուցում,Nutrition in Armenia,Питание в Армении,model_translation,false
+translation_b19a5c1b7e15fd72,ՀՀ տվյալներ,RA data,Данные по РА,model_translation,false
+translation_dc4621c4863757ff,ՀՀ տվյալները դիտելու համար փոխեք անջատիչի դիրքը,"To view RA data, change the switch position","Чтобы просмотреть данные по РА, измените положение переключателя",model_translation,false
 translation_04251e992a1af868,ՀՀ\RA,Armenia\RA,Армения\РА,model_translation,false
+translation_de70bbbe2bd0307f,ՀՄԴ 10,ICD-10,МКБ-10,model_translation,false
 translation_35244a63266f306c,ՀՄԴ-10,ICD-10,МКБ-10,model_translation,false
 translation_eb21d8ef6fe1c22c,ՀՄԴ-10-Մ,ICD-10-M,МКБ-10-М,model_translation,false
 translation_69d217869e187e84,ՀՄԴ10,ICD-10,МКБ-10,model_translation,false
@@ -351,33 +422,92 @@ translation_3a09f5aeb5627604,Հեմոգլոբինի մակարդակի որոշ�
 translation_a2e555b1e766c946,Հեշտոցի չարորակ նորագոյացություններ,Malignant neoplasms of the vagina,Злокачественные новообразования влагалища,model_translation,false
 translation_ff942773a146b969,Հետանցքի (անուսի) անալ խողովակի չարորակ նորագոյացություններ,Malignant neoplasms of the anus and anal canal,Злокачественные новообразования заднего прохода (ануса) и анального канала,model_translation,false
 translation_752864134387ae48,Հիվանդացություն/ Incidence,Incidence,Заболеваемость,model_translation+source_alias_en,false
+translation_1f9387a56c2382a0,Հիվանդության փուլերը 2020թ․,"Disease stages, 2020","Стадии заболевания, 2020 г.",model_translation,false
+translation_62da86342a5feb2c,Հիվանդության փուլերը 2021թ․,"Disease stages, 2021","Стадии заболевания, 2021 г.",model_translation,false
+translation_b63477bcda2d2e2b,Հիվանդության փուլերը 2022թ․,"Disease stages, 2022","Стадии заболевания, 2022 г.",model_translation,false
+translation_2365a42891ccc576,Հիվանդության փուլերը 2023թ․,"Disease stages, 2023","Стадии заболевания, 2023 г.",model_translation,false
+translation_b14ae616b4d78256,Հիվանդության փուլերը 2024թ․,"Disease stages, 2024","Стадии заболевания, 2024 г.",model_translation,false
+translation_9b71b7ba08ae7921,Հիվանդության փուլերը 2025թ․,"Disease stages, 2025","Стадии заболевания, 2025 г.",model_translation,false
+translation_9bcea8b66764cbf3,Հիվանդության փուլերը ըստ տարիների,Disease stages by year,Стадии заболевания по годам,model_translation,false
 translation_1e4cd963d92859c6,Հիվանդություն,Disease,Заболевание,model_translation,false
 translation_5d513f4226b81005,Հիվանդություններ,Diseases,Заболевания,model_translation,false
+translation_0f6a812f132946c4,Հիվանդությունները ըստ փուլերի 2020թ․,"Diseases by stage, 2020","Заболевания по стадиям, 2020 г.",model_translation,false
+translation_756add6bf9d335a4,Հիվանդությունները ըստ փուլերի 2021թ․,"Diseases by stage, 2021","Заболевания по стадиям, 2021 г.",model_translation,false
+translation_d071a4d19618a069,Հիվանդությունները ըստ փուլերի 2022թ․,"Diseases by stage, 2022","Заболевания по стадиям, 2022 г.",model_translation,false
+translation_0c67fd9065989020,Հիվանդությունները ըստ փուլերի 2023թ․,"Diseases by stage, 2023","Заболевания по стадиям, 2023 г.",model_translation,false
+translation_9bd2adf053d03c7d,Հիվանդությունները ըստ փուլերի 2024թ․,"Diseases by stage, 2024","Заболевания по стадиям, 2024 г.",model_translation,false
+translation_f11e50a00150cbcb,Հիվանդությունները ըստ փուլերի 2025թ․,"Diseases by stage, 2025","Заболевания по стадиям, 2025 г.",model_translation,false
+translation_5018edb115f778f3,Հիվանդությունները՝ ըստ տարիքային խմբերի,Diseases by age group,Заболевания по возрастным группам,model_translation,false
 translation_3d6c449ddb832eeb,Հմդ 10,ICD-10,МКБ-10,model_translation,false
 translation_cb6d01d33ddd7510,Հոգեկան խանգարումներ Mental disorders,Mental disorders,Психические расстройства,manual_override,false
+translation_c7861c6cc0e3985e,"Հոգեկան խանգարումներ. մահերն ըստ տարիների, Mental disorders. deaths by year, 2010-2025","Mental disorders: deaths by year, 2010-2025","Психические расстройства: случаи смерти по годам, 2010-2025",model_translation,false
 translation_72ced09f6f32132d,Հոգեկան խանգարումներ/ Mental disorders,Mental disorders,Психические расстройства,manual_override,false
+translation_b50297af6faa280e,"Հոգեկան խանգարումներն ըստ տարիների, 2010-2024 Mental disorders by year, 2010-2025","Mental disorders by year, 2010-2025","Психические расстройства по годам, 2010-2025",model_translation,false
+translation_ce3b9d99daf96154,"Հոգեկան խանգարումներով հիվանդների բաշխումը ըստ մարզերի, Distribution of patients with mental disorders by regions, 2025","Distribution of patients with mental disorders by regions, 2025","Распределение больных психическими расстройствами по регионам, 2025",model_translation,false
 translation_8497313a04ae0bb6,Հոգեկան և վարքի խանգարումներ,Mental and behavioural disorders,Психические расстройства и расстройства поведения,model_translation,false
 translation_6f72eedd89ed8c65,"Հոջկինի լիմֆոմա (հիվանդություն, լիմ‎ֆոգրանուլոմատոզ)","Hodgkin lymphoma (Hodgkin disease, lymphogranulomatosis)","Лимфома Ходжкина (болезнь Ходжкина, лимфогранулематоз)",model_translation,false
 translation_8da71249a7765ebd,Հոսպիտալացման վերլուծություն,Analysis of hospitalizations,Анализ госпитализаций,manual_override,false
+translation_6ba697467cef2e6c,Հոսպիտալացումը՝ ըստ մարզերի 2020թ․ (100հզ բնակչի հաշվով),"Hospitalizations by region, 2020 (per 100,000 population)","Госпитализации по регионам, 2020 г. (на 100 000 населения)",model_translation,false
+translation_b29bcaf95383a0e2,Հոսպիտալացումը՝ ըստ մարզերի 2021թ․ (100հզ բնակչի հաշվով),"Hospitalizations by region, 2021 (per 100,000 population)","Госпитализации по регионам, 2021 г. (на 100 000 населения)",model_translation,false
+translation_f0353204a61f6ecb,Հոսպիտալացումը՝ ըստ մարզերի 2022թ․ (100հզ բնակչի հաշվով),"Hospitalizations by region, 2022 (per 100,000 population)","Госпитализации по регионам, 2022 г. (на 100 000 населения)",model_translation,false
+translation_251f0977d2730d14,Հոսպիտալացումը՝ ըստ մարզերի 2023թ․ (100հզ բնակչի հաշվով),"Hospitalizations by region, 2023 (per 100,000 population)","Госпитализации по регионам, 2023 г. (на 100 000 населения)",model_translation,false
+translation_f8ad3e2c09471a71,Հոսպիտալացումը՝ ըստ մարզերի 2024թ․ (100հզ բնակչի հաշվով),"Hospitalizations by region, 2024 (per 100,000 population)","Госпитализации по регионам, 2024 г. (на 100 000 населения)",model_translation,false
+translation_285bdc2bd9e12fab,Հոսպիտալացումը՝ ըստ մարզերի 2025թ․ (100հզ բնակչի հաշվով),"Hospitalizations by region, 2025 (per 100,000 population)","Госпитализации по регионам, 2025 г. (на 100 000 населения)",model_translation,false
+translation_819a8a20033195f4,Հոսպիտալացումը՝ ըստ տարիների,Hospitalizations by year,Госпитализации по годам,model_translation,false
 translation_a300f996e80037db,Հոսպիտալացումներ,Hospitalizations,Госпитализации,manual_override,false
 translation_9a96dd6d776c186d,Ձվարանների չարորակ նորագոյացություններ,Malignant neoplasms of the ovaries,Злокачественные новообразования яичников,model_translation,false
 translation_763769cc28875188,Մազանոթների հիվանդություններ,Diseases of capillaries,Болезни капилляров,model_translation,false
 translation_1311a435f8cef64c,Մակերիկամի չարորակ նորագոյացություններ,Malignant neoplasms of the adrenal gland,Злокачественные новообразования надпочечника,model_translation,false
 translation_48d0890c85e5ab60,Մահացածների թվաքանակը*,Number of deaths*,Число умерших*,model_translation,false
 translation_8b25f3b4e97fc2e3,Մահացածների թվաքանակը/ Number of deaths,Number of deaths,Число умерших,model_translation+source_alias_en,false
+translation_d4dffc805ebb993a,"Մահացությունը ԱՇՀՀ–ից Deaths from CSD, 2010-2025","Deaths from diseases of the circulatory system, 2010-2025","Смертность от болезней системы кровообращения, 2010-2025",model_translation,false
+translation_6b8070e83804e39e,Մահացությունը՝ ըստ սեռառարիքային կազմի 2020թ․,"Mortality by sex and age composition, 2020","Смертность по половозрастному составу, 2020 г.",model_translation,false
+translation_a06e91951784c8ef,Մահացությունը՝ ըստ սեռառարիքային կազմի 2021թ․,"Mortality by sex and age composition, 2021","Смертность по половозрастному составу, 2021 г.",model_translation,false
+translation_b9ec3c994a55fdd7,Մահացությունը՝ ըստ սեռառարիքային կազմի 2022թ․,"Mortality by sex and age composition, 2022","Смертность по половозрастному составу, 2022 г.",model_translation,false
+translation_7059a3e733c8ae79,Մահացությունը՝ ըստ սեռառարիքային կազմի 2023թ․,"Mortality by sex and age composition, 2023","Смертность по половозрастному составу, 2023 г.",model_translation,false
+translation_9dd0b354c5ea5642,Մահացությունը՝ ըստ սեռառարիքային կազմի 2024թ․,"Mortality by sex and age composition, 2024","Смертность по половозрастному составу, 2024 г.",model_translation,false
+translation_7cbbd7e0403a06ef,Մահացությունը՝ ըստ սեռառարիքային կազմի 2025թ․,"Mortality by sex and age composition, 2025","Смертность по половозрастному составу, 2025 г.",model_translation,false
+translation_553ae92fa53fb0c5,Մահացությունը՝ ըստ սեռատարիքային խմբի,Mortality by sex and age group,Смертность по половозрастным группам,model_translation,false
+translation_72ad7eeb5ad3b129,Մահացությունը՝ ըստ տարիների և սեռի,Mortality by year and sex,Смертность по годам и полу,model_translation,false
+translation_4f9e475ff72c746a,Մահացությունը՝ հիվանդության և տարիքային խմբի,Mortality by disease and age group,Смертность по заболеваниям и возрастным группам,model_translation,false
 translation_972907520bc4819c,Մահացություններ,Deaths,Случаи смерти,manual_override,false
+translation_00ba1ca515c5c030,Մահացությունները ըստ սեռի 2020թ․,"Deaths by sex, 2020","Случаи смерти по полу, 2020 г.",model_translation,false
+translation_e7c3fa634083934d,Մահացությունները ըստ սեռի 2021թ․,"Deaths by sex, 2021","Случаи смерти по полу, 2021 г.",model_translation,false
+translation_43cadbde07f89bc4,Մահացությունները ըստ սեռի 2022թ․,"Deaths by sex, 2022","Случаи смерти по полу, 2022 г.",model_translation,false
+translation_cef64ecc579b5419,Մահացությունները ըստ սեռի 2023թ․,"Deaths by sex, 2023","Случаи смерти по полу, 2023 г.",model_translation,false
+translation_ede84315568a8f28,Մահացությունները ըստ սեռի 2024թ․,"Deaths by sex, 2024","Случаи смерти по полу, 2024 г.",model_translation,false
+translation_686e9a945e9b184d,Մահացությունները ըստ սեռի 2025թ․,"Deaths by sex, 2025","Случаи смерти по полу, 2025 г.",model_translation,false
 translation_e4ef98b71ace3e89,Մահացությունների վերլուծություն,Analysis of deaths,Анализ смертности,manual_override,false
 translation_eb7296e7cf3163f8,Մահեր,Deaths,Случаи смерти,model_translation,false
+translation_787fb63d9fc2f1a3,"Մահերը ԱՇՀՀ–ից (%) Deaths from CSD(%), 2025","Deaths from diseases of the circulatory system (%), 2025","Случаи смерти от болезней системы кровообращения (%), 2025",model_translation,false
+translation_fc56c60fa381f97c,"Մահերը ԱՇՀՀ–ից մարզերում Deaths from CSD in regions, 2025","Deaths from diseases of the circulatory system in regions, 2025","Случаи смерти от болезней системы кровообращения в регионах, 2025",model_translation,false
+translation_051cf9196d3ce372,"Մահերը շաքարային դիաբետից, Deaths from diabetes, 2010-2025","Deaths from diabetes mellitus, 2010-2025","Случаи смерти от сахарного диабета, 2010-2025",model_translation,false
+translation_5d4a02acc379e069,Մահերը և դուրսգրումները ըստ հիվանդությունների 2020թ․,"Deaths and discharges by disease, 2020","Случаи смерти и выписки по заболеваниям, 2020 г.",model_translation,false
+translation_9846e3b708032b0b,Մահերը և դուրսգրումները ըստ հիվանդությունների 2021թ․,"Deaths and discharges by disease, 2021","Случаи смерти и выписки по заболеваниям, 2021 г.",model_translation,false
+translation_da7a10a18daa2c08,Մահերը և դուրսգրումները ըստ հիվանդությունների 2022թ․,"Deaths and discharges by disease, 2022","Случаи смерти и выписки по заболеваниям, 2022 г.",model_translation,false
+translation_fec38be5ae71ec8a,Մահերը և դուրսգրումները ըստ հիվանդությունների 2023թ․,"Deaths and discharges by disease, 2023","Случаи смерти и выписки по заболеваниям, 2023 г.",model_translation,false
+translation_ec2c73e09c94c8d6,Մահերը և դուրսգրումները ըստ հիվանդությունների 2024թ․,"Deaths and discharges by disease, 2024","Случаи смерти и выписки по заболеваниям, 2024 г.",model_translation,false
+translation_0b1e8a124429425c,Մահերը և դուրսգրումները ըստ հիվանդությունների 2025թ․,"Deaths and discharges by disease, 2025","Случаи смерти и выписки по заболеваниям, 2025 г.",model_translation,false
+translation_a7131c7727f4079b,"Մահճակալներ, Հոսպիտալացում ԱԱՊ հաճախումներ","Beds, hospitalizations, primary health care visits","Койки, госпитализации, посещения учреждений первичной медико-санитарной помощи",model_translation,false
+translation_0b7e781b67f3ebd8,"Մահճակալներ, Հոսպիտալացում, ԱԱՊ հաճախումների թիվ","Beds, hospitalizations, number of primary health care visits","Койки, госпитализации, число посещений учреждений первичной медико-санитарной помощи",model_translation,false
+translation_0c4ea85d2ab8e771,"Մահճակալների թիվը և հոսպիտալացումը մարզերում,2025","Number of beds and hospitalizations in the regions, 2025","Число коек и госпитализации в регионах, 2025",model_translation,false
+translation_2cab114266253d06,Մայրական մահացություն Maternal mortality,Maternal mortality,Материнская смертность,model_translation,false
+translation_74d60a93d933e091,"Մայրական մահացություն Maternal mortality (2003-2024) ՀՀ տվյալներ, RA data 100000 կենդանածինների հաշվով/ per 100,000 live births","Maternal mortality (2003-2024), RA data, per 100,000 live births","Материнская смертность (2003-2024), данные по РА, на 100 000 живорождённых",model_translation,false
 translation_4e71095a5ae93be6,Մաշկի չարորակ մելանոմա,Malignant melanoma of the skin,Злокачественная меланома кожи,model_translation,false
 translation_dfcbf21abe81d7a7,Մաշկի չարորակ նորագոյացություններ,Malignant neoplasms of the skin,Злокачественные новообразования кожи,model_translation,false
+translation_d9249ad2c672a577,Մասնաբաժին,Share,Доля,model_translation,false
+translation_73b42927df2db646,Մասնագետներ,Specialists,Специалисты,model_translation,false
 translation_69fa168e41f7ee78,Մարզ,Region,Регион,manual_override,false
 translation_9997159263f1d68c,Մարզ (Hh),Region (Hh),Регион (Hh),model_translation,false
 translation_e4f5600180276608,Մարզ (Kadrer),Region (Kadrer),Регион (Kadrer),model_translation,false
 translation_51f47e9911304cfc,Մարզ (Սակավարյունություն Մարզեր 2),"Region (anemia, regions 2)","Регион (анемия, регионы 2)",model_translation,false
 translation_5ee93d4d547d005e,Մարզ1,Region 1,Регион 1,model_translation,false
 translation_47494b4540c0a57e,Մարզային առանցքային ցուցանիշներ Regional key indicators,Regional key indicators,Ключевые показатели по регионам,manual_override,false
+translation_2d580deeaedcd038,Մարզային տվյալներ,Regional data,Данные по регионам,model_translation,false
+translation_4b955aec7b8ea41a,Մարզային տվյալները դիտելու համար փոխեք անջատիչի դիրքը,"To view regional data, change the switch position","Чтобы просмотреть данные по регионам, измените положение переключателя",model_translation,false
 translation_8f5117b96b894c28,Մարզային քարտեզագրում (2025թ․),Regional mapping (2025),Региональное картографирование (2025),manual_override,false
 translation_e2f70927aa38fb72,Մարզեր,Regions,Регионы,model_translation,false
+translation_798290da340b7524,Մարզերում հիվանդության փուլերը 2023թ․ (100հզ բնակչի հաշվով),"Disease stages in the regions, 2023 (per 100,000 population)","Стадии заболевания в регионах, 2023 г. (на 100 000 населения)",model_translation,false
 translation_b21437660b398350,Մարսողական այլ և չճշտված օրգանների չարորակ նորագոյացություններ,Malignant neoplasms of other and unspecified digestive organs,Злокачественные новообразования других и неуточнённых органов пищеварения,model_translation,false
 translation_1b4baaa3e3883e3c,Մեզոթելիոմա,Mesothelioma,Мезотелиома,model_translation,false
 translation_f5f841dc7a815d3b,Մեծահասակներ,Adults,Взрослые,model_translation,false
@@ -400,8 +530,11 @@ translation_b0d81f32a173ea6d,Նախասրտի շողացում (ֆիբրիլաց
 translation_1c12f1924c3b12e0,Նախասրտի շողացում (ֆիբրիլացիա)և նախասրտերի թրթռում,Atrial fibrillation and flutter,Фибрилляция и трепетание предсердий,model_translation,false
 translation_e3cd860677bc514c,Ներուղեղային արյունազեղում,Intracerebral haemorrhage,Внутримозговое кровоизлияние,model_translation,false
 translation_8391a06b6229b208,Նյարդային համակարգի հիվ.,Nervous system diseases,Болезни нервной системы,model_translation,false
+translation_8703b6ff9d2fb58f,"Նյարդային համակարգի հիվանդացություն, Diseases of the nervous system, 2025","Diseases of the nervous system, 2025","Заболеваемость болезнями нервной системы, 2025",model_translation,false
 translation_2aa4de2d0dc634d4,Նյարդային համակարգի հիվանդություններ Diseases of the nervous system,Diseases of the nervous system,Заболевания нервной системы,manual_override,false
+translation_3546f7a64dd883f5,"Նյարդային համակարգի հիվանդություններ ըստ տարիների Diseases of the nervous system by years, 2010-2025","Diseases of the nervous system by years, 2010-2025","Заболевания нервной системы по годам, 2010-2025",model_translation,false
 translation_2703c3e1b1adf449,Նյարդային համակարգի հիվանդություններ/ Diseases of the nervous system,Diseases of the nervous system,Заболевания нервной системы,manual_override,false
+translation_b893c0c4958e05c8,"Նյարդային համակարգի հիվանդություններից մահացություն Mortality from diseases of the nervous system, 2010-2025","Mortality from diseases of the nervous system, 2010-2025","Смертность от заболеваний нервной системы, 2010-2025",model_translation,false
 translation_7f100f3903948c1a,Նոպայաձև հաճախասրտության (պարոքսիզմալ տախիկարդիա),Paroxysmal tachycardia,Пароксизмальная тахикардия,model_translation,false
 translation_7b268624207ea6df,Նոպայաձև հաճախասրտություն,Paroxysmal tachycardia,Пароксизмальная тахикардия,model_translation,false
 translation_d1f7031d03011070,Նոպայաձև հաճպարոքսիզմալ տախիկարդիա),Paroxysmal tachycardia,Пароксизмальная тахикардия,model_translation,false
@@ -409,6 +542,7 @@ translation_901f219c807b3afd,Նորմա,Normal,Норма,model_translation,fals
 translation_0d8399f9f7807ebb,Նորմալ հասակ,Normal height,Нормальный рост,model_translation,false
 translation_4caa8dfa68a9b1ef,Նորմալ քաշ,Normal weight,Нормальный вес,model_translation,false
 translation_98d59481b66ac83a,ՇԴ,Diabetes mellitus,Сахарный диабет,model_translation,false
+translation_9b5bda93ddc2b85f,"ՇԴ բաշխվածությունը ըստ մարզերի, Distribution of diabetes by regions, 2025","Distribution of diabetes mellitus by regions, 2025","Распределение сахарного диабета по регионам, 2025",model_translation,false
 translation_d237d9fd9f49be49,ՇԴ մահեր,Deaths from diabetes mellitus,Смерти от сахарного диабета,model_translation,false
 translation_3108b71cc2bb3d83,ՇԴ-Դ,Diabetes mellitus,Сахарный диабет,manual_override,false
 translation_fd74c6f3affe11e9,Շագանակագեղձ/ Prostate,Prostate,Предстательная железа,model_translation+source_alias_en,false
@@ -417,6 +551,8 @@ translation_d909eeeafe77d424,Շագանակագեղձի/ Prostate,Prostate gland
 translation_09bb68d416effba1,Շարակցական և փափուկ հյուսվածքների այլ չարորակ նորագոյացություններ,Other malignant neoplasms of connective and soft tissue,Другие злокачественные новообразования соединительной и мягких тканей,model_translation,false
 translation_4056fb60f8b47561,Շաքարային Դիաբետ Diabetes,Diabetes mellitus,Сахарный диабет,manual_override,false
 translation_7369dc5a116018ec,Շաքարային դիաբետ Diabetes,Diabetes mellitus,Сахарный диабет,manual_override,false
+translation_9323365f08b5d379,"Շաքարային դիաբետ՝ ըստ տիպերի Diabetes by types, 2010-2025","Diabetes mellitus by types, 2010-2025","Сахарный диабет по типам, 2010-2025",model_translation,false
+translation_4d6838670a5a607e,Շաքարային դիաբետով հիվանդների և ներզատաբանների թիվը մարզերում,Number of patients with diabetes mellitus and of endocrinologists in the regions,Число больных сахарным диабетом и эндокринологов в регионах,model_translation,false
 translation_8b0429910e8c28e5,Շիրակ,Shirak,Ширак,model_translation,false
 translation_ea238ce75cd98d9b,Շիրակ Shirak,Shirak,Ширак,model_translation,false
 translation_a2fe8a04d80365fe,Շիրակ/ Shirak,Shirak,Ширак,model_translation+source_alias_en,false
@@ -424,6 +560,9 @@ translation_acd15656f22ab3c9,Շիրակ/Shirak,Shirak,Ширак,model_translati
 translation_c97006438d9ac9d0,Շնչառական օրգանների հիվանդություններ,Diseases of the respiratory system,Болезни органов дыхания,model_translation,false
 translation_fda2bb14fb6d642f,Շնչառական օրգանների հիվանդություններ Diseases of respiratory organs,Diseases of the respiratory system,Заболевания органов дыхания,manual_override,false
 translation_33aefac0b3b1ee7c,Շնչառական օրգանների հիվանդություններ/ Diseases of respiratory organs,Diseases of the respiratory system,Заболевания органов дыхания,manual_override,false
+translation_954d10b0e205c4bc,"Շնչառական օրգանների հիվանդությունները ըստ տարիների, Diseases of respiratory organs by years, 2010-2025","Diseases of the respiratory system by years, 2010-2025","Заболевания органов дыхания по годам, 2010-2025",model_translation,false
+translation_f92fc7e56f17e324,"Շնչառական օրգանների հիվանդությունները մարզերում, Diseases of respiratory organs in regions, 2025","Diseases of the respiratory system in regions, 2025","Заболевания органов дыхания в регионах, 2025",model_translation,false
+translation_63c74abf7a804054,"Շնչառական օրգանների հիվանդություններից մահերը, Deaths from respiratory diseases, 2010-2025","Deaths from respiratory diseases, 2010-2025","Случаи смерти от заболеваний органов дыхания, 2010-2025",model_translation,false
 translation_84e117edaf7609b6,Շնչառական և մարսողական օրգանների երկրորդային (մետաստատիկ) չարորակ նորագոյացություններ,Secondary (metastatic) malignant neoplasms of the respiratory and digestive organs,Вторичные (метастатические) злокачественные новообразования органов дыхания и пищеварения,model_translation,false
 translation_05237c1c683ffd8d,Շնչառական և ներկրծքային օրգանների չարորակ նորագոյացություններ` չճշտված տեղակայմամբ,"Malignant neoplasms of respiratory and intrathoracic organs, site unspecified",Злокачественные новообразования органов дыхания и внутригрудных органов неуточнённой локализации,model_translation,false
 translation_341247ec62cc61cf,"Շնչափող, բրոնխներ, թոք/ Trachea, bronchi, lung","Trachea, bronchi, lung","Трахея, бронхи и лёгкие",model_translation+source_alias_en,false
@@ -447,18 +586,62 @@ translation_3feb7f4b722893a1,Ուղեղի ինֆարկտ չառաջացնող ն
 translation_3c90644a52a634b8,Ուղեղի ինֆարկտ չառաջացնող` նախաուղեղայյին և ուղեղային զարկերակների խցանում և նեղացում,Occlusion and stenosis of precerebral and cerebral arteries without cerebral infarction,Окклюзия и стеноз прецеребральных и церебральных артерий без инфаркта головного мозга,model_translation,false
 translation_37e6b6af4c3f704e,Ուղիղ աղիքի չարորակ նորագոյացություններ,Malignant neoplasms of the rectum,Злокачественные новообразования прямой кишки,model_translation,false
 translation_fae415e2a2875a1d,Ուրցագեղձի (թիմուս) չարորակ նորագոյացություններ,Malignant neoplasms of the thymus,Злокачественные новообразования вилочковой железы (тимуса),model_translation,false
+translation_20789dd68c95fc34,ՉՆ առավել տարածված հիվանդությունները կանանց մոտ 2020թ․,"Most common malignant neoplasms in women, 2020","Наиболее распространённые злокачественные новообразования у женщин, 2020 г.",model_translation,false
+translation_a654b5e30a870226,ՉՆ առավել տարածված հիվանդությունները կանանց մոտ 2021թ․,"Most common malignant neoplasms in women, 2021","Наиболее распространённые злокачественные новообразования у женщин, 2021 г.",model_translation,false
+translation_841eca25692cd8fe,ՉՆ առավել տարածված հիվանդությունները կանանց մոտ 2022թ․,"Most common malignant neoplasms in women, 2022","Наиболее распространённые злокачественные новообразования у женщин, 2022 г.",model_translation,false
+translation_eede257be430689c,ՉՆ առավել տարածված հիվանդությունները կանանց մոտ 2023թ․,"Most common malignant neoplasms in women, 2023","Наиболее распространённые злокачественные новообразования у женщин, 2023 г.",model_translation,false
+translation_e00d5167d82c1b7d,ՉՆ առավել տարածված հիվանդությունները կանանց մոտ 2024թ․,"Most common malignant neoplasms in women, 2024","Наиболее распространённые злокачественные новообразования у женщин, 2024 г.",model_translation,false
+translation_560d958372e46cde,ՉՆ առավել տարածված հիվանդությունները կանանց մոտ 2025թ․,"Most common malignant neoplasms in women, 2025","Наиболее распространённые злокачественные новообразования у женщин, 2025 г.",model_translation,false
+translation_d20018a4b260a7cc,ՉՆ առավել տարածված հիվանդությունները տղամարդկանց մոտ 2020թ․,"Most common malignant neoplasms in men, 2020","Наиболее распространённые злокачественные новообразования у мужчин, 2020 г.",model_translation,false
+translation_09957e91b2d17c41,ՉՆ առավել տարածված հիվանդությունները տղամարդկանց մոտ 2021թ․,"Most common malignant neoplasms in men, 2021","Наиболее распространённые злокачественные новообразования у мужчин, 2021 г.",model_translation,false
+translation_9aed888915cc26a2,ՉՆ առավել տարածված հիվանդությունները տղամարդկանց մոտ 2022թ․,"Most common malignant neoplasms in men, 2022","Наиболее распространённые злокачественные новообразования у мужчин, 2022 г.",model_translation,false
+translation_21273959a102a9c4,ՉՆ առավել տարածված հիվանդությունները տղամարդկանց մոտ 2023թ․,"Most common malignant neoplasms in men, 2023","Наиболее распространённые злокачественные новообразования у мужчин, 2023 г.",model_translation,false
+translation_9f3b0063e8f18f48,ՉՆ առավել տարածված հիվանդությունները տղամարդկանց մոտ 2024թ․,"Most common malignant neoplasms in men, 2024","Наиболее распространённые злокачественные новообразования у мужчин, 2024 г.",model_translation,false
+translation_1f2b3a052b3005ae,ՉՆ առավել տարածված հիվանդությունները տղամարդկանց մոտ 2025թ․,"Most common malignant neoplasms in men, 2025","Наиболее распространённые злокачественные новообразования у мужчин, 2025 г.",model_translation,false
+translation_0be3f7bfe085f2f0,ՉՆ առավել տարածված մահացությունները կանանց մոտ,Most common deaths from malignant neoplasms in women,Наиболее частые случаи смерти от злокачественных новообразований у женщин,model_translation,false
+translation_e808449bf5397c0c,ՉՆ առավել տարածված մահացությունները տղամարդկանց մոտ,Most common deaths from malignant neoplasms in men,Наиболее частые случаи смерти от злокачественных новообразований у мужчин,model_translation,false
+translation_d57f024567f2a80c,ՉՆ բուժում ստացող պացիենտները՝ ըստ մարզերի 2020թ․ (100հզ բնակչի հաշվով),"Patients receiving treatment for malignant neoplasms by region, 2020 (per 100,000 population)","Пациенты, получающие лечение по поводу злокачественных новообразований, по регионам, 2020 г. (на 100 000 населения)",model_translation,false
+translation_3db6fe0a8ea6b203,ՉՆ բուժում ստացող պացիենտները՝ ըստ մարզերի 2021թ․ (100հզ բնակչի հաշվով),"Patients receiving treatment for malignant neoplasms by region, 2021 (per 100,000 population)","Пациенты, получающие лечение по поводу злокачественных новообразований, по регионам, 2021 г. (на 100 000 населения)",model_translation,false
+translation_f173e1fa6a4caa7e,ՉՆ բուժում ստացող պացիենտները՝ ըստ մարզերի 2022թ․ (100հզ բնակչի հաշվով),"Patients receiving treatment for malignant neoplasms by region, 2022 (per 100,000 population)","Пациенты, получающие лечение по поводу злокачественных новообразований, по регионам, 2022 г. (на 100 000 населения)",model_translation,false
+translation_892656fff6fb47e8,ՉՆ բուժում ստացող պացիենտները՝ ըստ մարզերի 2023թ․ (100հզ բնակչի հաշվով),"Patients receiving treatment for malignant neoplasms by region, 2023 (per 100,000 population)","Пациенты, получающие лечение по поводу злокачественных новообразований, по регионам, 2023 г. (на 100 000 населения)",model_translation,false
+translation_c727dcc5160797e1,ՉՆ բուժում ստացող պացիենտները՝ ըստ մարզերի 2024թ․ (100հզ բնակչի հաշվով),"Patients receiving treatment for malignant neoplasms by region, 2024 (per 100,000 population)","Пациенты, получающие лечение по поводу злокачественных новообразований, по регионам, 2024 г. (на 100 000 населения)",model_translation,false
+translation_0370e9206a8d346e,ՉՆ բուժում ստացող պացիենտները՝ ըստ մարզերի 2025թ․ (100հզ բնակչի հաշվով),"Patients receiving treatment for malignant neoplasms by region, 2025 (per 100,000 population)","Пациенты, получающие лечение по поводу злокачественных новообразований, по регионам, 2025 г. (на 100 000 населения)",model_translation,false
+translation_e167490173beac52,ՉՆ հետեւանքով մահացել են Died as a result of MN,Died as a result of malignant neoplasms,Умерли вследствие злокачественных новообразований,model_translation,false
+translation_c6846a775644cfe7,ՉՆ հիվան.-ների տարածվածությունը և ուռացքաբանների թիվը մարզերում,Prevalence of malignant neoplasms and number of oncologists in the regions,Распространённость злокачественных новообразований и число онкологов в регионах,model_translation,false
+translation_077f2f3295a28734,ՉՆ տարածվածությունը և հիվանդացությունը ըստ տարիների Prevalence and Incidence of MN by year,Prevalence and incidence of malignant neoplasms by year,Злокачественные новообразования: распространённость и заболеваемость по годам,model_translation,false
+translation_d96e5edecc7fc945,"ՉՆ տարածվածությունը, հիվանդացությունը մարզերում MN prevalence and Incidence in the regions, 2025","Malignant neoplasm prevalence and incidence in the regions, 2025","Злокачественные новообразования: распространённость и заболеваемость в регионах, 2025",model_translation,false
+translation_0ab55ec9980643a7,"ՉՆ տարածվածությունը, հիվանդացությունը մարզերում, MN. prevalence and Incidence in the regions, 2025","Malignant neoplasm prevalence and incidence in the regions, 2025","Злокачественные новообразования: распространённость и заболеваемость в регионах, 2025",model_translation,false
 translation_8468a04c0eea13c4,ՉՆ-դ (2),Malignant neoplasms (2),Злокачественные новообразования (2),manual_override,false
+translation_e695dde1bd7f1039,ՉՆ/MN-Չարորակ նորագոյացություններ/Malignant neoplasms բ․ա․/a.v.-բացարձակ արժեք/absolute value հ․ա․/r.v.-հարաբերական արժեք/ relative value Հիվանդացություն-Կյանքում առաջին անգամ/Incidence of diseases Տարածվածություն-Ընդամենը/Prevalence of diseases,MN – malignant neoplasms; a.v. – absolute value; r.v. – relative value; incidence of diseases – first time in life; prevalence of diseases – total,ЗНО – злокачественные новообразования; абс. зн. – абсолютное значение; отн. зн. – относительное значение; заболеваемость – впервые в жизни; распространённость – всего,model_translation,false
 translation_61ab79e27f09908b,Չարորակ նորագոյացությույնների վիճակագրական վերլուծություն,Statistical analysis of malignant neoplasms,Статистический анализ злокачественных новообразований,manual_override,false
 translation_806c52350d3a1a1d,Չարորակ նորագոյացություն` չճշտված տեղակայմամբ,Malignant neoplasm of unspecified site,Злокачественное новообразование неуточнённой локализации,model_translation,false
 translation_fccf4d039587fd1d,Չարորակ նորագոյացություններ Malignant neoplasms,Malignant neoplasms,Злокачественные новообразования,manual_override,false
 translation_a4ae0140e82dbade,Չարորակ նորագոյացություններ` այլ և ոչ հստակ տեղակայմամբ,Malignant neoplasms of other and ill-defined sites,Злокачественные новообразования других и неточно обозначенных локализаций,model_translation,false
 translation_ff6bd142c5129722,Չարորակ նորագոյացությունների հիվանդության փուլերը,Stages of malignant neoplasms,Стадии злокачественных новообразований,manual_override,false
 translation_21a13f51bb908c23,Չարորակ նորագոյացությունների վիճակագրական վերլուծություն,Statistical analysis of malignant neoplasms,Статистический анализ злокачественных новообразований,manual_override,false
+translation_06e4dec22d11d9e1,Չարորակ նորագոյացությունների վիճակագրական վերլուծություն ԱՌՈՂՋԱՊԱՀՈՒԹՅԱՆ ԱԶԳԱՅԻՆ ԻՆՍՏԻՏՈՒՏ,Statistical analysis of malignant neoplasms. National Institute of Health,Статистический анализ злокачественных новообразований. Национальный институт здравоохранения,model_translation,false
 translation_6eb3e69440731493,Չարորակ նորագոյացություններից մահացությունների վերլուծություն,Analysis of deaths from malignant neoplasms,Анализ смертности от злокачественных новообразований,manual_override,false
 translation_278b5c608f9e4a7c,Պատճառներ,Causes,Причины,model_translation,false
+translation_3c988e5b507ba911,"Պատվաստումներում երեխաների ընդգրկվածության կշիռը (%), մարզեր, 2025","Share of children covered by vaccination (%), regions, 2025","Доля детей, охваченных прививками (%), регионы, 2025",model_translation,false
 translation_5388b5fc0097bcc3,Պացիենտ,Patient,Пациент,manual_override,false
+translation_c15dcc9d7535ca5a,Պացիենտների բաշխումն ըստ սեռատարիքային կազմի 2020թ․,"Distribution of patients by sex and age composition, 2020","Распределение пациентов по половозрастному составу, 2020 г.",model_translation,false
+translation_cf26ee957515f539,Պացիենտների բաշխումն ըստ սեռատարիքային կազմի 2021թ․,"Distribution of patients by sex and age composition, 2021","Распределение пациентов по половозрастному составу, 2021 г.",model_translation,false
+translation_8ebaf5e749664224,Պացիենտների բաշխումն ըստ սեռատարիքային կազմի 2022թ․,"Distribution of patients by sex and age composition, 2022","Распределение пациентов по половозрастному составу, 2022 г.",model_translation,false
+translation_4194d051d6afc8c8,Պացիենտների բաշխումն ըստ սեռատարիքային կազմի 2023թ․,"Distribution of patients by sex and age composition, 2023","Распределение пациентов по половозрастному составу, 2023 г.",model_translation,false
+translation_3ce40ccbe22c4f64,Պացիենտների բաշխումն ըստ սեռատարիքային կազմի 2024թ․,"Distribution of patients by sex and age composition, 2024","Распределение пациентов по половозрастному составу, 2024 г.",model_translation,false
+translation_56c8f40fc6c2f0f0,Պացիենտների բաշխումն ըստ սեռատարիքային կազմի 2025թ․,"Distribution of patients by sex and age composition, 2025","Распределение пациентов по половозрастному составу, 2025 г.",model_translation,false
+translation_c1baaebe2eae4a46,Պացիենտների հաշվառումը ըստ սեռատարիքային կազմի 2020թ․,"Registration of patients by sex and age composition, 2020","Учёт пациентов по половозрастному составу, 2020 г.",model_translation,false
+translation_5d5e0f5ea8dd6c5d,Պացիենտների հաշվառումը ըստ սեռատարիքային կազմի 2021թ․,"Registration of patients by sex and age composition, 2021","Учёт пациентов по половозрастному составу, 2021 г.",model_translation,false
+translation_5aecb626ac96228f,Պացիենտների հաշվառումը ըստ սեռատարիքային կազմի 2022թ․,"Registration of patients by sex and age composition, 2022","Учёт пациентов по половозрастному составу, 2022 г.",model_translation,false
+translation_1a72d4e20a0902da,Պացիենտների հաշվառումը ըստ սեռատարիքային կազմի 2023թ․,"Registration of patients by sex and age composition, 2023","Учёт пациентов по половозрастному составу, 2023 г.",model_translation,false
+translation_fa62090f11dd9371,Պացիենտների հաշվառումը ըստ սեռատարիքային կազմի 2024թ․,"Registration of patients by sex and age composition, 2024","Учёт пациентов по половозрастному составу, 2024 г.",model_translation,false
+translation_60705d91cc0886a6,Պացիենտների հաշվառումը ըստ սեռատարիքային կազմի 2025թ․,"Registration of patients by sex and age composition, 2025","Учёт пациентов по половозрастному составу, 2025 г.",model_translation,false
 translation_96fe5d4ff7e2494f,Պերիկարդի այլ հիվանդություններ,Other diseases of the pericardium,Другие болезни перикарда,model_translation,false
+translation_6b64f2a2b62b4f3f,Պնևմո-3 /Պնևմակոկային վարակ/ Ռոտա-2 /Ռոտավիրուսային վարակ/ ՎՀԲ /Վիրուսային հեպատիտ Բ/,"Pneumo-3 (pneumococcal infection), Rota-2 (rotavirus infection), HepB (viral hepatitis B)","Пневмо-3 (пневмококковая инфекция), Рота-2 (ротавирусная инфекция), ВГВ (вирусный гепатит B)",model_translation,false
 translation_c2a6a9893fb2bf3d,Ռևմատիկ տենդ` սրտի ներգրավմամբ,Rheumatic fever with heart involvement,Ревматическая лихорадка с вовлечением сердца,model_translation,false
+translation_0685e89690d89a4e,"Սակավարյունության մակարդակը 0-2 տարեկան երեխաների շրջանում, ՀՀ","Anemia level among children aged 0-2 years, Republic of Armenia","Уровень анемии у детей в возрасте 0-2 лет, РА",model_translation,false
+translation_0b5df403366ad4e9,Սակավարյունության տարածվածությունը 0-2 տարեկան երեխաների շրջանում ըստ մարզերի,Prevalence of anemia among children aged 0-2 years by region,Распространённость анемии у детей в возрасте 0-2 лет по регионам,model_translation,false
+translation_d6a69b3bb5004292,"Սակավարյունության ցուցանիշը(%) 0-2 տարեկան երեխաների շրջանում ըստ հեմոգլոբինի մակարդակի, ՀՀ","Anemia rate (%) among children aged 0-2 years by hemoglobin level, Republic of Armenia","Показатель анемии (%) у детей в возрасте 0-2 лет по уровню гемоглобина, РА",model_translation,false
 translation_71322f5a2959a3b5,Սեռ,Sex,Пол,model_translation,false
 translation_07863e92a4307c49,Սեռը,Sex,Пол,model_translation,false
 translation_856622a5fc242264,Սյունիք,Syunik,Сюник,model_translation,false
@@ -468,6 +651,8 @@ translation_6fde87e80b0c18ad,Սյունիք/Syunik,Syunik,Сюник,model_trans
 translation_82c871929f6c92e1,Սնուցման կարգավիճակը 0-2 տարեկան երեխաների շրջանում,Nutritional status of children aged 0-2 years,Состояние питания детей в возрасте 0-2 лет,manual_override,false
 translation_bfc812dad3c62463,Սուր Անեմիա,Severe anemia,Тяжёлая анемия,model_translation,false
 translation_5da44be2f2cf252d,Սուր անեմիա,Severe anemia,Тяжёлая анемия,model_translation,false
+translation_251da815bc624df1,"Սուր անեմիայի բաշխվածությունը, 0-2 տարեկան երեխաների շրջանում ըստ մարզերի",Distribution of severe anemia among children aged 0-2 years by region,Распределение тяжёлой анемии у детей в возрасте 0-2 лет по регионам,model_translation,false
+translation_c3ac33ca8546d590,Սուր անեմիան 0-2 տարեկան երեխաների շրջանում ըստ մարզերի,Severe anemia among children aged 0-2 years by region,Тяжёлая анемия у детей в возрасте 0-2 лет по регионам,model_translation,false
 translation_62ba18f0c03a1f3d,Սուր միոկարդիտ,Acute myocarditis,Острый миокардит,model_translation,false
 translation_cac465e632f2bab6,Սուր պերիկարդիտ (սրտապարկի բորբոքում),Acute pericarditis,Острый перикардит,model_translation,false
 translation_4c4490820a800ac2,Սուր ռևմատիկ տենդ,Acute rheumatic fever,Острая ревматическая лихорадка,model_translation,false
@@ -490,6 +675,7 @@ translation_a418236a60579260,Սրտային ռիթմի այլ խանգարում
 translation_720d4530e77cc609,Սրտային տիպի գերճնշումային հիվանդություն,Hypertensive heart disease,Гипертензивная болезнь сердца,model_translation,false
 translation_978c7829d95deaf9,Սրտանոթային Հիվանդություններ/ Cardiovascular Diseases,Cardiovascular diseases,Заболевания сердечно-сосудистой системы,manual_override,false
 translation_6404f738df17fe78,Սրտանոթային համակարգի հիվանդությունների վերլուծություն,Analysis of cardiovascular diseases,Анализ заболеваний сердечно-сосудистой системы,manual_override,false
+translation_96fd814c0fffbe5c,Սրտանոթային համակարգի հիվանդությունների վերլուծություն ԱՌՈՂՋԱՊԱՀՈՒԹՅԱՆ ԱԶԳԱՅԻՆ ԻՆՍՏԻՏՈՒՏ,Analysis of cardiovascular diseases. National Institute of Health,Анализ заболеваний сердечно-сосудистой системы. Национальный институт здравоохранения,model_translation,false
 translation_18db80443c499b06,Սրտանոթային հիվանդություններ Cardiovascular Diseases,Cardiovascular diseases,Заболевания сердечно-сосудистой системы,manual_override,false
 translation_48506e35c6ab600e,"Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր / Ischaemic heart diseases",Ischaemic heart diseases,Ишемические болезни сердца,model_translation+source_alias_en,false
 translation_d75175a6ffc7bb5d,"Սրտի իշեմիկ հիվանդություն, քրոնիկական և այլ ձևեր I20-I25",Ischaemic heart diseases (I20-I25),Ишемические болезни сердца (I20-I25),model_translation,false
@@ -512,7 +698,9 @@ translation_4c5554083bb91b4e,Վերջույթների ոսկրերի և հոդա
 translation_9ba683d578e420a0,Վնասվ,Injuries,Травмы,model_translation,false
 translation_0af895ed29770a91,"Վնասվածքներ, թունավորումներ և արտաքին պատճառների ազդեցություն Injuries, poisoning and external causes","Injuries, poisoning and external causes","Травмы, отравления и воздействие внешних причин",manual_override,false
 translation_076e2faaa072f365,"Վնասվածքներ, թունավորումներ և արտաքին պատճառների ներգործության որոշ այլ հետևանքներ","Injuries, poisoning and certain other consequences of external causes","Травмы, отравления и некоторые другие последствия воздействия внешних причин",model_translation,false
+translation_3841dcee8121a4d0,"Վնասվածքներ, թունավորումներ և արտաքին պատճառների ներգործության որոշ այլ հետևանքներ մարզերում, Injuries, poisoning and some other consequences of exposure to external causes in the regions, 2025․","Injuries, poisoning and certain other consequences of external causes in the regions, 2025","Травмы, отравления и некоторые другие последствия воздействия внешних причин в регионах, 2025",model_translation,false
 translation_cd51456cbdee33b8,"Վնասվածքներ, թունավորումներ և արտաքին պատճառների ներգործության որոշ այլ հետևանքներ/ Injuries, poisoning and some other effects of external causes","Injuries, poisoning and certain other consequences of external causes","Травмы, отравления и некоторые другие последствия воздействия внешних причин",manual_override,false
+translation_b3e1247e3915cbb5,"Վնասվածքներ, թունավորումներ և արտաքին պատճառների ներգործության որոշ այլ հետևանքով մահերը ըստ տարիների, Injuries, poisoning and some other deaths due to external causes by year, 2010-2025","Deaths from injuries, poisoning and certain other consequences of external causes by year, 2010-2025","Случаи смерти от травм, отравлений и некоторых других последствий воздействия внешних причин по годам, 2010-2025",model_translation,false
 translation_2d1bd256ff41205c,Վուլվայի (կանանց արտաքին սեռական օրգանների) չարորակ նորագոյացություններ,Malignant neoplasms of the vulva (female external genital organs),Злокачественные новообразования вульвы (наружных женских половых органов),model_translation,false
 translation_4cdc0ea37ca09416,Տ/թ,Year,Год,model_translation,false
 translation_76f099145e32c080,Տավուշ,Tavush,Тавуш,model_translation,false
@@ -573,6 +761,8 @@ translation_aadc615d1b118e67,"բերանի խոռոչի, կերակրափողի 
 translation_111f526da90ff6bb,բջջի սահմաններից չտարածված (ներբջջային) մելանոմա (in situ),Melanoma in situ,Меланома in situ,model_translation,false
 translation_cbcf7467d46fac71,բ․ա,Absolute value,Абсолютное значение,model_translation,false
 translation_b006ff24ff5ec862,բ․ա․,Absolute value,Абсолютное значение,manual_override,false
+translation_83f4bc1e19d8031a,բ․ա․-բացարձակ արժեք հ․ա․-հարաբերական արժեք,a.v. – absolute value; r.v. – relative value,абс. зн. – абсолютное значение; отн. зн. – относительное значение,model_translation,false
+translation_14cafd27df42073f,բ․ա․/a.v.-բացարձակ արժեք/absolute value հ․ա․/r.v.-հարաբերական արժեք/ relative value,a.v. – absolute value; r.v. – relative value,абс. зн. – абсолютное значение; отн. зн. – относительное значение,model_translation,false
 translation_52a87f0ef2d51e9f,"գլխուղեղ, նյարդային hամակարգ այլ և չճշգրտված հատվածներ","Brain, other and unspecified parts of the nervous system","Головной мозг, другие и неуточнённые части нервной системы",model_translation,false
 translation_1c9bb52c306acc42,"գլխուղեղ,նյարդային hամակարգ այլ և չճշգրտված հատվածներ","Brain, other and unspecified parts of the nervous system","Головной мозг, другие и неуточнённые части нервной системы",model_translation,false
 translation_d4b68c645c222699,"գլխուղեղ,նյարդային hամակարգի այլ և չճշգրտված հատվածներ","Brain, other and unspecified parts of the nervous system","Головной мозг, другие и неуточнённые части нервной системы",model_translation,false
@@ -680,6 +870,7 @@ translation_a5562bb76e909aa2,տար,Year,Год,model_translation,false
 translation_7002d5d00ca44959,տարիք (ամիս),Age (months),Возраст (месяцы),model_translation,false
 translation_b8b66e1274e1c863,տեսակ,Type,Тип,model_translation,false
 translation_b49aab06c7d2fc1b,տեսակ տ,Type (t),Тип (т),model_translation,false
+translation_6185c54da6115824,տեստավորման փուլ Ժամանակահատված՝ 01/01/2025-01/09/2025,Testing phase. Period: 01/01/2025-01/09/2025,Этап тестирования. Период: 01/01/2025-01/09/2025,model_translation,false
 translation_bd8cd3d4ae501e0b,տիպ 1,Type 1,Тип 1,model_translation,false
 translation_17f9c53a81f73922,տիպ 1 (ՇԴ մարզեր),"Type 1 (diabetes, regions)","Тип 1 (диабет, регионы)",model_translation,false
 translation_8da9ef64facd51b1,տիպ 2,Type 2,Тип 2,model_translation,false
@@ -693,3 +884,6 @@ translation_6ba30d25d3b9d130,քարտեզ,Map,Карта,model_translation,false
 translation_4e010d1b8466b58d,"քթի խոռոչներ, միջին ականջի հավելյալ ծոցեր",Nasal cavities and accessory sinuses of the middle ear,Полости носа и придаточные пазухи среднего уха,model_translation,false
 translation_e9e9cad04a4a6798,քիմիա-ճառագայ-թային,Chemoradiotherapy,Химиолучевая терапия,model_translation,false
 translation_ec83c5d1386f40e8,քիմիա-ճառագայթային,Chemoradiotherapy,Химиолучевая терапия,manual_override,false
+translation_17c4ae78041e6e5f,▲ մարզ,▲ Region,▲ Регион,model_translation,false
+translation_1165e1b81a1892a2,▲ տարիքային խումբ,▲ Age group,▲ Возрастная группа,model_translation,false
+translation_add52d5335a4a73b,▼ մարզ,▼ Region,▼ Регион,model_translation,false

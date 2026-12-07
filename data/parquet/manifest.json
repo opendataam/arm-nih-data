@@ -1,21 +1,21 @@
 {
   "format_version": 1,
-  "created_at": "2026-12-07T05:59:20.533351+00:00",
+  "created_at": "2026-12-07T09:27:42.840868+00:00",
   "source_database": {
     "file": "arm_nih_data.duckdb",
-    "size_bytes": 68431872,
-    "sha256": "d98c8b0a8845eff100cf2a91d0d3a7a2fb2cbd496307c0bf393ed530ff8cddcc"
+    "size_bytes": 68694016,
+    "sha256": "cbf19ca9494e25f9358288bee80a7c8ee991aa3a8c68a5b330a0240e36d16f4f"
   },
   "compressed_database": {
     "file": "arm_nih_data.duckdb.zst",
     "compression": "ZStandard",
     "level": 19,
-    "size_bytes": 3043410,
-    "sha256": "894e911e98680354c09d424e5e7d6bdc07f848e449a89e7a87ef86c09b4a6b11"
+    "size_bytes": 3024952,
+    "sha256": "6dce2d0a84a25ef81af5d7896794814ec3c2a78bd5d10d27034ec90af9299308"
   },
   "parquet_compression": "ZStandard",
   "verification": "Exact two-way EXCEPT ALL comparison for every table and view",
-  "compression_ratio": 22.485,
+  "compression_ratio": 22.709,
   "objects": [
     {
       "name": "dim_field",
@@ -390,12 +390,20 @@
           "type": "VARCHAR"
         },
         {
+          "name": "dashboard_texts_en_json",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "dashboard_texts_ru_json",
+          "type": "VARCHAR"
+        },
+        {
           "name": "text_year",
           "type": "INTEGER"
         }
       ],
-      "size_bytes": 22485,
-      "sha256": "2187b0bdf49f16c5d9e780ed9fc215cbe0c0c03a8b81244312a5cbd11a352250",
+      "size_bytes": 27833,
+      "sha256": "cc8523e35be3e69fcd23206c215666c9336a9566b22283f9b4a993fd1e03f026",
       "verified": true
     },
     {
@@ -527,12 +535,28 @@
           "type": "VARCHAR"
         },
         {
+          "name": "title_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_ru",
+          "type": "VARCHAR"
+        },
+        {
           "name": "title_year",
           "type": "INTEGER"
+        },
+        {
+          "name": "parameter_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "same_as_state_id",
+          "type": "VARCHAR"
         }
       ],
-      "size_bytes": 196958,
-      "sha256": "921ad7f4fdc91a7f9d23aaf4acd5fba3152e439c08833391c8a5044bbfa5f405",
+      "size_bytes": 209630,
+      "sha256": "df31994cb420d31eca091a3ef63f13697be9e41e937865ddc3844b9801035107",
       "verified": true
     },
     {
@@ -610,8 +634,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 706405,
-      "sha256": "4d7de68d97a0feac9b644470f91d296cd9e07cca75c6eddd181e6606ebf7434a",
+      "size_bytes": 707452,
+      "sha256": "c51c94a351150fa5728133534a803d7ddf6741fea6418ad21d1fde6cf83a7180",
       "verified": true
     },
     {
@@ -786,7 +810,7 @@
       "name": "translation",
       "kind": "table",
       "file": "translation.parquet",
-      "rows": 694,
+      "rows": 888,
       "columns": [
         {
           "name": "text_id",
@@ -813,15 +837,50 @@
           "type": "BOOLEAN"
         }
       ],
-      "size_bytes": 30765,
-      "sha256": "31af5e8baa4cf37923d0c4c7a5402f153d5938c5c26c219cff114bfd4d278e8c",
+      "size_bytes": 43146,
+      "sha256": "082716888b8f56b84177983333e4e02fee6cddae1e8acc3d27dc87520bb593c3",
+      "verified": true
+    },
+    {
+      "name": "qc_parameter_year_conflict",
+      "kind": "view",
+      "file": "qc_parameter_year_conflict.parquet",
+      "rows": 0,
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "parameter_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "stated_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "stated_basis",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 226,
+      "sha256": "dad028a24f76404f2a628af81c68fe9372ef0604d4448d7874206447e9201ea0",
       "verified": true
     },
     {
       "name": "qc_summary",
       "kind": "view",
       "file": "qc_summary.parquet",
-      "rows": 18,
+      "rows": 19,
       "columns": [
         {
           "name": "check_name",
@@ -836,8 +895,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 1828,
-      "sha256": "41176ee16b93edeee1bf8017b43a4fba3fc70e85d553c3a9c05961a488460963",
+      "size_bytes": 1918,
+      "sha256": "d67f9cb000d061a60d94f8b8c5bc50730fec1280b873c7f1414df87df1e89f48",
       "verified": true
     },
     {
@@ -954,6 +1013,18 @@
           "type": "VARCHAR"
         },
         {
+          "name": "worksheet_title_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_title_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "same_as_state_id",
+          "type": "VARCHAR"
+        },
+        {
           "name": "row_num",
           "type": "INTEGER"
         },
@@ -1058,8 +1129,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 233741,
-      "sha256": "74e4d69bcd3003a1f3b99587694d0e101efa941c8003be24aa5e876ef2f51dc2",
+      "size_bytes": 239957,
+      "sha256": "43a11066f1fcfedd85a3fa838540e59754441b2f6aa78f2448167e59dcf97aaf",
       "verified": true
     },
     {
@@ -1137,6 +1208,18 @@
           "type": "VARCHAR"
         },
         {
+          "name": "worksheet_title_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_title_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "same_as_state_id",
+          "type": "VARCHAR"
+        },
+        {
           "name": "row_num",
           "type": "INTEGER"
         },
@@ -1241,8 +1324,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 598157,
-      "sha256": "ad9d045aac017b10633095e6190fc71a36db9881a3d43051693ac6ea0fe64e74",
+      "size_bytes": 610237,
+      "sha256": "cc455b219bb20cb44337b08b26082c542720d4f0c9fe659bf2298bcf6b5863a1",
       "verified": true
     },
     {
@@ -1320,6 +1403,18 @@
           "type": "VARCHAR"
         },
         {
+          "name": "worksheet_title_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_title_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "same_as_state_id",
+          "type": "VARCHAR"
+        },
+        {
           "name": "row_num",
           "type": "INTEGER"
         },
@@ -1424,8 +1519,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 964206,
-      "sha256": "01ca22908970284b906b90cddb047ea2fff20d2958c835bc09444dc7654bcea3",
+      "size_bytes": 981253,
+      "sha256": "1ca57a96bd7628dbc1bf7170eb33ef2319c0d481667f66d66149c05ebb692d68",
       "verified": true
     },
     {
@@ -1503,6 +1598,18 @@
           "type": "VARCHAR"
         },
         {
+          "name": "worksheet_title_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_title_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "same_as_state_id",
+          "type": "VARCHAR"
+        },
+        {
           "name": "row_num",
           "type": "INTEGER"
         },
@@ -1607,8 +1714,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 243661,
-      "sha256": "c220ce2e53e8e068a09392242d3a182df8e94187c1f944f396ef6a9faaf2de4f",
+      "size_bytes": 247651,
+      "sha256": "3980e5481012858794ff3d81fcbc6cd770503ba5cafb93637269ce6747c6f782",
       "verified": true
     },
     {
@@ -1686,8 +1793,8 @@
           "type": "INTEGER"
         }
       ],
-      "size_bytes": 6280,
-      "sha256": "d25800ad4a352cc5fccbd342e7535bc14a7b2c31359249d5372dd84bf329f3db",
+      "size_bytes": 6266,
+      "sha256": "21ef8c7a0984a55b3386c3aea3e816f4c55cf13bfaf722a17f6140bfda2e4f68",
       "verified": true
     },
     {

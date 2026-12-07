@@ -22,7 +22,7 @@ TEXT = {
         "regional": "## 6. Regional resources: attached population\n\nEach filter state contributes one region to this chart. Latitude/longitude fields are deliberately excluded.",
         "cvd": "## 7. Cardiovascular analysis: largest patient counts\n\nTop disease categories in the new CVD workbook. The plain patient-count field is selected, excluding percentage-of-total variants. This worksheet draws its marks in several panes — totals repeated on three axes, a split by sex, the leading region and age group — so the query takes the totals from pane 0 through `pane_index`.",
         "nutrition": "## 8. Child nutrition: stunting by region\n\nPublished counts from the 0–2 nutrition workbook. Cross-sectional records are not assigned an invented calendar year.",
-        "topics": "## 9. Numeric examples for every topic\n\nFive numeric observations per source, excluding coordinates and year-only fields. These samples demonstrate one access pattern for all 15 topics; use `source_id`, `state_id`, `worksheet_name`, `field_key` and `filter_json` for precise subsetting.",
+        "topics": "## 9. Numeric examples for every topic\n\nFive numeric observations per source, excluding coordinates, year-only fields and the constant `MAX(1)` that lays out a tile. These samples demonstrate one access pattern for all 15 topics; use `source_id`, `state_id`, `worksheet_name`, `field_key` and `filter_json` for precise subsetting.",
         "translation": "## 10. Trilingual terminology search\n\nThe translation memory distinguishes terminology overrides, official Tableau aliases and model translations. `reviewed` is `true` only for labels checked by a person; none has been checked yet.",
         "lineage": "## 11. Trace a value to its raw snapshot\n\nThe Python check reads the worksheet JSON identified by DuckDB, verifies its SHA-256 and compares the exact zero-based row/column value.",
         "qc": "## 12. Quality checks\n\nAll checks must be `PASS` for this snapshot. Translation checks can be `WARN` during the first pre-translation build.",
@@ -44,7 +44,7 @@ TEXT = {
         "regional": "## 6. Региональные ресурсы: прикреплённое население\n\nКаждое filter-состояние даёт один регион. Поля широты и долготы исключены.",
         "cvd": "## 7. Сердечно-сосудистые болезни: наибольшие числа пациентов\n\nОсновные категории болезней новой CVD-книги. Выбрано простое поле числа пациентов, без вариантов «процент от итога». Этот лист рисует отметки в нескольких панелях — итоги, повторённые на трёх осях, разбивка по полу, лидирующие регион и возрастная группа, — поэтому запрос берёт итоги из панели 0 через `pane_index`.",
         "nutrition": "## 8. Питание детей: задержка роста по регионам\n\nОпубликованные количества из книги о питании детей 0–2 лет. Поперечным записям не присваивается выдуманный календарный год.",
-        "topics": "## 9. Числовые примеры для всех тем\n\nПо пять числовых наблюдений на источник, исключая координаты и поля, содержащие только год. Для точной выборки используйте `source_id`, `state_id`, `worksheet_name`, `field_key` и `filter_json`.",
+        "topics": "## 9. Числовые примеры для всех тем\n\nПо пять числовых наблюдений на источник, исключая координаты, поля, содержащие только год, и константу `MAX(1)`, которая размечает плитку. Для точной выборки используйте `source_id`, `state_id`, `worksheet_name`, `field_key` и `filter_json`.",
         "translation": "## 10. Поиск по трёхъязычной терминологии\n\nПамять различает терминологические правки, официальные alias Tableau и модельные переводы. `reviewed` равен `true` только для подписей, проверенных человеком; пока не проверена ни одна.",
         "lineage": "## 11. Прослеживание значения до исходного снимка\n\nPython читает JSON листа, указанный в DuckDB, проверяет SHA-256 и сравнивает значение по нулевым координатам строки/столбца.",
         "qc": "## 12. Проверки качества\n\nДля итогового снимка все проверки должны быть `PASS`. Проверки перевода могут быть `WARN` при первой сборке до перевода.",
@@ -66,7 +66,7 @@ TEXT = {
         "regional": "## 6. Մարզային ռեսուրսներ. կցագրված բնակչություն\n\nՅուրաքանչյուր filter վիճակ տալիս է մեկ մարզ։ Լայնության և երկարության դաշտերը բացառված են։",
         "cvd": "## 7. Սրտանոթային հիվանդություններ. պացիենտների ամենամեծ քանակներ\n\nՆոր CVD գրքի հիվանդությունների հիմնական կատեգորիաները։ Ընտրված է պացիենտների թվի պարզ դաշտը՝ առանց «ընդհանուրի տոկոս» տարբերակների։ Այս թերթը նիշերը գծում է մի քանի պանելներում՝ երեք առանցքի վրա կրկնվող հանրագումարներ, բաշխում ըստ սեռի, առաջատար մարզ և տարիքային խումբ, ուստի հարցումը հանրագումարները վերցնում է 0 պանելից՝ `pane_index`-ի միջոցով։",
         "nutrition": "## 8. Երեխաների սնուցում. թերաճություն ըստ մարզերի\n\n0–2 տարեկան երեխաների սնուցման գրքի հրապարակված քանակներ։ Հատվածային գրառումներին հորինված օրացուցային տարի չի վերագրվում։",
-        "topics": "## 9. Թվային օրինակներ բոլոր թեմաների համար\n\nՅուրաքանչյուր աղբյուրից հինգ թվային դիտարկում՝ բացառելով կոորդինատները և միայն տարի պարունակող դաշտերը։ Ճշգրիտ ընտրման համար օգտագործեք `source_id`, `state_id`, `worksheet_name`, `field_key` և `filter_json`։",
+        "topics": "## 9. Թվային օրինակներ բոլոր թեմաների համար\n\nՅուրաքանչյուր աղբյուրից հինգ թվային դիտարկում՝ բացառելով կոորդինատները, միայն տարի պարունակող դաշտերը և սալիկը դասավորող `MAX(1)` հաստատունը։ Ճշգրիտ ընտրման համար օգտագործեք `source_id`, `state_id`, `worksheet_name`, `field_key` և `filter_json`։",
         "translation": "## 10. Եռալեզու տերմինաբանության որոնում\n\nՀիշողությունը տարբերում է տերմինաբանական ուղղումները, Tableau-ի պաշտոնական alias-ները և մոդելային թարգմանությունները։ `reviewed`-ը `true` է միայն մարդու ստուգած պիտակների համար. դեռ ոչ մեկը ստուգված չէ։",
         "lineage": "## 11. Արժեքի հետագծում մինչև սկզբնական պատկերացուցանիշ\n\nPython-ը կարդում է DuckDB-ում նշված թերթի JSON-ը, ստուգում SHA-256-ը և համեմատում տողի/սյան զրոյական կոորդինատների արժեքը։",
         "qc": "## 12. Որակի ստուգումներ\n\nՎերջնական պատկերացուցանիշի բոլոր ստուգումները պետք է լինեն `PASS`։ Թարգմանության ստուգումները կարող են լինել `WARN` առաջին նախաթարգմանական կառուցման ժամանակ։",
@@ -320,6 +320,7 @@ def generate(lang: str, text: dict) -> None:
                   AND field_caption NOT LIKE 'Longitude%%'
                   AND field_caption NOT LIKE 'YEAR%%'
                   AND field_caption NOT LIKE '%%Տարեթիվ%%'
+                  AND field_caption NOT LIKE '%%MAX(1)%%'
                   AND field_caption NOT IN ('թվական', 'թվականներ', 'Թվական', 'Թվ', 'Թ․', 'թ․', 'Տ/թ', 'տար', 'SUM(թ․)')
                 ORDER BY period_year DESC NULLS LAST, worksheet_name, field_caption, state_id, worksheet_index, row_num, field_key
                 LIMIT 5

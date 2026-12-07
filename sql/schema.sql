@@ -72,13 +72,17 @@ CREATE TABLE meta_state (
     row_count INTEGER NOT NULL,
     state_year INTEGER,
     dashboard_texts_json VARCHAR NOT NULL,
+    dashboard_texts_en_json VARCHAR NOT NULL,
+    dashboard_texts_ru_json VARCHAR NOT NULL,
     text_year INTEGER,
     PRIMARY KEY (source_id, state_id)
 );
 COMMENT ON TABLE meta_state IS 'Initial, navigated, filter-value and parameter-value states. selection_json records the exact filter combination or parameter value; no state is silently treated as another.';
 COMMENT ON COLUMN meta_state.extraction_method IS 'initial | navigation | filter_value | parameter_value.';
 COMMENT ON COLUMN meta_state.state_year IS 'Year selected by a quick filter of a filter_value state; NULL otherwise.';
-COMMENT ON COLUMN meta_state.dashboard_texts_json IS 'Texts of the text zones of the dashboard in this state, exactly as published, in reading order: notes, legends and the stated period. A JSON array; they are not translated.';
+COMMENT ON COLUMN meta_state.dashboard_texts_json IS 'Texts of the text zones of the dashboard in this state, exactly as published, in reading order: notes, legends and the stated period. A JSON array; dashboard_texts_en_json and dashboard_texts_ru_json hold the translations.';
+COMMENT ON COLUMN meta_state.dashboard_texts_en_json IS 'English translations of dashboard_texts_json, element by element; a text without Armenian letters is repeated as published, and an element is null when the translation is missing.';
+COMMENT ON COLUMN meta_state.dashboard_texts_ru_json IS 'Russian translations of dashboard_texts_json, element by element; a text without Armenian letters is repeated as published, and an element is null when the translation is missing.';
 COMMENT ON COLUMN meta_state.text_year IS 'Year of the date ranges that the dashboard texts state, for example 01/01/2025-01/09/2025, when all of them lie within one year; NULL otherwise. No other year of a text is used: a text can name the year of publication.';
 COMMENT ON COLUMN meta_state.target_worksheet_name IS 'Worksheet whose quick filter was changed. The state keeps every worksheet that the change re-rendered with different data; NULL for other states.';
 
@@ -154,7 +158,11 @@ CREATE TABLE meta_worksheet_snapshot (
     filters_json VARCHAR,
     parameters_json VARCHAR,
     title_text VARCHAR,
+    title_en VARCHAR,
+    title_ru VARCHAR,
     title_year INTEGER,
+    parameter_year INTEGER,
+    same_as_state_id VARCHAR,
     PRIMARY KEY (source_id, state_id, worksheet_index)
 );
 COMMENT ON TABLE meta_worksheet_snapshot IS 'A worksheet in one dashboard state, with its normalized JSON snapshot, schema, checksum, filter definitions and parameter context.';
@@ -162,8 +170,12 @@ COMMENT ON COLUMN meta_worksheet_snapshot.worksheet_index IS 'Position of the wo
 COMMENT ON COLUMN meta_worksheet_snapshot.row_count IS 'Marks of the worksheet, summed over its panes.';
 COMMENT ON COLUMN meta_worksheet_snapshot.pane_count IS 'Tableau panes of the worksheet. Each pane has its own marks and its own subset of the columns.';
 COMMENT ON COLUMN meta_worksheet_snapshot.cell_count IS 'Cells that exist in the source: for every pane, its marks times its columns.';
-COMMENT ON COLUMN meta_worksheet_snapshot.title_text IS 'Title of the worksheet in this state as published, without surrounding whitespace; NULL when the worksheet shows no title. A title can change with a filter or parameter, so it belongs to the state. It is not translated.';
+COMMENT ON COLUMN meta_worksheet_snapshot.title_text IS 'Title of the worksheet in this state as published, without surrounding whitespace; NULL when the worksheet shows no title. A title can change with a filter or parameter, so it belongs to the state.';
+COMMENT ON COLUMN meta_worksheet_snapshot.title_en IS 'English translation of title_text; a title without Armenian letters is repeated as published. NULL without a title or without a translation.';
+COMMENT ON COLUMN meta_worksheet_snapshot.title_ru IS 'Russian translation of title_text; a title without Armenian letters is repeated as published. NULL without a title or without a translation.';
 COMMENT ON COLUMN meta_worksheet_snapshot.title_year IS 'Year that the title states, when it states exactly one; NULL for a title without a year, with a range or with several years.';
+COMMENT ON COLUMN meta_worksheet_snapshot.parameter_year IS 'Year that the year parameter of the dashboard gives to this snapshot; NULL when the workbook has no parameter that selects a year or the parameter does not change the worksheet. It is the selected year, or an earlier one for a worksheet that repeats the values of another worksheet of the dashboard with a delay: a worksheet that shows for every selected year what the other one shows one year earlier is dated one year before the selected year. NULL also for a worksheet whose name marks a relative year, such as -1, when its values confirm no delay, and for a year that the parameter does not offer.';
+COMMENT ON COLUMN meta_worksheet_snapshot.same_as_state_id IS 'First state of the source, in the order of collection, whose snapshot of this worksheet holds exactly the same table (same SHA-256); NULL when no earlier state does. Two selections can show the same table: a code and the name of the same disease, for example. The same table does not prove the same selection: two selections without data show the same empty table.';
 COMMENT ON COLUMN meta_worksheet_snapshot.parameters_json IS 'Dashboard parameters that this worksheet depends on, with the value in effect for this snapshot; empty when no collected parameter changes the worksheet.';
 
 CREATE TABLE dim_field (
@@ -234,8 +246,8 @@ COMMENT ON TABLE observation IS 'Long-format field observations with Tableau val
 COMMENT ON COLUMN observation.row_num IS 'Zero-based mark of the worksheet snapshot. Fields with the same row_num belong to the same mark, so they can be joined safely.';
 COMMENT ON COLUMN observation.pane_index IS 'Zero-based Tableau pane of the mark. Different panes of a worksheet hold different measures or layers and are never aligned by position.';
 COMMENT ON COLUMN observation.field_key IS 'Field caption, extended with the full field name when two fields of the worksheet share a caption.';
-COMMENT ON COLUMN observation.period_year IS 'Year of the observation from the most specific statement that the source publishes, see period_year_basis; NULL when none exists. The value of a dashboard parameter is never used by itself, see meta_worksheet_snapshot.parameters_json: a worksheet can show years relative to it.';
-COMMENT ON COLUMN observation.period_year_basis IS 'Where period_year comes from, in order of precedence: mark (a year field of the mark, or a field of the mark that is named by a year) | filter (the year selected by the quick filter of the state) | worksheet_title (the single year in the title of the worksheet in this state, meta_worksheet_snapshot.title_year) | dashboard_text (the year of the period stated in a text of the dashboard, meta_state.text_year) | source_title (the single year in the title of the page, meta_source.title_year). NULL when period_year is NULL.';
+COMMENT ON COLUMN observation.period_year IS 'Year of the observation from the most specific statement that the source publishes, see period_year_basis; NULL when none exists. The year of a dashboard parameter is used only for the worksheets that the parameter changes, see meta_worksheet_snapshot.parameter_year: a worksheet can show years relative to it.';
+COMMENT ON COLUMN observation.period_year_basis IS 'Where period_year comes from, in order of precedence: mark (a year field of the mark, or a field of the mark that is named by a year) | filter (the year selected by the quick filter of the state) | worksheet_title (the single year in the title of the worksheet in this state, meta_worksheet_snapshot.title_year) | parameter (the year selected by the year parameter of the dashboard, for a worksheet that the parameter changes, meta_worksheet_snapshot.parameter_year) | dashboard_text (the year of the period stated in a text of the dashboard, meta_state.text_year) | source_title (the single year in the title of the page, meta_source.title_year). NULL when period_year is NULL.';
 COMMENT ON COLUMN observation.region_id IS 'Canonical region for exact recognized region labels; NULL for every other value.';
 COMMENT ON COLUMN observation.label_hy IS 'Armenian-containing source label selected from value/alias for translation; NULL for numeric or non-Armenian values.';
 COMMENT ON COLUMN observation.value_number IS 'Numeric Tableau value, or a number published only as formatted text and parsed strictly by the convention of its source, see meta_snapshot.number_format. Percent-formatted strings and ranges are not parsed; no scaling is applied.';
