@@ -98,7 +98,9 @@ Initial, navigated, filter-value and parameter-value states. selection_json reco
 | `worksheet_count` | INTEGER |  |
 | `row_count` | INTEGER |  |
 | `state_year` | INTEGER | Year selected by a quick filter of a filter_value state; NULL otherwise. |
-| `dashboard_texts_json` | VARCHAR | Texts of the text zones of the dashboard in this state, exactly as published, in reading order: notes, legends and the stated period. A JSON array; they are not translated. |
+| `dashboard_texts_json` | VARCHAR | Texts of the text zones of the dashboard in this state, exactly as published, in reading order: notes, legends and the stated period. A JSON array; dashboard_texts_en_json and dashboard_texts_ru_json hold the translations. |
+| `dashboard_texts_en_json` | VARCHAR | English translations of dashboard_texts_json, element by element; a text without Armenian letters is repeated as published, and an element is null when the translation is missing. |
+| `dashboard_texts_ru_json` | VARCHAR | Russian translations of dashboard_texts_json, element by element; a text without Armenian letters is repeated as published, and an element is null when the translation is missing. |
 | `text_year` | INTEGER | Year of the date ranges that the dashboard texts state, for example 01/01/2025-01/09/2025, when all of them lie within one year; NULL otherwise. No other year of a text is used: a text can name the year of publication. |
 
 ### `meta_workbook` (table, 11 rows)
@@ -145,8 +147,12 @@ A worksheet in one dashboard state, with its normalized JSON snapshot, schema, c
 | `sha256` | VARCHAR |  |
 | `filters_json` | VARCHAR |  |
 | `parameters_json` | VARCHAR | Dashboard parameters that this worksheet depends on, with the value in effect for this snapshot; empty when no collected parameter changes the worksheet. |
-| `title_text` | VARCHAR | Title of the worksheet in this state as published, without surrounding whitespace; NULL when the worksheet shows no title. A title can change with a filter or parameter, so it belongs to the state. It is not translated. |
+| `title_text` | VARCHAR | Title of the worksheet in this state as published, without surrounding whitespace; NULL when the worksheet shows no title. A title can change with a filter or parameter, so it belongs to the state. |
+| `title_en` | VARCHAR | English translation of title_text; a title without Armenian letters is repeated as published. NULL without a title or without a translation. |
+| `title_ru` | VARCHAR | Russian translation of title_text; a title without Armenian letters is repeated as published. NULL without a title or without a translation. |
 | `title_year` | INTEGER | Year that the title states, when it states exactly one; NULL for a title without a year, with a range or with several years. |
+| `parameter_year` | INTEGER | Year that the year parameter of the dashboard gives to this snapshot; NULL when the workbook has no parameter that selects a year or the parameter does not change the worksheet. It is the selected year, or an earlier one for a worksheet that repeats the values of another worksheet of the dashboard with a delay: a worksheet that shows for every selected year what the other one shows one year earlier is dated one year before the selected year. NULL also for a worksheet whose name marks a relative year, such as -1, when its values confirm no delay, and for a year that the parameter does not offer. |
+| `same_as_state_id` | VARCHAR | First state of the source, in the order of collection, whose snapshot of this worksheet holds exactly the same table (same SHA-256); NULL when no earlier state does. Two selections can show the same table: a code and the name of the same disease, for example. The same table does not prove the same selection: two selections without data show the same empty table. |
 
 ## Dimensions
 
@@ -214,8 +220,8 @@ Long-format field observations with Tableau value and formatted alias combined. 
 | `pane_index` | INTEGER | Zero-based Tableau pane of the mark. Different panes of a worksheet hold different measures or layers and are never aligned by position. |
 | `field_key` | VARCHAR | Field caption, extended with the full field name when two fields of the worksheet share a caption. |
 | `field_id` | VARCHAR |  |
-| `period_year` | INTEGER | Year of the observation from the most specific statement that the source publishes, see period_year_basis; NULL when none exists. The value of a dashboard parameter is never used by itself, see meta_worksheet_snapshot.parameters_json: a worksheet can show years relative to it. |
-| `period_year_basis` | VARCHAR | Where period_year comes from, in order of precedence: mark (a year field of the mark, or a field of the mark that is named by a year) \| filter (the year selected by the quick filter of the state) \| worksheet_title (the single year in the title of the worksheet in this state, meta_worksheet_snapshot.title_year) \| dashboard_text (the year of the period stated in a text of the dashboard, meta_state.text_year) \| source_title (the single year in the title of the page, meta_source.title_year). NULL when period_year is NULL. |
+| `period_year` | INTEGER | Year of the observation from the most specific statement that the source publishes, see period_year_basis; NULL when none exists. The year of a dashboard parameter is used only for the worksheets that the parameter changes, see meta_worksheet_snapshot.parameter_year: a worksheet can show years relative to it. |
+| `period_year_basis` | VARCHAR | Where period_year comes from, in order of precedence: mark (a year field of the mark, or a field of the mark that is named by a year) \| filter (the year selected by the quick filter of the state) \| worksheet_title (the single year in the title of the worksheet in this state, meta_worksheet_snapshot.title_year) \| parameter (the year selected by the year parameter of the dashboard, for a worksheet that the parameter changes, meta_worksheet_snapshot.parameter_year) \| dashboard_text (the year of the period stated in a text of the dashboard, meta_state.text_year) \| source_title (the single year in the title of the page, meta_source.title_year). NULL when period_year is NULL. |
 | `region_id` | VARCHAR | Canonical region for exact recognized region labels; NULL for every other value. |
 | `value_kind` | VARCHAR |  |
 | `value_text` | VARCHAR |  |
@@ -245,7 +251,7 @@ One selected value per quick filter of a filter_value state, or the parameter va
 
 ## Translations
 
-### `translation` (table, 694 rows)
+### `translation` (table, 888 rows)
 
 Persistent Armenian-English-Russian translation memory. Machine translations are marked and are not represented as human-reviewed.
 
@@ -284,7 +290,20 @@ Armenian strings still lacking an English or Russian translation in the current 
 | `missing_en` | BOOLEAN |  |
 | `missing_ru` | BOOLEAN |  |
 
-### `qc_summary` (view, 18 rows)
+### `qc_parameter_year_conflict` (view, 0 rows)
+
+Worksheet snapshots whose marks, year filter or title state one single year while the year parameter gives another; the stated year is kept. A worksheet whose marks carry several years is not compared.
+
+| column | type | description |
+|---|---|---|
+| `source_id` | VARCHAR |  |
+| `state_id` | VARCHAR |  |
+| `worksheet_index` | INTEGER |  |
+| `parameter_year` | INTEGER |  |
+| `stated_year` | INTEGER |  |
+| `stated_basis` | VARCHAR |  |
+
+### `qc_summary` (view, 19 rows)
 
 Source coverage, lossless-cell, pane-alignment, worksheet-composition, selection, value-coverage, translation and observation checks.
 
@@ -333,6 +352,9 @@ Only the initially published and directly navigated dashboard states, excluding 
 | `worksheet_id` | VARCHAR |  |
 | `worksheet_name` | VARCHAR |  |
 | `worksheet_title` | VARCHAR |  |
+| `worksheet_title_en` | VARCHAR |  |
+| `worksheet_title_ru` | VARCHAR |  |
+| `same_as_state_id` | VARCHAR |  |
 | `row_num` | INTEGER |  |
 | `pane_index` | INTEGER |  |
 | `field_key` | VARCHAR |  |
@@ -383,6 +405,9 @@ Additional observations collected for every published filter value and their wit
 | `worksheet_id` | VARCHAR |  |
 | `worksheet_name` | VARCHAR |  |
 | `worksheet_title` | VARCHAR |  |
+| `worksheet_title_en` | VARCHAR |  |
+| `worksheet_title_ru` | VARCHAR |  |
+| `same_as_state_id` | VARCHAR |  |
 | `row_num` | INTEGER |  |
 | `pane_index` | INTEGER |  |
 | `field_key` | VARCHAR |  |
@@ -432,7 +457,10 @@ All collected field observations with trilingual labels, year, region, exact fil
 | `worksheet_index` | INTEGER |  |
 | `worksheet_id` | VARCHAR |  |
 | `worksheet_name` | VARCHAR |  |
-| `worksheet_title` | VARCHAR | Title of the worksheet in this state as published; it often names the indicator, the unit and the year. Not translated. |
+| `worksheet_title` | VARCHAR | Title of the worksheet in this state as published; it often names the indicator, the unit and the year. worksheet_title_en and worksheet_title_ru are its translations. |
+| `worksheet_title_en` | VARCHAR |  |
+| `worksheet_title_ru` | VARCHAR |  |
+| `same_as_state_id` | VARCHAR | First state of the source that holds exactly the same table of this worksheet; NULL when no earlier state does. The condition same_as_state_id IS NULL keeps every distinct table once, see meta_worksheet_snapshot.same_as_state_id. |
 | `row_num` | INTEGER |  |
 | `pane_index` | INTEGER |  |
 | `field_key` | VARCHAR |  |
@@ -442,7 +470,7 @@ All collected field observations with trilingual labels, year, region, exact fil
 | `field_label_en` | VARCHAR |  |
 | `field_label_ru` | VARCHAR |  |
 | `period_year` | INTEGER |  |
-| `period_year_basis` | VARCHAR | mark \| filter \| worksheet_title \| dashboard_text \| source_title: where period_year comes from, see observation.period_year_basis. |
+| `period_year_basis` | VARCHAR | mark \| filter \| worksheet_title \| parameter \| dashboard_text \| source_title: where period_year comes from, see observation.period_year_basis. |
 | `region_id` | VARCHAR |  |
 | `region_hy` | VARCHAR |  |
 | `region_en` | VARCHAR |  |
@@ -483,6 +511,9 @@ Additional observations collected for every other value of a dashboard list para
 | `worksheet_id` | VARCHAR |  |
 | `worksheet_name` | VARCHAR |  |
 | `worksheet_title` | VARCHAR |  |
+| `worksheet_title_en` | VARCHAR |  |
+| `worksheet_title_ru` | VARCHAR |  |
+| `same_as_state_id` | VARCHAR |  |
 | `row_num` | INTEGER |  |
 | `pane_index` | INTEGER |  |
 | `field_key` | VARCHAR |  |

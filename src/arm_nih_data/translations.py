@@ -106,6 +106,8 @@ def required_texts(db_path=None, connection=None) -> list[str]:
         "SELECT nih_link_title FROM meta_source",
         "SELECT dashboard_hy FROM meta_state",
         "SELECT name_hy FROM meta_worksheet",
+        "SELECT title_text FROM meta_worksheet_snapshot",
+        "SELECT unnest(from_json(dashboard_texts_json, '[\"VARCHAR\"]')) FROM meta_state",
         "SELECT label_hy FROM dim_field",
         "SELECT label_hy FROM observation",
         "SELECT column_hy FROM state_filter",

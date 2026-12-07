@@ -4,6 +4,7 @@ SELECT o.source_id, o.state_id, s.extraction_method, s.selection_json AS filter_
        src.title_hy AS source_title_hy, src.title_en AS source_title_en, src.title_ru AS source_title_ru,
        s.dashboard_hy, s.dashboard_en, s.dashboard_ru,
        o.worksheet_index, ws.worksheet_id, ws.worksheet_name, snap.title_text AS worksheet_title,
+       snap.title_en AS worksheet_title_en, snap.title_ru AS worksheet_title_ru, snap.same_as_state_id,
        o.row_num, o.pane_index, o.field_key, f.field_caption, f.field_role,
        f.label_hy AS field_label_hy, f.label_en AS field_label_en, f.label_ru AS field_label_ru,
        o.period_year, o.period_year_basis, o.region_id, r.name_hy AS region_hy, r.name_en AS region_en, r.name_ru AS region_ru,
@@ -21,8 +22,9 @@ LEFT JOIN dim_region r USING (region_id)
 LEFT JOIN translation t ON t.hy = o.label_hy;
 COMMENT ON VIEW v_observation IS 'All collected field observations with trilingual labels, year, region, exact filter or parameter state and source lineage.';
 COMMENT ON COLUMN v_observation.filter_json IS 'Selection that defines the state: quick-filter values of a filter_value state or the parameter value of a parameter_value state.';
-COMMENT ON COLUMN v_observation.worksheet_title IS 'Title of the worksheet in this state as published; it often names the indicator, the unit and the year. Not translated.';
-COMMENT ON COLUMN v_observation.period_year_basis IS 'mark | filter | worksheet_title | dashboard_text | source_title: where period_year comes from, see observation.period_year_basis.';
+COMMENT ON COLUMN v_observation.worksheet_title IS 'Title of the worksheet in this state as published; it often names the indicator, the unit and the year. worksheet_title_en and worksheet_title_ru are its translations.';
+COMMENT ON COLUMN v_observation.same_as_state_id IS 'First state of the source that holds exactly the same table of this worksheet; NULL when no earlier state does. The condition same_as_state_id IS NULL keeps every distinct table once, see meta_worksheet_snapshot.same_as_state_id.';
+COMMENT ON COLUMN v_observation.period_year_basis IS 'mark | filter | worksheet_title | parameter | dashboard_text | source_title: where period_year comes from, see observation.period_year_basis.';
 COMMENT ON COLUMN v_observation.parameter_json IS 'Dashboard parameters that the worksheet depends on and their value in this snapshot, including the published default.';
 
 CREATE VIEW v_default_observation AS
@@ -84,6 +86,16 @@ WHERE snap.title_year IS NOT NULL AND o.period_year_basis IN ('mark', 'filter')
 GROUP BY ALL
 HAVING min(o.period_year) <> snap.title_year OR max(o.period_year) <> snap.title_year;
 COMMENT ON VIEW qc_title_year_conflict IS 'Worksheet snapshots whose title states one year while their marks or the year filter of their state give another; the year of the mark or filter is kept.';
+
+CREATE VIEW qc_parameter_year_conflict AS
+SELECT snap.source_id, snap.state_id, snap.worksheet_index, snap.parameter_year, min(o.period_year) AS stated_year,
+       min(o.period_year_basis) AS stated_basis
+FROM meta_worksheet_snapshot snap
+JOIN observation o USING (source_id, state_id, worksheet_index)
+WHERE snap.parameter_year IS NOT NULL AND o.period_year_basis IN ('mark', 'filter', 'worksheet_title')
+GROUP BY ALL
+HAVING min(o.period_year) = max(o.period_year) AND min(o.period_year) <> snap.parameter_year;
+COMMENT ON VIEW qc_parameter_year_conflict IS 'Worksheet snapshots whose marks, year filter or title state one single year while the year parameter gives another; the stated year is kept. A worksheet whose marks carry several years is not compared.';
 
 CREATE VIEW qc_summary AS
 SELECT 'source_pages' AS check_name,
@@ -163,15 +175,18 @@ FROM observation WHERE period_year < 2000 OR period_year > 2100
 UNION ALL
 SELECT 'year_evidence',
        CASE WHEN count(*) FILTER (WHERE (period_year IS NULL) <> (period_year_basis IS NULL)) > 0 THEN 'ERROR'
-            WHEN (SELECT count(*) FROM qc_title_year_conflict) > 0 THEN 'WARN' ELSE 'PASS' END,
+            WHEN (SELECT count(*) FROM qc_title_year_conflict) + (SELECT count(*) FROM qc_parameter_year_conflict) > 0 THEN 'WARN'
+            ELSE 'PASS' END,
        count(period_year)::VARCHAR || ' observations with a year: ' ||
        count(*) FILTER (WHERE period_year_basis = 'mark')::VARCHAR || ' from a year field of the mark, ' ||
        count(*) FILTER (WHERE period_year_basis = 'filter')::VARCHAR || ' from a year filter, ' ||
        count(*) FILTER (WHERE period_year_basis = 'worksheet_title')::VARCHAR || ' from the worksheet title, ' ||
+       count(*) FILTER (WHERE period_year_basis = 'parameter')::VARCHAR || ' from the year parameter, ' ||
        count(*) FILTER (WHERE period_year_basis = 'dashboard_text')::VARCHAR || ' from a dashboard text and ' ||
        count(*) FILTER (WHERE period_year_basis = 'source_title')::VARCHAR || ' from the page title; ' ||
        count(*) FILTER (WHERE period_year IS NULL)::VARCHAR || ' without a year; ' ||
-       (SELECT count(*) FROM qc_title_year_conflict)::VARCHAR || ' worksheet snapshots whose title states another year than their marks or filter'
+       (SELECT count(*) FROM qc_title_year_conflict)::VARCHAR || ' worksheet snapshots whose title states another year than their marks or filter; ' ||
+       (SELECT count(*) FROM qc_parameter_year_conflict)::VARCHAR || ' whose year parameter gives another year than the one they state'
 FROM observation
 UNION ALL
 SELECT 'observation_values', 'PASS',
@@ -182,5 +197,11 @@ SELECT 'collection_states', 'PASS',
        count(*)::VARCHAR || ' states: ' || count(*) FILTER (WHERE extraction_method = 'filter_value')::VARCHAR ||
        ' filter-value, ' || count(*) FILTER (WHERE extraction_method = 'parameter_value')::VARCHAR || ' parameter-value, ' || count(*) FILTER (WHERE extraction_method = 'navigation')::VARCHAR || ' navigation, ' ||
        count(*) FILTER (WHERE extraction_method = 'initial')::VARCHAR || ' initial'
-FROM meta_state;
+FROM meta_state
+UNION ALL
+SELECT 'repeated_tables', 'PASS',
+       count(same_as_state_id)::VARCHAR || ' of ' || count(*)::VARCHAR ||
+       ' worksheet snapshots hold the same table as an earlier state of their source; ' ||
+       count(*) FILTER (WHERE same_as_state_id IS NOT NULL AND row_count = 0)::VARCHAR || ' of them are empty'
+FROM meta_worksheet_snapshot;
 COMMENT ON VIEW qc_summary IS 'Source coverage, lossless-cell, pane-alignment, worksheet-composition, selection, value-coverage, translation and observation checks.';

@@ -1,8 +1,9 @@
 import csv
 import unittest
+from unittest import mock
 
 import duckdb
-from fake_tableau import REGIONS, collect, source_record, workspace
+from fake_tableau import REGIONS, TEXTS, TITLES, FakeTableau, collect, source_record, workspace
 
 from arm_nih_data import config, translations
 from arm_nih_data.build import (
@@ -12,9 +13,13 @@ from arm_nih_data.build import (
     observation_number,
     period_year,
     region_id,
+    repeated_snapshots,
     row_year,
     state_year,
     stated_year,
+    value_signature,
+    year_offsets,
+    year_parameter,
 )
 from arm_nih_data.utils import read_json, sha256_file, write_json
 
@@ -112,11 +117,59 @@ class ContextTest(unittest.TestCase):
             self.assertIsNone(period_year(texts), texts)
 
     def test_most_specific_statement_gives_the_year(self):
-        self.assertEqual(inherited_year(2021, 2025, 2024, 2022), (2021, "filter"))
-        self.assertEqual(inherited_year(None, 2025, 2024, 2022), (2025, "worksheet_title"))
-        self.assertEqual(inherited_year(None, None, 2024, 2022), (2024, "dashboard_text"))
-        self.assertEqual(inherited_year(None, None, None, 2022), (2022, "source_title"))
-        self.assertEqual(inherited_year(None, None, None, None), (None, None))
+        self.assertEqual(inherited_year(2021, 2025, 2023, 2024, 2022), (2021, "filter"))
+        self.assertEqual(inherited_year(None, 2025, 2023, 2024, 2022), (2025, "worksheet_title"))
+        self.assertEqual(inherited_year(None, None, 2023, 2024, 2022), (2023, "parameter"))
+        self.assertEqual(inherited_year(None, None, None, 2024, 2022), (2024, "dashboard_text"))
+        self.assertEqual(inherited_year(None, None, None, None, 2022), (2022, "source_title"))
+        self.assertEqual(inherited_year(None, None, None, None, None), (None, None))
+
+    def test_worksheets_that_show_the_same_values_have_the_same_signature(self):
+        self.assertEqual(value_signature({"data": [[3, "a"], [None, 1.5]]}), (1.5, 3.0))
+        self.assertEqual(value_signature({"data": [[1.5, "other name", 3]]}), (1.5, 3.0))
+        self.assertEqual(value_signature({"data": [["b", None], ["a", True]]}), ("a", "b"))
+        self.assertEqual(value_signature({"data": []}), ())
+
+    def test_worksheet_that_repeats_another_with_a_delay_shows_an_earlier_year(self):
+        current = {2023: (10.0,), 2024: (20.0,), 2025: (30.0,)}
+        previous = {2023: (5.0,), 2024: (10.0,), 2025: (20.0,)}
+        before = {2023: (), 2024: (5.0,), 2025: (10.0,)}
+        # The names say nothing: a delay is read from the values, also through another delayed worksheet.
+        self.assertEqual(year_offsets({"now": current, "copy (2)": previous, "copy (3)": before, "table": {2023: (1.0, 2.0), 2025: (3.0,)}}),
+                         {"now": 0, "copy (2)": -1, "copy (3)": -2, "table": 0})
+
+    def test_delay_needs_two_different_sets_of_values_and_no_exception(self):
+        current = {2023: (10.0,), 2024: (20.0,), 2025: (30.0,)}
+        flat = {2023: (7.0,), 2024: (7.0,), 2025: (7.0,)}
+        # A worksheet named as relative gets no year from the parameter unless its values confirm the delay.
+        self.assertEqual(year_offsets({"now": current, "now -1": {2024: (10.0,), 2025: (99.0,)}, "once -1-": {2025: (20.0,)},
+                                       "flat": flat, "flat -1 ": dict(flat)}),
+                         {"now": 0, "now -1": None, "once -1-": None, "flat": 0, "flat -1 ": None})
+        # Two worksheets that repeat each other show no order of years.
+        odd = {2022: (1.0,), 2023: (2.0,), 2024: (1.0,), 2025: (2.0,)}
+        even = {2022: (2.0,), 2023: (1.0,), 2024: (2.0,), 2025: (1.0,)}
+        self.assertEqual(year_offsets({"odd": odd, "even": even}), {"odd": None, "even": None})
+
+    def test_snapshot_that_repeats_an_earlier_table_names_the_first_state(self):
+        def record(state_id, worksheet, checksum, index=0):
+            return {"state_id": state_id, "worksheet_name": worksheet, "worksheet_index": index, "sha256": checksum}
+
+        manifest = {"states": [{"state_id": state_id} for state_id in ("initial", "code_b", "code_a", "name_a", "name_b")],
+                    # The worksheet records are not in the order of collection.
+                    "worksheets": [record("name_a", "table", "A"), record("name_b", "table", "B"), record("code_a", "table", "A"),
+                                   record("code_b", "table", "B"), record("initial", "table", "all"),
+                                   record("initial", "other", "A", 1), record("name_a", "other", "A", 1)]}
+        self.assertEqual(repeated_snapshots(manifest), {("name_a", 0): "code_a", ("name_b", 0): "code_b", ("name_a", 1): "initial"})
+
+    def test_year_parameter_is_the_only_parameter_set_to_several_years(self):
+        def manifest(*parameters):
+            return {"worksheets": [{"parameters": [{"global_field_name": name, "value": value}]} for name, value in parameters]}
+
+        year, top = "[Parameters].[Year]", "[Parameters].[Top]"
+        self.assertEqual(year_parameter(manifest((year, "2024"), (year, "2025"), (top, "10"), (top, "20"))), year)
+        self.assertEqual(year_parameter(manifest((year, "2025"), (top, "10"))), None)
+        self.assertEqual(year_parameter(manifest((top, "10"), (top, "2025"))), None)
+        self.assertEqual(year_parameter(manifest((year, "2024"), (year, "2025"), (top, "2020"), (top, "2021"))), None)
 
 
 class BuildTest(unittest.TestCase):
@@ -183,7 +236,7 @@ class BuildTest(unittest.TestCase):
                 SELECT state_id, sum(value_number) FROM v_filter_observation
                 WHERE worksheet_name = 'by sex' AND field_key = 'Cases' GROUP BY ALL ORDER BY 1"""),
                              [("filter_initial_00_00_000", 10.0), ("filter_initial_00_00_001", 12.0)])
-            # The year of a parameter is context of the snapshot, not the year of its observations.
+            # The year of a parameter is not a year of the state: it depends on the worksheet, see parameter_year.
             self.assertEqual(self.query("SELECT DISTINCT state_year FROM meta_state"), [(None,)])
             self.assertEqual(self.query("""
                 SELECT DISTINCT json_extract_string(parameter_json, '$[0].value') FROM v_parameter_observation ORDER BY 1"""),
@@ -214,8 +267,9 @@ class BuildTest(unittest.TestCase):
             self.assertEqual(self.query("SELECT DISTINCT worksheet_title FROM v_observation WHERE worksheet_name = 'share'"),
                              [("Share of cases by region, 2025",)])
             evidence = ("41 observations with a year: 20 from a year field of the mark, 0 from a year filter, 9 from the worksheet title, "
-                        "12 from a dashboard text and 0 from the page title; 8 without a year; "
-                        "0 worksheet snapshots whose title states another year than their marks or filter")
+                        "0 from the year parameter, 12 from a dashboard text and 0 from the page title; 8 without a year; "
+                        "0 worksheet snapshots whose title states another year than their marks or filter; "
+                        "0 whose year parameter gives another year than the one they state")
             self.assertEqual(self.query("SELECT status, details FROM qc_summary WHERE check_name = 'year_evidence'"), [("PASS", evidence)])
 
     def test_page_title_dates_what_nothing_more_specific_dates(self):
@@ -242,6 +296,57 @@ class BuildTest(unittest.TestCase):
                              [("initial", 2020, 2024, 2025)])
             self.assertEqual(self.query("SELECT status FROM qc_summary WHERE check_name = 'year_evidence'"), [("WARN",)])
             self.assertEqual(self.query("SELECT DISTINCT period_year_basis FROM v_observation WHERE worksheet_name = 'trend'"), [("mark",)])
+
+    def test_every_table_of_the_demo_workbook_is_published_once(self):
+        with workspace():
+            collect()
+            build()
+            self.assertEqual(self.query("SELECT DISTINCT same_as_state_id FROM v_observation"), [(None,)])
+            snapshots = self.query("SELECT count(*) FROM meta_worksheet_snapshot")[0][0]
+            self.assertEqual(self.query("SELECT status, details FROM qc_summary WHERE check_name = 'repeated_tables'"), [
+                ("PASS", f"0 of {snapshots} worksheet snapshots hold the same table as an earlier state of their source; 0 of them are empty")])
+
+    def test_year_parameter_dates_the_worksheets_that_it_changes(self):
+        with workspace():
+            collect(factory=lambda: FakeTableau(relative=True))
+            build()
+            # `count -1` shows for every selected year what `count` shows a year earlier, so it is a year behind.
+            # The parameter offers no 2022, so the year before 2023 is not given.
+            self.assertEqual(self.query("""
+                SELECT worksheet_name, extraction_method, period_year, period_year_basis, value_number FROM v_observation
+                WHERE worksheet_name LIKE 'count%' ORDER BY 1, 3 NULLS FIRST"""), [
+                ("count", "parameter_value", 2023, "parameter", 1529.0), ("count", "parameter_value", 2024, "parameter", 1576.0),
+                ("count", "initial", 2025, "parameter", 1625.0),
+                ("count -1", "parameter_value", None, None, 1484.0), ("count -1", "parameter_value", 2023, "parameter", 1529.0),
+                ("count -1", "initial", 2024, "parameter", 1576.0)])
+            self.assertEqual(self.query("""
+                SELECT DISTINCT w.worksheet_name,
+                       snap.parameter_year - CAST(json_extract_string(snap.parameters_json, '$[0].value') AS INTEGER)
+                FROM meta_worksheet_snapshot snap JOIN meta_worksheet w USING (worksheet_id) ORDER BY 1, 2 NULLS FIRST"""), [
+                ("by sex", None), ("count", 0), ("count -1", None), ("count -1", -1), ("map", None), ("share", None),
+                ("total", 0), ("trend", 0)])
+            # A year that the worksheet states itself comes first: the title of `total` and the year field of `trend`.
+            self.assertEqual(self.query("""
+                SELECT DISTINCT worksheet_name, period_year_basis FROM v_observation
+                WHERE worksheet_name IN ('total', 'trend') ORDER BY 1"""), [("total", "worksheet_title"), ("trend", "mark")])
+            self.assertEqual(self.query("SELECT count(*) FROM qc_parameter_year_conflict"), [(0,)])
+            self.assertEqual(self.query("SELECT status FROM qc_summary WHERE check_name = 'year_evidence'"), [("PASS",)])
+
+    def test_year_parameter_that_contradicts_a_stated_year_is_reported_and_not_used(self):
+        with workspace():
+            collect()
+            manifests = read_json(config.CATALOG_DIR / "tableau.json")
+            for record in manifests[0]["worksheets"]:
+                if (record["state_id"], record["worksheet_name"]) == ("initial", "total"):
+                    record["title"] = "Total, 2020"
+            write_json(config.CATALOG_DIR / "tableau.json", manifests)
+            build()
+            self.assertEqual(self.query("SELECT state_id, parameter_year, stated_year, stated_basis FROM qc_parameter_year_conflict"),
+                             [("initial", 2025, 2020, "worksheet_title")])
+            self.assertEqual(self.query("SELECT status FROM qc_summary WHERE check_name = 'year_evidence'"), [("WARN",)])
+            self.assertEqual(self.query("""
+                SELECT period_year, period_year_basis FROM v_observation WHERE worksheet_name = 'total' AND state_id = 'initial'"""),
+                             [(2020, "worksheet_title")])
 
     def test_text_numbers_follow_the_convention_of_the_source(self):
         with workspace():
@@ -270,6 +375,32 @@ class BuildTest(unittest.TestCase):
             self.assertEqual(self.query("SELECT hy FROM qc_missing_translation ORDER BY 1"),
                              sorted([(REGIONS[1],), (REGIONS[2],), ("Ցուցանիշներ",)]))
             self.assertEqual(self.query("SELECT status FROM qc_summary WHERE check_name = 'russian_translation_coverage'"), [("WARN",)])
+
+    def test_titles_and_dashboard_texts_are_translated(self):
+        title, note, period = "Դեպքերն ըստ սեռի", "Աղբյուր՝ ցուցադրական տվյալներ", "Period: 01/01/2024-01/09/2024"
+        with workspace(), mock.patch.dict(TITLES, {"by sex": f" {title}\n"}), \
+                mock.patch.dict(TEXTS, {"Second": [("90", note, 0, 0), ("91", period, 0, 9)]}):
+            collect()
+            translations.LABELS_PATH.parent.mkdir(parents=True)
+            with translations.LABELS_PATH.open("w", encoding="utf-8", newline="") as stream:
+                writer = csv.DictWriter(stream, fieldnames=translations.FIELDS)
+                writer.writeheader()
+                writer.writerow({"text_id": "", "hy": title, "en": "Cases by sex", "ru": "Случаи по полу", "method": "test", "reviewed": "false"})
+            build()
+            self.assertEqual(self.query("""
+                SELECT DISTINCT worksheet_name, worksheet_title, worksheet_title_en, worksheet_title_ru FROM v_observation
+                WHERE worksheet_name IN ('by sex', 'map', 'share') ORDER BY 1"""), [
+                ("by sex", title, "Cases by sex", "Случаи по полу"), ("map", None, None, None),
+                # A title without Armenian letters needs no translation.
+                ("share", "Share of cases by region, 2025", "Share of cases by region, 2025", "Share of cases by region, 2025")])
+            # A text without a translation leaves a gap in the translated lists and is reported.
+            self.assertEqual(self.query("""
+                SELECT dashboard_texts_json, dashboard_texts_en_json, dashboard_texts_ru_json FROM meta_state
+                WHERE state_id = 'navigation_001'"""),
+                             [(f'["{note}", "{period}"]', f'[null, "{period}"]', f'[null, "{period}"]')])
+            missing = {row[0] for row in self.query("SELECT hy FROM qc_missing_translation")}
+            self.assertIn(note, missing)
+            self.assertNotIn(title, missing)
 
     def test_override_is_marked_as_reviewed_only_when_its_file_says_so(self):
         with workspace():

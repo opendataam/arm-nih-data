@@ -28,6 +28,8 @@ YEAR_CONTEXT = ("year", "yr:", "թվական", "տարեթիվ", "ամսաթիվ
 YEAR_CAPTIONS = {"թ", "թ․", "թ.", "թվ", "թվ.", "տ/թ", "year", "yr"}
 # A column that is named by a year, such as «2010թ» or «2025», in a table with one column per year.
 YEAR_COLUMN = re.compile(r"((?:19|20)\d{2})\s*թ?[.․]?")
+# A worksheet name that marks a year relative to the selected one, such as «cure_date -1» or «female -1-».
+RELATIVE_NAME = re.compile(r"-\s*\d\s*-?\s*$")
 REGIONS = [
     {"region_id": "armenia", "region_code": "AM", "name_hy": "Հայաստան", "name_en": "Armenia", "name_ru": "Армения"},
     {"region_id": "aragatsotn", "region_code": "AM-AG", "name_hy": "Արագածոտն", "name_en": "Aragatsotn", "name_ru": "Арагацотн"},
@@ -127,7 +129,7 @@ def observation_number(value, convention: str = "dot"):
 
 
 def state_year(state: dict) -> int | None:
-    """Year selected by a quick filter. A parameter is not used: worksheets can show years relative to it."""
+    """Year selected by a quick filter. The year of a parameter depends on the worksheet, see parameter_years."""
     if state["extraction_method"] != "filter_value":
         return None
     for selection in state.get("selection") or []:
@@ -149,13 +151,120 @@ def period_year(texts) -> int | None:
     return int(years.pop()) if len(years) == 1 else None
 
 
-def inherited_year(filter_year, title_year, text_year, source_year) -> tuple[int | None, str | None]:
+def inherited_year(filter_year, title_year, parameter_year, text_year, source_year) -> tuple[int | None, str | None]:
     """Year of the marks that carry no year field, from the most specific statement that exists, and its basis."""
-    for year, basis in ((filter_year, "filter"), (title_year, "worksheet_title"), (text_year, "dashboard_text"),
-                        (source_year, "source_title")):
+    for year, basis in ((filter_year, "filter"), (title_year, "worksheet_title"), (parameter_year, "parameter"),
+                        (text_year, "dashboard_text"), (source_year, "source_title")):
         if year is not None:
             return year, basis
     return None, None
+
+
+def value_signature(payload: dict) -> tuple:
+    """Numbers of a worksheet in ascending order, or its texts when it holds no number.
+
+    Worksheets that show the same values have the same signature, whatever their fields are called.
+    """
+    cells = [value for row in payload["data"] for value in row]
+    numbers = sorted(number for number in map(numeric, cells) if number is not None)
+    return tuple(numbers) if numbers else tuple(sorted(value for value in cells if isinstance(value, str)))
+
+
+def year_offsets(series: dict[str, dict[int, tuple]]) -> dict[str, int | None]:
+    """Years between the selected year and the year that each worksheet of a dashboard shows.
+
+    `series` gives, for every worksheet that the year parameter changes, its value signature by selected year.
+    A worksheet shows the selected year (offset 0) unless it repeats another worksheet with a delay: when it shows
+    for every selected year the values that the other one shows for an earlier year, it is that many years behind
+    the other. The delay has to hold for all selected years that can be compared and for two different sets of
+    values at least. A worksheet has no offset (None) when its name marks a relative year, such as «-1», and its
+    values confirm no delay, or when its delays contradict each other.
+    """
+    years = [year for own in series.values() for year in own]
+    delays = {}
+    for name, own in series.items():
+        for other, base in series.items():
+            for delay in range(1, max(years) - min(years) + 1) if other != name else ():
+                pairs = [(values, base[year - delay]) for year, values in own.items() if year - delay in base]
+                if len({values for values, _ in pairs if values}) > 1 and all(values == earlier for values, earlier in pairs):
+                    delays.setdefault(name, []).append((other, delay))
+
+    def offset(name: str, trail: tuple = ()) -> int | None:
+        if name in trail:
+            return None
+        if name not in delays:
+            return None if RELATIVE_NAME.search(name) else 0
+        bases = [(offset(other, (*trail, name)), delay) for other, delay in delays[name]]
+        found = {base - delay for base, delay in bases if base is not None}
+        return found.pop() if len(found) == 1 else None
+
+    return {name: offset(name) for name in series}
+
+
+def year_parameter(manifest: dict) -> str | None:
+    """Global name of the parameter of the workbook that selects a year: the only one that took several values, all of them years."""
+    values = {}
+    for snapshot in manifest["worksheets"]:
+        for parameter in snapshot["parameters"]:
+            values.setdefault(parameter["global_field_name"], set()).add(str(parameter["value"]))
+    names = [name for name, found in values.items() if len(found) > 1 and all(YEAR.fullmatch(value) for value in found)]
+    return names[0] if len(names) == 1 else None
+
+
+def parameter_years(manifest: dict) -> dict[tuple[str, int], int]:
+    """Year that the year parameter gives to the worksheet snapshots of a source, by (state_id, worksheet_index).
+
+    Only a worksheet that the parameter changes gets a year: one that has a snapshot in the state of another value
+    of the parameter. Its year is the selected year, moved by the offset that its values show, see year_offsets.
+    The offsets of a dashboard are read from its default state and its parameter states; the filter states of the
+    dashboard were collected with the default value of the parameter and take their year in the same way. A year
+    that the parameter does not offer is not given: a worksheet that shows the year before the first one of the
+    parameter has no data to show.
+    """
+    name = year_parameter(manifest)
+    if name is None:
+        return {}
+    selected = {}
+    for snapshot in manifest["worksheets"]:
+        for parameter in snapshot["parameters"]:
+            if parameter["global_field_name"] == name:
+                selected[(snapshot["state_id"], snapshot["worksheet_index"])] = int(parameter["value"])
+    dashboards = {state["state_id"]: state.get("parent_state_id") or state["state_id"] for state in manifest["states"]}
+    parameter_states = {state["state_id"] for state in manifest["states"] if state["extraction_method"] == "parameter_value"
+                        and any(item.get("global_field_name") == name for item in state.get("selection") or [])}
+    changed = {(dashboards[snapshot["state_id"]], snapshot["worksheet_name"])
+               for snapshot in manifest["worksheets"] if snapshot["state_id"] in parameter_states}
+    series = {}
+    for snapshot in manifest["worksheets"]:
+        state_id, worksheet = snapshot["state_id"], snapshot["worksheet_name"]
+        year = selected.get((state_id, snapshot["worksheet_index"]))
+        if year is not None and (dashboards[state_id], worksheet) in changed and (state_id in parameter_states or state_id == dashboards[state_id]):
+            series.setdefault(dashboards[state_id], {}).setdefault(worksheet, {})[year] = value_signature(load_snapshot(snapshot))
+    offsets = {dashboard: year_offsets(worksheets) for dashboard, worksheets in series.items()}
+    offered = set(selected.values())
+    years = {}
+    for snapshot in manifest["worksheets"]:
+        key = (snapshot["state_id"], snapshot["worksheet_index"])
+        offset = offsets.get(dashboards[snapshot["state_id"]], {}).get(snapshot["worksheet_name"])
+        if offset is not None and key in selected and selected[key] + offset in offered:
+            years[key] = selected[key] + offset
+    return years
+
+
+def repeated_snapshots(manifest: dict) -> dict[tuple[str, int], str]:
+    """First state with the same table, by (state_id, worksheet_index), for every snapshot that repeats an earlier one.
+
+    Two selections can show the same table of a worksheet: a code and the name of the same disease, for example.
+    States are taken in the order of collection, so a default state comes before the states of its filters.
+    """
+    order = {state["state_id"]: position for position, state in enumerate(manifest["states"])}
+    first = {}
+    repeats = {}
+    for snapshot in sorted(manifest["worksheets"], key=lambda record: order[record["state_id"]]):
+        original = first.setdefault((snapshot["worksheet_name"], snapshot["sha256"]), snapshot["state_id"])
+        if original != snapshot["state_id"]:
+            repeats[(snapshot["state_id"], snapshot["worksheet_index"])] = original
+    return repeats
 
 
 def row_year(field_key: str, caption: str, value, alias, fallback: int | None) -> int | None:
@@ -259,6 +368,8 @@ def load_metadata(connection, sources, manifests, translations):
                 "row_count": state["row_count"],
                 "state_year": year,
                 "dashboard_texts_json": json.dumps(state["dashboard_texts"], ensure_ascii=False),
+                **{f"dashboard_texts_{lang}_json": json.dumps([localized(translations, text, lang) for text in state["dashboard_texts"]],
+                                                              ensure_ascii=False) for lang in ("en", "ru")},
                 "text_year": text_year,
             })
             for index, selected in enumerate(selection):
@@ -273,13 +384,16 @@ def load_metadata(connection, sources, manifests, translations):
                     "value": selected.get("value"),
                     "value_hy": clean_text(selected.get("value")) if contains_armenian(selected.get("value")) else None,
                 })
+        selected_years = parameter_years(manifest)
+        repeats = repeated_snapshots(manifest)
         for snapshot in manifest["worksheets"]:
             name = snapshot["worksheet_name"]
             title = snapshot["title"].strip()
             title_year = stated_year(title)
+            parameter_year = selected_years.get((snapshot["state_id"], snapshot["worksheet_index"]))
             filter_year, text_year = state_years[(source_id, snapshot["state_id"])]
             years[(source_id, snapshot["state_id"], snapshot["worksheet_index"])] = inherited_year(
-                filter_year, title_year, text_year, source_years[source_id])
+                filter_year, title_year, parameter_year, text_year, source_years[source_id])
             worksheet_id = stable_id("worksheet", workbook_id + "\0" + name)
             worksheets[worksheet_id] = {
                 "worksheet_id": worksheet_id,
@@ -302,7 +416,11 @@ def load_metadata(connection, sources, manifests, translations):
                 "local_path": snapshot["local_path"],
                 "sha256": snapshot["sha256"],
                 "title_text": title or None,
+                "title_en": localized(translations, title or None, "en"),
+                "title_ru": localized(translations, title or None, "ru"),
                 "title_year": title_year,
+                "parameter_year": parameter_year,
+                "same_as_state_id": repeats.get((snapshot["state_id"], snapshot["worksheet_index"])),
                 "filters_json": json.dumps(snapshot["filters"], ensure_ascii=False),
                 "parameters_json": json.dumps(snapshot["parameters"], ensure_ascii=False),
             })

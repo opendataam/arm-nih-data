@@ -22,7 +22,7 @@ The authoritative entry point is the Armenian National Institute of Health's [He
 | `blog-page_28` | Nutritional status, ages 0–2 | Regional, sex and month-of-age indicators, including stunting and underweight |
 | `0-2` | Blood tests, ages 0–2 | Haemoglobin testing and anemia categories nationally and by region |
 
-`period_year` is absent where neither the marks, a quick filter, the worksheet title, a dashboard text nor the page title states one year. The age-in-months fields in the child nutrition workbooks are not interpreted as calendar years.
+`period_year` is absent where neither the marks, a quick filter, the worksheet title, the year parameter, a dashboard text nor the page title states one year. The age-in-months fields in the child nutrition workbooks are not interpreted as calendar years.
 
 ## Collection method
 
