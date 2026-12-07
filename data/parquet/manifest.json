@@ -1,21 +1,21 @@
 {
   "format_version": 1,
-  "created_at": "2026-12-06T08:53:24.008512+00:00",
+  "created_at": "2026-12-07T05:15:57.043662+00:00",
   "source_database": {
     "file": "arm_nih_data.duckdb",
-    "size_bytes": 32780288,
-    "sha256": "7cf7c5931cf8850ed59f03a00bdd843f8f182fc73ad929c5e7eab20e54c7c660"
+    "size_bytes": 67121152,
+    "sha256": "42828cbed9a93d6860032e7d3d3e2ca73bfbce86e049baa45a4ea095e5516b2a"
   },
   "compressed_database": {
     "file": "arm_nih_data.duckdb.zst",
     "compression": "ZStandard",
     "level": 19,
-    "size_bytes": 1341935,
-    "sha256": "2ba9f2e395590c24801dea9288d046321bcd05e82d747b27989ae710de0245bc"
+    "size_bytes": 2917440,
+    "sha256": "7165c6ae9abc90e9b2521e60f8b1f9e6c090da270ca0df806ef75d6fe18a5027"
   },
   "parquet_compression": "ZStandard",
   "verification": "Exact two-way EXCEPT ALL comparison for every table and view",
-  "compression_ratio": 24.428,
+  "compression_ratio": 23.007,
   "objects": [
     {
       "name": "dim_field",
@@ -154,8 +154,8 @@
           "type": "INTEGER"
         }
       ],
-      "size_bytes": 5688,
-      "sha256": "1352f5b46fe68c8d54418f1948602094b46d408d6700a609ff6e885d2c058f5d",
+      "size_bytes": 5716,
+      "sha256": "826f1b24eb374bf822d162eae8d285915841af989716802e9d6b3e314ae5dc77",
       "verified": true
     },
     {
@@ -252,8 +252,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 7435,
-      "sha256": "7ace3e7474a15f811bfe54cea3f7cae4a976a56ffb4367fe4313622ba1db94fa",
+      "size_bytes": 7601,
+      "sha256": "88e7b2c13a6874efa9df034f8d0ebf95baf67bb4bfa0395321443762987cb009",
       "verified": true
     },
     {
@@ -327,7 +327,7 @@
       "name": "meta_state",
       "kind": "table",
       "file": "meta_state.parquet",
-      "rows": 297,
+      "rows": 978,
       "columns": [
         {
           "name": "source_id",
@@ -382,8 +382,8 @@
           "type": "INTEGER"
         }
       ],
-      "size_bytes": 10390,
-      "sha256": "6d86ff3ecd6c1b4eac25a727237b3ec6553fb24119010be4dd78f67ca9726e89",
+      "size_bytes": 18708,
+      "sha256": "2728699233702868628fdc7885fb59d132525d8f7e600af1614a78554ace1dbf",
       "verified": true
     },
     {
@@ -456,7 +456,7 @@
       "name": "meta_worksheet_snapshot",
       "kind": "table",
       "file": "meta_worksheet_snapshot.parquet",
-      "rows": 832,
+      "rows": 6331,
       "columns": [
         {
           "name": "source_id",
@@ -511,15 +511,15 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 59272,
-      "sha256": "18112c824215ab07269df8de56bd730b3d32a8d82b6f19781c6adb60c05257ea",
+      "size_bytes": 189622,
+      "sha256": "465b7e237fdad82b5509d76bb36fe39162e5e42a871d603f68e9f32a2687f13f",
       "verified": true
     },
     {
       "name": "observation",
       "kind": "table",
       "file": "observation.parquet",
-      "rows": 103966,
+      "rows": 265493,
       "columns": [
         {
           "name": "source_id",
@@ -586,8 +586,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 407092,
-      "sha256": "03444198c802cf7d41d7b84c1dd4d1d064d0148e797f70ad5b4b92511b1564ae",
+      "size_bytes": 697871,
+      "sha256": "3016c5cc1dd694b7620e5a4f61f343b5169e2c4f9a70f83b61c41d2a1db35f48",
       "verified": true
     },
     {
@@ -656,7 +656,7 @@
       "name": "raw_tableau_cell",
       "kind": "table",
       "file": "raw_tableau_cell.parquet",
-      "rows": 167414,
+      "rows": 444032,
       "columns": [
         {
           "name": "source_id",
@@ -707,15 +707,15 @@
           "type": "BOOLEAN"
         }
       ],
-      "size_bytes": 242594,
-      "sha256": "53370b5de2b26ec00fa63168c6d32f61f514fbb677435837552d136d43cb38ff",
+      "size_bytes": 401505,
+      "sha256": "ae3b5fbae62745a4ad504075b9fcabadc276fddea2fb3f9efdce1018c752074a",
       "verified": true
     },
     {
       "name": "state_filter",
       "kind": "table",
       "file": "state_filter.parquet",
-      "rows": 419,
+      "rows": 1100,
       "columns": [
         {
           "name": "source_id",
@@ -754,15 +754,15 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 6522,
-      "sha256": "d6b94edcd2777cb52aa18e53cd4808883e7f8900253aeffd29a6cc8d804f1576",
+      "size_bytes": 16373,
+      "sha256": "fc015a608bf9323ad2f74f32afb02dc96f60e89273026a1fc39af0c5296c5b20",
       "verified": true
     },
     {
       "name": "translation",
       "kind": "table",
       "file": "translation.parquet",
-      "rows": 627,
+      "rows": 694,
       "columns": [
         {
           "name": "text_id",
@@ -789,8 +789,8 @@
           "type": "BOOLEAN"
         }
       ],
-      "size_bytes": 27173,
-      "sha256": "b13d1c8a5b3379a603e793ea8bd18db3162aa5a013d45ba748f3b1c9859aa8a2",
+      "size_bytes": 30765,
+      "sha256": "31af5e8baa4cf37923d0c4c7a5402f153d5938c5c26c219cff114bfd4d278e8c",
       "verified": true
     },
     {
@@ -812,8 +812,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 1668,
-      "sha256": "4ac6c56aa59dd554a98b9a43a3722b28264ba2b6425ca028fc83660bde544507",
+      "size_bytes": 1694,
+      "sha256": "e7301374f6a13b321a1337a5d8ba97af90c0d9370435c343972f45b09fa11c76",
       "verified": true
     },
     {
@@ -987,15 +987,15 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 230480,
-      "sha256": "3ec544c7e62b12e64236ac412c63de1731f58be2090c3c3077049b8a6c986f87",
+      "size_bytes": 229641,
+      "sha256": "5b650cf0e2e87348b8e6141e7593c75390751489eb427ef3360a54a73b23af11",
       "verified": true
     },
     {
       "name": "v_filter_observation",
       "kind": "view",
       "file": "v_filter_observation.parquet",
-      "rows": 26687,
+      "rows": 188214,
       "columns": [
         {
           "name": "source_id",
@@ -1162,15 +1162,15 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 145113,
-      "sha256": "ea8d2cbd9708ff4da580c42fa19369a4d3c2a0d24391316fea66c14949f1503a",
+      "size_bytes": 583889,
+      "sha256": "9ffd23e70c4e3fb2afd62e94d6c55cae6433727d5d7352468d10ced1e20f6e2f",
       "verified": true
     },
     {
       "name": "v_observation",
       "kind": "view",
       "file": "v_observation.parquet",
-      "rows": 103966,
+      "rows": 265493,
       "columns": [
         {
           "name": "source_id",
@@ -1337,8 +1337,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 501430,
-      "sha256": "708bbd8dfec068830331edf6a626f2b3a930c09292c412f35bc6de19d27bbbf3",
+      "size_bytes": 945032,
+      "sha256": "b6910c62b9f8079573818bba2855be89a5d19846db9ed90f31098035c7936c2a",
       "verified": true
     },
     {
@@ -1512,8 +1512,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 237622,
-      "sha256": "8cae763b58800fa5e146c3b4aa58b01f4df72c015ac5922297de543953a9531d",
+      "size_bytes": 239985,
+      "sha256": "839c23469705f578f0ed5662c1bdfdd46e08043e00405b8553cb9f413a364535",
       "verified": true
     },
     {
@@ -1591,15 +1591,15 @@
           "type": "INTEGER"
         }
       ],
-      "size_bytes": 6259,
-      "sha256": "cee29553612533b4029a199ec7bc6eccef55a5aaee2ec871f6f917f5a9f5a9bf",
+      "size_bytes": 6272,
+      "sha256": "b395db4bf08e4424e926888257e701bb97a01866554081a800c74169a0934f40",
       "verified": true
     },
     {
       "name": "v_state_filter",
       "kind": "view",
       "file": "v_state_filter.parquet",
-      "rows": 419,
+      "rows": 1100,
       "columns": [
         {
           "name": "source_id",
@@ -1654,8 +1654,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 9408,
-      "sha256": "84311ac6edaed6b5b246f4b0729212f0d22d71cf07eafb68cf56c20b577ab772",
+      "size_bytes": 26908,
+      "sha256": "57b1a075e7a40aeef4dd2c2cdd7590abf1fac9980124ddd2a8f72c0a769d0930",
       "verified": true
     },
     {
@@ -1693,8 +1693,8 @@
           "type": "BIGINT"
         }
       ],
-      "size_bytes": 1840,
-      "sha256": "be48f7da53e7c1e3171b35abda38b9830a95d3f348842ffea89fc9c85c0f8fd4",
+      "size_bytes": 1847,
+      "sha256": "c3a991853c40ee8afbbeb921e0fd7f3b90c18855b415e63fabed6860dcce696a",
       "verified": true
     }
   ]

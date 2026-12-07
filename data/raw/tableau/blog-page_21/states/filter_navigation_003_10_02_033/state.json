@@ -1,0 +1,35 @@
+{
+  "state_id": "filter_navigation_003_10_02_033",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+  "parent_state_id": "navigation_003",
+  "worksheet_count": 7,
+  "row_count": 17,
+  "target_worksheet_name": "cure_patients",
+  "selection": [
+    {
+      "column": "Հիվանդություն",
+      "caption": "Հիվանդություն",
+      "global_field_name": "[federated.1biy45s1baduz11259ep91npvafi].[none:Հիվանդություն:nk]",
+      "value": "սուր լիմֆոլեյկոզ"
+    }
+  ],
+  "changed_worksheets": [
+    "cure_diff",
+    "cure_diff -1",
+    "cure_diff -2",
+    "cure_map",
+    "cure_patients",
+    "cure_patients -1",
+    "cure_patients -2"
+  ],
+  "commands": [
+    {
+      "index": 199,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0199_categorical-filter-by-index.json.gz",
+      "sha256": "0e6f0818ec409c078bd8867b7285834254798ca8d8ad80ef05a56569d9fccbbd"
+    }
+  ],
+  "command_index": 199
+}

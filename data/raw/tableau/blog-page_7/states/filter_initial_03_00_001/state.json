@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_03_00_001",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՇԴ-Դ",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 22,
+  "target_worksheet_name": "մարզեր (3)",
+  "selection": [
+    {
+      "column": "Արժեք (ՇԴ մարզեր)",
+      "caption": "Արժեք (ՇԴ մարզեր)",
+      "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+      "value": "Կյանքում առաջին անգամ"
+    }
+  ],
+  "changed_worksheets": [
+    "մարզեր (3)"
+  ],
+  "commands": [
+    {
+      "index": 6,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_7/commands/0006_categorical-filter-by-index.json.gz",
+      "sha256": "62b6ac9ba23a5496fb7cca4caf45989e5a5e3c52f85cec4ae675891ae5239fb4"
+    }
+  ],
+  "command_index": 6
+}

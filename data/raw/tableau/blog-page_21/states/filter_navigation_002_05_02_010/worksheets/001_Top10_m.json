@@ -1,0 +1,13 @@
+{"format":2,"worksheet":"Top10 m","columns":["IN/OUT(Հիվանդություն Set)-value","IN/OUT(Հիվանդություն Set)-alias","others-value","others-alias","SUM(Պացիենտ)-alias","SUM(Պացիենտ)-[federated.150b46i0re5vuy10685nz085ss2y].[pcto:sum:Պացիենտ:qk]-value","SUM(Պացիենտ)-[federated.150b46i0re5vuy10685nz085ss2y].[pcto:sum:Պացիենտ:qk]-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"value"],[1,"alias"],[2,"alias"],[3,"value"],[3,"alias"]],"fields":[{"key":"IN/OUT(Հիվանդություն Set)","caption":"IN/OUT(Հիվանդություն Set)","fn":"[federated.150b46i0re5vuy10685nz085ss2y].[io:Հիվանդություն Set:nk]","role":"dimension","data_type":"boolean"},{"key":"others","caption":"others","fn":"[federated.150b46i0re5vuy10685nz085ss2y].[none:Calculation_1595681682413649923:nk]","role":"dimension","data_type":"cstring"},{"key":"SUM(Պացիենտ)","caption":"SUM(Պացիենտ)","fn":"[federated.150b46i0re5vuy10685nz085ss2y].[sum:Պացիենտ:qk]","role":"measure","data_type":"integer"},{"key":"SUM(Պացիենտ)-[federated.150b46i0re5vuy10685nz085ss2y].[pcto:sum:Պացիենտ:qk]","caption":"SUM(Պացիենտ)","fn":"[federated.150b46i0re5vuy10685nz085ss2y].[pcto:sum:Պացիենտ:qk]","role":"measure","data_type":"real"}],"panes":[{"rows":11,"columns":[0,1,2,3,4,5,6],"x_fields":["[federated.150b46i0re5vuy10685nz085ss2y].[pcto:sum:Պացիենտ:qk]"],"y_fields":["[federated.150b46i0re5vuy10685nz085ss2y].[io:Հիվանդություն Set:nk]","[federated.150b46i0re5vuy10685nz085ss2y].[none:Calculation_1595681682413649923:nk]"]}],"row_pane":[0,0,0,0,0,0,0,0,0,0,0],"data":[
+[true,"In","շագանակագեղձ","շագանակագեղձ",1,0.007352941176470589,0.007352941176470589],
+[true,"In","կոկորդ","կոկորդ",2,0.014705882352941176,0.014705882352941176],
+[true,"In","երիկամ","երիկամ",5,0.03676470588235294,0.03676470588235294],
+[true,"In","այլ չարորակ հիվանդություններ","այլ չարորակ հիվանդություններ",6,0.04411764705882354,0.04411764705882354],
+[true,"In","մաշկի այլ չարորակ նորագոյացություներ","մաշկի այլ չարորակ նորագոյացություներ",7,0.051470588235294115,0.051470588235294115],
+[true,"In","ուղիղ աղիք, ուղիղ աղիք սիգմայաձև միացության, հետանցք","ուղիղ աղիք, ուղիղ աղիք սիգմայաձև միացության, հետանցք",8,0.058823529411764705,0.058823529411764705],
+[true,"In","միզապարկ","միզապարկ",9,0.0661764705882353,0.0661764705882353],
+[true,"In","ստամոքս","ստամոքս",10,0.07352941176470588,0.07352941176470588],
+[true,"In","հաստ աղիք","հաստ աղիք",13,0.09558823529411765,0.09558823529411765],
+[true,"In","շնչափող, բրոնխներ, թոք","շնչափող, բրոնխներ, թոք",17,0.125,0.125],
+[false,"Out","Այլ (33)","Այլ (33)",58,0.4264705882352941,0.4264705882352941]
+]}

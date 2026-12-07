@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_navigation_004_00_02_042",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
+  "parent_state_id": "navigation_004",
+  "worksheet_count": 1,
+  "row_count": 50,
+  "target_worksheet_name": "types and cures",
+  "selection": [
+    {
+      "column": "Հիվանդություն",
+      "caption": "Հիվանդություն",
+      "global_field_name": "[federated.1biy45s1baduz11259ep91npvafi].[none:Հիվանդություն:nk]",
+      "value": "սուր լիմֆոլեյկոզ"
+    }
+  ],
+  "changed_worksheets": [
+    "types and cures"
+  ],
+  "commands": [
+    {
+      "index": 315,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0315_categorical-filter-by-index.json.gz",
+      "sha256": "6be867730c9fb007da7bdde76a8ab2e311d94fc28b8a32bc8bda23c8843a10fa"
+    }
+  ],
+  "command_index": 315
+}

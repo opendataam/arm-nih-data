@@ -1,0 +1,7 @@
+{"format":2,"worksheet":"cure_types","columns":["Բուժման Տեսակ-value","Բուժման Տեսակ-alias","AGG(MAX(1))-value","AGG(MAX(1))-alias","SUM(Պացիենտ)-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"value"],[1,"alias"],[2,"alias"]],"fields":[{"key":"Բուժման Տեսակ","caption":"Բուժման Տեսակ","fn":"[federated.1biy45s1baduz11259ep91npvafi].[none:Բուժման տեսակ:nk]","role":"dimension","data_type":"cstring"},{"key":"AGG(MAX(1))","caption":"AGG(MAX(1))","fn":"[federated.1biy45s1baduz11259ep91npvafi].[usr:Calculation_376613554345799681:qk]","role":"measure","data_type":"integer"},{"key":"SUM(Պացիենտ)","caption":"SUM(Պացիենտ)","fn":"[federated.1biy45s1baduz11259ep91npvafi].[pcto:sum:Պացիենտ:qk:4]","role":"measure","data_type":"real"}],"panes":[{"rows":5,"columns":[0,1,2,3,4],"x_fields":["[federated.1biy45s1baduz11259ep91npvafi].[none:Բուժման տեսակ:nk]"],"y_fields":["[federated.1biy45s1baduz11259ep91npvafi].[usr:Calculation_376613554345799681:qk]"]}],"row_pane":[0,0,0,0,0],"data":[
+["համակցված կամ համալիր (բացի քիմիա-ճառա-գայթայինից)","համակցված",1,1,0.018518518518518517],
+["քիմիա-ճառագայ-թային","քիմիա-ճառագայթային",1,1,0.037037037037037035],
+["ճառագայթային","ճառագայթային",1,1,0.07407407407407407],
+["վիրաբուժական","վիրաբուժական",1,1,0.18518518518518515],
+["դեղորայքային","դեղորայքային",1,1,0.6851851851851852]
+]}

@@ -1,0 +1,36 @@
+{
+  "state_id": "filter_navigation_003_10_00_004",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+  "parent_state_id": "navigation_003",
+  "worksheet_count": 8,
+  "row_count": 18,
+  "target_worksheet_name": "cure_patients",
+  "selection": [
+    {
+      "column": "Բուժման Տեսակ",
+      "caption": "Բուժման Տեսակ",
+      "global_field_name": "[federated.1biy45s1baduz11259ep91npvafi].[none:Բուժման տեսակ:nk]",
+      "value": "քիմիա-ճառագայ-թային"
+    }
+  ],
+  "changed_worksheets": [
+    "cure_diff",
+    "cure_diff -1",
+    "cure_diff -2",
+    "cure_map",
+    "cure_patients",
+    "cure_patients -1",
+    "cure_patients -2",
+    "cure_types"
+  ],
+  "commands": [
+    {
+      "index": 125,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0125_categorical-filter-by-index.json.gz",
+      "sha256": "16e8cb18d254b099f7cd350438399179d75586dc9b611b69d926b789748208c3"
+    }
+  ],
+  "command_index": 125
+}

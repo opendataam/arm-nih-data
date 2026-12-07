@@ -1,0 +1,36 @@
+{
+  "state_id": "filter_navigation_003_10_01_035",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Բուժում ստացող պացիենտների վերլուծություն",
+  "parent_state_id": "navigation_003",
+  "worksheet_count": 8,
+  "row_count": 22,
+  "target_worksheet_name": "cure_patients",
+  "selection": [
+    {
+      "column": "Հմդ 10",
+      "caption": "Հմդ 10",
+      "global_field_name": "[federated.1biy45s1baduz11259ep91npvafi].[none:ՀՄԴ 10:nk]",
+      "value": "C92.1-9"
+    }
+  ],
+  "changed_worksheets": [
+    "cure_diff",
+    "cure_diff -1",
+    "cure_diff -2",
+    "cure_map",
+    "cure_patients",
+    "cure_patients -1",
+    "cure_patients -2",
+    "cure_types"
+  ],
+  "commands": [
+    {
+      "index": 162,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0162_categorical-filter-by-index.json.gz",
+      "sha256": "8b29799bda91f6e9429d31741503d6d9caf894fb11156ca9718a7b2ee920a9fc"
+    }
+  ],
+  "command_index": 162
+}

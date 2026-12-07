@@ -11,6 +11,9 @@ from . import config
 log = logging.getLogger(__name__)
 MAPBOX_TOKEN = re.compile(r"\b(?:pk|sk|tk)\.[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)*")
 REDACTED_MAPBOX = "[redacted-mapbox-token]"
+REDACTED_SESSION = "[redacted-session]"
+# The guest session that fetched a view: its id, the hash of the id and the address of the server that holds it.
+SESSION_KEYS = ("sessionid", "sessionIdHash", "vizqlRoutingKey")
 
 
 def redact_text(text: str) -> str:
@@ -25,7 +28,13 @@ def redact_value(value):
     return redact_text(value) if isinstance(value, str) else value
 
 
-def redact_bootstrap(text: str) -> str:
+def stored_config(tableau_config: dict) -> dict:
+    """The configuration as it is archived, without the identifiers of the guest session that fetched it."""
+    return {key: REDACTED_SESSION if key in SESSION_KEYS and value else value for key, value in tableau_config.items()}
+
+
+def redact_bootstrap(text: str, secrets: tuple[str, ...] = ()) -> str:
+    """Remove Mapbox tokens and the given literal strings from every chunk and restore the chunk lengths."""
     output = []
     position = 0
     while position < len(text):
@@ -41,6 +50,9 @@ def redact_bootstrap(text: str) -> str:
         if len(payload) != length:
             raise ValueError("Truncated Tableau JSON chunk")
         payload = redact_text(payload)
+        for secret in secrets:
+            if secret:
+                payload = payload.replace(secret, REDACTED_SESSION)
         output.append(f"{len(payload)};{payload}")
         position = start + length
     result = "".join(output)
@@ -152,7 +164,9 @@ def fetch_snapshot(session: requests.Session, tableau_url: str) -> tuple[bytes, 
     bootstrap.raise_for_status()
     request_headers = {key: value for key, value in bootstrap.headers.items() if key.lower() in {"x-tsi-request-id", "x-b3-traceid"}}
     initial_content = redact_text(initial.text).encode("utf-8")
-    return initial_content, redact_value(tableau_config), redact_bootstrap(bootstrap.text), redact_value(request_headers)
+    # The configuration is returned complete: the session id is needed to send commands. It is archived by stored_config.
+    stored_bootstrap = redact_bootstrap(bootstrap.text, (tableau_config["sessionid"],))
+    return initial_content, redact_value(tableau_config), stored_bootstrap, redact_value(request_headers)
 
 
 def command_url(tableau_config: dict, name: str) -> str:

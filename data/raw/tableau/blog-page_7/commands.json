@@ -12,10 +12,13 @@
     },
     "dashboard_name": "ՇԴ-Դ",
     "rendered_worksheets": [
-      "մարզեր (2)"
+      "ՇԴ",
+      "ՇԴ մահեր",
+      "մարզեր (2)",
+      "մարզեր (3)"
     ],
     "local_path": "data/raw/tableau/blog-page_7/commands/0000_categorical-filter-by-index.json.gz",
-    "sha256": "cc7bae891e87ca6f2ba95bac127113e22ab85af8af4e6157861860ae865967dc"
+    "sha256": "f8f62ca3acd24e2324ed0f6a4a45195fa97d5c73a846272021d1be9136c05e49"
   },
   {
     "index": 1,
@@ -33,6 +36,168 @@
       "մարզեր (2)"
     ],
     "local_path": "data/raw/tableau/blog-page_7/commands/0001_categorical-filter-by-index.json.gz",
-    "sha256": "4108ba41b0bb89cf93ad3a7b1ad154fe98c775b9a8a9a738d752d43b658ff7c4"
+    "sha256": "9c401bedef8acd68f1a05127aebef5c2c929348f85f0c5cd182b2503c7e7a660"
+  },
+  {
+    "index": 2,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր (2)\", \"dashboard\": \"ՇԴ-Դ\"}",
+      "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՇԴ-Դ",
+    "rendered_worksheets": [
+      "մարզեր (2)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_7/commands/0002_categorical-filter-by-index.json.gz",
+    "sha256": "cc465f4f1c5be0884d02954db6b0a1a6a1bfb1c980c14ec2f76b08c332762eda"
+  },
+  {
+    "index": 3,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր (2)\", \"dashboard\": \"ՇԴ-Դ\"}",
+      "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՇԴ-Դ",
+    "rendered_worksheets": [
+      "մարզեր (2)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_7/commands/0003_categorical-filter-by-index.json.gz",
+    "sha256": "c8274cf78bdd11efce843177def640f694e7a7a5229ee0f31470b5ab1fe0677c"
+  },
+  {
+    "index": 4,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր (2)\", \"dashboard\": \"ՇԴ-Դ\"}",
+      "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[]",
+      "filterUpdateType": "filter-all"
+    },
+    "dashboard_name": "ՇԴ-Դ",
+    "rendered_worksheets": [
+      "մարզեր (2)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_7/commands/0004_categorical-filter-by-index.json.gz",
+    "sha256": "da46d54cb7c129dd8f13e54d96fea65563619ee473a6b7a1da891a5d8b6a3aec"
+  },
+  {
+    "index": 5,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր (3)\", \"dashboard\": \"ՇԴ-Դ\"}",
+      "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՇԴ-Դ",
+    "rendered_worksheets": [
+      "մարզեր (3)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_7/commands/0005_categorical-filter-by-index.json.gz",
+    "sha256": "238da72791203815de37a74fa00775b3c1d3b0b7d1f85bfb4989f96d05000b9d"
+  },
+  {
+    "index": 6,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր (3)\", \"dashboard\": \"ՇԴ-Դ\"}",
+      "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՇԴ-Դ",
+    "rendered_worksheets": [
+      "մարզեր (3)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_7/commands/0006_categorical-filter-by-index.json.gz",
+    "sha256": "62b6ac9ba23a5496fb7cca4caf45989e5a5e3c52f85cec4ae675891ae5239fb4"
+  },
+  {
+    "index": 7,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր (3)\", \"dashboard\": \"ՇԴ-Դ\"}",
+      "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[]",
+      "filterUpdateType": "filter-all"
+    },
+    "dashboard_name": "ՇԴ-Դ",
+    "rendered_worksheets": [
+      "մարզեր (3)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_7/commands/0007_categorical-filter-by-index.json.gz",
+    "sha256": "ca23f915c5bc4f5072e3926adb8acf5ca5f41437d8ffb668a612715ce18c4b87"
+  },
+  {
+    "index": 8,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր (3)\", \"dashboard\": \"ՇԴ-Դ\"}",
+      "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՇԴ-Դ",
+    "rendered_worksheets": [
+      "մարզեր (3)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_7/commands/0008_categorical-filter-by-index.json.gz",
+    "sha256": "7f63844f088f4285bcbba33fc4a920608791e44494ff702338475a8c891e26c5"
+  },
+  {
+    "index": 9,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր (3)\", \"dashboard\": \"ՇԴ-Դ\"}",
+      "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "ՇԴ-Դ",
+    "rendered_worksheets": [
+      "մարզեր (3)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_7/commands/0009_categorical-filter-by-index.json.gz",
+    "sha256": "9f41f91dc4f3cb4912bf70c183e9293311c547127372f6a0c156f8079567bcd1"
+  },
+  {
+    "index": 10,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր (3)\", \"dashboard\": \"ՇԴ-Դ\"}",
+      "globalFieldName": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Ընդ․:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[]",
+      "filterUpdateType": "filter-all"
+    },
+    "dashboard_name": "ՇԴ-Դ",
+    "rendered_worksheets": [
+      "մարզեր (3)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_7/commands/0010_categorical-filter-by-index.json.gz",
+    "sha256": "b3896ce587012fb19795c28d7f68c067711d9ea438ad2e062e1cb9b371f67b31"
   }
 ]

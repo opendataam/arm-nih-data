@@ -12,10 +12,15 @@
     },
     "dashboard_name": "Dashboard 2",
     "rendered_worksheets": [
+      "hem gr",
+      "hh anemia %",
+      "անեմիա  տոկոս (2)",
+      "անեմիա քարտեզ",
+      "սակ ՀՀ",
       "սակ մարզեր"
     ],
     "local_path": "data/raw/tableau/0-2/commands/0000_categorical-filter-by-index.json.gz",
-    "sha256": "c1fd2f130bd8501a61677710237dfc0ec44a79adbfceace180b2b22e9231b1d4"
+    "sha256": "2fedfda46e0e2572bf2cd9285c4867497da300260595b654a1a2657b473784b2"
   },
   {
     "index": 1,
@@ -33,7 +38,7 @@
       "սակ մարզեր"
     ],
     "local_path": "data/raw/tableau/0-2/commands/0001_categorical-filter-by-index.json.gz",
-    "sha256": "edbcdcb90386841718b977677aad7d7fbbe95faf084e909ac5379542ccc561b7"
+    "sha256": "384dc17fa6547e80b66cdde382e7a07e73c714b0759551f6fe26edf2ade006b6"
   },
   {
     "index": 2,
@@ -51,7 +56,7 @@
       "սակ մարզեր"
     ],
     "local_path": "data/raw/tableau/0-2/commands/0002_categorical-filter-by-index.json.gz",
-    "sha256": "35bcf4597dc0557865a0973ef8150bb51921bbae802f85b140081e78fe841567"
+    "sha256": "d53a3a398b82d707b98949b834c15a5547c612608aa3ef6f0185179cd35ed2a9"
   },
   {
     "index": 3,
@@ -69,7 +74,7 @@
       "սակ մարզեր"
     ],
     "local_path": "data/raw/tableau/0-2/commands/0003_categorical-filter-by-index.json.gz",
-    "sha256": "42088c427e6956dfae39147543223bf797720a2c97f8ee0732fe615572a68c9e"
+    "sha256": "077565fb926f32e48d9bff963f64d1f6a49a4e4b1671dc0c82c6aaab87852def"
   },
   {
     "index": 4,
@@ -87,7 +92,7 @@
       "սակ մարզեր"
     ],
     "local_path": "data/raw/tableau/0-2/commands/0004_categorical-filter-by-index.json.gz",
-    "sha256": "1b8687a0aed914924a00bfc1bb36d0be5887602ce59caaaadd3aa557103cb5b3"
+    "sha256": "a39d733f395adff9f363209b74001d47dec28c82a3529644d7a05cd205f32cbf"
   },
   {
     "index": 5,
@@ -105,7 +110,7 @@
       "սակ մարզեր"
     ],
     "local_path": "data/raw/tableau/0-2/commands/0005_categorical-filter-by-index.json.gz",
-    "sha256": "2fb5e5881425c55b167f00035671d1f903170217bd0213aae3662388734b17d0"
+    "sha256": "92898feb07fc56f4acfb41a0f23bec7e07f7009efe3e2fbde2c4ff72751ce99f"
   },
   {
     "index": 6,
@@ -123,7 +128,7 @@
       "սակ մարզեր"
     ],
     "local_path": "data/raw/tableau/0-2/commands/0006_categorical-filter-by-index.json.gz",
-    "sha256": "dd200260dfbfe50decc583062e7b4383a14462a42d7814af57b0adcbd4f597fa"
+    "sha256": "ab4029c56e01fb87950e68df6f39468ffca1fcac4ae9a0e578b74ecac64d9ed6"
   },
   {
     "index": 7,
@@ -141,7 +146,7 @@
       "սակ մարզեր"
     ],
     "local_path": "data/raw/tableau/0-2/commands/0007_categorical-filter-by-index.json.gz",
-    "sha256": "6851b4657194c69e179101bba7c5704b67a7c1c793c0795dfb96001cd1d599d3"
+    "sha256": "b02f24b3765387f466312257ad8034fc4cf567ea65348dd887c86890670746a1"
   },
   {
     "index": 8,
@@ -159,7 +164,7 @@
       "սակ մարզեր"
     ],
     "local_path": "data/raw/tableau/0-2/commands/0008_categorical-filter-by-index.json.gz",
-    "sha256": "9b5dbc125cfe1f3bc82e6287efc3cb0046183dc5000c627df0544c9733f3e20e"
+    "sha256": "86430e6a3304fa7d46223ece15da8ce21789364371d8950bd3ad73c115f95a87"
   },
   {
     "index": 9,
@@ -177,7 +182,7 @@
       "սակ մարզեր"
     ],
     "local_path": "data/raw/tableau/0-2/commands/0009_categorical-filter-by-index.json.gz",
-    "sha256": "d839a44674ebb83a50a88f8a80beb8365d0d2e8efeb58d3e35a8b5b3250e2ddc"
+    "sha256": "d0500be686a143b184c3b4b214192502fe6dcb8610d0aaef5069341aaabe4485"
   },
   {
     "index": 10,
@@ -195,6 +200,6 @@
       "սակ մարզեր"
     ],
     "local_path": "data/raw/tableau/0-2/commands/0010_categorical-filter-by-index.json.gz",
-    "sha256": "91b54e8a1e8862d02f2d9311c8bed64aeaf77789191628f5c90f1ef2f756cecb"
+    "sha256": "da0ca8482c4d263419e3e3a0cc59fe04dee4b5c9aa2513fcba6ed3b7fc5af915"
   }
 ]

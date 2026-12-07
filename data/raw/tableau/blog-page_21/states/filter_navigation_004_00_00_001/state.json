@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_navigation_004_00_00_001",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Ըստ բուժման տեսակների հաշվետվություն",
+  "parent_state_id": "navigation_004",
+  "worksheet_count": 1,
+  "row_count": 213,
+  "target_worksheet_name": "types and cures",
+  "selection": [
+    {
+      "column": "Բուժման Տեսակ",
+      "caption": "Բուժման Տեսակ",
+      "global_field_name": "[federated.1biy45s1baduz11259ep91npvafi].[none:Բուժման տեսակ:nk]",
+      "value": "համակցված կամ համալիր (բացի քիմիա-ճառա-գայթայինից)"
+    }
+  ],
+  "changed_worksheets": [
+    "types and cures"
+  ],
+  "commands": [
+    {
+      "index": 220,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0220_categorical-filter-by-index.json.gz",
+      "sha256": "fd18916fcedcbb4ea2efd89c28f5b31a2a274f21d1f493e5ac44d3a7c1a69273"
+    }
+  ],
+  "command_index": 220
+}

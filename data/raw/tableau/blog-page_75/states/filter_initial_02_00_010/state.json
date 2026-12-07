@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_02_00_010",
+  "extraction_method": "filter_value",
+  "dashboard_name": "հոգեկան խանգ",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 1,
+  "target_worksheet_name": "մարզեր",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "caption": "Մարզ/Region",
+      "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+      "value": "Տավուշ/Tavush"
+    }
+  ],
+  "changed_worksheets": [
+    "մարզեր"
+  ],
+  "commands": [
+    {
+      "index": 10,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_75/commands/0010_categorical-filter-by-index.json.gz",
+      "sha256": "34cbf0ff415623d6f2b8f1d9c66e279163ed293d86d7f2adf38ed812327bbe45"
+    }
+  ],
+  "command_index": 10
+}

@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_01_00_000",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Dashboard 3)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 2,
+  "target_worksheet_name": "Տոկոս",
+  "selection": [
+    {
+      "column": "Մարզ1",
+      "caption": "ըստ մարզի/by region",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+      "value": "Արագածոտն/Aragatsotn"
+    }
+  ],
+  "changed_worksheets": [
+    "Տոկոս"
+  ],
+  "commands": [
+    {
+      "index": 0,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_3/commands/0000_categorical-filter-by-index.json.gz",
+      "sha256": "5b3191ea8880a668777b5fab357776baa94aa35f906e3591ed42f3cdfca75430"
+    }
+  ],
+  "command_index": 0
+}

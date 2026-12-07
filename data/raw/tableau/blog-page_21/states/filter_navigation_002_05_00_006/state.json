@@ -1,0 +1,42 @@
+{
+  "state_id": "filter_navigation_002_05_00_006",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+  "parent_state_id": "navigation_002",
+  "worksheet_count": 14,
+  "row_count": 61,
+  "target_worksheet_name": "female",
+  "selection": [
+    {
+      "column": "Հմդ 10",
+      "caption": "Հմդ 10",
+      "global_field_name": "[federated.150b46i0re5vuy10685nz085ss2y].[none:ՀՄԴ 10:nk]",
+      "value": "C18"
+    }
+  ],
+  "changed_worksheets": [
+    "female",
+    "female -1",
+    "female -1-",
+    "female -2",
+    "female dif -1",
+    "female dif -2",
+    "male",
+    "male -1",
+    "male -1- ",
+    "male -2 ",
+    "male dif -1 ",
+    "male dif -2 ",
+    "marz",
+    "year_sex"
+  ],
+  "commands": [
+    {
+      "index": 8,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0008_categorical-filter-by-index.json.gz",
+      "sha256": "5675f51b63e5c42cc7668a9ef754c1b5f15d3bad3f4e17170fcad355ad663d51"
+    }
+  ],
+  "command_index": 8
+}

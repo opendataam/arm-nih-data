@@ -1,20 +1,20 @@
 {
   "source_id": "blog-page_19",
   "format": 2,
-  "fetched_at": "2026-12-06T08:01:29.444165+00:00",
+  "fetched_at": "2026-12-06T10:47:16.102850+00:00",
   "tableau_url": "https://public.tableau.com/views/_16943737312250/Dashboard1",
   "workbook_last_published_at": "2026-08-11T08:49:50.506Z",
   "config_path": "data/raw/tableau/blog-page_19/config.json",
-  "config_sha256": "82fbd6ae1e5aeee31bf5a07080a528c8c1fa2178d29a9437e2f2e24900e46cca",
+  "config_sha256": "9c7677f4887f3dbb9fb28fe42ec016b997a37c21fe59e4b9bb3362102a20cfcd",
   "bootstrap_path": "data/raw/tableau/blog-page_19/bootstrap.txt",
-  "bootstrap_sha256": "014c6451f8e0d36bd7b0b3d5d6ca72361a111d40cdef4e4ceafb5366b0c6c60b",
+  "bootstrap_sha256": "ce168bc81e2633aea5835e1a194f7549e848cd9d1d4c72471bb701b769d70d46",
   "commands_path": "data/raw/tableau/blog-page_19/commands.json",
   "commands_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
   "discovery_path": "data/raw/tableau/blog-page_19/discovery.json",
   "discovery_sha256": "7ab695bec97b58f4026c76373d06f94615aac3a61431242d61627c80bc9d048a",
   "response_headers": {
-    "x-tsi-request-id": "c28c8b1c5bf1821ed41ca902eb630ea3, axUWVqeIPBobVf8BtJaHvgAAAIU",
-    "x-b3-traceid": "df73ba746d71464ab90f5db3566d00fb"
+    "x-tsi-request-id": "f80cb89f064b881624403655cdfbc00f, axU9M3jxfk_-PJCYoa7YdAAAAIc",
+    "x-b3-traceid": "4df3fc884b524a3095daca205e3f4a08"
   },
   "state_count": 1,
   "worksheet_count": 9,

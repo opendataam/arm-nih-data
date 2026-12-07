@@ -23,7 +23,7 @@ TEXT = {
         "cvd": "## 7. Cardiovascular analysis: largest patient counts\n\nTop disease categories in the new CVD workbook. The plain patient-count field is selected, excluding percentage-of-total variants. This worksheet draws its marks in several panes — totals repeated on three axes, a split by sex, the leading region and age group — so the query takes the totals from pane 0 through `pane_index`.",
         "nutrition": "## 8. Child nutrition: stunting by region\n\nPublished counts from the 0–2 nutrition workbook. Cross-sectional records are not assigned an invented calendar year.",
         "topics": "## 9. Numeric examples for every topic\n\nFive numeric observations per source, excluding coordinates and year-only fields. These samples demonstrate one access pattern for all 15 topics; use `source_id`, `state_id`, `worksheet_name`, `field_key` and `filter_json` for precise subsetting.",
-        "translation": "## 10. Trilingual terminology search\n\nThe translation memory distinguishes curated overrides, official Tableau aliases and model translations. Machine translations retain `reviewed=false`.",
+        "translation": "## 10. Trilingual terminology search\n\nThe translation memory distinguishes terminology overrides, official Tableau aliases and model translations. `reviewed` is `true` only for labels checked by a person; none has been checked yet.",
         "lineage": "## 11. Trace a value to its raw snapshot\n\nThe Python check reads the worksheet JSON identified by DuckDB, verifies its SHA-256 and compares the exact zero-based row/column value.",
         "qc": "## 12. Quality checks\n\nAll checks must be `PASS` for this snapshot. Translation checks can be `WARN` during the first pre-translation build.",
         "year": "Year", "births": "Live births", "births_title": "Live births in Armenia, 2010–2025",
@@ -45,7 +45,7 @@ TEXT = {
         "cvd": "## 7. Сердечно-сосудистые болезни: наибольшие числа пациентов\n\nОсновные категории болезней новой CVD-книги. Выбрано простое поле числа пациентов, без вариантов «процент от итога». Этот лист рисует отметки в нескольких панелях — итоги, повторённые на трёх осях, разбивка по полу, лидирующие регион и возрастная группа, — поэтому запрос берёт итоги из панели 0 через `pane_index`.",
         "nutrition": "## 8. Питание детей: задержка роста по регионам\n\nОпубликованные количества из книги о питании детей 0–2 лет. Поперечным записям не присваивается выдуманный календарный год.",
         "topics": "## 9. Числовые примеры для всех тем\n\nПо пять числовых наблюдений на источник, исключая координаты и поля, содержащие только год. Для точной выборки используйте `source_id`, `state_id`, `worksheet_name`, `field_key` и `filter_json`.",
-        "translation": "## 10. Поиск по трёхъязычной терминологии\n\nПамять различает ручной словарь, официальные alias Tableau и модельные переводы. Машинный перевод имеет `reviewed=false`.",
+        "translation": "## 10. Поиск по трёхъязычной терминологии\n\nПамять различает терминологические правки, официальные alias Tableau и модельные переводы. `reviewed` равен `true` только для подписей, проверенных человеком; пока не проверена ни одна.",
         "lineage": "## 11. Прослеживание значения до исходного снимка\n\nPython читает JSON листа, указанный в DuckDB, проверяет SHA-256 и сравнивает значение по нулевым координатам строки/столбца.",
         "qc": "## 12. Проверки качества\n\nДля итогового снимка все проверки должны быть `PASS`. Проверки перевода могут быть `WARN` при первой сборке до перевода.",
         "year": "Год", "births": "Живорождённые", "births_title": "Живорождённые в Армении, 2010–2025",
@@ -67,7 +67,7 @@ TEXT = {
         "cvd": "## 7. Սրտանոթային հիվանդություններ. պացիենտների ամենամեծ քանակներ\n\nՆոր CVD գրքի հիվանդությունների հիմնական կատեգորիաները։ Ընտրված է պացիենտների թվի պարզ դաշտը՝ առանց «ընդհանուրի տոկոս» տարբերակների։ Այս թերթը նիշերը գծում է մի քանի պանելներում՝ երեք առանցքի վրա կրկնվող հանրագումարներ, բաշխում ըստ սեռի, առաջատար մարզ և տարիքային խումբ, ուստի հարցումը հանրագումարները վերցնում է 0 պանելից՝ `pane_index`-ի միջոցով։",
         "nutrition": "## 8. Երեխաների սնուցում. թերաճություն ըստ մարզերի\n\n0–2 տարեկան երեխաների սնուցման գրքի հրապարակված քանակներ։ Հատվածային գրառումներին հորինված օրացուցային տարի չի վերագրվում։",
         "topics": "## 9. Թվային օրինակներ բոլոր թեմաների համար\n\nՅուրաքանչյուր աղբյուրից հինգ թվային դիտարկում՝ բացառելով կոորդինատները և միայն տարի պարունակող դաշտերը։ Ճշգրիտ ընտրման համար օգտագործեք `source_id`, `state_id`, `worksheet_name`, `field_key` և `filter_json`։",
-        "translation": "## 10. Եռալեզու տերմինաբանության որոնում\n\nՀիշողությունը տարբերում է ձեռքով խմբագրված բառարանը, Tableau-ի պաշտոնական alias-ները և մոդելային թարգմանությունները։ Մեքենայական թարգմանությունը ունի `reviewed=false`։",
+        "translation": "## 10. Եռալեզու տերմինաբանության որոնում\n\nՀիշողությունը տարբերում է տերմինաբանական ուղղումները, Tableau-ի պաշտոնական alias-ները և մոդելային թարգմանությունները։ `reviewed`-ը `true` է միայն մարդու ստուգած պիտակների համար. դեռ ոչ մեկը ստուգված չէ։",
         "lineage": "## 11. Արժեքի հետագծում մինչև սկզբնական պատկերացուցանիշ\n\nPython-ը կարդում է DuckDB-ում նշված թերթի JSON-ը, ստուգում SHA-256-ը և համեմատում տողի/սյան զրոյական կոորդինատների արժեքը։",
         "qc": "## 12. Որակի ստուգումներ\n\nՎերջնական պատկերացուցանիշի բոլոր ստուգումները պետք է լինեն `PASS`։ Թարգմանության ստուգումները կարող են լինել `WARN` առաջին նախաթարգմանական կառուցման ժամանակ։",
         "year": "Տարի", "births": "Կենդանի ծնվածներ", "births_title": "Կենդանի ծնվածներ Հայաստանում, 2010–2025",
@@ -181,6 +181,7 @@ def generate(lang: str, text: dict) -> None:
             FROM v_observation
             WHERE source_id = 'blog-page_21'
               AND worksheet_name = 'female'
+              AND extraction_method IN ('navigation', 'parameter_value')
               AND value_number IS NOT NULL
             ORDER BY selected_year
         ''').fetchdf()

@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_00_00_001",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Cardiovascular diseases",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 32,
+  "target_worksheet_name": "Sheet 1",
+  "selection": [
+    {
+      "column": "Հիվանդություններ",
+      "caption": "Հիվանդություններ /diseases",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[Հիվանդություններ Set]",
+      "value": " սրտամկանի սուր ինֆարկտ/ \nAcute myocardial infarction"
+    }
+  ],
+  "changed_worksheets": [
+    "Sheet 1"
+  ],
+  "commands": [
+    {
+      "index": 9,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page/commands/0009_categorical-filter-by-index.json.gz",
+      "sha256": "c6b5c51c7455b8aeb85a345cad92c53e30d4c2f36271c23ac0bb24f12833b951"
+    }
+  ],
+  "command_index": 9
+}

@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_00_00_003",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Cardiovascular diseases",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 32,
+  "target_worksheet_name": "Sheet 1",
+  "selection": [
+    {
+      "column": "Հիվանդություններ",
+      "caption": "Հիվանդություններ /diseases",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[Հիվանդություններ Set]",
+      "value": "Ուղեղի անոթային հիվանդություններ / Cerebrovascular diseases"
+    }
+  ],
+  "changed_worksheets": [
+    "Sheet 1"
+  ],
+  "commands": [
+    {
+      "index": 11,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page/commands/0011_categorical-filter-by-index.json.gz",
+      "sha256": "e90fdb7de6413da0dbb58ddb1f06ec6c1e72507d9cd30bf3c53fa4adfbfbfd6c"
+    }
+  ],
+  "command_index": 11
+}

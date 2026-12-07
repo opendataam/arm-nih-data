@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_02_00_001",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՉՆ-դ (2)",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 32,
+  "target_worksheet_name": "years",
+  "selection": [
+    {
+      "column": "Արժեք",
+      "caption": "Արժեք/ Value",
+      "global_field_name": "[federated.08phusu0xksw2g1570hyo0cpwufe].[none:F1:nk]",
+      "value": "Ընդամենը/Prevalence of diseases"
+    }
+  ],
+  "changed_worksheets": [
+    "years"
+  ],
+  "commands": [
+    {
+      "index": 189,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_78/commands/0189_categorical-filter-by-index.json.gz",
+      "sha256": "5f1c3293e1603a74398029151c533aa3e28f6b9303bf8aea47aed67f2deef945"
+    }
+  ],
+  "command_index": 189
+}

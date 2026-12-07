@@ -1,7 +1,17 @@
 import json
 import unittest
 
-from arm_nih_data.decode import DecodeError, VizState, cell_count, decode_worksheet, parse_filters, serialize_table, table_signature
+from arm_nih_data.decode import (
+    DecodeError,
+    VizState,
+    cell_count,
+    decode_worksheet,
+    is_complete,
+    is_expandable,
+    parse_filters,
+    serialize_table,
+    table_signature,
+)
 
 
 def segment(**columns):
@@ -156,6 +166,26 @@ class FilterTest(unittest.TestCase):
         }]))
         self.assertTrue(filters[0]["all"])
         self.assertEqual(filters[0]["selection"], ["A", "B"])
+
+    def test_filters_are_expanded_by_their_published_selection(self):
+        def definition(selected, **options):
+            schema = [{"caption": "Region", "name": ["ds", "none:Region:nk"], "ordinal": 0}]
+            tuples = [{"s": value in selected, "t": [{"v": value}]} for value in ("A", "B", "C")[:options.pop("size", 3)]]
+            columns = schema * options.pop("columns", 1)
+            return parse_filters(json.dumps([{"name": ["ds", "none:Region:nk"], "table": {"schema": columns, "tuples": tuples}, **options}]))[0]
+
+        kinds = {
+            "part of the domain": definition("A"),
+            "flag all": definition("", all=True),
+            "every value checked": definition("ABC"),
+            "single value": definition("A", size=1),
+            "exclude": definition("", all=True, exclude=True),
+            "two columns": definition("A", columns=2),
+        }
+        self.assertEqual({name: (is_expandable(item), is_complete(item)) for name, item in kinds.items()}, {
+            "part of the domain": (True, False), "flag all": (False, True), "every value checked": (False, True),
+            "single value": (False, False), "exclude": (False, False), "two columns": (False, False),
+        })
 
 
 if __name__ == "__main__":

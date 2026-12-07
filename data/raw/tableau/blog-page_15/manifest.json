@@ -1,26 +1,26 @@
 {
   "source_id": "blog-page_15",
   "format": 2,
-  "fetched_at": "2026-12-06T08:01:19.782721+00:00",
+  "fetched_at": "2026-12-06T10:46:56.856491+00:00",
   "tableau_url": "https://public.tableau.com/views/_16552219432630/sheet7",
   "workbook_last_published_at": "2026-08-13T08:33:02.976Z",
   "config_path": "data/raw/tableau/blog-page_15/config.json",
-  "config_sha256": "c3c52424e754c90b611aed7cef3cde74a7ce9be723682899ec685d9f16a36184",
+  "config_sha256": "80802df19847d145d3d1125808a27e8df2a9df9f3325f89fd6c31482bff12bc2",
   "bootstrap_path": "data/raw/tableau/blog-page_15/bootstrap.txt",
-  "bootstrap_sha256": "13ef08cdefd011cb7c2ee610b2c55673e820bcfb289155f137f1f260172eb8ff",
+  "bootstrap_sha256": "14c1809048c5f0cfd134152bdc3fd52929084ea476f01b52d488c8b018230f22",
   "commands_path": "data/raw/tableau/blog-page_15/commands.json",
-  "commands_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "commands_sha256": "62da106a836d1461b41d81fed20f518e0b2bb05d577373a14986cdba69bcfbdf",
   "discovery_path": "data/raw/tableau/blog-page_15/discovery.json",
   "discovery_sha256": "602b4cf98c221c62d6da8b376bf69fea7057e45fd04e5a2760fe99f703284f17",
   "response_headers": {
-    "x-tsi-request-id": "9e0996688e0035a955e38d06c081a3bd, axUWTjjvVMsLQO46rVrVpAAAAHo",
-    "x-b3-traceid": "3d6773f9696c40d9a93018b007723ad6"
+    "x-tsi-request-id": "5f0e11fcc9101781eff3ccc4f8eca695, axU9G15iC31aVv5RSAmCKQAAAIM",
+    "x-b3-traceid": "1c88cdd7ab0e4e04995da06cd260c86e"
   },
-  "state_count": 1,
-  "worksheet_count": 3,
-  "row_count": 140,
-  "cell_count": 816,
-  "command_count": 0,
+  "state_count": 3,
+  "worksheet_count": 5,
+  "row_count": 184,
+  "cell_count": 1168,
+  "command_count": 3,
   "skipped_combination_count": 0,
   "states": [
     {
@@ -31,6 +31,64 @@
       "worksheet_count": 3,
       "row_count": 140,
       "missing_worksheets": []
+    },
+    {
+      "state_id": "filter_initial_02_00_000",
+      "extraction_method": "filter_value",
+      "dashboard_name": "ՆՅ–դ",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 22,
+      "target_worksheet_name": "ՆՅ մարզեր",
+      "selection": [
+        {
+          "column": "ընդ․",
+          "caption": "արժեք",
+          "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[ընդ․ Set]",
+          "value": "բ․ա․"
+        }
+      ],
+      "changed_worksheets": [
+        "ՆՅ մարզեր"
+      ],
+      "commands": [
+        {
+          "index": 0,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_15/commands/0000_categorical-filter-by-index.json.gz",
+          "sha256": "6e6eedf7379d833f665970b8fe9bb9563298b319c25616f70556fdd8554c4643"
+        }
+      ],
+      "command_index": 0
+    },
+    {
+      "state_id": "filter_initial_02_00_001",
+      "extraction_method": "filter_value",
+      "dashboard_name": "ՆՅ–դ",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 22,
+      "target_worksheet_name": "ՆՅ մարզեր",
+      "selection": [
+        {
+          "column": "ընդ․",
+          "caption": "արժեք",
+          "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[ընդ․ Set]",
+          "value": "հ․ա․"
+        }
+      ],
+      "changed_worksheets": [
+        "ՆՅ մարզեր"
+      ],
+      "commands": [
+        {
+          "index": 1,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_15/commands/0001_categorical-filter-by-index.json.gz",
+          "sha256": "aa86f8a19ef1b7d37370c30fd951f42432b81c0052c07c412bf7ff9afd1e0148"
+        }
+      ],
+      "command_index": 1
     }
   ],
   "worksheets": [
@@ -116,6 +174,100 @@
             "հ․ա․"
           ],
           "all": true,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "ՆՅ մարզեր"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_15",
+      "state_id": "filter_initial_02_00_000",
+      "worksheet_index": 2,
+      "worksheet_name": "ՆՅ մարզեր",
+      "row_count": 22,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 176,
+      "columns": [
+        "Մարզեր-value",
+        "Մարզեր-alias",
+        "Նյարդային համակարգի  հիվ.-value",
+        "Նյարդային համակարգի  հիվ.-alias",
+        "ընդ․-value",
+        "ընդ․-alias",
+        "թվաքանակ-value",
+        "թվաքանակ-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_15/states/filter_initial_02_00_000/worksheets/002_ՆՅ_մարզեր.json",
+      "sha256": "1c77ad149db99e8d76156dd5c4834ee67f2316e094dd4f3b47c32635aff2fc5b",
+      "filters": [
+        {
+          "column": "ընդ․",
+          "caption": "արժեք",
+          "field_caption": "ընդ․ Set",
+          "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[ընդ․ Set]",
+          "domain_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:F3:nk]",
+          "column_count": 1,
+          "values": [
+            "բ․ա․",
+            "հ․ա․"
+          ],
+          "selection": [
+            "բ․ա․"
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "ՆՅ մարզեր"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_15",
+      "state_id": "filter_initial_02_00_001",
+      "worksheet_index": 2,
+      "worksheet_name": "ՆՅ մարզեր",
+      "row_count": 22,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 176,
+      "columns": [
+        "Մարզեր-value",
+        "Մարզեր-alias",
+        "Նյարդային համակարգի  հիվ.-value",
+        "Նյարդային համակարգի  հիվ.-alias",
+        "ընդ․-value",
+        "ընդ․-alias",
+        "թվաքանակ-value",
+        "թվաքանակ-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_15/states/filter_initial_02_00_001/worksheets/002_ՆՅ_մարզեր.json",
+      "sha256": "aac5f108f862d98e0d4267e6dafb4ce4866e334d4baea9c7cc4774fe9355ec35",
+      "filters": [
+        {
+          "column": "ընդ․",
+          "caption": "արժեք",
+          "field_caption": "ընդ․ Set",
+          "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[ընդ․ Set]",
+          "domain_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:F3:nk]",
+          "column_count": 1,
+          "values": [
+            "բ․ա․",
+            "հ․ա․"
+          ],
+          "selection": [
+            "հ․ա․"
+          ],
+          "all": false,
           "exclude": false,
           "mode": "checklist",
           "domain_type": "database",

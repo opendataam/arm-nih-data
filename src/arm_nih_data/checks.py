@@ -9,27 +9,34 @@ Four questions are answered for every source:
 worksheet_composition  Does every state hold exactly the worksheets of its dashboard?
 selection_applied      Does every stored worksheet report the filter and parameter values of its state?
 state_effect           Does every additional state differ from the default state of its dashboard?
-value_coverage         Is every published filter combination and parameter value accounted for?
+value_coverage         Is every published filter combination, filter value and parameter value accounted for?
 
 The module is pure: it performs no network or file access.
 """
 
 from itertools import product
 
-from .decode import filter_identity, is_expandable
+from .decode import filter_identity, is_complete, is_expandable, selects_all
 
 ERROR = "ERROR"
 WARN = "WARN"
 CHECKS = ("worksheet_composition", "selection_applied", "state_effect", "value_coverage")
 ADDITIONAL = ("filter_value", "parameter_value")
+EXPANDED = ("expanded", "expanded_from_all")
 
 
 def expansion(definition: dict) -> str:
     if is_expandable(definition):
         return "expanded"
-    if definition["all"] or (definition["values"] and len(definition["selection"]) >= len(definition["values"])):
+    if is_complete(definition):
+        return "expanded_from_all"
+    if definition["values"] and selects_all(definition):
         return "all_selected"
     return "not_expandable"
+
+
+def selected_fields(record: dict) -> list[str]:
+    return [item["global_field_name"] for item in record.get("selection") or []]
 
 
 def is_list_parameter(parameter: dict) -> bool:
@@ -156,12 +163,15 @@ def collection_report(manifest: dict, discovery: dict, commands: list[dict]) -> 
                 chosen = {item["global_field_name"]: item["value"] for item in selection}
                 return tuple(chosen.get(name) for name in names)
 
+            # A state of the same worksheet that selects one value of an all-selected filter is counted further below.
             expected = {values for values in product(*(item["values"] for item in filters))
                         if not all(item["selection"] == [value] for item, value in zip(filters, values, strict=True))}
             stored = {combination(state["selection"]) for state in additional
-                      if state["extraction_method"] == "filter_value" and state.get("target_worksheet_name") == worksheet}
+                      if state["extraction_method"] == "filter_value" and state.get("target_worksheet_name") == worksheet
+                      and set(selected_fields(state)) == set(names)}
             skipped = {combination(item["selection"]) for item in discovery["skipped_combinations"]
-                       if item["dashboard_name"] == dashboard["dashboard_name"] and item["worksheet_name"] == worksheet}
+                       if item["dashboard_name"] == dashboard["dashboard_name"] and item["worksheet_name"] == worksheet
+                       and set(selected_fields(item)) == set(names)}
             missing = expected - stored - skipped
             if missing:
                 issue("value_coverage", ERROR, f"{len(missing)} of {len(expected)} filter combinations have neither a state nor a "
@@ -169,12 +179,33 @@ def collection_report(manifest: dict, discovery: dict, commands: list[dict]) -> 
             if stored - expected:
                 issue("value_coverage", ERROR, f"{len(stored - expected)} filter states select values outside the published "
                       f"domain, for example {list(min(stored - expected, key=repr))}", state_id, worksheet)
+        seen = set()
+        for worksheet in dashboard["worksheets"]:
+            for item in definitions.get(worksheet, []):
+                identity = filter_identity(worksheet, item)
+                if not is_complete(item) or identity in seen:
+                    continue
+                seen.add(identity)
+                name = item["global_field_name"]
+                stored = {state["selection"][0]["value"] for state in additional
+                          if state["extraction_method"] == "filter_value" and state.get("target_worksheet_name") == worksheet
+                          and selected_fields(state) == [name]}
+                skipped = {record["selection"][0]["value"] for record in discovery["skipped_combinations"]
+                           if record["dashboard_name"] == dashboard["dashboard_name"] and record["worksheet_name"] == worksheet
+                           and selected_fields(record) == [name]}
+                missing = set(item["values"]) - stored - skipped
+                if missing:
+                    issue("value_coverage", ERROR, f"filter {name}: {len(missing)} of {len(item['values'])} values have neither a state "
+                          f"nor a recorded skip, for example {min(missing, key=repr)!r}", state_id, worksheet)
+                if stored - set(item["values"]):
+                    issue("value_coverage", ERROR, f"filter {name}: {len(stored - set(item['values']))} filter states select values "
+                          f"outside the published domain, for example {min(stored - set(item['values']), key=repr)!r}", state_id, worksheet)
         sequence = 0
         for worksheet in dashboard["worksheets"]:
             for item in definitions.get(worksheet, []):
                 kind = expansion(item)
                 covered = None
-                if kind == "expanded":
+                if kind in EXPANDED:
                     covered = set(values_by_filter.get(filter_identity(worksheet, item), ()))
                     if len(item["selection"]) == 1:
                         covered.add(item["selection"][0])

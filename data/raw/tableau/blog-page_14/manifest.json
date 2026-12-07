@@ -1,20 +1,20 @@
 {
   "source_id": "blog-page_14",
   "format": 2,
-  "fetched_at": "2026-12-06T07:54:30.483520+00:00",
+  "fetched_at": "2026-12-06T10:17:28.758054+00:00",
   "tableau_url": "https://public.tableau.com/views/3_17434515973210/sheet8",
   "workbook_last_published_at": "2026-10-30T08:07:18.641Z",
   "config_path": "data/raw/tableau/blog-page_14/config.json",
-  "config_sha256": "84a13fd3b01285dbe802f4255300b41e66f3fdb0175998987626fdb662f733d0",
+  "config_sha256": "41170d2c38b112ba800b65464953e9f51fbd4d154ae8a8ecfb13ff93aea82c74",
   "bootstrap_path": "data/raw/tableau/blog-page_14/bootstrap.txt",
-  "bootstrap_sha256": "ccaf6d310ac8e367927a272fe902a20adf1a98cc07c9c0ff231677556ecbe743",
+  "bootstrap_sha256": "2c28b91ebe0c3a5b9913680274f619632881ddf9f0267512a6c6209d2ced8b5f",
   "commands_path": "data/raw/tableau/blog-page_14/commands.json",
-  "commands_sha256": "f602205cbb3a39a36afff84b9e943a4aaabb93b2e27da9fc0ad361fa44cf65a7",
+  "commands_sha256": "403d094f4bec8e50199fe0c6ff50b3272362a88a5587b831cde47a8fc6f85bda",
   "discovery_path": "data/raw/tableau/blog-page_14/discovery.json",
   "discovery_sha256": "b33bbc1d04c8260eb57a630d4a1c1a2587e8fbe93b95868d6e9e72eb29360068",
   "response_headers": {
-    "x-tsi-request-id": "9a7c686e63f9ab2a1a142812cd4c808d, axUUoH0pzeNiqRAXgE4qWAAAAK4",
-    "x-b3-traceid": "5104e95370cc4393b8242ae4847b8c9c"
+    "x-tsi-request-id": "c2b13558da58b7e1a2ec6a80d2d31c8a, axU2In0pzeNiqRAXgE5-QQAAAIE",
+    "x-b3-traceid": "7d748f81d17745b7ae05336ab72d919e"
   },
   "state_count": 12,
   "worksheet_count": 72,
@@ -45,7 +45,7 @@
           "index": 0,
           "command": "goto-sheet",
           "local_path": "data/raw/tableau/blog-page_14/commands/0000_goto-sheet.json.gz",
-          "sha256": "050bdf100d8a7b6df04cac93e5bfd8a2ef4166fb71852aed2dbfbd1e0e3a65de"
+          "sha256": "2bbc710cf6bf7ff5f0fdbcf240d931f56ad93bc09572b94e54ef3aa912254467"
         }
       ]
     },
@@ -78,7 +78,7 @@
           "index": 1,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_14/commands/0001_categorical-filter-by-index.json.gz",
-          "sha256": "fbd0f81428dbe2db33b0db10068eea569291c313630f8eb3bf08868f3edd5874"
+          "sha256": "d363b0a08fe39016be8db2d7b2485829c1f73c6a9d86a0d0811444e3177215ad"
         }
       ],
       "command_index": 1
@@ -112,7 +112,7 @@
           "index": 2,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_14/commands/0002_categorical-filter-by-index.json.gz",
-          "sha256": "0eb4e87a3b45327b3a844866af61186426ea6b0d0ee885647b96909630fdf819"
+          "sha256": "b3d856fcaaf413714158555290e5cd2388ff00ddee3b96276b5a2f3e6b6d58b5"
         }
       ],
       "command_index": 2
@@ -146,7 +146,7 @@
           "index": 3,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_14/commands/0003_categorical-filter-by-index.json.gz",
-          "sha256": "89b05ddfc59270ef2356e4b49fbb9a8c7533c3a22c38dd4fbb56dd0e7d2c3890"
+          "sha256": "5e6c16b4c5654b7b2262c614fc0f85ab9da178275ef5d2c125b21f42bdbe3de7"
         }
       ],
       "command_index": 3
@@ -180,7 +180,7 @@
           "index": 4,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_14/commands/0004_categorical-filter-by-index.json.gz",
-          "sha256": "aae5015173cd55a1c74701dc93ca0fa018627c6ef1b39c16638bc0da54236eb4"
+          "sha256": "a3db1b36206c422a38d1b8057a340f0f195442b47ddd686094462b98a39ef222"
         }
       ],
       "command_index": 4
@@ -214,7 +214,7 @@
           "index": 5,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_14/commands/0005_categorical-filter-by-index.json.gz",
-          "sha256": "e252aade7ae45cf571170bb179c8741274a2b820db5510c761cce6449351144a"
+          "sha256": "c42a2d6ceec7bfc5da5b6614f26b002467280018cb4faf2743868d5aa213ee87"
         }
       ],
       "command_index": 5
@@ -248,7 +248,7 @@
           "index": 6,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_14/commands/0006_categorical-filter-by-index.json.gz",
-          "sha256": "7d3d2101abcbf2d031c855e7612a3d5c587fca1157225792a0e52882bfb29b80"
+          "sha256": "fe953f7ac49445d6bc4ffd16921330399d8a1cad4e435b6e4ed9cd8b684d012d"
         }
       ],
       "command_index": 6
@@ -282,7 +282,7 @@
           "index": 7,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_14/commands/0007_categorical-filter-by-index.json.gz",
-          "sha256": "58d0352e0b98ac6fc9eb5d7923495f4d6192fadeadf5331527cfcb8ed1f8f89f"
+          "sha256": "35b84879f324f5701dfa2ff5536659dc3e97ea574deb2197bb234e75bfd33d2c"
         }
       ],
       "command_index": 7
@@ -316,7 +316,7 @@
           "index": 8,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_14/commands/0008_categorical-filter-by-index.json.gz",
-          "sha256": "66ad6f36be2e8eebe79bd00300de0e91e19d363ee6895acc21114421e404e110"
+          "sha256": "3e3ad94d8e852f1cd9c78db43d708f2891743b161d17aa532d23621ace34061d"
         }
       ],
       "command_index": 8
@@ -350,7 +350,7 @@
           "index": 9,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_14/commands/0009_categorical-filter-by-index.json.gz",
-          "sha256": "21e2cf0655cf5da948c77099f70932ae8316dd1c60696aa4a884e0e06d270967"
+          "sha256": "a14bfd39bd90fd7ac976997d069f879d46ea426119f95b07ab7b0b65635e5369"
         }
       ],
       "command_index": 9
@@ -384,7 +384,7 @@
           "index": 10,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/blog-page_14/commands/0010_categorical-filter-by-index.json.gz",
-          "sha256": "023e726349458e1460f7edf0025472cc708f35acb633435ab87091f381adc90f"
+          "sha256": "ace6219951560852b85184dd8f588aedf5a106c4f393e0184eb66f7959a3d39e"
         }
       ],
       "command_index": 10

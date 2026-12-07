@@ -1,0 +1,13 @@
+{"format":2,"worksheet":"Top10 m","columns":["IN/OUT(Հիվանդություն Set)-value","IN/OUT(Հիվանդություն Set)-alias","others-value","others-alias","SUM(Պացիենտ)-alias","SUM(Պացիենտ)-[federated.150b46i0re5vuy10685nz085ss2y].[pcto:sum:Պացիենտ:qk]-value","SUM(Պացիենտ)-[federated.150b46i0re5vuy10685nz085ss2y].[pcto:sum:Պացիենտ:qk]-alias"],"column_fields":[[0,"value"],[0,"alias"],[1,"value"],[1,"alias"],[2,"alias"],[3,"value"],[3,"alias"]],"fields":[{"key":"IN/OUT(Հիվանդություն Set)","caption":"IN/OUT(Հիվանդություն Set)","fn":"[federated.150b46i0re5vuy10685nz085ss2y].[io:Հիվանդություն Set:nk]","role":"dimension","data_type":"boolean"},{"key":"others","caption":"others","fn":"[federated.150b46i0re5vuy10685nz085ss2y].[none:Calculation_1595681682413649923:nk]","role":"dimension","data_type":"cstring"},{"key":"SUM(Պացիենտ)","caption":"SUM(Պացիենտ)","fn":"[federated.150b46i0re5vuy10685nz085ss2y].[sum:Պացիենտ:qk]","role":"measure","data_type":"integer"},{"key":"SUM(Պացիենտ)-[federated.150b46i0re5vuy10685nz085ss2y].[pcto:sum:Պացիենտ:qk]","caption":"SUM(Պացիենտ)","fn":"[federated.150b46i0re5vuy10685nz085ss2y].[pcto:sum:Պացիենտ:qk]","role":"measure","data_type":"real"}],"panes":[{"rows":11,"columns":[0,1,2,3,4,5,6],"x_fields":["[federated.150b46i0re5vuy10685nz085ss2y].[pcto:sum:Պացիենտ:qk]"],"y_fields":["[federated.150b46i0re5vuy10685nz085ss2y].[io:Հիվանդություն Set:nk]","[federated.150b46i0re5vuy10685nz085ss2y].[none:Calculation_1595681682413649923:nk]"]}],"row_pane":[0,0,0,0,0,0,0,0,0,0,0],"data":[
+[true,"In","կոկորդ","կոկորդ",3,0.008450704225352112,0.008450704225352112],
+[true,"In","երիկամ","երիկամ",4,0.011267605633802818,0.011267605633802818],
+[true,"In","այլ չարորակ հիվանդություններ","այլ չարորակ հիվանդություններ",7,0.01971830985915493,0.01971830985915493],
+[true,"In","մաշկի այլ չարորակ նորագոյացություներ","մաշկի այլ չարորակ նորագոյացություներ",19,0.05352112676056338,0.05352112676056338],
+[true,"In","ուղիղ աղիք, ուղիղ աղիք սիգմայաձև միացության, հետանցք","ուղիղ աղիք, ուղիղ աղիք սիգմայաձև միացության, հետանցք",20,0.056338028169014086,0.056338028169014086],
+[true,"In","ստամոքս","ստամոքս",21,0.059154929577464786,0.059154929577464786],
+[true,"In","միզապարկ","միզապարկ",40,0.11267605633802819,0.11267605633802819],
+[true,"In","հաստ աղիք","հաստ աղիք",40,0.11267605633802819,0.11267605633802819],
+[true,"In","շնչափող, բրոնխներ, թոք","շնչափող, բրոնխներ, թոք",51,0.14366197183098592,0.14366197183098592],
+[true,"In","շագանակագեղձ","շագանակագեղձ",71,0.2,0.2],
+[false,"Out","Այլ (33)","Այլ (33)",79,0.22253521126760564,0.22253521126760564]
+]}

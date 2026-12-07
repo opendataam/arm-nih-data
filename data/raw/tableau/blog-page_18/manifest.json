@@ -1,26 +1,26 @@
 {
   "source_id": "blog-page_18",
   "format": 2,
-  "fetched_at": "2026-12-06T07:57:39.081883+00:00",
+  "fetched_at": "2026-12-06T10:43:00.144446+00:00",
   "tableau_url": "https://public.tableau.com/views/_16555646323840/Dashboard1",
   "workbook_last_published_at": "2026-08-18T10:02:32.602Z",
   "config_path": "data/raw/tableau/blog-page_18/config.json",
-  "config_sha256": "40228a1f2ff8ce74aadab4c92dc7bf9d1d815d4bf3e5848908ac359703572d67",
+  "config_sha256": "6e0062b42ba9f293939e38789396a8c9bd3b82dd2c646dd651f34e166b3becb6",
   "bootstrap_path": "data/raw/tableau/blog-page_18/bootstrap.txt",
-  "bootstrap_sha256": "dac2bf2d78e7e19389dda4efcccc1d00fffc39f3e9aab385245cbed83b23d8c7",
+  "bootstrap_sha256": "467842873b7b8e076ba33e2a13042ed9a45684ec0c2b052716ea2e78cfd76099",
   "commands_path": "data/raw/tableau/blog-page_18/commands.json",
-  "commands_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "commands_sha256": "4f8d219575b1ec792310267d0354ef5b42815ea2d0fff2c9c39c0690b38774ac",
   "discovery_path": "data/raw/tableau/blog-page_18/discovery.json",
   "discovery_sha256": "c92ae3da283e197a78bdb6f0415a9f8692d747eb2c0b6a05086609b040cdf546",
   "response_headers": {
-    "x-tsi-request-id": "e9aafc67c7a4745f7c9155d96639ff99, axUVcWgIqXCEU63bMIYz_QAAAJI",
-    "x-b3-traceid": "1213b8ff546a41afa6df9533911f0e6d"
+    "x-tsi-request-id": "8478361fd2c93724c049dcac4ac50280, axU8LygeEp8dvgwR9v5IIQAAAKI",
+    "x-b3-traceid": "b632f056ac284ee2b1b2f49b2668b1b2"
   },
-  "state_count": 1,
-  "worksheet_count": 4,
-  "row_count": 81,
-  "cell_count": 391,
-  "command_count": 0,
+  "state_count": 3,
+  "worksheet_count": 6,
+  "row_count": 87,
+  "cell_count": 439,
+  "command_count": 3,
   "skipped_combination_count": 0,
   "states": [
     {
@@ -31,6 +31,64 @@
       "worksheet_count": 4,
       "row_count": 81,
       "missing_worksheets": []
+    },
+    {
+      "state_id": "filter_initial_03_00_000",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 1",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 3,
+      "target_worksheet_name": "տար",
+      "selection": [
+        {
+          "column": "Ընդ․",
+          "caption": "Total",
+          "global_field_name": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+          "value": "բ.ա./a.v."
+        }
+      ],
+      "changed_worksheets": [
+        "տար"
+      ],
+      "commands": [
+        {
+          "index": 0,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_18/commands/0000_categorical-filter-by-index.json.gz",
+          "sha256": "09c9b5c03f1e855c525844477d675ad8878fad5564d667681bb5130736e4932c"
+        }
+      ],
+      "command_index": 0
+    },
+    {
+      "state_id": "filter_initial_03_00_001",
+      "extraction_method": "filter_value",
+      "dashboard_name": "Dashboard 1",
+      "parent_state_id": "initial",
+      "worksheet_count": 1,
+      "row_count": 3,
+      "target_worksheet_name": "տար",
+      "selection": [
+        {
+          "column": "Ընդ․",
+          "caption": "Total",
+          "global_field_name": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+          "value": "հ.ա./r.v."
+        }
+      ],
+      "changed_worksheets": [
+        "տար"
+      ],
+      "commands": [
+        {
+          "index": 1,
+          "command": "categorical-filter-by-index",
+          "local_path": "data/raw/tableau/blog-page_18/commands/0001_categorical-filter-by-index.json.gz",
+          "sha256": "17b266499f79dbc9d2213523d61cc953feb804279c5e28c3b233ab2a93fcf853"
+        }
+      ],
+      "command_index": 1
     }
   ],
   "worksheets": [
@@ -138,6 +196,100 @@
             "հ.ա./r.v."
           ],
           "all": true,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "տար"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_18",
+      "state_id": "filter_initial_03_00_000",
+      "worksheet_index": 3,
+      "worksheet_name": "տար",
+      "row_count": 3,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 24,
+      "columns": [
+        "Արժեք-value",
+        "Արժեք-alias",
+        "Ընդ․-value",
+        "Ընդ․-alias",
+        "Կյանքում առաջին անգամ գրանցված վնասվածքների  և թունավորումների  թիվը/ The number of injuries and poisoning reported for the first time in life-value",
+        "Կյանքում առաջին անգամ գրանցված վնասվածքների  և թունավորումների  թիվը/ The number of injuries and poisoning reported for the first time in life-alias",
+        "Տարիք/ Age-value",
+        "Տարիք/ Age-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_18/states/filter_initial_03_00_000/worksheets/003_տար.json",
+      "sha256": "fb292a0ebf2de685f951822408d5b13de9cfc2e20aabece87a70fdf02bf612b6",
+      "filters": [
+        {
+          "column": "Ընդ․",
+          "caption": "Total",
+          "field_caption": "Ընդ․",
+          "global_field_name": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+          "domain_field_name": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+          "column_count": 1,
+          "values": [
+            "բ.ա./a.v.",
+            "հ.ա./r.v."
+          ],
+          "selection": [
+            "բ.ա./a.v."
+          ],
+          "all": false,
+          "exclude": false,
+          "mode": "checklist",
+          "domain_type": "database",
+          "target_sheets": [
+            "տար"
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "source_id": "blog-page_18",
+      "state_id": "filter_initial_03_00_001",
+      "worksheet_index": 3,
+      "worksheet_name": "տար",
+      "row_count": 3,
+      "column_count": 8,
+      "pane_count": 1,
+      "cell_count": 24,
+      "columns": [
+        "Արժեք-value",
+        "Արժեք-alias",
+        "Ընդ․-value",
+        "Ընդ․-alias",
+        "Կյանքում առաջին անգամ գրանցված վնասվածքների  և թունավորումների  թիվը/ The number of injuries and poisoning reported for the first time in life-value",
+        "Կյանքում առաջին անգամ գրանցված վնասվածքների  և թունավորումների  թիվը/ The number of injuries and poisoning reported for the first time in life-alias",
+        "Տարիք/ Age-value",
+        "Տարիք/ Age-alias"
+      ],
+      "local_path": "data/raw/tableau/blog-page_18/states/filter_initial_03_00_001/worksheets/003_տար.json",
+      "sha256": "871f3a4d4d3afaeb2c228ec7cfd6d20d84a3f61e5069b6187ee4d078cad26369",
+      "filters": [
+        {
+          "column": "Ընդ․",
+          "caption": "Total",
+          "field_caption": "Ընդ․",
+          "global_field_name": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+          "domain_field_name": "[federated.172frw91281afp1e45ec00fqe78n].[none:Ընդ․:nk]",
+          "column_count": 1,
+          "values": [
+            "բ.ա./a.v.",
+            "հ.ա./r.v."
+          ],
+          "selection": [
+            "հ.ա./r.v."
+          ],
+          "all": false,
           "exclude": false,
           "mode": "checklist",
           "domain_type": "database",

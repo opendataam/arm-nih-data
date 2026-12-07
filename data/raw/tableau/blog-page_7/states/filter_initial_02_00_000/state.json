@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_02_00_000",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՇԴ-Դ",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 11,
+  "target_worksheet_name": "մարզեր (2)",
+  "selection": [
+    {
+      "column": "Արժեք (ՇԴ մարզեր)",
+      "caption": null,
+      "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[none:Արժեք (ՇԴ մարզեր):nk]",
+      "value": "Ընդամենը"
+    }
+  ],
+  "changed_worksheets": [
+    "մարզեր (2)"
+  ],
+  "commands": [
+    {
+      "index": 2,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_7/commands/0002_categorical-filter-by-index.json.gz",
+      "sha256": "cc465f4f1c5be0884d02954db6b0a1a6a1bfb1c980c14ec2f76b08c332762eda"
+    }
+  ],
+  "command_index": 2
+}

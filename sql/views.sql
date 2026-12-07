@@ -127,8 +127,9 @@ LEFT JOIN qc_collection_issue i USING (check_name)
 GROUP BY c.check_name, c.subject
 UNION ALL
 SELECT 'expanded_controls',
-       CASE WHEN count(*) FILTER (WHERE expansion = 'expanded' AND collected_value_count = 0) = 0 THEN 'PASS' ELSE 'ERROR' END,
-       count(*) FILTER (WHERE control = 'filter' AND expansion = 'expanded')::VARCHAR || ' quick filters and ' ||
+       CASE WHEN count(*) FILTER (WHERE expansion IN ('expanded', 'expanded_from_all') AND collected_value_count = 0) = 0 THEN 'PASS' ELSE 'ERROR' END,
+       count(*) FILTER (WHERE control = 'filter' AND expansion = 'expanded')::VARCHAR || ' partially selected quick filters, ' ||
+       count(*) FILTER (WHERE expansion = 'expanded_from_all')::VARCHAR || ' quick filters with all values selected and ' ||
        count(*) FILTER (WHERE control = 'parameter' AND expansion = 'expanded')::VARCHAR || ' parameters expanded by value; ' ||
        count(*) FILTER (WHERE expansion = 'all_selected')::VARCHAR || ' filters kept with all values selected; ' ||
        count(*) FILTER (WHERE expansion = 'not_expandable')::VARCHAR || ' controls not expandable'

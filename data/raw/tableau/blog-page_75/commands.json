@@ -1,1 +1,220 @@
-[]
+[
+  {
+    "index": 0,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր\", \"dashboard\": \"հոգեկան խանգ\"}",
+      "globalFieldName": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "հոգեկան խանգ",
+    "rendered_worksheets": [
+      "հխ տ",
+      "մահ հխ",
+      "մարզեր"
+    ],
+    "local_path": "data/raw/tableau/blog-page_75/commands/0000_categorical-filter-by-index.json.gz",
+    "sha256": "3888e88c835c8a2f8f3f1b2f89f54340447d1eccec88515531c761de624584fe"
+  },
+  {
+    "index": 1,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր\", \"dashboard\": \"հոգեկան խանգ\"}",
+      "globalFieldName": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "հոգեկան խանգ",
+    "rendered_worksheets": [
+      "մարզեր"
+    ],
+    "local_path": "data/raw/tableau/blog-page_75/commands/0001_categorical-filter-by-index.json.gz",
+    "sha256": "ad10c447a239bae84096a9e1f7953f1e201a94f9a7f33498471481efae85def3"
+  },
+  {
+    "index": 2,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր\", \"dashboard\": \"հոգեկան խանգ\"}",
+      "globalFieldName": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[2]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "հոգեկան խանգ",
+    "rendered_worksheets": [
+      "մարզեր"
+    ],
+    "local_path": "data/raw/tableau/blog-page_75/commands/0002_categorical-filter-by-index.json.gz",
+    "sha256": "7840192f9889fa6d5523d831af022b707307d9d0c30752c8b3695c745f3d598e"
+  },
+  {
+    "index": 3,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր\", \"dashboard\": \"հոգեկան խանգ\"}",
+      "globalFieldName": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[3]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "հոգեկան խանգ",
+    "rendered_worksheets": [
+      "մարզեր"
+    ],
+    "local_path": "data/raw/tableau/blog-page_75/commands/0003_categorical-filter-by-index.json.gz",
+    "sha256": "c1d63b6ac29d6ea4d7df3d1ce596d12332fb797b7191a851c2922f2d86643c78"
+  },
+  {
+    "index": 4,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր\", \"dashboard\": \"հոգեկան խանգ\"}",
+      "globalFieldName": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[4]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "հոգեկան խանգ",
+    "rendered_worksheets": [
+      "մարզեր"
+    ],
+    "local_path": "data/raw/tableau/blog-page_75/commands/0004_categorical-filter-by-index.json.gz",
+    "sha256": "22f1d504cc7dc7f5399765d785a5656692f2116b005c2c518bb5164a57ce3879"
+  },
+  {
+    "index": 5,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր\", \"dashboard\": \"հոգեկան խանգ\"}",
+      "globalFieldName": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[5]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "հոգեկան խանգ",
+    "rendered_worksheets": [
+      "մարզեր"
+    ],
+    "local_path": "data/raw/tableau/blog-page_75/commands/0005_categorical-filter-by-index.json.gz",
+    "sha256": "6a22526a227d26553fff925ce3a08242dbd5bc9e8473da497f3ff48d32a82a4c"
+  },
+  {
+    "index": 6,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր\", \"dashboard\": \"հոգեկան խանգ\"}",
+      "globalFieldName": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[6]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "հոգեկան խանգ",
+    "rendered_worksheets": [
+      "մարզեր"
+    ],
+    "local_path": "data/raw/tableau/blog-page_75/commands/0006_categorical-filter-by-index.json.gz",
+    "sha256": "97e43a99de91419953df6be00141e6627ffa68abeefecdc70b71e7a05c7d6a4b"
+  },
+  {
+    "index": 7,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր\", \"dashboard\": \"հոգեկան խանգ\"}",
+      "globalFieldName": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[7]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "հոգեկան խանգ",
+    "rendered_worksheets": [
+      "մարզեր"
+    ],
+    "local_path": "data/raw/tableau/blog-page_75/commands/0007_categorical-filter-by-index.json.gz",
+    "sha256": "33b403fbf6db898fe2085dd82ef527f5f6b9804c6763c7950db502f6630e9c44"
+  },
+  {
+    "index": 8,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր\", \"dashboard\": \"հոգեկան խանգ\"}",
+      "globalFieldName": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[8]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "հոգեկան խանգ",
+    "rendered_worksheets": [
+      "մարզեր"
+    ],
+    "local_path": "data/raw/tableau/blog-page_75/commands/0008_categorical-filter-by-index.json.gz",
+    "sha256": "4feac0c6abbddbf01c4d6446cda56979776c39543cbac5da1968eaad91a123b5"
+  },
+  {
+    "index": 9,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր\", \"dashboard\": \"հոգեկան խանգ\"}",
+      "globalFieldName": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[9]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "հոգեկան խանգ",
+    "rendered_worksheets": [
+      "մարզեր"
+    ],
+    "local_path": "data/raw/tableau/blog-page_75/commands/0009_categorical-filter-by-index.json.gz",
+    "sha256": "a60a85880a5993ccc3b752edad677efc7a792f65383c95f60458d46c57392ab2"
+  },
+  {
+    "index": 10,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր\", \"dashboard\": \"հոգեկան խանգ\"}",
+      "globalFieldName": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[10]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "հոգեկան խանգ",
+    "rendered_worksheets": [
+      "մարզեր"
+    ],
+    "local_path": "data/raw/tableau/blog-page_75/commands/0010_categorical-filter-by-index.json.gz",
+    "sha256": "34cbf0ff415623d6f2b8f1d9c66e279163ed293d86d7f2adf38ed812327bbe45"
+  },
+  {
+    "index": 11,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"մարզեր\", \"dashboard\": \"հոգեկան խանգ\"}",
+      "globalFieldName": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[]",
+      "filterUpdateType": "filter-all"
+    },
+    "dashboard_name": "հոգեկան խանգ",
+    "rendered_worksheets": [
+      "մարզեր"
+    ],
+    "local_path": "data/raw/tableau/blog-page_75/commands/0011_categorical-filter-by-index.json.gz",
+    "sha256": "fee430dce75a20923aeca49ddccd9ab832adcea5e4ddd2fece5db5480fe2f166"
+  }
+]

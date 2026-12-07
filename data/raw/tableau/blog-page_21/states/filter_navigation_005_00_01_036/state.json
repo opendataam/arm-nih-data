@@ -1,0 +1,35 @@
+{
+  "state_id": "filter_navigation_005_00_01_036",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Չարորակ նորագոյացությունների հիվանդության փուլերը",
+  "parent_state_id": "navigation_005",
+  "worksheet_count": 7,
+  "row_count": 38,
+  "target_worksheet_name": "Phases",
+  "selection": [
+    {
+      "column": "Հիվանդություն",
+      "caption": "Հիվանդություն",
+      "global_field_name": "[federated.0ve6wfd0d1r3pl1cwv07308p9kdw].[none:Հիվանդություն:nk]",
+      "value": "շնչառական օրգանների և միջին ականջի բջջի սահմաններից չտարածված (ներբջջային) կարցինոմա (in situ)"
+    }
+  ],
+  "changed_worksheets": [
+    "Phases",
+    "Phases -1",
+    "Phases -2",
+    "phase_map",
+    "phase_types (2)",
+    "phase_types (3)",
+    "phases_pie"
+  ],
+  "commands": [
+    {
+      "index": 418,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_21/commands/0418_categorical-filter-by-index.json.gz",
+      "sha256": "b9b8100d1849585b8980eccc3b4acfdfb66dc9d9c25631da8f9b4827a51c8105"
+    }
+  ],
+  "command_index": 418
+}

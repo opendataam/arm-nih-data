@@ -1,1 +1,219 @@
-[]
+[
+  {
+    "index": 0,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Տոկոս\", \"dashboard\": \"Dashboard 3)\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 3)",
+    "rendered_worksheets": [
+      "kesaryan",
+      "Տոկոս"
+    ],
+    "local_path": "data/raw/tableau/blog-page_3/commands/0000_categorical-filter-by-index.json.gz",
+    "sha256": "5b3191ea8880a668777b5fab357776baa94aa35f906e3591ed42f3cdfca75430"
+  },
+  {
+    "index": 1,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Տոկոս\", \"dashboard\": \"Dashboard 3)\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 3)",
+    "rendered_worksheets": [
+      "Տոկոս"
+    ],
+    "local_path": "data/raw/tableau/blog-page_3/commands/0001_categorical-filter-by-index.json.gz",
+    "sha256": "7cb2be5c025b2e0405726af1a15ab260707da1b34f439ee6ca0872c900d17742"
+  },
+  {
+    "index": 2,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Տոկոս\", \"dashboard\": \"Dashboard 3)\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+      "membershipTarget": "filter",
+      "filterIndices": "[2]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 3)",
+    "rendered_worksheets": [
+      "Տոկոս"
+    ],
+    "local_path": "data/raw/tableau/blog-page_3/commands/0002_categorical-filter-by-index.json.gz",
+    "sha256": "087d989a13a00815bb8f956956c087918535d9a617fd82657b8965088e67ad7c"
+  },
+  {
+    "index": 3,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Տոկոս\", \"dashboard\": \"Dashboard 3)\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+      "membershipTarget": "filter",
+      "filterIndices": "[3]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 3)",
+    "rendered_worksheets": [
+      "Տոկոս"
+    ],
+    "local_path": "data/raw/tableau/blog-page_3/commands/0003_categorical-filter-by-index.json.gz",
+    "sha256": "55cdd4505c40e719c85fea773d3b6095101493eb0366f0e0aa395e349737ac4a"
+  },
+  {
+    "index": 4,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Տոկոս\", \"dashboard\": \"Dashboard 3)\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+      "membershipTarget": "filter",
+      "filterIndices": "[4]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 3)",
+    "rendered_worksheets": [
+      "Տոկոս"
+    ],
+    "local_path": "data/raw/tableau/blog-page_3/commands/0004_categorical-filter-by-index.json.gz",
+    "sha256": "7199eca1665bbb2377c8176548bda6f41a7ea8d49a7428057e2e761c20e1b1b4"
+  },
+  {
+    "index": 5,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Տոկոս\", \"dashboard\": \"Dashboard 3)\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+      "membershipTarget": "filter",
+      "filterIndices": "[5]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 3)",
+    "rendered_worksheets": [
+      "Տոկոս"
+    ],
+    "local_path": "data/raw/tableau/blog-page_3/commands/0005_categorical-filter-by-index.json.gz",
+    "sha256": "20c96223eadd2872d970a17ee280fa31efbbb249ca1cf918f873de2118e612cf"
+  },
+  {
+    "index": 6,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Տոկոս\", \"dashboard\": \"Dashboard 3)\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+      "membershipTarget": "filter",
+      "filterIndices": "[6]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 3)",
+    "rendered_worksheets": [
+      "Տոկոս"
+    ],
+    "local_path": "data/raw/tableau/blog-page_3/commands/0006_categorical-filter-by-index.json.gz",
+    "sha256": "58b837c7ae9fd6a5ee2a08a9c2645f82e389db1234e63941c71150428af59bf7"
+  },
+  {
+    "index": 7,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Տոկոս\", \"dashboard\": \"Dashboard 3)\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+      "membershipTarget": "filter",
+      "filterIndices": "[7]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 3)",
+    "rendered_worksheets": [
+      "Տոկոս"
+    ],
+    "local_path": "data/raw/tableau/blog-page_3/commands/0007_categorical-filter-by-index.json.gz",
+    "sha256": "9635858bf72219c6686b955156be48e8f213b4bb4defd4544c13cb678d2dd293"
+  },
+  {
+    "index": 8,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Տոկոս\", \"dashboard\": \"Dashboard 3)\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+      "membershipTarget": "filter",
+      "filterIndices": "[8]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 3)",
+    "rendered_worksheets": [
+      "Տոկոս"
+    ],
+    "local_path": "data/raw/tableau/blog-page_3/commands/0008_categorical-filter-by-index.json.gz",
+    "sha256": "811694cc6cd47a48e82ea3a546d8610abb3e66b3c1c1a50ce4c93d35147c357d"
+  },
+  {
+    "index": 9,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Տոկոս\", \"dashboard\": \"Dashboard 3)\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+      "membershipTarget": "filter",
+      "filterIndices": "[9]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 3)",
+    "rendered_worksheets": [
+      "Տոկոս"
+    ],
+    "local_path": "data/raw/tableau/blog-page_3/commands/0009_categorical-filter-by-index.json.gz",
+    "sha256": "1632c06d78138234a3042022f290fc7ee33bfa8e4a28d82e35b269506bde6310"
+  },
+  {
+    "index": 10,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Տոկոս\", \"dashboard\": \"Dashboard 3)\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+      "membershipTarget": "filter",
+      "filterIndices": "[10]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 3)",
+    "rendered_worksheets": [
+      "Տոկոս"
+    ],
+    "local_path": "data/raw/tableau/blog-page_3/commands/0010_categorical-filter-by-index.json.gz",
+    "sha256": "0999372ed7ea03490ed108535e39791f0ba5ec06142830ef33d90ea72dffc1ab"
+  },
+  {
+    "index": 11,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Տոկոս\", \"dashboard\": \"Dashboard 3)\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[ըստ մարզի]",
+      "membershipTarget": "filter",
+      "filterIndices": "[]",
+      "filterUpdateType": "filter-all"
+    },
+    "dashboard_name": "Dashboard 3)",
+    "rendered_worksheets": [
+      "Տոկոս"
+    ],
+    "local_path": "data/raw/tableau/blog-page_3/commands/0011_categorical-filter-by-index.json.gz",
+    "sha256": "cf856e09dd45e1cd867be5464a8580464f0edbb63a609c5b5c4071990d4d5ba8"
+  }
+]

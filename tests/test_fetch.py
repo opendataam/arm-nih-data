@@ -1,8 +1,9 @@
+import json
 import unittest
 
-from fake_tableau import REGION_FILTER, REGIONS, YEAR_PARAMETER, FakeTableau, collect, workspace
+from fake_tableau import REGION_FILTER, REGIONS, SEX_FILTER, SEXES, YEAR_PARAMETER, FakeTableau, collect, workspace
 
-from arm_nih_data import config, fetch
+from arm_nih_data import config, fetch, tableau
 from arm_nih_data.utils import read_json, write_json
 
 
@@ -26,6 +27,7 @@ class CollectionTest(unittest.TestCase):
             manifest = manifests()[0]
             states = {state["state_id"]: state for state in manifest["states"]}
             self.assertEqual(list(states), ["initial", "filter_initial_01_001", "filter_initial_01_002",
+                                            "filter_initial_00_00_000", "filter_initial_00_00_001",
                                             "parameter_initial_00_000", "parameter_initial_00_001", "navigation_001"])
             self.assertEqual(worksheet_names(manifest, "initial"), ["by sex", "share", "total", "trend"])
             self.assertEqual(worksheet_names(manifest, "navigation_001"), ["map"])
@@ -53,10 +55,55 @@ class CollectionTest(unittest.TestCase):
     def test_filter_shared_by_two_worksheets_is_collected_once(self):
         with workspace():
             server = collect()[0]
-            filter_commands = [fields for name, fields in server.requests if name == "categorical-filter-by-index"]
+            filter_commands = [fields for name, fields in server.requests
+                               if name == "categorical-filter-by-index" and fields["globalFieldName"] == REGION_FILTER]
             # Two other values and the restore; the worksheet trend lists the same filter and adds no commands.
             self.assertEqual([fields["filterIndices"] for fields in filter_commands], ["[1]", "[2]", "[0]"])
-            self.assertEqual({fields["globalFieldName"] for fields in filter_commands}, {REGION_FILTER})
+            self.assertEqual({json.loads(fields["visualIdPresModel"])["worksheet"] for fields in filter_commands}, {"share"})
+
+    def test_every_value_of_a_filter_that_publishes_all_values_becomes_a_state(self):
+        with workspace():
+            server = collect()[0]
+            manifest = manifests()[0]
+            state = next(item for item in manifest["states"] if item["state_id"] == "filter_initial_00_00_001")
+            self.assertEqual((state["extraction_method"], state["parent_state_id"], state["target_worksheet_name"]),
+                             ("filter_value", "initial", "by sex"))
+            self.assertEqual(state["selection"], [{"column": "Sex", "caption": "Sex", "global_field_name": SEX_FILTER, "value": "Male"}])
+            self.assertEqual(state["changed_worksheets"], ["by sex"])
+            self.assertEqual(worksheet_names(manifest, "filter_initial_00_00_001"), ["by sex"])
+            self.assertEqual(table(manifest, "initial", "by sex"), [["Female", 10], ["Male", 12]])
+            self.assertEqual(table(manifest, "filter_initial_00_00_000", "by sex"), [["Female", 10]])
+            self.assertEqual(table(manifest, "filter_initial_00_00_001", "by sex"), [["Male", 12]])
+            reported = {record["state_id"]: (record["filters"][0]["all"], record["filters"][0]["selection"])
+                        for record in manifest["worksheets"] if record["worksheet_name"] == "by sex"}
+            self.assertEqual(reported, {"initial": (True, SEXES), "filter_initial_00_00_000": (False, ["Female"]),
+                                        "filter_initial_00_00_001": (False, ["Male"])})
+            # One value at a time, then back to "all": the command that the server accepts carries an empty index list.
+            # A value is addressed by its position in the current domain, which gains an empty member after the first command.
+            sex_commands = [(fields["filterUpdateType"], fields["filterIndices"]) for name, fields in server.requests
+                            if name == "categorical-filter-by-index" and fields["globalFieldName"] == SEX_FILTER]
+            self.assertEqual(sex_commands, [("filter-replace", "[0]"), ("filter-replace", "[2]"), ("filter-all", "[]")])
+            self.assertEqual(server.sex_domain, [None, *SEXES])
+
+    def test_refused_value_of_a_filter_that_publishes_all_values_is_recorded(self):
+        with workspace():
+            server = collect(factory=lambda: FakeTableau(refuse={"Male"}))[0]
+            manifest = manifests()[0]
+            self.assertNotIn("filter_initial_00_00_001", [state["state_id"] for state in manifest["states"]])
+            skipped = read_json(config.TABLEAU_DIR / "page" / "discovery.json")["skipped_combinations"]
+            self.assertEqual([(item["state_id"], item["worksheet_name"], item["selection"][0]["value"]) for item in skipped],
+                             [("filter_initial_00_00_001", "by sex", "Male")])
+            self.assertIn("differs from the requested value", skipped[0]["reason"])
+            self.assertEqual((server.sexes, server.all_sexes), (SEXES, True))
+            fetch.replay_all()
+
+    def test_filter_that_does_not_return_to_all_values_stops_the_source(self):
+        with workspace():
+            with self.assertRaises(RuntimeError) as failure:
+                collect(factory=lambda: FakeTableau(forget_all=True))
+            self.assertIsInstance(failure.exception.__cause__, fetch.CollectionError)
+            self.assertIn("cannot restore filter 'Sex' of by sex to all values", str(failure.exception.__cause__))
+            self.assertFalse((config.TABLEAU_DIR / "page").exists())
 
     def test_parameter_state_keeps_the_dependent_worksheets_and_their_parameter_value(self):
         with workspace():
@@ -82,11 +129,13 @@ class CollectionTest(unittest.TestCase):
             self.assertEqual([(entry["command"], entry["purpose"]) for entry in commands], [
                 ("categorical-filter-by-index", "filter"), ("categorical-filter-by-index", "filter"),
                 ("categorical-filter-by-index", "restore"),
+                ("categorical-filter-by-index", "filter"), ("categorical-filter-by-index", "filter"),
+                ("categorical-filter-by-index", "restore"),
                 ("set-parameter-value", "parameter"), ("set-parameter-value", "parameter"), ("set-parameter-value", "restore"),
                 ("goto-sheet", "navigation"),
             ])
-            self.assertEqual((server.regions, server.year), ([REGIONS[0]], "2025"))
-            self.assertEqual(manifests()[0]["command_count"], 7)
+            self.assertEqual((server.regions, server.sexes, server.all_sexes, server.year), ([REGIONS[0]], SEXES, True, "2025"))
+            self.assertEqual(manifests()[0]["command_count"], 10)
 
     def test_value_refused_by_the_server_is_recorded_and_has_no_state(self):
         with workspace():
@@ -110,6 +159,15 @@ class CollectionTest(unittest.TestCase):
             self.assertEqual(manifests(), before)
             fetch.replay_all()
 
+    def test_stored_configuration_does_not_keep_the_guest_session(self):
+        with workspace():
+            # The fake server finds its session by the live session id, so a collection proves that commands still carry it.
+            collect()
+            stored = read_json(config.TABLEAU_DIR / "page" / "config.json")
+            self.assertEqual(stored["sessionid"], tableau.REDACTED_SESSION)
+            self.assertEqual(stored["vizql_root"], "/vizql/w/Demo/v/Main")
+            fetch.replay_all()
+
     def test_one_source_can_be_collected_again_without_touching_the_others(self):
         with workspace(("first", "second")):
             collect()
@@ -118,7 +176,7 @@ class CollectionTest(unittest.TestCase):
             after = manifests()
             self.assertEqual([manifest["source_id"] for manifest in after], ["first", "second"])
             self.assertEqual(after[0], before[0])
-            self.assertEqual((after[0]["state_count"], after[1]["state_count"]), (6, 5))
+            self.assertEqual((after[0]["state_count"], after[1]["state_count"]), (8, 7))
             with self.assertRaises(RuntimeError):
                 collect(["unknown"])
 

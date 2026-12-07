@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_00_00_006",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Dashboard 1",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 1,
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "caption": "Մարզ Set",
+      "global_field_name": "[federated.1pz58770gihvlg1gs8xkr0h9vm13].[Մարզ Set]",
+      "value": "Կոտայք/Kotayk"
+    }
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 6,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_20/commands/0006_categorical-filter-by-index.json.gz",
+      "sha256": "c8a068055c8032c64d1ed99920813d9d661964ad6e1790014fc4d484e49a0a62"
+    }
+  ],
+  "command_index": 6
+}

@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_02_00_009",
+  "extraction_method": "filter_value",
+  "dashboard_name": "հոգեկան խանգ",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 1,
+  "target_worksheet_name": "մարզեր",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "caption": "Մարզ/Region",
+      "global_field_name": "[federated.03m5cyo06dblib129kjpe10rps1g].[none:Մարզ:nk]",
+      "value": "Վայոց Ձոր/Vayots Dzor"
+    }
+  ],
+  "changed_worksheets": [
+    "մարզեր"
+  ],
+  "commands": [
+    {
+      "index": 9,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_75/commands/0009_categorical-filter-by-index.json.gz",
+      "sha256": "a60a85880a5993ccc3b752edad677efc7a792f65383c95f60458d46c57392ab2"
+    }
+  ],
+  "command_index": 9
+}

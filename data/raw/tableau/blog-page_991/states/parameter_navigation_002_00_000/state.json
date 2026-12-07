@@ -21,7 +21,7 @@
       "index": 2,
       "command": "set-parameter-value",
       "local_path": "data/raw/tableau/blog-page_991/commands/0002_set-parameter-value.json.gz",
-      "sha256": "803d6a1bc14636dd4a356172d98bc23b6bb4679c3464354e5f5478f28fcbee0a"
+      "sha256": "a8e34e1b6164017dba61f4f5848138ecb4f5bc50bc7599f91319aec9b9fd636c"
     }
   ],
   "command_index": 2

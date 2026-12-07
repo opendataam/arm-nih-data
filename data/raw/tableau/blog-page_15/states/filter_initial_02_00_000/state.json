@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_02_00_000",
+  "extraction_method": "filter_value",
+  "dashboard_name": "ՆՅ–դ",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 22,
+  "target_worksheet_name": "ՆՅ մարզեր",
+  "selection": [
+    {
+      "column": "ընդ․",
+      "caption": "արժեք",
+      "global_field_name": "[federated.0hmzpqk1fqh7gq1cdoeup1qox3ul].[ընդ․ Set]",
+      "value": "բ․ա․"
+    }
+  ],
+  "changed_worksheets": [
+    "ՆՅ մարզեր"
+  ],
+  "commands": [
+    {
+      "index": 0,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_15/commands/0000_categorical-filter-by-index.json.gz",
+      "sha256": "6e6eedf7379d833f665970b8fe9bb9563298b319c25616f70556fdd8554c4643"
+    }
+  ],
+  "command_index": 0
+}

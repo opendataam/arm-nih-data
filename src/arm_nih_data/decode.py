@@ -197,10 +197,23 @@ def parse_filters(filters_json: str) -> list[dict]:
     return filters
 
 
+def is_selectable(definition: dict) -> bool:
+    """A single-column include filter that publishes its domain: one of its values can be selected by position."""
+    return definition["column_count"] == 1 and not definition["exclude"] and bool(definition["values"])
+
+
+def selects_all(definition: dict) -> bool:
+    return bool(definition["all"]) or len(definition["selection"]) >= len(definition["values"])
+
+
 def is_expandable(definition: dict) -> bool:
-    """A single-column include filter that publishes its domain and does not select all of it."""
-    return (definition["column_count"] == 1 and not definition["exclude"] and not definition["all"]
-            and bool(definition["values"]) and len(definition["selection"]) < len(definition["values"]))
+    """A selectable filter that publishes a part of its domain selected; its values are collected in combinations."""
+    return is_selectable(definition) and not selects_all(definition)
+
+
+def is_complete(definition: dict) -> bool:
+    """A selectable filter that publishes all of at least two values selected; its values are collected one at a time."""
+    return is_selectable(definition) and selects_all(definition) and len(definition["values"]) > 1
 
 
 def filter_identity(worksheet: str, definition: dict) -> tuple[str, tuple[str, ...]]:

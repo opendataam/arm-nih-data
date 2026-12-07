@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_00_00_000",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Cardiovascular diseases",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 32,
+  "target_worksheet_name": "Sheet 1",
+  "selection": [
+    {
+      "column": "Հիվանդություններ",
+      "caption": "Հիվանդություններ /diseases",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[Հիվանդություններ Set]",
+      "value": "Արյան շրջանառության համակարգի հիվանդություններ I00-I99/ Diseases of the circulatory system"
+    }
+  ],
+  "changed_worksheets": [
+    "Sheet 1"
+  ],
+  "commands": [
+    {
+      "index": 8,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page/commands/0008_categorical-filter-by-index.json.gz",
+      "sha256": "473cab79d10c8b2ed903ab812860d86db218ed9446105edcaba59cfc468bc646"
+    }
+  ],
+  "command_index": 8
+}

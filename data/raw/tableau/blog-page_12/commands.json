@@ -18,7 +18,7 @@
       "Mohers mortality"
     ],
     "local_path": "data/raw/tableau/blog-page_12/commands/0000_categorical-filter-by-index.json.gz",
-    "sha256": "74a2037c0aa2a477e03c30ad4e507a92b5d7fd7eb45fab81adf19d67b3bec664"
+    "sha256": "ce0fafba3834e93d465e82dcb75ad355a3193b21ac7443a47dc031dc219e4c36"
   },
   {
     "index": 1,
@@ -36,6 +36,186 @@
       "Bnakan ach"
     ],
     "local_path": "data/raw/tableau/blog-page_12/commands/0001_categorical-filter-by-index.json.gz",
-    "sha256": "9ea9e4d5fcc6c0795d3b8112701e95f7522788e2354322fb93ef1ad38a05e986"
+    "sha256": "4e0c79f59882ca2836e60547fa8b908de078c07d3e5350546f7549a8e7140729"
+  },
+  {
+    "index": 2,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Bnakan ach\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "Bnakan ach"
+    ],
+    "local_path": "data/raw/tableau/blog-page_12/commands/0002_categorical-filter-by-index.json.gz",
+    "sha256": "ee04af24d57837e438cf27864e65a70622ee7e53987e991ee19f3444459baf2c"
+  },
+  {
+    "index": 3,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Bnakan ach\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "Bnakan ach"
+    ],
+    "local_path": "data/raw/tableau/blog-page_12/commands/0003_categorical-filter-by-index.json.gz",
+    "sha256": "4839f92f2207039404500a6764caf33973b70d4bc739b049d19113a4d24cb207"
+  },
+  {
+    "index": 4,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Bnakan ach\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[2]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "Bnakan ach"
+    ],
+    "local_path": "data/raw/tableau/blog-page_12/commands/0004_categorical-filter-by-index.json.gz",
+    "sha256": "e0b4fb719f31120b11c64480a52130513b1904e7fc1ad6f3a283f85599629948"
+  },
+  {
+    "index": 5,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Bnakan ach\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[3]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "Bnakan ach"
+    ],
+    "local_path": "data/raw/tableau/blog-page_12/commands/0005_categorical-filter-by-index.json.gz",
+    "sha256": "764ed3a7ea261a7bb15b42c9ae1161c0dda5cd8233c0c5f65ab2528c1acd24e0"
+  },
+  {
+    "index": 6,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Bnakan ach\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[]",
+      "filterUpdateType": "filter-all"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "Bnakan ach"
+    ],
+    "local_path": "data/raw/tableau/blog-page_12/commands/0006_categorical-filter-by-index.json.gz",
+    "sha256": "0b65d09fcaed7341f8c85381cce126c1baaa5a720ad891e88743b5aeb89cfc51"
+  },
+  {
+    "index": 7,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Bnakan ach (2)\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[0]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "Bnakan ach (2)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_12/commands/0007_categorical-filter-by-index.json.gz",
+    "sha256": "2468297f9626ed7f29bc8132bfe6b29d94704ab5d0778a103e075cb10cd68312"
+  },
+  {
+    "index": 8,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Bnakan ach (2)\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[1]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "Bnakan ach (2)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_12/commands/0008_categorical-filter-by-index.json.gz",
+    "sha256": "8aba7b8751d9c3f4267f6d148d3d8526ada339397f9f49efd6e4c55aa36e4bf3"
+  },
+  {
+    "index": 9,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Bnakan ach (2)\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[2]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "Bnakan ach (2)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_12/commands/0009_categorical-filter-by-index.json.gz",
+    "sha256": "4bf2d039292eba1d7b3b5b0e0e8b5c1de33498770758d1385b092c58acff5252"
+  },
+  {
+    "index": 10,
+    "command": "categorical-filter-by-index",
+    "purpose": "filter",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Bnakan ach (2)\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[3]",
+      "filterUpdateType": "filter-replace"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "Bnakan ach (2)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_12/commands/0010_categorical-filter-by-index.json.gz",
+    "sha256": "29ea355d8f67a7a4495f2e0e2c7748281834e0db4ee44b50f2b66c6927698bbd"
+  },
+  {
+    "index": 11,
+    "command": "categorical-filter-by-index",
+    "purpose": "restore",
+    "form": {
+      "visualIdPresModel": "{\"worksheet\": \"Bnakan ach (2)\", \"dashboard\": \"Dashboard 2\"}",
+      "globalFieldName": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F1 (Բնական աճ):nk]",
+      "membershipTarget": "filter",
+      "filterIndices": "[]",
+      "filterUpdateType": "filter-all"
+    },
+    "dashboard_name": "Dashboard 2",
+    "rendered_worksheets": [
+      "Bnakan ach (2)"
+    ],
+    "local_path": "data/raw/tableau/blog-page_12/commands/0011_categorical-filter-by-index.json.gz",
+    "sha256": "a9bd75b6ff577fca092caa48233d0eb05d89e6a000abacd8444c092399ebc507"
   }
 ]

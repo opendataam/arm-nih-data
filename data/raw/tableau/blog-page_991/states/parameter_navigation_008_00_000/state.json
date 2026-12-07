@@ -18,11 +18,11 @@
   ],
   "commands": [
     {
-      "index": 44,
+      "index": 72,
       "command": "set-parameter-value",
-      "local_path": "data/raw/tableau/blog-page_991/commands/0044_set-parameter-value.json.gz",
-      "sha256": "5d5ebbcf4c63137067fccca2fd9f91b28161a9544aba55cd9ece0c671d91f81e"
+      "local_path": "data/raw/tableau/blog-page_991/commands/0072_set-parameter-value.json.gz",
+      "sha256": "1b502a90dfab3b24a2ac1b71d8cd8e6bf1474dad61080edd792b59c990ecd4c6"
     }
   ],
-  "command_index": 44
+  "command_index": 72
 }

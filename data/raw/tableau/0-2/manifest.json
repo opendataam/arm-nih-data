@@ -1,20 +1,20 @@
 {
   "source_id": "0-2",
   "format": 2,
-  "fetched_at": "2026-12-06T08:02:03.039769+00:00",
+  "fetched_at": "2026-12-06T10:47:52.316751+00:00",
   "tableau_url": "https://public.tableau.com/views/Snucum2024/Dashboard2",
   "workbook_last_published_at": "2025-08-27T08:29:39.933Z",
   "config_path": "data/raw/tableau/0-2/config.json",
-  "config_sha256": "4487e3193b640169ebddb43aa4ffca2f103612da68e44bd3a240883386a728a3",
+  "config_sha256": "7cff54db1eec3bc3be8dd51c511b8e8bdb01dc833cfec18fcddfca7b559ebaac",
   "bootstrap_path": "data/raw/tableau/0-2/bootstrap.txt",
-  "bootstrap_sha256": "346e0f9fb2caf1312ce6645da3b21e88cdd601773bbb38e33ce2bb2bfc87d97c",
+  "bootstrap_sha256": "efb1c258efd2203d86d8c9682229dfb7f9826ef1f634e16f0cf524f0ee112e6f",
   "commands_path": "data/raw/tableau/0-2/commands.json",
-  "commands_sha256": "c7b1862484f8cb90e20111a046b4f41ab0bc4b723498492eec340904cf2d201f",
+  "commands_sha256": "8f55aa52bc70bb070072e4a0653d52d0636285ddb0b1b24544dbc54f541095f8",
   "discovery_path": "data/raw/tableau/0-2/discovery.json",
   "discovery_sha256": "de7a2ef97f0778a012680fddcfbb9354412a4a0971beff62862ce53150c7e56f",
   "response_headers": {
-    "x-tsi-request-id": "a4c74c2fe6ee5748239664739c1174bb, axUWbW8AN4pelPXaO4HongAAAIQ",
-    "x-b3-traceid": "608556ca4039466096c89f7861a4d5ca"
+    "x-tsi-request-id": "cc5076f41d3b9424fe2bb2d1215c4af1, axU9S15iC31aVv5RSAmD9wAAAKo",
+    "x-b3-traceid": "917a4a0c30f546be85614fea32318ca7"
   },
   "state_count": 11,
   "worksheet_count": 16,
@@ -56,7 +56,7 @@
           "index": 0,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/0-2/commands/0000_categorical-filter-by-index.json.gz",
-          "sha256": "c1fd2f130bd8501a61677710237dfc0ec44a79adbfceace180b2b22e9231b1d4"
+          "sha256": "2fedfda46e0e2572bf2cd9285c4867497da300260595b654a1a2657b473784b2"
         }
       ],
       "command_index": 0
@@ -85,7 +85,7 @@
           "index": 1,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/0-2/commands/0001_categorical-filter-by-index.json.gz",
-          "sha256": "edbcdcb90386841718b977677aad7d7fbbe95faf084e909ac5379542ccc561b7"
+          "sha256": "384dc17fa6547e80b66cdde382e7a07e73c714b0759551f6fe26edf2ade006b6"
         }
       ],
       "command_index": 1
@@ -114,7 +114,7 @@
           "index": 2,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/0-2/commands/0002_categorical-filter-by-index.json.gz",
-          "sha256": "35bcf4597dc0557865a0973ef8150bb51921bbae802f85b140081e78fe841567"
+          "sha256": "d53a3a398b82d707b98949b834c15a5547c612608aa3ef6f0185179cd35ed2a9"
         }
       ],
       "command_index": 2
@@ -143,7 +143,7 @@
           "index": 3,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/0-2/commands/0003_categorical-filter-by-index.json.gz",
-          "sha256": "42088c427e6956dfae39147543223bf797720a2c97f8ee0732fe615572a68c9e"
+          "sha256": "077565fb926f32e48d9bff963f64d1f6a49a4e4b1671dc0c82c6aaab87852def"
         }
       ],
       "command_index": 3
@@ -172,7 +172,7 @@
           "index": 4,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/0-2/commands/0004_categorical-filter-by-index.json.gz",
-          "sha256": "1b8687a0aed914924a00bfc1bb36d0be5887602ce59caaaadd3aa557103cb5b3"
+          "sha256": "a39d733f395adff9f363209b74001d47dec28c82a3529644d7a05cd205f32cbf"
         }
       ],
       "command_index": 4
@@ -201,7 +201,7 @@
           "index": 5,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/0-2/commands/0005_categorical-filter-by-index.json.gz",
-          "sha256": "2fb5e5881425c55b167f00035671d1f903170217bd0213aae3662388734b17d0"
+          "sha256": "92898feb07fc56f4acfb41a0f23bec7e07f7009efe3e2fbde2c4ff72751ce99f"
         }
       ],
       "command_index": 5
@@ -230,7 +230,7 @@
           "index": 6,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/0-2/commands/0006_categorical-filter-by-index.json.gz",
-          "sha256": "dd200260dfbfe50decc583062e7b4383a14462a42d7814af57b0adcbd4f597fa"
+          "sha256": "ab4029c56e01fb87950e68df6f39468ffca1fcac4ae9a0e578b74ecac64d9ed6"
         }
       ],
       "command_index": 6
@@ -259,7 +259,7 @@
           "index": 7,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/0-2/commands/0007_categorical-filter-by-index.json.gz",
-          "sha256": "6851b4657194c69e179101bba7c5704b67a7c1c793c0795dfb96001cd1d599d3"
+          "sha256": "b02f24b3765387f466312257ad8034fc4cf567ea65348dd887c86890670746a1"
         }
       ],
       "command_index": 7
@@ -288,7 +288,7 @@
           "index": 8,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/0-2/commands/0008_categorical-filter-by-index.json.gz",
-          "sha256": "9b5dbc125cfe1f3bc82e6287efc3cb0046183dc5000c627df0544c9733f3e20e"
+          "sha256": "86430e6a3304fa7d46223ece15da8ce21789364371d8950bd3ad73c115f95a87"
         }
       ],
       "command_index": 8
@@ -317,7 +317,7 @@
           "index": 9,
           "command": "categorical-filter-by-index",
           "local_path": "data/raw/tableau/0-2/commands/0009_categorical-filter-by-index.json.gz",
-          "sha256": "d839a44674ebb83a50a88f8a80beb8365d0d2e8efeb58d3e35a8b5b3250e2ddc"
+          "sha256": "d0500be686a143b184c3b4b214192502fe6dcb8610d0aaef5069341aaabe4485"
         }
       ],
       "command_index": 9

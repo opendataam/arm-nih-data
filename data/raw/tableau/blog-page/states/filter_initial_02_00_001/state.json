@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_02_00_001",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Cardiovascular diseases",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 64,
+  "target_worksheet_name": "Sheet 3",
+  "selection": [
+    {
+      "column": "ընդամենը",
+      "caption": "ընդամենը",
+      "global_field_name": "[federated.19yl2to1g1zmo412rha951rp7rb7].[none:F2:nk]",
+      "value": "հ.ա./ r. v."
+    }
+  ],
+  "changed_worksheets": [
+    "Sheet 3"
+  ],
+  "commands": [
+    {
+      "index": 46,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page/commands/0046_categorical-filter-by-index.json.gz",
+      "sha256": "6c6f32d45c9fd59a7e84daf8855589ec4313e8ab0608d498906058fe19811eaf"
+    }
+  ],
+  "command_index": 46
+}

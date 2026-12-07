@@ -4,14 +4,14 @@
 
 A reproducible collector, trilingual [DuckDB](https://duckdb.org/) database and documentation for the Tableau Public dashboards linked from the National Institute of Health of Armenia's [Health Analytics Center](https://nih.am/am/subdivisions/health_analytical_center?block=cucahartak).
 
-The current snapshot covers **15 NIH-linked Blogger pages and 11 canonical Tableau workbooks**. It contains **297 dashboard states**, **832 worksheet snapshots**, **24,958 worksheet rows**, **167,414 lossless source cells** and **103,966 normalized observations**. Annual series cover 2010–2025 or 2020–2025; cross-sectional dashboards retain their published form.
+The current snapshot covers **15 NIH-linked Blogger pages and 11 canonical Tableau workbooks**. It contains **978 dashboard states**, **6,331 worksheet snapshots**, **65,036 worksheet rows**, **444,032 lossless source cells** and **265,493 normalized observations**. Annual series cover 2010–2025 or 2020–2025; cross-sectional dashboards retain their published form.
 
 ## Deliverables
 
 - `data/arm_nih_data.duckdb` — consolidated database with trilingual labels, normalized observations, exact filter and parameter states and source lineage;
 - `data/raw/` — NIH/Blogger HTML, Blogger feed, Tableau configuration and bootstrap responses, the ordered log of every command response and normalized worksheet JSON;
 - `data/catalog/` — source and collection manifests with row counts, paths and SHA-256 checksums;
-- `data/translations/` — persistent Armenian–English–Russian translation memory and manually curated terminology;
+- `data/translations/` — persistent Armenian–English–Russian translation memory and terminology overrides;
 - `docs/` — documentation and executable Jupyter notebooks in English, Armenian and Russian.
 
 ## Build and query
@@ -34,9 +34,9 @@ For a complete refresh from NIH, Blogger and Tableau:
 make all        # catalog → fetch → build → translate → build → docs → notebook → snapshot
 ```
 
-The fetch stage visits every visible dashboard tab, every published value of partially selected filters, including within-worksheet filter combinations, and every value of dashboard list parameters such as the year selector of the new Oncology and CVD workbooks. A filter or parameter state keeps every worksheet that the selection changed. Worksheets are decoded pane by pane, and every server response is stored so that the decoded snapshots can be reproduced offline with `make replay`. The collector does not infer access to the original patient-level data: the database contains the aggregates exposed by the dashboard models.
+The fetch stage visits every visible dashboard tab, every published value of partially selected filters, including within-worksheet filter combinations, every value of the filters that are published with all values selected, one filter at a time, and every value of dashboard list parameters such as the year selector of the new Oncology and CVD workbooks. A filter or parameter state keeps every worksheet that the selection changed. Worksheets are decoded pane by pane, and every server response is stored so that the decoded snapshots can be reproduced offline with `make replay`. The collector does not infer access to the original patient-level data: the database contains the aggregates exposed by the dashboard models.
 
-The committed snapshot combines official English aliases, curated overrides and offline model translations (`model_translations.csv`). For newly discovered missing strings, `make translate` can use the public Google Translate endpoint without credentials. Merged results are stored in `data/translations/labels.csv`. Machine translations are marked in `translation.method` and are not represented as human-reviewed. To refresh the manifest without translating online:
+The committed snapshot combines official English aliases, terminology overrides (`overrides.csv`) and offline model translations (`model_translations.csv`). For newly discovered missing strings, `make translate` can use the public Google Translate endpoint without credentials. Merged results are stored in `data/translations/labels.csv`. The method of every translation is recorded in `translation.method`; neither the overrides nor the machine translations are represented as human-reviewed. To refresh the manifest without translating online:
 
 ```bash
 PYTHONPATH=src .venv/bin/python -m arm_nih_data translate --offline
@@ -112,6 +112,7 @@ make lab LANG=all  # all three notebooks in the JupyterLab file browser
 
 ```text
 ├── .github/workflows/   CI: lint, tests, replay, build and quality checks
+├── LICENSE              MIT licence of the code
 ├── Makefile
 ├── pyproject.toml
 ├── src/arm_nih_data/
@@ -147,7 +148,7 @@ make lab LANG=all  # all three notebooks in the JupyterLab file browser
 - **A row is a mark of one pane.** A Tableau worksheet can draw several panes — dual axes, layers, totals next to breakdowns. Fields are comparable only within the same `row_num`; different panes of a worksheet can repeat the same marks or hold different measures, so select by `pane_index` or field before aggregating.
 - **Values retain published conventions.** No unit conversion, percent scaling or recalculation is applied. A number published only as formatted text is parsed strictly by the convention of its workbook — a decimal point with comma grouping, or a decimal comma with space grouping — which is recorded in `meta_snapshot.number_format`; ranges and percent-formatted strings remain text.
 - **Year and region are contextual.** A year is derived only from explicit year fields/filters. A single unambiguous year or region in a source row is propagated to its other fields; ambiguous multi-region rows are left unassigned. A year chosen through a dashboard parameter is not propagated, because some worksheets show the preceding years relative to it; it is recorded in `parameter_json`.
-- **Translations are traceable.** `manual_override` is curated, `source_alias_en` comes from Tableau, `model_translation` is the committed offline translation, and `google_en`/`google_ru` would indicate endpoint-generated additions. Verify terminology before official or clinical use.
+- **Translations are traceable.** `manual_override` is a terminology correction from `overrides.csv`, `source_alias_en` comes from Tableau, `model_translation` is the committed offline translation, and `google_en`/`google_ru` would indicate endpoint-generated additions. No label has been reviewed by a person yet, so `reviewed` is `false` throughout. Verify terminology before official or clinical use.
 - Empty navigation screens are intentional. The new Oncology and CVD workbooks open on navigation pages; their analytical tabs are collected separately.
 
-Data source: National Institute of Health of Armenia and its National Center for Health Statistics and Research, <https://nih.am> and <https://nhiac-armenia.blogspot.com>. Source-data rights remain with the original publisher; no repository code licence has been selected.
+Data source: National Institute of Health of Armenia and its National Center for Health Statistics and Research, <https://nih.am> and <https://nhiac-armenia.blogspot.com>. The code of this repository is released under the [MIT License](LICENSE). The licence does not cover the collected data: source-data rights remain with the original publisher.

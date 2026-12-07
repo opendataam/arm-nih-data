@@ -48,7 +48,7 @@ A year is recognized only in an explicit year field or quick filter. A single un
 |---|---|
 | `v_observation` | Complete analytical layer with source/workbook/dashboard/worksheet/field labels, English/Russian translations, pane, year, region, filter JSON, parameter JSON and source URLs |
 | `v_default_observation` | Only `initial` and `navigation` states; appropriate for reproducing published default dashboards |
-| `v_filter_observation` | Only additional `filter_value` states; use `filter_json` or `v_state_filter` to distinguish combinations |
+| `v_filter_observation` | Only additional `filter_value` states: combinations of partially selected filters and single values of filters published with all values selected; use `filter_json` or `v_state_filter` to tell them apart |
 | `v_parameter_observation` | Only additional `parameter_value` states; `parameter_json` gives the selected value |
 | `v_state_filter` | Filter and parameter values with translated column and value labels |
 | `v_source_inventory` | Counts and year ranges for each source page |
@@ -67,6 +67,6 @@ LIMIT 50;
 
 ## Translations and quality
 
-`translation` is the persistent Armenian–English–Russian memory. `manual_override` is curated terminology, `source_alias_en` is an official Tableau alias, `model_translation` is an offline machine translation retained in `model_translations.csv`, and `google_en`/`google_ru` would indicate a completed Google endpoint translation. `reviewed=false` is retained for machine translations.
+`translation` is the persistent Armenian–English–Russian memory. `manual_override` is a terminology correction from `overrides.csv`, `source_alias_en` is an official Tableau alias, `model_translation` is an offline machine translation retained in `model_translations.csv`, and `google_en`/`google_ru` would indicate a completed Google endpoint translation. `reviewed` is read from the translation files and is `true` only for an entry that a person has checked; no entry has been checked yet.
 
 `qc_missing_translation` is empty in the final build, and so is `qc_collection_issue`, which lists the findings of the semantic checks of the stored collection. `qc_summary` checks source coverage, exact raw-cell counts, pane alignment, worksheet composition, applied selections, the effect and coverage of filter and parameter values, skipped combinations, year domain, translation coverage and observation counts. The full object/column reference is in [the data dictionary](../data_dictionary.md).

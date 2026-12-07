@@ -195,8 +195,8 @@
   "bootstrapWhenNotified": false,
   "show_byline": true,
   "forceToolbarTop": false,
-  "sessionid": "58D255AA2DCD4EF39EBBFB614ABBEEAF-0:0",
-  "sessionIdHash": "Cn8E/T9J0ishPsCFM4lm9gzb7Og4CesTYvH4AU3+EnM=",
+  "sessionid": "[redacted-session]",
+  "sessionIdHash": "[redacted-session]",
   "layoutid": "",
   "toolbarContainerVis": true,
   "toolbarvis": true,
@@ -2031,7 +2031,7 @@
   "alwaysUseEmbeddedShareLinks": false,
   "shareSiteLuidEnabled": false,
   "vizqlRoutingHeaderName": "Global-Session-Header",
-  "vizqlRoutingKey": "MTAuNzguMTI3LjE2Nzo4MDgw",
-  "traceId": "06f962fd2a12492ba65bba34afab6202",
+  "vizqlRoutingKey": "[redacted-session]",
+  "traceId": "3de8440285a5419a94d0c53cc15c2cad",
   "trackedFeatures": ""
 }

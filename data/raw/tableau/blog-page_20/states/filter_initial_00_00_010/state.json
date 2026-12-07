@@ -1,0 +1,29 @@
+{
+  "state_id": "filter_initial_00_00_010",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Dashboard 1",
+  "parent_state_id": "initial",
+  "worksheet_count": 1,
+  "row_count": 1,
+  "target_worksheet_name": "2021",
+  "selection": [
+    {
+      "column": "Մարզ",
+      "caption": "Մարզ Set",
+      "global_field_name": "[federated.1pz58770gihvlg1gs8xkr0h9vm13].[Մարզ Set]",
+      "value": "Տավուշ/Tavush"
+    }
+  ],
+  "changed_worksheets": [
+    "2021"
+  ],
+  "commands": [
+    {
+      "index": 10,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_20/commands/0010_categorical-filter-by-index.json.gz",
+      "sha256": "191309336989b61c1bffc586d05868310f96effe73c04d345e95ba79abb52466"
+    }
+  ],
+  "command_index": 10
+}
