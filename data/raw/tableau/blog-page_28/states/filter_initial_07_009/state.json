@@ -5,6 +5,9 @@
   "parent_state_id": "initial",
   "worksheet_count": 1,
   "row_count": 8,
+  "dashboard_texts": [
+    "տեստավորման փուլ\nԺամանակահատված՝ 01/01/2025-01/09/2025"
+  ],
   "target_worksheet_name": "սնւցւմը ",
   "selection": [
     {

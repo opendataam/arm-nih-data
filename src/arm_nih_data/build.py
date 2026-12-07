@@ -14,6 +14,8 @@ from .utils import clean_text, read_json, sha256_file, stable_id
 
 log = logging.getLogger(__name__)
 YEAR = re.compile(r"(?<!\d)((?:19|20)\d{2})(?!\d)")
+# A date range such as 01/01/2025-01/09/2025; only the two years are read, so the order of day and month does not matter.
+PERIOD = re.compile(r"(?<!\d)\d{1,2}[./]\d{1,2}[./]((?:19|20)\d{2})\s*[-–—]\s*\d{1,2}[./]\d{1,2}[./]((?:19|20)\d{2})(?!\d)")
 GROUP_SPACE = " \u00a0\u202f"
 INTEGER = re.compile(r"[+-]?\d+")
 DOT_NUMBER = re.compile(r"[+-]?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?")
@@ -24,6 +26,8 @@ DOT_EVIDENCE = re.compile(r"[+-]?(?:\d{1,3}(?:,\d{3})+\.\d+|\d+\.(?:\d{1,2}|\d{4
 COMMA_EVIDENCE = re.compile(rf"[+-]?(?:\d{{1,3}}(?:[{GROUP_SPACE}]\d{{3}})+(?:,\d+)?|\d+,(?:\d{{1,2}}|\d{{4,}}))\s?%?")
 YEAR_CONTEXT = ("year", "yr:", "թվական", "տարեթիվ", "ամսաթիվ")
 YEAR_CAPTIONS = {"թ", "թ․", "թ.", "թվ", "թվ.", "տ/թ", "year", "yr"}
+# A column that is named by a year, such as «2010թ» or «2025», in a table with one column per year.
+YEAR_COLUMN = re.compile(r"((?:19|20)\d{2})\s*թ?[.․]?")
 REGIONS = [
     {"region_id": "armenia", "region_code": "AM", "name_hy": "Հայաստան", "name_en": "Armenia", "name_ru": "Армения"},
     {"region_id": "aragatsotn", "region_code": "AM-AG", "name_hy": "Արագածոտն", "name_en": "Aragatsotn", "name_ru": "Арагацотн"},
@@ -133,6 +137,27 @@ def state_year(state: dict) -> int | None:
     return None
 
 
+def stated_year(text: str | None) -> int | None:
+    """The year that a title states, when it states exactly one; a range or a list of years is not a year."""
+    years = set(YEAR.findall(text or ""))
+    return int(years.pop()) if len(years) == 1 else None
+
+
+def period_year(texts) -> int | None:
+    """The year of the date ranges that the dashboard texts state, when all of them lie within one year."""
+    years = {year for text in texts or [] for match in PERIOD.finditer(text) for year in match.groups()}
+    return int(years.pop()) if len(years) == 1 else None
+
+
+def inherited_year(filter_year, title_year, text_year, source_year) -> tuple[int | None, str | None]:
+    """Year of the marks that carry no year field, from the most specific statement that exists, and its basis."""
+    for year, basis in ((filter_year, "filter"), (title_year, "worksheet_title"), (text_year, "dashboard_text"),
+                        (source_year, "source_title")):
+        if year is not None:
+            return year, basis
+    return None, None
+
+
 def row_year(field_key: str, caption: str, value, alias, fallback: int | None) -> int | None:
     context = f"{field_key} {caption}".casefold()
     normalized_caption = caption.casefold().strip()
@@ -148,6 +173,9 @@ def row_year(field_key: str, caption: str, value, alias, fallback: int | None) -
                 match = YEAR.fullmatch(clean_text(candidate) or "")
                 if match:
                     return int(match.group(1))
+    column = YEAR_COLUMN.fullmatch(normalized_caption)
+    if column:
+        return int(column.group(1))
     return fallback
 
 
@@ -194,23 +222,27 @@ def load_metadata(connection, sources, manifests, translations):
         source_workbooks[source["source_id"]] = workbook["workbook_id"]
         workbooks.setdefault(workbook["workbook_id"], workbook)
     insert(connection, "meta_workbook", workbooks.values())
+    source_years = {source["source_id"]: stated_year(source["title_hy"]) for source in sources}
     insert(connection, "meta_source", [{
         **source,
         "workbook_id": source_workbooks[source["source_id"]],
         "title_en": translated(translations, source["title_hy"], "en"),
         "title_ru": translated(translations, source["title_hy"], "ru"),
+        "title_year": source_years[source["source_id"]],
     } for source in sources])
     states = []
     filters = []
     worksheets = {}
     snapshots = []
+    state_years = {}
     years = {}
     for manifest in manifests:
         source_id = manifest["source_id"]
         workbook_id = source_workbooks[source_id]
         for state in manifest["states"]:
             year = state_year(state)
-            years[(source_id, state["state_id"])] = year
+            text_year = period_year(state["dashboard_texts"])
+            state_years[(source_id, state["state_id"])] = (year, text_year)
             selection = state.get("selection") or []
             states.append({
                 "source_id": source_id,
@@ -226,6 +258,8 @@ def load_metadata(connection, sources, manifests, translations):
                 "worksheet_count": state["worksheet_count"],
                 "row_count": state["row_count"],
                 "state_year": year,
+                "dashboard_texts_json": json.dumps(state["dashboard_texts"], ensure_ascii=False),
+                "text_year": text_year,
             })
             for index, selected in enumerate(selection):
                 filters.append({
@@ -241,6 +275,11 @@ def load_metadata(connection, sources, manifests, translations):
                 })
         for snapshot in manifest["worksheets"]:
             name = snapshot["worksheet_name"]
+            title = snapshot["title"].strip()
+            title_year = stated_year(title)
+            filter_year, text_year = state_years[(source_id, snapshot["state_id"])]
+            years[(source_id, snapshot["state_id"], snapshot["worksheet_index"])] = inherited_year(
+                filter_year, title_year, text_year, source_years[source_id])
             worksheet_id = stable_id("worksheet", workbook_id + "\0" + name)
             worksheets[worksheet_id] = {
                 "worksheet_id": worksheet_id,
@@ -262,6 +301,8 @@ def load_metadata(connection, sources, manifests, translations):
                 "columns_json": json.dumps(snapshot["columns"], ensure_ascii=False),
                 "local_path": snapshot["local_path"],
                 "sha256": snapshot["sha256"],
+                "title_text": title or None,
+                "title_year": title_year,
                 "filters_json": json.dumps(snapshot["filters"], ensure_ascii=False),
                 "parameters_json": json.dumps(snapshot["parameters"], ensure_ascii=False),
             })
@@ -311,7 +352,7 @@ def load_snapshot(snapshot: dict) -> dict:
     return payload
 
 
-def process_snapshot(connection, snapshot, payload, workbook_id, year, fields, convention):
+def process_snapshot(connection, snapshot, payload, workbook_id, inherited, fields, convention):
     path = config.ROOT / snapshot["local_path"]
     columns = payload["columns"]
     rows = payload["data"]
@@ -375,7 +416,7 @@ def process_snapshot(connection, snapshot, payload, workbook_id, year, fields, c
             candidate_region = region_id(value, alias)
             if candidate_region is not None:
                 row_regions.add(candidate_region)
-        record_year = row_years.pop() if len(row_years) == 1 else year
+        record_year, record_basis = (row_years.pop(), "mark") if len(row_years) == 1 else inherited
         record_region = row_regions.pop() if len(row_regions) == 1 else None
         for field_key, pair in groups.items():
             if "value" in pair:
@@ -391,6 +432,8 @@ def process_snapshot(connection, snapshot, payload, workbook_id, year, fields, c
             label = alias_text if contains_armenian(alias_text) else None
             if label is None and contains_armenian(value_text):
                 label = clean_text(value_text)
+            own_year = row_year(field_key, caption, effective_value, alias, None)
+            year, basis = (own_year, "mark") if own_year is not None else (record_year, record_basis)
             observations.append({
                 "source_id": snapshot["source_id"],
                 "state_id": snapshot["state_id"],
@@ -399,7 +442,8 @@ def process_snapshot(connection, snapshot, payload, workbook_id, year, fields, c
                 "pane_index": pane_index,
                 "field_key": field_key,
                 "field_id": field_id,
-                "period_year": row_year(field_key, caption, effective_value, alias, record_year),
+                "period_year": year,
+                "period_year_basis": basis,
                 "region_id": region_id(value, alias) or record_region,
                 "value_kind": "number" if number is not None else "boolean" if isinstance(effective_value, bool)
                               else "text" if text_raw is not None else "null",
@@ -452,6 +496,11 @@ def build() -> None:
     outdated = [manifest["source_id"] for manifest in manifests if manifest.get("format") != FORMAT_VERSION]
     if outdated:
         raise RuntimeError(f"Sources collected in an older snapshot format; run fetch again: {outdated}")
+    untitled = [manifest["source_id"] for manifest in manifests
+                if any("dashboard_texts" not in state for state in manifest["states"])
+                or any("title" not in record for record in manifest["worksheets"])]
+    if untitled:
+        raise RuntimeError(f"Sources decoded before worksheet titles and dashboard texts were kept; run redecode: {untitled}")
     config.DATA_DIR.mkdir(parents=True, exist_ok=True)
     temporary = config.DATA_DIR / "arm_nih_data.building.duckdb"
     temporary.unlink(missing_ok=True)
@@ -479,8 +528,8 @@ def build() -> None:
             insert(connection, "meta_snapshot", [snapshot_record(manifest, convention)])
             workbook_id = source_workbooks[manifest["source_id"]]
             for snapshot, payload in zip(manifest["worksheets"], payloads, strict=True):
-                cells, values = process_snapshot(connection, snapshot, payload, workbook_id,
-                                                 years[(manifest["source_id"], snapshot["state_id"])], fields, convention)
+                inherited = years[(manifest["source_id"], snapshot["state_id"], snapshot["worksheet_index"])]
+                cells, values = process_snapshot(connection, snapshot, payload, workbook_id, inherited, fields, convention)
                 raw_cells += cells
                 observations += values
             log.info("[%d/%d] %s: %d worksheet snapshots", index, len(manifests), manifest["source_id"], len(manifest["worksheets"]))

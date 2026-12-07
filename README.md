@@ -4,7 +4,7 @@
 
 A reproducible collector, trilingual [DuckDB](https://duckdb.org/) database and documentation for the Tableau Public dashboards linked from the National Institute of Health of Armenia's [Health Analytics Center](https://nih.am/am/subdivisions/health_analytical_center?block=cucahartak).
 
-The current snapshot covers **15 NIH-linked Blogger pages and 11 canonical Tableau workbooks**. It contains **978 dashboard states**, **6,331 worksheet snapshots**, **65,036 worksheet rows**, **444,032 lossless source cells** and **265,493 normalized observations**. Annual series cover 2010–2025 or 2020–2025; cross-sectional dashboards retain their published form.
+The current snapshot covers **15 NIH-linked Blogger pages and 11 canonical Tableau workbooks**. It contains **993 dashboard states**, **6,376 worksheet snapshots**, **65,636 worksheet rows**, **448,023 lossless source cells** and **267,911 normalized observations**. Annual series cover 2010–2025 or 2020–2025; cross-sectional dashboards retain their published form.
 
 ## Deliverables
 
@@ -23,6 +23,7 @@ make install
 make build      # local rebuild from the collected snapshot; no network access
 make qc
 make replay     # decode the stored raw Tableau responses again and compare checksums; no network access
+make redecode   # after a decoder change: write the decoded states again from the stored raw responses; no network access
 make test
 make docs
 make notebook   # execute all three notebooks and save their outputs
@@ -88,7 +89,7 @@ make qc
 | `meta_control` | quick filters and parameters of every dashboard, the size of their domain and how far each was expanded into states |
 | `dim_field`, `dim_region` | translated Tableau fields and canonical Armenian regions |
 | `translation` | translation method and review flag for every collected Armenian label |
-| `qc_summary`, `qc_collection_issue` | source coverage, lossless-cell, pane-alignment, worksheet-composition, selection, value-coverage, year and translation checks; the individual findings of the collection checks |
+| `qc_summary`, `qc_collection_issue`, `qc_title_year_conflict` | source coverage, lossless-cell, pane-alignment, worksheet-composition, selection, value-coverage, year and translation checks; the individual findings of the collection checks; worksheet titles that state another year than their marks |
 
 See the [database guide](docs/en/database.md), [source inventory](docs/en/inventory.md) and [data dictionary](docs/data_dictionary.md).
 
@@ -147,7 +148,7 @@ make lab LANG=all  # all three notebooks in the JupyterLab file browser
 - **States are deliberate, not duplicates to discard blindly.** Initial, navigation, filter-value and parameter-value states can repeat a worksheet with different selections. Use `v_default_observation` for the published default view; use `v_filter_observation`, `v_parameter_observation` and `filter_json` for expanded coverage.
 - **A row is a mark of one pane.** A Tableau worksheet can draw several panes — dual axes, layers, totals next to breakdowns. Fields are comparable only within the same `row_num`; different panes of a worksheet can repeat the same marks or hold different measures, so select by `pane_index` or field before aggregating.
 - **Values retain published conventions.** No unit conversion, percent scaling or recalculation is applied. A number published only as formatted text is parsed strictly by the convention of its workbook — a decimal point with comma grouping, or a decimal comma with space grouping — which is recorded in `meta_snapshot.number_format`; ranges and percent-formatted strings remain text.
-- **Year and region are contextual.** A year is derived only from explicit year fields/filters. A single unambiguous year or region in a source row is propagated to its other fields; ambiguous multi-region rows are left unassigned. A year chosen through a dashboard parameter is not propagated, because some worksheets show the preceding years relative to it; it is recorded in `parameter_json`.
+- **Year and region are contextual.** A year comes from the most specific statement that the source publishes: a year field of the mark, the year of a quick filter, the single year in the worksheet title, a period stated in a dashboard text or the single year in the page title; `period_year_basis` names it, and a record without such a statement has no year. A single unambiguous year or region in a source row is propagated to its other fields; ambiguous multi-region rows are left unassigned. A year chosen through a dashboard parameter is not propagated by itself, because some worksheets show the preceding years relative to it; it is recorded in `parameter_json`.
 - **Translations are traceable.** `manual_override` is a terminology correction from `overrides.csv`, `source_alias_en` comes from Tableau, `model_translation` is the committed offline translation, and `google_en`/`google_ru` would indicate endpoint-generated additions. No label has been reviewed by a person yet, so `reviewed` is `false` throughout. Verify terminology before official or clinical use.
 - Empty navigation screens are intentional. The new Oncology and CVD workbooks open on navigation pages; their analytical tabs are collected separately.
 

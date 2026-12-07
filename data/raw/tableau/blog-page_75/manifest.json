@@ -30,6 +30,9 @@
       "parent_state_id": null,
       "worksheet_count": 3,
       "row_count": 171,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "missing_worksheets": []
     },
     {
@@ -39,6 +42,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "մարզեր",
       "selection": [
         {
@@ -68,6 +74,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "մարզեր",
       "selection": [
         {
@@ -97,6 +106,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "մարզեր",
       "selection": [
         {
@@ -126,6 +138,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "մարզեր",
       "selection": [
         {
@@ -155,6 +170,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "մարզեր",
       "selection": [
         {
@@ -184,6 +202,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "մարզեր",
       "selection": [
         {
@@ -213,6 +234,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "մարզեր",
       "selection": [
         {
@@ -242,6 +266,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "մարզեր",
       "selection": [
         {
@@ -271,6 +298,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "մարզեր",
       "selection": [
         {
@@ -300,6 +330,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "մարզեր",
       "selection": [
         {
@@ -329,6 +362,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "մարզեր",
       "selection": [
         {
@@ -375,6 +411,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_75/states/initial/worksheets/000_հխ_տ.json",
       "sha256": "c2d983f23e022e985bad90a12355d98718cc7d6a5eaf650c4e6044a4b2701046",
+      "title": "Հոգեկան խանգարումներն ըստ տարիների, 2010-2024\nMental disorders by year, 2010-2025",
       "filters": [],
       "parameters": []
     },
@@ -397,6 +434,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_75/states/initial/worksheets/001_մահ_հխ.json",
       "sha256": "a3cb4061b8eba3d6c9c0e350a83250c9d2edfaf559235174f9c7d1f0a9a70da8",
+      "title": "\nՀոգեկան խանգարումներ. մահերն ըստ տարիների, \nMental disorders. deaths by year, 2010-2025\n",
       "filters": [],
       "parameters": []
     },
@@ -421,6 +459,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_75/states/initial/worksheets/002_մարզեր.json",
       "sha256": "df7702fde8b0c89e64cf8992d3b56de1e2cccf0fd2b8038c382beb9806b0df7c",
+      "title": "Հոգեկան խանգարումներով հիվանդների բաշխումը ըստ մարզերի, \nDistribution of patients with mental disorders by regions, 2025",
       "filters": [
         {
           "column": "Մարզ",
@@ -487,6 +526,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_000/worksheets/002_մարզեր.json",
       "sha256": "038b22b3e01edde1a3aa1626661596a856235db47a10bf49cd9872a19931150c",
+      "title": "Հոգեկան խանգարումներով հիվանդների բաշխումը ըստ մարզերի, \nDistribution of patients with mental disorders by regions, 2025",
       "filters": [
         {
           "column": "Մարզ",
@@ -543,6 +583,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_001/worksheets/002_մարզեր.json",
       "sha256": "3a04f6b6092400fef887353a86593f5ccfcfbecd30aeb897351cfdc3a017ccf5",
+      "title": "Հոգեկան խանգարումներով հիվանդների բաշխումը ըստ մարզերի, \nDistribution of patients with mental disorders by regions, 2025",
       "filters": [
         {
           "column": "Մարզ",
@@ -599,6 +640,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_002/worksheets/002_մարզեր.json",
       "sha256": "b0caa2b2b04bee3ffe9b48d828531196afe6730b7e6079abf9b65f2d3a8fafe5",
+      "title": "Հոգեկան խանգարումներով հիվանդների բաշխումը ըստ մարզերի, \nDistribution of patients with mental disorders by regions, 2025",
       "filters": [
         {
           "column": "Մարզ",
@@ -655,6 +697,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_003/worksheets/002_մարզեր.json",
       "sha256": "efba356cd3cd2dcf881f42f3b8158255f7fc0191fbdffedaa51353e1400f7ae2",
+      "title": "Հոգեկան խանգարումներով հիվանդների բաշխումը ըստ մարզերի, \nDistribution of patients with mental disorders by regions, 2025",
       "filters": [
         {
           "column": "Մարզ",
@@ -711,6 +754,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_004/worksheets/002_մարզեր.json",
       "sha256": "dff8a4ff83fb2f2c7385f120c8b871e744b90f664c727e31e08db21472162ad9",
+      "title": "Հոգեկան խանգարումներով հիվանդների բաշխումը ըստ մարզերի, \nDistribution of patients with mental disorders by regions, 2025",
       "filters": [
         {
           "column": "Մարզ",
@@ -767,6 +811,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_005/worksheets/002_մարզեր.json",
       "sha256": "59fa08c42bcfada5aa8f6c709890da5cd07d00d6000ebfd394a483f40e42a66f",
+      "title": "Հոգեկան խանգարումներով հիվանդների բաշխումը ըստ մարզերի, \nDistribution of patients with mental disorders by regions, 2025",
       "filters": [
         {
           "column": "Մարզ",
@@ -823,6 +868,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_006/worksheets/002_մարզեր.json",
       "sha256": "3bef3195b4dcf1f904a7011bd13185951a32d7782b30bf85cd197a976f3ac3be",
+      "title": "Հոգեկան խանգարումներով հիվանդների բաշխումը ըստ մարզերի, \nDistribution of patients with mental disorders by regions, 2025",
       "filters": [
         {
           "column": "Մարզ",
@@ -879,6 +925,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_007/worksheets/002_մարզեր.json",
       "sha256": "eec3ced22e6c2f1ffc6354e796bb15c71bf24204ef3bca88c0be887da629a3ef",
+      "title": "Հոգեկան խանգարումներով հիվանդների բաշխումը ըստ մարզերի, \nDistribution of patients with mental disorders by regions, 2025",
       "filters": [
         {
           "column": "Մարզ",
@@ -935,6 +982,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_008/worksheets/002_մարզեր.json",
       "sha256": "004e5b9e02432888df1116031bcb812cedd8b7395748dcb7e931502678c70ccf",
+      "title": "Հոգեկան խանգարումներով հիվանդների բաշխումը ըստ մարզերի, \nDistribution of patients with mental disorders by regions, 2025",
       "filters": [
         {
           "column": "Մարզ",
@@ -991,6 +1039,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_009/worksheets/002_մարզեր.json",
       "sha256": "35199afe64951864b4902eac86c765de71c83c229fee62bb7382cfe46de84ec3",
+      "title": "Հոգեկան խանգարումներով հիվանդների բաշխումը ըստ մարզերի, \nDistribution of patients with mental disorders by regions, 2025",
       "filters": [
         {
           "column": "Մարզ",
@@ -1047,6 +1096,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_75/states/filter_initial_02_00_010/worksheets/002_մարզեր.json",
       "sha256": "ad4c69254fb8cabdc54a043c9cd2ae59881e0f57e8e8c342953aa18a39f20e5e",
+      "title": "Հոգեկան խանգարումներով հիվանդների բաշխումը ըստ մարզերի, \nDistribution of patients with mental disorders by regions, 2025",
       "filters": [
         {
           "column": "Մարզ",

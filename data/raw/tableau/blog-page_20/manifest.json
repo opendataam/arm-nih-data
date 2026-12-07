@@ -30,6 +30,9 @@
       "parent_state_id": null,
       "worksheet_count": 3,
       "row_count": 107,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "missing_worksheets": []
     },
     {
@@ -39,6 +42,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "2021",
       "selection": [
         {
@@ -68,6 +74,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "2021",
       "selection": [
         {
@@ -97,6 +106,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "2021",
       "selection": [
         {
@@ -126,6 +138,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "2021",
       "selection": [
         {
@@ -155,6 +170,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "2021",
       "selection": [
         {
@@ -184,6 +202,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "2021",
       "selection": [
         {
@@ -213,6 +234,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "2021",
       "selection": [
         {
@@ -242,6 +266,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "2021",
       "selection": [
         {
@@ -271,6 +298,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "2021",
       "selection": [
         {
@@ -300,6 +330,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "2021",
       "selection": [
         {
@@ -329,6 +362,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 1,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "2021",
       "selection": [
         {
@@ -358,6 +394,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 32,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "ըստ թվականների",
       "selection": [
         {
@@ -387,6 +426,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 32,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "ըստ թվականների",
       "selection": [
         {
@@ -431,6 +473,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_20/states/initial/worksheets/000_2021.json",
       "sha256": "5b4c9bd4f6d911b31c65b514d2098eb5db7ec44a9f5f561be2a5d57a5b7a8322",
+      "title": "Շնչառական օրգանների հիվանդությունները մարզերում, \nDiseases of respiratory organs in regions, 2025\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -494,6 +537,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_20/states/initial/worksheets/001_deads.json",
       "sha256": "5a2041b0942b416a3520548d28296ac15b04b115bff2d9f152f95ad6d8ccc5f6",
+      "title": "Շնչառական օրգանների հիվանդություններից մահերը, \nDeaths from respiratory diseases, 2010-2025\n",
       "filters": [],
       "parameters": []
     },
@@ -517,6 +561,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_20/states/initial/worksheets/002_ըստ_թվականների.json",
       "sha256": "a164fbc60703afcc684c8637958f4f48369d545b9c33dbc14e352a19e20c26d4",
+      "title": "Շնչառական օրգանների հիվանդությունները ըստ տարիների, \nDiseases of respiratory organs by years, 2010-2025",
       "filters": [
         {
           "column": "Արժեքը/Value",
@@ -564,6 +609,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_20/states/filter_initial_00_00_000/worksheets/000_2021.json",
       "sha256": "bdb7675970b433e4410c5b73033800c685ef6c87fa86e218e487814df2638090",
+      "title": "Շնչառական օրգանների հիվանդությունները մարզերում, \nDiseases of respiratory organs in regions, 2025\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -619,6 +665,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_20/states/filter_initial_00_00_001/worksheets/000_2021.json",
       "sha256": "d7977e1131ddca8bdba6bd6cbe5269f757bd0a3c313d9d8cffb0205882747726",
+      "title": "Շնչառական օրգանների հիվանդությունները մարզերում, \nDiseases of respiratory organs in regions, 2025\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -674,6 +721,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_20/states/filter_initial_00_00_002/worksheets/000_2021.json",
       "sha256": "652a7ca675fa0232fd77033161a29c6ab950d821a25ff138a48496522322eddc",
+      "title": "Շնչառական օրգանների հիվանդությունները մարզերում, \nDiseases of respiratory organs in regions, 2025\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -729,6 +777,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_20/states/filter_initial_00_00_003/worksheets/000_2021.json",
       "sha256": "482cc43d5115db115f76d55bdd2401769b53951d758a651e7439b8357716d514",
+      "title": "Շնչառական օրգանների հիվանդությունները մարզերում, \nDiseases of respiratory organs in regions, 2025\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -784,6 +833,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_20/states/filter_initial_00_00_004/worksheets/000_2021.json",
       "sha256": "b0d66e773581271ae5fd959c4f44cf8775815090850a47eeebdbfa635e5dff40",
+      "title": "Շնչառական օրգանների հիվանդությունները մարզերում, \nDiseases of respiratory organs in regions, 2025\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -839,6 +889,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_20/states/filter_initial_00_00_005/worksheets/000_2021.json",
       "sha256": "6e3a016d576a035686382136fdb6d4f11d7cdd4051b9b26da96bf74cc88b2b9d",
+      "title": "Շնչառական օրգանների հիվանդությունները մարզերում, \nDiseases of respiratory organs in regions, 2025\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -894,6 +945,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_20/states/filter_initial_00_00_006/worksheets/000_2021.json",
       "sha256": "0bfc9c9262c8949b4cf27bc0cd579d891a2fd19223e9c632f041f3e4dbfc842f",
+      "title": "Շնչառական օրգանների հիվանդությունները մարզերում, \nDiseases of respiratory organs in regions, 2025\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -949,6 +1001,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_20/states/filter_initial_00_00_007/worksheets/000_2021.json",
       "sha256": "21c634c198176ce40ea9144fc6eab8a2237fa8c3ce7fe978bfbec1c5727aa52d",
+      "title": "Շնչառական օրգանների հիվանդությունները մարզերում, \nDiseases of respiratory organs in regions, 2025\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -1004,6 +1057,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_20/states/filter_initial_00_00_008/worksheets/000_2021.json",
       "sha256": "08154608bc48919545c2e1bf3c89f3efd8d04839384069e1b25c130bcae784e8",
+      "title": "Շնչառական օրգանների հիվանդությունները մարզերում, \nDiseases of respiratory organs in regions, 2025\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -1059,6 +1113,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_20/states/filter_initial_00_00_009/worksheets/000_2021.json",
       "sha256": "ec743da36b209766defadc66b92aa6d6c7f18ee793f1ca7714417ceb0dac926c",
+      "title": "Շնչառական օրգանների հիվանդությունները մարզերում, \nDiseases of respiratory organs in regions, 2025\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -1114,6 +1169,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_20/states/filter_initial_00_00_010/worksheets/000_2021.json",
       "sha256": "cda580e5732a9d80c46aa3f9df3e98309991655c60c233510f34d14ce793ce90",
+      "title": "Շնչառական օրգանների հիվանդությունները մարզերում, \nDiseases of respiratory organs in regions, 2025\n",
       "filters": [
         {
           "column": "Մարզ",
@@ -1169,6 +1225,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_20/states/filter_initial_02_00_000/worksheets/002_ըստ_թվականների.json",
       "sha256": "72cc96d28c352a9aeb8c3e6e8aecd864dbfa86d6e7a332261dabc50bcb61bd51",
+      "title": "Շնչառական օրգանների հիվանդությունները ըստ տարիների, \nDiseases of respiratory organs by years, 2010-2025",
       "filters": [
         {
           "column": "Արժեքը/Value",
@@ -1215,6 +1272,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_20/states/filter_initial_02_00_001/worksheets/002_ըստ_թվականների.json",
       "sha256": "031d4c7d5dd384b288a476ffbe637ce14250860107fb0c43f98265bcb9918fd2",
+      "title": "Շնչառական օրգանների հիվանդությունները ըստ տարիների, \nDiseases of respiratory organs by years, 2010-2025",
       "filters": [
         {
           "column": "Արժեքը/Value",

@@ -30,6 +30,9 @@
       "parent_state_id": null,
       "worksheet_count": 4,
       "row_count": 805,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "missing_worksheets": []
     },
     {
@@ -39,6 +42,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 704,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Bnakan ach",
       "selection": [
         {
@@ -68,6 +74,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 176,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Bnakan ach",
       "selection": [
         {
@@ -97,6 +106,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 176,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Bnakan ach",
       "selection": [
         {
@@ -126,6 +138,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 176,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Bnakan ach",
       "selection": [
         {
@@ -155,6 +170,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 176,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Bnakan ach",
       "selection": [
         {
@@ -184,6 +202,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 16,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Bnakan ach (2)",
       "selection": [
         {
@@ -213,6 +234,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 16,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Bnakan ach (2)",
       "selection": [
         {
@@ -242,6 +266,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 16,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Bnakan ach (2)",
       "selection": [
         {
@@ -271,6 +298,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 16,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Bnakan ach (2)",
       "selection": [
         {
@@ -313,6 +343,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_12/states/initial/worksheets/000_3_ամյա.json",
       "sha256": "b05a9f3e9626dc35389348da4c331dfb1dc41ceb48f4e0d810235eae5185dc98",
+      "title": "Մայրական մահացություն\nMaternal mortality   (2003-2024)\n\nՀՀ տվյալներ,   RA data\n100000 կենդանածինների հաշվով/ \nper 100,000 live births",
       "filters": [],
       "parameters": []
     },
@@ -347,6 +378,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_12/states/initial/worksheets/001_Bnakan_ach.json",
       "sha256": "bace401650d1faf53e1f81899f306c30cddae2975688b6e0c485f88eb1d43a98",
+      "title": "Բնակչության  բնական շարժն ըստ մարզերի\nNatural movement of RA population, by regions \n\n\n\n\n",
       "filters": [
         {
           "column": "Ընդ",
@@ -421,6 +453,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_12/states/initial/worksheets/002_Bnakan_ach_2.json",
       "sha256": "eff76b092e3e78d99e7aa96aac210bd5473a0f8512244eae2c8dfb6201bea71e",
+      "title": "Ժողովրդագրություն\nDemographics\n\n\n\n\n\n",
       "filters": [
         {
           "column": "Տեսակ",
@@ -471,6 +504,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_12/states/initial/worksheets/003_Mohers_mortality.json",
       "sha256": "3dc1bb514cba0ae0ac4dca8724ac63349ed3e84a192e2eefd90aecc21dff173c",
+      "title": "Մայրական մահացություն\nMaternal mortality                    ",
       "filters": [],
       "parameters": []
     },
@@ -505,6 +539,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_12/states/filter_initial_01_000/worksheets/001_Bnakan_ach.json",
       "sha256": "b3e468f08b6e743ed7db3fccfed78798dbce189f0ffe3420a6bbaabb63a53c73",
+      "title": "Բնակչության  բնական շարժն ըստ մարզերի\nNatural movement of RA population, by regions \n\n\n\n\n",
       "filters": [
         {
           "column": "Ընդ",
@@ -589,6 +624,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_12/states/filter_initial_01_01_000/worksheets/001_Bnakan_ach.json",
       "sha256": "20c5002950ae4426ca2f726735203aea039e7ae9187a049994e4556be3be992d",
+      "title": "Բնակչության  բնական շարժն ըստ մարզերի\nNatural movement of RA population, by regions \n\n\n\n\n",
       "filters": [
         {
           "column": "Ընդ",
@@ -670,6 +706,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_12/states/filter_initial_01_01_001/worksheets/001_Bnakan_ach.json",
       "sha256": "4050ded7b6119dbbb2165c82e2e734c912293acce23821b6317c3579f8e53c52",
+      "title": "Բնակչության  բնական շարժն ըստ մարզերի\nNatural movement of RA population, by regions \n\n\n\n\n",
       "filters": [
         {
           "column": "Ընդ",
@@ -751,6 +788,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_12/states/filter_initial_01_01_002/worksheets/001_Bnakan_ach.json",
       "sha256": "b0a210643a85f61de5e57c726d80d7898a147fed2f060a6e147625f4b13a445f",
+      "title": "Բնակչության  բնական շարժն ըստ մարզերի\nNatural movement of RA population, by regions \n\n\n\n\n",
       "filters": [
         {
           "column": "Ընդ",
@@ -832,6 +870,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_12/states/filter_initial_01_01_003/worksheets/001_Bnakan_ach.json",
       "sha256": "9a855fdfda749e0f41e9727a736b7bb6a42e77a32dca12ea38b63816cf86c046",
+      "title": "Բնակչության  բնական շարժն ըստ մարզերի\nNatural movement of RA population, by regions \n\n\n\n\n",
       "filters": [
         {
           "column": "Ընդ",
@@ -903,6 +942,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_12/states/filter_initial_02_00_000/worksheets/002_Bnakan_ach_2.json",
       "sha256": "198d367281bf8eb12c0a2c5cf520828cc7fb7e7c2f4555f159dc834025309041",
+      "title": "Ժողովրդագրություն\nDemographics\n\n\n\n\n\n",
       "filters": [
         {
           "column": "Տեսակ",
@@ -952,6 +992,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_12/states/filter_initial_02_00_001/worksheets/002_Bnakan_ach_2.json",
       "sha256": "cad68923ba6ae45fdb5177a30bf118f49c72043c0754f1c9bce0d12add8694b2",
+      "title": "Ժողովրդագրություն\nDemographics\n\n\n\n\n\n",
       "filters": [
         {
           "column": "Տեսակ",
@@ -1001,6 +1042,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_12/states/filter_initial_02_00_002/worksheets/002_Bnakan_ach_2.json",
       "sha256": "f52abd40d7aab4a786cdea0388295fadff1af9e0ea16ae661662f2f96c8de315",
+      "title": "Ժողովրդագրություն\nDemographics\n\n\n\n\n\n",
       "filters": [
         {
           "column": "Տեսակ",
@@ -1050,6 +1092,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_12/states/filter_initial_02_00_003/worksheets/002_Bnakan_ach_2.json",
       "sha256": "ada19fa9fae4741bf24cc43d72ace81f3907a7dbca7ff5203466770c1337e359",
+      "title": "Ժողովրդագրություն\nDemographics\n\n\n\n\n\n",
       "filters": [
         {
           "column": "Տեսակ",

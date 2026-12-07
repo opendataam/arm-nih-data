@@ -5,6 +5,7 @@
   "parent_state_id": "navigation_003",
   "worksheet_count": 2,
   "row_count": 27,
+  "dashboard_texts": [],
   "target_worksheet_name": "marz",
   "selection": [
     {
@@ -23,7 +24,7 @@
       "index": 18,
       "command": "categorical-filter-by-index",
       "local_path": "data/raw/tableau/blog-page_991/commands/0018_categorical-filter-by-index.json.gz",
-      "sha256": "f9f239a868c5edca82d11f2dd20dbdf290791579fa4f61521f68de7164d7eb1e"
+      "sha256": "d125de1e1ee6c40a3c340b839aef5ebcd66bc97f1a06ffc2ef0cde830975bd2d"
     }
   ],
   "command_index": 18

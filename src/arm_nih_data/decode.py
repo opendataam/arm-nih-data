@@ -211,9 +211,30 @@ def is_expandable(definition: dict) -> bool:
     return is_selectable(definition) and not selects_all(definition)
 
 
+def excludes_nothing(definition: dict) -> bool:
+    """A single-column exclude filter on "all": it shows every value, and excluding all values but one shows that one."""
+    return definition["column_count"] == 1 and definition["exclude"] and bool(definition["all"]) and bool(definition["values"])
+
+
+def shown_values(definition: dict) -> list:
+    """Values that the filter lets through: the selected ones, or for an exclude filter the ones it does not exclude."""
+    if not definition["exclude"]:
+        return list(definition["selection"])
+    if definition["all"]:
+        return list(definition["values"])
+    return [value for value in definition["values"] if value not in definition["selection"]]
+
+
+def shows_all(definition: dict) -> bool:
+    return bool(definition["all"]) or not definition["selection"] if definition["exclude"] else selects_all(definition)
+
+
 def is_complete(definition: dict) -> bool:
-    """A selectable filter that publishes all of at least two values selected; its values are collected one at a time."""
-    return is_selectable(definition) and selects_all(definition) and len(definition["values"]) > 1
+    """A filter that shows all of at least two values; its values are collected one at a time.
+
+    Either a selectable filter that publishes all values selected or an exclude filter that excludes none.
+    """
+    return len(definition["values"]) > 1 and (is_selectable(definition) and selects_all(definition) or excludes_nothing(definition))
 
 
 def filter_identity(worksheet: str, definition: dict) -> tuple[str, tuple[str, ...]]:
@@ -241,7 +262,8 @@ class VizState:
     """Client-side view of one Tableau session, updated by the bootstrap and by every command response.
 
     Worksheets are decoded when their zone arrives, against the dictionary of that response. A zone that the
-    server does not send again keeps its decoded table, so no stale indices are ever resolved later.
+    server does not send again keeps its decoded table, so no stale indices are ever resolved later. The same
+    holds for the worksheet titles and the dashboard texts: the server sends them again only when they change.
     """
 
     def __init__(self):
@@ -251,12 +273,21 @@ class VizState:
         self.tables = {}
         self.filters = {}
         self.parameters = {}
+        self.titles = {}
+        self.texts = {}
 
     def _reset_world(self) -> None:
         self.dictionary.reset()
         self.tables = {}
         self.filters = {}
         self.parameters = {}
+        self.titles = {}
+        self.texts = {}
+
+    def dashboard_texts(self) -> list[str]:
+        """Texts of the text zones of the dashboard in reading order: top to bottom, then left to right."""
+        ordered = sorted(self.texts.items(), key=lambda item: (item[1]["y"], item[1]["x"], segment_order(item[0])))
+        return [text["text"] for _, text in ordered if text["text"].strip()]
 
     def _apply_workbook(self, workbook: dict) -> list[tuple[str, dict]]:
         if workbook.get("sheetsInfo"):
@@ -268,15 +299,23 @@ class VizState:
         if sheet_path.get("sheetName"):
             self.dashboard = sheet_path["sheetName"]
         rendered = []
-        for zone in (dashboard.get("zones") or {}).values():
+        for zone_id, zone in (dashboard.get("zones") or {}).items():
             holder = (zone or {}).get("presModelHolder") or {}
             if "parameterControl" in holder:
                 parameter = parse_parameter(holder["parameterControl"])
                 self.parameters[parameter["global_field_name"]] = parameter
+            if "dashboardText" in holder:
+                # A zone that is sent again without its position keeps the position it had.
+                known = self.texts.get(str(zone_id), {})
+                common = (zone or {}).get("zoneCommon") or {}
+                self.texts[str(zone_id)] = {"x": common.get("x", known.get("x", 0)), "y": common.get("y", known.get("y", 0)),
+                                            "text": (holder["dashboardText"] or {}).get("caption") or ""}
             visual = holder.get("visual")
             worksheet = (zone or {}).get("worksheet")
             if not visual or not worksheet:
                 continue
+            if "visualTitle" in visual:
+                self.titles[worksheet] = (visual["visualTitle"] or {}).get("caption") or ""
             if "filtersJson" in visual:
                 self.filters[worksheet] = parse_filters(visual["filtersJson"])
             if "vizData" in visual:

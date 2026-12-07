@@ -30,6 +30,9 @@
       "parent_state_id": null,
       "worksheet_count": 4,
       "row_count": 226,
+      "dashboard_texts": [
+        "բ․ա․-բացարձակ արժեք\nհ․ա․-հարաբերական արժեք"
+      ],
       "missing_worksheets": []
     },
     {
@@ -39,6 +42,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 22,
+      "dashboard_texts": [
+        "բ․ա․-բացարձակ արժեք\nհ․ա․-հարաբերական արժեք"
+      ],
       "target_worksheet_name": "մարզեր (2)",
       "selection": [
         {
@@ -68,6 +74,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 11,
+      "dashboard_texts": [
+        "բ․ա․-բացարձակ արժեք\nհ․ա․-հարաբերական արժեք"
+      ],
       "target_worksheet_name": "մարզեր (2)",
       "selection": [
         {
@@ -97,6 +106,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 11,
+      "dashboard_texts": [
+        "բ․ա․-բացարձակ արժեք\nհ․ա․-հարաբերական արժեք"
+      ],
       "target_worksheet_name": "մարզեր (2)",
       "selection": [
         {
@@ -126,6 +138,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 22,
+      "dashboard_texts": [
+        "բ․ա․-բացարձակ արժեք\nհ․ա․-հարաբերական արժեք"
+      ],
       "target_worksheet_name": "մարզեր (3)",
       "selection": [
         {
@@ -155,6 +170,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 22,
+      "dashboard_texts": [
+        "բ․ա․-բացարձակ արժեք\nհ․ա․-հարաբերական արժեք"
+      ],
       "target_worksheet_name": "մարզեր (3)",
       "selection": [
         {
@@ -184,6 +202,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 22,
+      "dashboard_texts": [
+        "բ․ա․-բացարձակ արժեք\nհ․ա․-հարաբերական արժեք"
+      ],
       "target_worksheet_name": "մարզեր (3)",
       "selection": [
         {
@@ -213,6 +234,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 22,
+      "dashboard_texts": [
+        "բ․ա․-բացարձակ արժեք\nհ․ա․-հարաբերական արժեք"
+      ],
       "target_worksheet_name": "մարզեր (3)",
       "selection": [
         {
@@ -258,6 +282,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_7/states/initial/worksheets/000_ՇԴ.json",
       "sha256": "03fdcaf68a2809adc2665bd3f4add29cdc57a47efaaa50eeaf4dd4995f454715",
+      "title": "Շաքարային դիաբետ՝ ըստ տիպերի\nDiabetes by types, 2010-2025",
       "filters": [],
       "parameters": []
     },
@@ -280,6 +305,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_7/states/initial/worksheets/001_ՇԴ_մահեր.json",
       "sha256": "1baaa53789d56172fc8abcfde01d75fe5f2fa84b14f7546bac401a10c6616dc2",
+      "title": "Մահերը շաքարային դիաբետից,\nDeaths from diabetes, 2010-2025",
       "filters": [],
       "parameters": []
     },
@@ -305,6 +331,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_7/states/initial/worksheets/002_մարզեր_2.json",
       "sha256": "c8187458dacbbd0b581ea905b14889298c98351174f3618bf78c99439a4b6eac",
+      "title": "ՇԴ բաշխվածությունը ըստ մարզերի,\nDistribution of diabetes by regions, 2025\n\n",
       "filters": [
         {
           "column": "Արժեք (ՇԴ մարզեր)",
@@ -376,6 +403,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_7/states/initial/worksheets/003_մարզեր_3.json",
       "sha256": "d8767710afae0a4442ba097633616b972cac155553b415c79853d0c04c892c10",
+      "title": " ՇԴ բաշխվածությունը ըստ մարզերի, \nDistribution of diabetes by regions, 2025",
       "filters": [
         {
           "column": "Արժեք (ՇԴ մարզեր)",
@@ -448,6 +476,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_7/states/filter_initial_02_001/worksheets/002_մարզեր_2.json",
       "sha256": "1f0be2d7cc5b2fe3ddaacaa94c649d136299490cdd5982546da7728d6a9f6602",
+      "title": "ՇԴ բաշխվածությունը ըստ մարզերի,\nDistribution of diabetes by regions, 2025\n\n",
       "filters": [
         {
           "column": "Արժեք (ՇԴ մարզեր)",
@@ -519,6 +548,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_7/states/filter_initial_02_00_000/worksheets/002_մարզեր_2.json",
       "sha256": "76617d930370c1516be204f175e1255404577eb33ee7bcb61bc18c2dc9164c47",
+      "title": "ՇԴ բաշխվածությունը ըստ մարզերի,\nDistribution of diabetes by regions, 2025\n\n",
       "filters": [
         {
           "column": "Արժեք (ՇԴ մարզեր)",
@@ -589,6 +619,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_7/states/filter_initial_02_00_001/worksheets/002_մարզեր_2.json",
       "sha256": "0993d9f8bd851275991c138b20132fe45227645996a837e8fa6765e32295ce2a",
+      "title": "ՇԴ բաշխվածությունը ըստ մարզերի,\nDistribution of diabetes by regions, 2025\n\n",
       "filters": [
         {
           "column": "Արժեք (ՇԴ մարզեր)",
@@ -659,6 +690,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_7/states/filter_initial_03_00_000/worksheets/003_մարզեր_3.json",
       "sha256": "25c8d74cf82cda243298ec56235a1f98df61306397c7232df19580f7c5bb9e75",
+      "title": " ՇԴ բաշխվածությունը ըստ մարզերի, \nDistribution of diabetes by regions, 2025",
       "filters": [
         {
           "column": "Արժեք (ՇԴ մարզեր)",
@@ -730,6 +762,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_7/states/filter_initial_03_00_001/worksheets/003_մարզեր_3.json",
       "sha256": "0bccb609098010ab32407637825781e0cf3c06d273e33772db1f306b4913c6fc",
+      "title": " ՇԴ բաշխվածությունը ըստ մարզերի, \nDistribution of diabetes by regions, 2025",
       "filters": [
         {
           "column": "Արժեք (ՇԴ մարզեր)",
@@ -801,6 +834,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_7/states/filter_initial_03_01_000/worksheets/003_մարզեր_3.json",
       "sha256": "088bf21d4f3150d3b535ac2940ed10c104c820501a59738b7352cf0c69a3413f",
+      "title": " ՇԴ բաշխվածությունը ըստ մարզերի, \nDistribution of diabetes by regions, 2025",
       "filters": [
         {
           "column": "Արժեք (ՇԴ մարզեր)",
@@ -872,6 +906,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_7/states/filter_initial_03_01_001/worksheets/003_մարզեր_3.json",
       "sha256": "6dbfce124cebb30f473d4e5a7cc0e6123420328e3089e05c9d854bd62917314c",
+      "title": " ՇԴ բաշխվածությունը ըստ մարզերի, \nDistribution of diabetes by regions, 2025",
       "filters": [
         {
           "column": "Արժեք (ՇԴ մարզեր)",

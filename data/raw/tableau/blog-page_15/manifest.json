@@ -30,6 +30,9 @@
       "parent_state_id": null,
       "worksheet_count": 3,
       "row_count": 140,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "missing_worksheets": []
     },
     {
@@ -39,6 +42,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 22,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "ՆՅ մարզեր",
       "selection": [
         {
@@ -68,6 +74,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 22,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "ՆՅ մարզեր",
       "selection": [
         {
@@ -112,6 +121,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_15/states/initial/worksheets/000_ՆՅ.json",
       "sha256": "10553d268eaf4e183c4029b7e5a14a3015195ef8e261e7f3d6f5b43dfd32929e",
+      "title": "Նյարդային համակարգի  հիվանդություններ ըստ տարիների\nDiseases of the nervous system by years, 2010-2025\n\n\n",
       "filters": [],
       "parameters": []
     },
@@ -133,6 +143,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_15/states/initial/worksheets/001_ՆՅ_մահ.json",
       "sha256": "69f5a57d0dc35e0bfcc15db93ef14943606e0ec29275b34bd97e96ebadba38b8",
+      "title": "Նյարդային համակարգի  հիվանդություններից մահացություն\nMortality from diseases of the nervous system, 2010-2025\n\n",
       "filters": [],
       "parameters": []
     },
@@ -157,6 +168,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_15/states/initial/worksheets/002_ՆՅ_մարզեր.json",
       "sha256": "5d5986f41f05f4b7e23147bb5b85ba329847c2973a75da3609927f7f79d1960a",
+      "title": "Նյարդային համակարգի  հիվանդացություն,\nDiseases of the nervous system, 2025",
       "filters": [
         {
           "column": "ընդ․",
@@ -205,6 +217,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_15/states/filter_initial_02_00_000/worksheets/002_ՆՅ_մարզեր.json",
       "sha256": "1c77ad149db99e8d76156dd5c4834ee67f2316e094dd4f3b47c32635aff2fc5b",
+      "title": "Նյարդային համակարգի  հիվանդացություն,\nDiseases of the nervous system, 2025",
       "filters": [
         {
           "column": "ընդ․",
@@ -252,6 +265,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_15/states/filter_initial_02_00_001/worksheets/002_ՆՅ_մարզեր.json",
       "sha256": "aac5f108f862d98e0d4267e6dafb4ce4866e334d4baea9c7cc4774fe9355ec35",
+      "title": "Նյարդային համակարգի  հիվանդացություն,\nDiseases of the nervous system, 2025",
       "filters": [
         {
           "column": "ընդ․",

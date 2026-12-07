@@ -5,6 +5,7 @@
   "parent_state_id": "navigation_005",
   "worksheet_count": 11,
   "row_count": 66,
+  "dashboard_texts": [],
   "selection": [
     {
       "column": "Ընտրել տարին",
@@ -28,11 +29,11 @@
   ],
   "commands": [
     {
-      "index": 52,
+      "index": 68,
       "command": "set-parameter-value",
-      "local_path": "data/raw/tableau/blog-page_991/commands/0052_set-parameter-value.json.gz",
-      "sha256": "6befd0c735526d2c5112da66f82dcb65aef4de8bfdadd7e8fe10d10c2e8fd4ee"
+      "local_path": "data/raw/tableau/blog-page_991/commands/0068_set-parameter-value.json.gz",
+      "sha256": "e4788edc02896e0829d8b67a604e9747de870e1c0e8f5c47dc6889b5041844e0"
     }
   ],
-  "command_index": 52
+  "command_index": 68
 }

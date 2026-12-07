@@ -20,7 +20,7 @@ Quick filters and parameters of every collected dashboard as published in its de
 | `domain_count` | INTEGER | Values that the control offers. |
 | `selected_count` | INTEGER | Values selected in the default state. |
 | `default_value` | VARCHAR | The selected value when exactly one value is selected in the default state; NULL otherwise. |
-| `expansion` | VARCHAR | expanded: a parameter, or a filter that publishes a part of its values selected; every value was requested, filters of one worksheet in combination, and has its own state unless it changes nothing \| expanded_from_all: a filter that publishes all values selected; every value was requested alone, with every other control in its default state \| all_selected: all values are selected and nothing was expanded, because the filter offers one value or is an exclude or multi-column filter \| not_expandable: an exclude or multi-column filter, a filter without a published domain, or a parameter that is not a list. |
+| `expansion` | VARCHAR | expanded: a parameter, or a filter that publishes a part of its values selected; every value was requested, filters of one worksheet in combination, and has its own state unless it changes nothing \| expanded_from_all: a filter that publishes all values selected, or an exclude filter that excludes none; every value was requested alone, with every other control in its default state, for an exclude filter by excluding every other value \| all_selected: all values are selected and nothing was expanded, because the filter offers one value or is a multi-column filter \| not_expandable: an exclude filter that excludes a part of its values, a multi-column filter, a filter without a published domain, or a parameter that is not a list. |
 | `collected_value_count` | INTEGER | Values of an expanded or expanded_from_all control that are the single default selection or select an additional state; NULL for other controls. It is lower than domain_count when a value changes no worksheet or the server did not accept it. |
 | `affected_worksheet_count` | INTEGER | Worksheets that Tableau declares as targets of the filter, or worksheets that changed with at least one value of the parameter. |
 
@@ -77,8 +77,9 @@ The Blogger pages linked from the NIH Health Analytics Center section, with tril
 | `local_page_path` | VARCHAR |  |
 | `page_sha256` | VARCHAR |  |
 | `fetched_at` | TIMESTAMP WITH TIME ZONE |  |
+| `title_year` | INTEGER | Year that the page title states, when it states exactly one; NULL otherwise. |
 
-### `meta_state` (table, 978 rows)
+### `meta_state` (table, 993 rows)
 
 Initial, navigated, filter-value and parameter-value states. selection_json records the exact filter combination or parameter value; no state is silently treated as another.
 
@@ -96,7 +97,9 @@ Initial, navigated, filter-value and parameter-value states. selection_json reco
 | `selection_json` | VARCHAR |  |
 | `worksheet_count` | INTEGER |  |
 | `row_count` | INTEGER |  |
-| `state_year` | INTEGER |  |
+| `state_year` | INTEGER | Year selected by a quick filter of a filter_value state; NULL otherwise. |
+| `dashboard_texts_json` | VARCHAR | Texts of the text zones of the dashboard in this state, exactly as published, in reading order: notes, legends and the stated period. A JSON array; they are not translated. |
+| `text_year` | INTEGER | Year of the date ranges that the dashboard texts state, for example 01/01/2025-01/09/2025, when all of them lie within one year; NULL otherwise. No other year of a text is used: a text can name the year of publication. |
 
 ### `meta_workbook` (table, 11 rows)
 
@@ -123,7 +126,7 @@ Logical worksheets within a canonical Tableau workbook.
 | `name_en` | VARCHAR |  |
 | `name_ru` | VARCHAR |  |
 
-### `meta_worksheet_snapshot` (table, 6,331 rows)
+### `meta_worksheet_snapshot` (table, 6,376 rows)
 
 A worksheet in one dashboard state, with its normalized JSON snapshot, schema, checksum, filter definitions and parameter context.
 
@@ -142,6 +145,8 @@ A worksheet in one dashboard state, with its normalized JSON snapshot, schema, c
 | `sha256` | VARCHAR |  |
 | `filters_json` | VARCHAR |  |
 | `parameters_json` | VARCHAR | Dashboard parameters that this worksheet depends on, with the value in effect for this snapshot; empty when no collected parameter changes the worksheet. |
+| `title_text` | VARCHAR | Title of the worksheet in this state as published, without surrounding whitespace; NULL when the worksheet shows no title. A title can change with a filter or parameter, so it belongs to the state. It is not translated. |
+| `title_year` | INTEGER | Year that the title states, when it states exactly one; NULL for a title without a year, with a range or with several years. |
 
 ## Dimensions
 
@@ -175,7 +180,7 @@ Armenia and its 10 provinces plus Yerevan, with ISO 3166-2:AM codes where applic
 
 ## Lossless source cells
 
-### `raw_tableau_cell` (table, 444,032 rows)
+### `raw_tableau_cell` (table, 448,023 rows)
 
 Lossless typed dump of every Tableau worksheet cell. A row is one mark of one pane; columns that a pane does not have are not cells. row_num and col_num are zero-based positions in the worksheet JSON snapshot.
 
@@ -196,7 +201,7 @@ Lossless typed dump of every Tableau worksheet cell. A row is one mark of one pa
 
 ## Normalized observations
 
-### `observation` (table, 265,493 rows)
+### `observation` (table, 267,911 rows)
 
 Long-format field observations with Tableau value and formatted alias combined. Values and aggregations are not rescaled or recalculated.
 
@@ -209,7 +214,8 @@ Long-format field observations with Tableau value and formatted alias combined. 
 | `pane_index` | INTEGER | Zero-based Tableau pane of the mark. Different panes of a worksheet hold different measures or layers and are never aligned by position. |
 | `field_key` | VARCHAR | Field caption, extended with the full field name when two fields of the worksheet share a caption. |
 | `field_id` | VARCHAR |  |
-| `period_year` | INTEGER | Year detected in a year field of the mark or inherited from a year selected by a quick filter; NULL when no explicit year is published. A year chosen through a dashboard parameter is not propagated, see meta_worksheet_snapshot.parameters_json. |
+| `period_year` | INTEGER | Year of the observation from the most specific statement that the source publishes, see period_year_basis; NULL when none exists. The value of a dashboard parameter is never used by itself, see meta_worksheet_snapshot.parameters_json: a worksheet can show years relative to it. |
+| `period_year_basis` | VARCHAR | Where period_year comes from, in order of precedence: mark (a year field of the mark, or a field of the mark that is named by a year) \| filter (the year selected by the quick filter of the state) \| worksheet_title (the single year in the title of the worksheet in this state, meta_worksheet_snapshot.title_year) \| dashboard_text (the year of the period stated in a text of the dashboard, meta_state.text_year) \| source_title (the single year in the title of the page, meta_source.title_year). NULL when period_year is NULL. |
 | `region_id` | VARCHAR | Canonical region for exact recognized region labels; NULL for every other value. |
 | `value_kind` | VARCHAR |  |
 | `value_text` | VARCHAR |  |
@@ -221,7 +227,7 @@ Long-format field observations with Tableau value and formatted alias combined. 
 
 ## Filter states
 
-### `state_filter` (table, 1,100 rows)
+### `state_filter` (table, 1,115 rows)
 
 One selected value per quick filter of a filter_value state, or the parameter value of a parameter_value state.
 
@@ -278,7 +284,7 @@ Armenian strings still lacking an English or Russian translation in the current 
 | `missing_en` | BOOLEAN |  |
 | `missing_ru` | BOOLEAN |  |
 
-### `qc_summary` (view, 17 rows)
+### `qc_summary` (view, 18 rows)
 
 Source coverage, lossless-cell, pane-alignment, worksheet-composition, selection, value-coverage, translation and observation checks.
 
@@ -287,6 +293,20 @@ Source coverage, lossless-cell, pane-alignment, worksheet-composition, selection
 | `check_name` | VARCHAR |  |
 | `status` | VARCHAR |  |
 | `details` | VARCHAR |  |
+
+### `qc_title_year_conflict` (view, 0 rows)
+
+Worksheet snapshots whose title states one year while their marks or the year filter of their state give another; the year of the mark or filter is kept.
+
+| column | type | description |
+|---|---|---|
+| `source_id` | VARCHAR |  |
+| `state_id` | VARCHAR |  |
+| `worksheet_index` | INTEGER |  |
+| `title_text` | VARCHAR |  |
+| `title_year` | INTEGER |  |
+| `first_year` | INTEGER |  |
+| `last_year` | INTEGER |  |
 
 ## Views
 
@@ -312,6 +332,7 @@ Only the initially published and directly navigated dashboard states, excluding 
 | `worksheet_index` | INTEGER |  |
 | `worksheet_id` | VARCHAR |  |
 | `worksheet_name` | VARCHAR |  |
+| `worksheet_title` | VARCHAR |  |
 | `row_num` | INTEGER |  |
 | `pane_index` | INTEGER |  |
 | `field_key` | VARCHAR |  |
@@ -321,6 +342,7 @@ Only the initially published and directly navigated dashboard states, excluding 
 | `field_label_en` | VARCHAR |  |
 | `field_label_ru` | VARCHAR |  |
 | `period_year` | INTEGER |  |
+| `period_year_basis` | VARCHAR |  |
 | `region_id` | VARCHAR |  |
 | `region_hy` | VARCHAR |  |
 | `region_en` | VARCHAR |  |
@@ -338,7 +360,7 @@ Only the initially published and directly navigated dashboard states, excluding 
 | `tableau_url` | VARCHAR |  |
 | `blog_url` | VARCHAR |  |
 
-### `v_filter_observation` (view, 188,214 rows)
+### `v_filter_observation` (view, 190,632 rows)
 
 Additional observations collected for every published filter value and their within-worksheet combinations, for every worksheet that the filter changes.
 
@@ -360,6 +382,7 @@ Additional observations collected for every published filter value and their wit
 | `worksheet_index` | INTEGER |  |
 | `worksheet_id` | VARCHAR |  |
 | `worksheet_name` | VARCHAR |  |
+| `worksheet_title` | VARCHAR |  |
 | `row_num` | INTEGER |  |
 | `pane_index` | INTEGER |  |
 | `field_key` | VARCHAR |  |
@@ -369,6 +392,7 @@ Additional observations collected for every published filter value and their wit
 | `field_label_en` | VARCHAR |  |
 | `field_label_ru` | VARCHAR |  |
 | `period_year` | INTEGER |  |
+| `period_year_basis` | VARCHAR |  |
 | `region_id` | VARCHAR |  |
 | `region_hy` | VARCHAR |  |
 | `region_en` | VARCHAR |  |
@@ -386,7 +410,7 @@ Additional observations collected for every published filter value and their wit
 | `tableau_url` | VARCHAR |  |
 | `blog_url` | VARCHAR |  |
 
-### `v_observation` (view, 265,493 rows)
+### `v_observation` (view, 267,911 rows)
 
 All collected field observations with trilingual labels, year, region, exact filter or parameter state and source lineage.
 
@@ -408,6 +432,7 @@ All collected field observations with trilingual labels, year, region, exact fil
 | `worksheet_index` | INTEGER |  |
 | `worksheet_id` | VARCHAR |  |
 | `worksheet_name` | VARCHAR |  |
+| `worksheet_title` | VARCHAR | Title of the worksheet in this state as published; it often names the indicator, the unit and the year. Not translated. |
 | `row_num` | INTEGER |  |
 | `pane_index` | INTEGER |  |
 | `field_key` | VARCHAR |  |
@@ -417,6 +442,7 @@ All collected field observations with trilingual labels, year, region, exact fil
 | `field_label_en` | VARCHAR |  |
 | `field_label_ru` | VARCHAR |  |
 | `period_year` | INTEGER |  |
+| `period_year_basis` | VARCHAR | mark \| filter \| worksheet_title \| dashboard_text \| source_title: where period_year comes from, see observation.period_year_basis. |
 | `region_id` | VARCHAR |  |
 | `region_hy` | VARCHAR |  |
 | `region_en` | VARCHAR |  |
@@ -456,6 +482,7 @@ Additional observations collected for every other value of a dashboard list para
 | `worksheet_index` | INTEGER |  |
 | `worksheet_id` | VARCHAR |  |
 | `worksheet_name` | VARCHAR |  |
+| `worksheet_title` | VARCHAR |  |
 | `row_num` | INTEGER |  |
 | `pane_index` | INTEGER |  |
 | `field_key` | VARCHAR |  |
@@ -465,6 +492,7 @@ Additional observations collected for every other value of a dashboard list para
 | `field_label_en` | VARCHAR |  |
 | `field_label_ru` | VARCHAR |  |
 | `period_year` | INTEGER |  |
+| `period_year_basis` | VARCHAR |  |
 | `region_id` | VARCHAR |  |
 | `region_hy` | VARCHAR |  |
 | `region_en` | VARCHAR |  |
@@ -506,7 +534,7 @@ Coverage and collection counts for each NIH-linked dashboard page.
 | `first_year` | INTEGER |  |
 | `last_year` | INTEGER |  |
 
-### `v_state_filter` (view, 1,100 rows)
+### `v_state_filter` (view, 1,115 rows)
 
 Filter combinations and parameter values with English and Russian labels where translations are available; values without Armenian text are shown as published.
 

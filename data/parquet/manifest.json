@@ -1,21 +1,21 @@
 {
   "format_version": 1,
-  "created_at": "2026-12-07T05:15:57.043662+00:00",
+  "created_at": "2026-12-07T05:59:20.533351+00:00",
   "source_database": {
     "file": "arm_nih_data.duckdb",
-    "size_bytes": 67121152,
-    "sha256": "42828cbed9a93d6860032e7d3d3e2ca73bfbce86e049baa45a4ea095e5516b2a"
+    "size_bytes": 68431872,
+    "sha256": "d98c8b0a8845eff100cf2a91d0d3a7a2fb2cbd496307c0bf393ed530ff8cddcc"
   },
   "compressed_database": {
     "file": "arm_nih_data.duckdb.zst",
     "compression": "ZStandard",
     "level": 19,
-    "size_bytes": 2917440,
-    "sha256": "7165c6ae9abc90e9b2521e60f8b1f9e6c090da270ca0df806ef75d6fe18a5027"
+    "size_bytes": 3043410,
+    "sha256": "894e911e98680354c09d424e5e7d6bdc07f848e449a89e7a87ef86c09b4a6b11"
   },
   "parquet_compression": "ZStandard",
   "verification": "Exact two-way EXCEPT ALL comparison for every table and view",
-  "compression_ratio": 23.007,
+  "compression_ratio": 22.485,
   "objects": [
     {
       "name": "dim_field",
@@ -154,8 +154,8 @@
           "type": "INTEGER"
         }
       ],
-      "size_bytes": 5716,
-      "sha256": "826f1b24eb374bf822d162eae8d285915841af989716802e9d6b3e314ae5dc77",
+      "size_bytes": 5681,
+      "sha256": "8d98b3dd625f4f15311721e71e6edfd461c6241d0c60779a3643f2a7a34f2a7f",
       "verified": true
     },
     {
@@ -252,8 +252,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 7601,
-      "sha256": "88e7b2c13a6874efa9df034f8d0ebf95baf67bb4bfa0395321443762987cb009",
+      "size_bytes": 7616,
+      "sha256": "2980a8b6b35e25b061dabe34b610ef1c5c31bf450ecd8e70eed594adb60da4fb",
       "verified": true
     },
     {
@@ -317,17 +317,21 @@
         {
           "name": "fetched_at",
           "type": "TIMESTAMP WITH TIME ZONE"
+        },
+        {
+          "name": "title_year",
+          "type": "INTEGER"
         }
       ],
-      "size_bytes": 7933,
-      "sha256": "b3b922419fa5753d17664e4169174506b84d48a78a4c9c5c1af09780acaf2d63",
+      "size_bytes": 8164,
+      "sha256": "9c1f79a8ea848aea687192c00ff377890fa5df520f65530b29588138422cd19b",
       "verified": true
     },
     {
       "name": "meta_state",
       "kind": "table",
       "file": "meta_state.parquet",
-      "rows": 978,
+      "rows": 993,
       "columns": [
         {
           "name": "source_id",
@@ -380,10 +384,18 @@
         {
           "name": "state_year",
           "type": "INTEGER"
+        },
+        {
+          "name": "dashboard_texts_json",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "text_year",
+          "type": "INTEGER"
         }
       ],
-      "size_bytes": 18708,
-      "sha256": "2728699233702868628fdc7885fb59d132525d8f7e600af1614a78554ace1dbf",
+      "size_bytes": 22485,
+      "sha256": "2187b0bdf49f16c5d9e780ed9fc215cbe0c0c03a8b81244312a5cbd11a352250",
       "verified": true
     },
     {
@@ -456,7 +468,7 @@
       "name": "meta_worksheet_snapshot",
       "kind": "table",
       "file": "meta_worksheet_snapshot.parquet",
-      "rows": 6331,
+      "rows": 6376,
       "columns": [
         {
           "name": "source_id",
@@ -509,17 +521,25 @@
         {
           "name": "parameters_json",
           "type": "VARCHAR"
+        },
+        {
+          "name": "title_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_year",
+          "type": "INTEGER"
         }
       ],
-      "size_bytes": 189622,
-      "sha256": "465b7e237fdad82b5509d76bb36fe39162e5e42a871d603f68e9f32a2687f13f",
+      "size_bytes": 196958,
+      "sha256": "921ad7f4fdc91a7f9d23aaf4acd5fba3152e439c08833391c8a5044bbfa5f405",
       "verified": true
     },
     {
       "name": "observation",
       "kind": "table",
       "file": "observation.parquet",
-      "rows": 265493,
+      "rows": 267911,
       "columns": [
         {
           "name": "source_id",
@@ -554,6 +574,10 @@
           "type": "INTEGER"
         },
         {
+          "name": "period_year_basis",
+          "type": "VARCHAR"
+        },
+        {
           "name": "region_id",
           "type": "VARCHAR"
         },
@@ -586,8 +610,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 697871,
-      "sha256": "3016c5cc1dd694b7620e5a4f61f343b5169e2c4f9a70f83b61c41d2a1db35f48",
+      "size_bytes": 706405,
+      "sha256": "4d7de68d97a0feac9b644470f91d296cd9e07cca75c6eddd181e6606ebf7434a",
       "verified": true
     },
     {
@@ -656,7 +680,7 @@
       "name": "raw_tableau_cell",
       "kind": "table",
       "file": "raw_tableau_cell.parquet",
-      "rows": 444032,
+      "rows": 448023,
       "columns": [
         {
           "name": "source_id",
@@ -707,15 +731,15 @@
           "type": "BOOLEAN"
         }
       ],
-      "size_bytes": 401505,
-      "sha256": "ae3b5fbae62745a4ad504075b9fcabadc276fddea2fb3f9efdce1018c752074a",
+      "size_bytes": 406744,
+      "sha256": "49eb326928719e446f68bb2d8300a1bcfcaec4aa5db250ee49f0fc92810a80d9",
       "verified": true
     },
     {
       "name": "state_filter",
       "kind": "table",
       "file": "state_filter.parquet",
-      "rows": 1100,
+      "rows": 1115,
       "columns": [
         {
           "name": "source_id",
@@ -754,8 +778,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 16373,
-      "sha256": "fc015a608bf9323ad2f74f32afb02dc96f60e89273026a1fc39af0c5296c5b20",
+      "size_bytes": 17255,
+      "sha256": "e23ef1575a62496c53af645ad20aebeface248d3babcd44c4dd76e0a884f797a",
       "verified": true
     },
     {
@@ -797,7 +821,7 @@
       "name": "qc_summary",
       "kind": "view",
       "file": "qc_summary.parquet",
-      "rows": 17,
+      "rows": 18,
       "columns": [
         {
           "name": "check_name",
@@ -812,8 +836,47 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 1694,
-      "sha256": "e7301374f6a13b321a1337a5d8ba97af90c0d9370435c343972f45b09fa11c76",
+      "size_bytes": 1828,
+      "sha256": "41176ee16b93edeee1bf8017b43a4fba3fc70e85d553c3a9c05961a488460963",
+      "verified": true
+    },
+    {
+      "name": "qc_title_year_conflict",
+      "kind": "view",
+      "file": "qc_title_year_conflict.parquet",
+      "rows": 0,
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "worksheet_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "title_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "first_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "last_year",
+          "type": "INTEGER"
+        }
+      ],
+      "size_bytes": 240,
+      "sha256": "add05f48f9dde737a0910a12853fc801b75b545da64c411d74163751f63acf62",
       "verified": true
     },
     {
@@ -887,6 +950,10 @@
           "type": "VARCHAR"
         },
         {
+          "name": "worksheet_title",
+          "type": "VARCHAR"
+        },
+        {
           "name": "row_num",
           "type": "INTEGER"
         },
@@ -921,6 +988,10 @@
         {
           "name": "period_year",
           "type": "INTEGER"
+        },
+        {
+          "name": "period_year_basis",
+          "type": "VARCHAR"
         },
         {
           "name": "region_id",
@@ -987,15 +1058,15 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 229641,
-      "sha256": "5b650cf0e2e87348b8e6141e7593c75390751489eb427ef3360a54a73b23af11",
+      "size_bytes": 233741,
+      "sha256": "74e4d69bcd3003a1f3b99587694d0e101efa941c8003be24aa5e876ef2f51dc2",
       "verified": true
     },
     {
       "name": "v_filter_observation",
       "kind": "view",
       "file": "v_filter_observation.parquet",
-      "rows": 188214,
+      "rows": 190632,
       "columns": [
         {
           "name": "source_id",
@@ -1062,6 +1133,10 @@
           "type": "VARCHAR"
         },
         {
+          "name": "worksheet_title",
+          "type": "VARCHAR"
+        },
+        {
           "name": "row_num",
           "type": "INTEGER"
         },
@@ -1096,6 +1171,10 @@
         {
           "name": "period_year",
           "type": "INTEGER"
+        },
+        {
+          "name": "period_year_basis",
+          "type": "VARCHAR"
         },
         {
           "name": "region_id",
@@ -1162,15 +1241,15 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 583889,
-      "sha256": "9ffd23e70c4e3fb2afd62e94d6c55cae6433727d5d7352468d10ced1e20f6e2f",
+      "size_bytes": 598157,
+      "sha256": "ad9d045aac017b10633095e6190fc71a36db9881a3d43051693ac6ea0fe64e74",
       "verified": true
     },
     {
       "name": "v_observation",
       "kind": "view",
       "file": "v_observation.parquet",
-      "rows": 265493,
+      "rows": 267911,
       "columns": [
         {
           "name": "source_id",
@@ -1237,6 +1316,10 @@
           "type": "VARCHAR"
         },
         {
+          "name": "worksheet_title",
+          "type": "VARCHAR"
+        },
+        {
           "name": "row_num",
           "type": "INTEGER"
         },
@@ -1271,6 +1354,10 @@
         {
           "name": "period_year",
           "type": "INTEGER"
+        },
+        {
+          "name": "period_year_basis",
+          "type": "VARCHAR"
         },
         {
           "name": "region_id",
@@ -1337,8 +1424,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 945032,
-      "sha256": "b6910c62b9f8079573818bba2855be89a5d19846db9ed90f31098035c7936c2a",
+      "size_bytes": 964206,
+      "sha256": "01ca22908970284b906b90cddb047ea2fff20d2958c835bc09444dc7654bcea3",
       "verified": true
     },
     {
@@ -1412,6 +1499,10 @@
           "type": "VARCHAR"
         },
         {
+          "name": "worksheet_title",
+          "type": "VARCHAR"
+        },
+        {
           "name": "row_num",
           "type": "INTEGER"
         },
@@ -1446,6 +1537,10 @@
         {
           "name": "period_year",
           "type": "INTEGER"
+        },
+        {
+          "name": "period_year_basis",
+          "type": "VARCHAR"
         },
         {
           "name": "region_id",
@@ -1512,8 +1607,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 239985,
-      "sha256": "839c23469705f578f0ed5662c1bdfdd46e08043e00405b8553cb9f413a364535",
+      "size_bytes": 243661,
+      "sha256": "c220ce2e53e8e068a09392242d3a182df8e94187c1f944f396ef6a9faaf2de4f",
       "verified": true
     },
     {
@@ -1591,15 +1686,15 @@
           "type": "INTEGER"
         }
       ],
-      "size_bytes": 6272,
-      "sha256": "b395db4bf08e4424e926888257e701bb97a01866554081a800c74169a0934f40",
+      "size_bytes": 6280,
+      "sha256": "d25800ad4a352cc5fccbd342e7535bc14a7b2c31359249d5372dd84bf329f3db",
       "verified": true
     },
     {
       "name": "v_state_filter",
       "kind": "view",
       "file": "v_state_filter.parquet",
-      "rows": 1100,
+      "rows": 1115,
       "columns": [
         {
           "name": "source_id",
@@ -1654,8 +1749,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 26908,
-      "sha256": "57b1a075e7a40aeef4dd2c2cdd7590abf1fac9980124ddd2a8f72c0a769d0930",
+      "size_bytes": 28241,
+      "sha256": "0d55c8ee99943bbf76ac7d3d20beb9869d087193ff04bf4a31d9b11e3eb40be3",
       "verified": true
     },
     {
@@ -1694,7 +1789,7 @@
         }
       ],
       "size_bytes": 1847,
-      "sha256": "c3a991853c40ee8afbbeb921e0fd7f3b90c18855b415e63fabed6860dcce696a",
+      "sha256": "998776ba4ed9f0c420b7d3bd51303a2083ff3884647182fba5ebe76a4123c763",
       "verified": true
     }
   ]

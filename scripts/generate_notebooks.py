@@ -129,9 +129,10 @@ def generate(lang: str, text: dict) -> None:
             SELECT source_id, title_{lang} AS topic, workbook_id, state_count,
                    worksheet_rows, observations, numeric_observations, first_year, last_year
             FROM v_source_inventory
+            ORDER BY source_id
         ''').fetchdf()
         inventory["_order"] = inventory["source_id"].map({{source_id: index for index, source_id in enumerate({SOURCES!r})}})
-        display(inventory.sort_values("_order").drop(columns="_order"))
+        display(inventory.sort_values("_order").drop(columns="_order").reset_index(drop=True))
         workbooks = con.execute("SELECT * FROM v_workbook_inventory ORDER BY workbook_id").fetchdf()
         display(workbooks)
     """)
@@ -143,6 +144,9 @@ def generate(lang: str, text: dict) -> None:
                    label_{lang} AS category, value_number, value_text, alias_text
             FROM v_observation
             WHERE field_label_{lang} IS NOT NULL
+              AND source_id = 'blog-page_14'
+              AND state_id = 'initial'
+            ORDER BY worksheet_index, row_num, field_key
             LIMIT 15
         ''').fetchdf()
         display(example)
@@ -163,7 +167,7 @@ def generate(lang: str, text: dict) -> None:
             FROM v_filter_observation
             WHERE source_id = 'blog-page_78'
             GROUP BY ALL
-            ORDER BY state_id
+            ORDER BY state_id, worksheet_name, filter_json
             LIMIT 12
         ''').fetchdf()
         display(filter_examples)
@@ -183,7 +187,7 @@ def generate(lang: str, text: dict) -> None:
               AND worksheet_name = 'female'
               AND extraction_method IN ('navigation', 'parameter_value')
               AND value_number IS NOT NULL
-            ORDER BY selected_year
+            ORDER BY selected_year, state_id, field_caption
         ''').fetchdf()
         display(parameter_example)
     """)
@@ -247,7 +251,7 @@ def generate(lang: str, text: dict) -> None:
             WHERE source_id = 'blog-page_14'
               AND worksheet_name = 'marz'
               AND field_caption = 'SUM(Կցագրված Բնակչության թիվը)'
-            ORDER BY value DESC
+            ORDER BY value DESC, region
         ''').fetchdf()
         display(population)
         ax = population.plot(x="region", y="value", kind="bar", figsize=(11, 4), legend=False)
@@ -270,7 +274,7 @@ def generate(lang: str, text: dict) -> None:
               AND m.pane_index = 0
               AND m.field_key = 'AGG(Պացիենտ տարի)'
               AND d.field_caption = 'Հիվանդություն'
-            ORDER BY value DESC
+            ORDER BY value DESC, disease
             LIMIT 10
         ''').fetchdf()
         display(cvd)
@@ -291,7 +295,7 @@ def generate(lang: str, text: dict) -> None:
               AND state_id = 'initial'
               AND worksheet_name = 'hh iravicjhak'
               AND field_caption = 'SUM(Թերաճություն (Մարզեր))'
-            ORDER BY value DESC
+            ORDER BY value DESC, region
         ''').fetchdf()
         display(nutrition)
         ax = nutrition.plot(x="region", y="value", kind="bar", figsize=(11, 4), legend=False)
@@ -309,7 +313,7 @@ def generate(lang: str, text: dict) -> None:
                 SELECT source_title_{lang} AS topic, worksheet_name,
                        field_label_{lang} AS field, period_year, region_{lang} AS region,
                        label_{lang} AS category, value_number, alias_text
-                FROM v_observation
+                FROM v_default_observation
                 WHERE source_id = ?
                   AND value_number IS NOT NULL
                   AND field_caption NOT LIKE 'Latitude%%'
@@ -317,7 +321,7 @@ def generate(lang: str, text: dict) -> None:
                   AND field_caption NOT LIKE 'YEAR%%'
                   AND field_caption NOT LIKE '%%Տարեթիվ%%'
                   AND field_caption NOT IN ('թվական', 'թվականներ', 'Թվական', 'Թվ', 'Թ․', 'թ․', 'Տ/թ', 'տար', 'SUM(թ․)')
-                ORDER BY period_year DESC NULLS LAST, worksheet_name, field_caption
+                ORDER BY period_year DESC NULLS LAST, worksheet_name, field_caption, state_id, worksheet_index, row_num, field_key
                 LIMIT 5
             ''', [source_id]).fetchdf()
             print()
@@ -373,6 +377,9 @@ def generate(lang: str, text: dict) -> None:
     """)
     markdown(nb, text["close"])
     code(nb, "con.close()")
+    # nbformat gives every new cell a random id; positional ids keep a regenerated notebook identical to the previous one.
+    for position, cell in enumerate(nb.cells, start=1):
+        cell["id"] = f"cell-{position:02d}"
     path = ROOT / "docs" / lang / "examples.ipynb"
     path.parent.mkdir(parents=True, exist_ok=True)
     nbf.write(nb, path)

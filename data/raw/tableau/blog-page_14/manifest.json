@@ -30,6 +30,11 @@
       "parent_state_id": null,
       "worksheet_count": 6,
       "row_count": 25,
+      "dashboard_texts": [
+        "Մարզային տվյալներ",
+        "ՀՀ տվյալներ",
+        "Մարզային տվյալները դիտելու համար փոխեք անջատիչի դիրքը\n"
+      ],
       "missing_worksheets": []
     },
     {
@@ -39,6 +44,11 @@
       "parent_state_id": null,
       "worksheet_count": 6,
       "row_count": 25,
+      "dashboard_texts": [
+        "ՀՀ տվյալներ",
+        "Մարզային տվյալներ",
+        "ՀՀ տվյալները դիտելու համար փոխեք անջատիչի դիրքը\n"
+      ],
       "missing_worksheets": [],
       "commands": [
         {
@@ -56,6 +66,11 @@
       "parent_state_id": "navigation_001",
       "worksheet_count": 6,
       "row_count": 25,
+      "dashboard_texts": [
+        "ՀՀ տվյալներ",
+        "Մարզային տվյալներ",
+        "ՀՀ տվյալները դիտելու համար փոխեք անջատիչի դիրքը\n"
+      ],
       "target_worksheet_name": "marz",
       "selection": [
         {
@@ -90,6 +105,11 @@
       "parent_state_id": "navigation_001",
       "worksheet_count": 6,
       "row_count": 25,
+      "dashboard_texts": [
+        "ՀՀ տվյալներ",
+        "Մարզային տվյալներ",
+        "ՀՀ տվյալները դիտելու համար փոխեք անջատիչի դիրքը\n"
+      ],
       "target_worksheet_name": "marz",
       "selection": [
         {
@@ -124,6 +144,11 @@
       "parent_state_id": "navigation_001",
       "worksheet_count": 6,
       "row_count": 25,
+      "dashboard_texts": [
+        "ՀՀ տվյալներ",
+        "Մարզային տվյալներ",
+        "ՀՀ տվյալները դիտելու համար փոխեք անջատիչի դիրքը\n"
+      ],
       "target_worksheet_name": "marz",
       "selection": [
         {
@@ -158,6 +183,11 @@
       "parent_state_id": "navigation_001",
       "worksheet_count": 6,
       "row_count": 24,
+      "dashboard_texts": [
+        "ՀՀ տվյալներ",
+        "Մարզային տվյալներ",
+        "ՀՀ տվյալները դիտելու համար փոխեք անջատիչի դիրքը\n"
+      ],
       "target_worksheet_name": "marz",
       "selection": [
         {
@@ -192,6 +222,11 @@
       "parent_state_id": "navigation_001",
       "worksheet_count": 6,
       "row_count": 25,
+      "dashboard_texts": [
+        "ՀՀ տվյալներ",
+        "Մարզային տվյալներ",
+        "ՀՀ տվյալները դիտելու համար փոխեք անջատիչի դիրքը\n"
+      ],
       "target_worksheet_name": "marz",
       "selection": [
         {
@@ -226,6 +261,11 @@
       "parent_state_id": "navigation_001",
       "worksheet_count": 6,
       "row_count": 25,
+      "dashboard_texts": [
+        "ՀՀ տվյալներ",
+        "Մարզային տվյալներ",
+        "ՀՀ տվյալները դիտելու համար փոխեք անջատիչի դիրքը\n"
+      ],
       "target_worksheet_name": "marz",
       "selection": [
         {
@@ -260,6 +300,11 @@
       "parent_state_id": "navigation_001",
       "worksheet_count": 6,
       "row_count": 25,
+      "dashboard_texts": [
+        "ՀՀ տվյալներ",
+        "Մարզային տվյալներ",
+        "ՀՀ տվյալները դիտելու համար փոխեք անջատիչի դիրքը\n"
+      ],
       "target_worksheet_name": "marz",
       "selection": [
         {
@@ -294,6 +339,11 @@
       "parent_state_id": "navigation_001",
       "worksheet_count": 6,
       "row_count": 25,
+      "dashboard_texts": [
+        "ՀՀ տվյալներ",
+        "Մարզային տվյալներ",
+        "ՀՀ տվյալները դիտելու համար փոխեք անջատիչի դիրքը\n"
+      ],
       "target_worksheet_name": "marz",
       "selection": [
         {
@@ -328,6 +378,11 @@
       "parent_state_id": "navigation_001",
       "worksheet_count": 6,
       "row_count": 24,
+      "dashboard_texts": [
+        "ՀՀ տվյալներ",
+        "Մարզային տվյալներ",
+        "ՀՀ տվյալները դիտելու համար փոխեք անջատիչի դիրքը\n"
+      ],
       "target_worksheet_name": "marz",
       "selection": [
         {
@@ -362,6 +417,11 @@
       "parent_state_id": "navigation_001",
       "worksheet_count": 6,
       "row_count": 25,
+      "dashboard_texts": [
+        "ՀՀ տվյալներ",
+        "Մարզային տվյալներ",
+        "ՀՀ տվյալները դիտելու համար փոխեք անջատիչի դիրքը\n"
+      ],
       "target_worksheet_name": "marz",
       "selection": [
         {
@@ -409,6 +469,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/initial/worksheets/000_bads_and_hosp_hh.json",
       "sha256": "7e5d69a1ae0fd18509472b6312167087973ecc0a25dd1dc4598e524fadaecfac",
+      "title": " Մահճակալներ, Հոսպիտալացում \nԱԱՊ հաճախումներ",
       "filters": [],
       "parameters": []
     },
@@ -428,6 +489,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/initial/worksheets/001_hr_hh.json",
       "sha256": "45379786b767edcb56109443280e997cacf39360a993b922d5aa638da8c95bc3",
+      "title": "Կադրային ներուժ",
       "filters": [],
       "parameters": []
     },
@@ -449,6 +511,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/initial/worksheets/002_hr_hh_sex.json",
       "sha256": "6a33f9d9c4da17a56c86654415383a9d3f660f6842a3d803311f0cac01340b5d",
+      "title": "Կադրային ներուժ՝ ըստ սեռի",
       "filters": [],
       "parameters": []
     },
@@ -469,6 +532,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/initial/worksheets/003_main.json",
       "sha256": "09c571ee1557220c80196743c9ee7da325f6d36c8d425199a88b9dbec0e12dba",
+      "title": "",
       "filters": [],
       "parameters": []
     },
@@ -489,6 +553,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/initial/worksheets/004_հոսպ_hh.json",
       "sha256": "06a2a1bb306c23afd6d4a49637fc37c604509f85a00b7fa88f00d724e74ff33d",
+      "title": "Բուժհաստատություններ\n ըստ տեսակի",
       "filters": [],
       "parameters": []
     },
@@ -518,6 +583,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/initial/worksheets/005_նեղ_մասնագ_hh.json",
       "sha256": "f5a77598f8058ab90c25baec1bc088ce800fcaf38763bf74d62a1e1eaba032a8",
+      "title": "Մասնագետներ",
       "filters": [],
       "parameters": []
     },
@@ -538,6 +604,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/navigation_001/worksheets/000_bads_and_hosp.json",
       "sha256": "e6353fbfea7ac0b965a8b8eecd0f696e35c81fad1ff75951951b99988c99d8c2",
+      "title": " Մահճակալներ, Հոսպիտալացում,\nԱԱՊ հաճախումների թիվ\n",
       "filters": [],
       "parameters": []
     },
@@ -557,6 +624,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/navigation_001/worksheets/001_hr.json",
       "sha256": "9a55e6e3180e68b7a4853468808702f78db748f25a79cbfd01deef55170a0b92",
+      "title": "Կադրային ներուժ",
       "filters": [],
       "parameters": []
     },
@@ -582,6 +650,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/navigation_001/worksheets/002_hr_մաՐԶ_sex_2.json",
       "sha256": "acaf12bbb83343f1d1e71d57dc0b67b51454d3f41a3d31b47d0b97cf65492c08",
+      "title": "Կադրային ներուժ՝ ըստ սեռի",
       "filters": [],
       "parameters": []
     },
@@ -605,6 +674,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/navigation_001/worksheets/003_marz.json",
       "sha256": "ea77f80cd8a265e98241a501ee5301323ed16676fc8f532f5397a56434640d48",
+      "title": "Մարզային տվյալներ",
       "filters": [
         {
           "column": "Մարզ (Kadrer)",
@@ -668,6 +738,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/navigation_001/worksheets/004_հոսպ_մարզ.json",
       "sha256": "100b31f165185b3b02bc203eba2c1e3aad26972794b2b3479166945267862096",
+      "title": "Բուժհաստատություններ \nըստ տեսակի",
       "filters": [],
       "parameters": []
     },
@@ -697,6 +768,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/navigation_001/worksheets/005_նեղ_մասնագ.json",
       "sha256": "b6f087d6d342ca556a770c4bbc0ad158be49b170c04c12886f693f663916e371",
+      "title": "Մասնագետներ",
       "filters": [],
       "parameters": []
     },
@@ -717,6 +789,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_000/worksheets/000_bads_and_hosp.json",
       "sha256": "e502096992f3a2a01f15fce642a735122a11e7b9109e65d68ec30461c1367421",
+      "title": " Մահճակալներ, Հոսպիտալացում,\nԱԱՊ հաճախումների թիվ\n",
       "filters": [],
       "parameters": []
     },
@@ -736,6 +809,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_000/worksheets/001_hr.json",
       "sha256": "830589a9dc25e293de7f0d55bb2f6d78404290efec7172cb69fed4415aba2917",
+      "title": "Կադրային ներուժ",
       "filters": [],
       "parameters": []
     },
@@ -761,6 +835,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_000/worksheets/002_hr_մաՐԶ_sex_2.json",
       "sha256": "9d43a2ca05d8c592df90199e38cd30bf8c88546aae0cffce80232aa5c8460c6a",
+      "title": "Կադրային ներուժ՝ ըստ սեռի",
       "filters": [],
       "parameters": []
     },
@@ -784,6 +859,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_000/worksheets/003_marz.json",
       "sha256": "808dbc4895f86870280daefdbef33b47636022cb25ca62679b910e526ed37ac8",
+      "title": "Մարզային տվյալներ",
       "filters": [
         {
           "column": "Մարզ (Kadrer)",
@@ -847,6 +923,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_000/worksheets/004_հոսպ_մարզ.json",
       "sha256": "30a6cfa7259c69e509638ea2ead0e678b3ffbbad7d628e4ec1625d2baa337e39",
+      "title": "Բուժհաստատություններ \nըստ տեսակի",
       "filters": [],
       "parameters": []
     },
@@ -876,6 +953,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_000/worksheets/005_նեղ_մասնագ.json",
       "sha256": "b18996d24b0f5bd674eba256f7c49da60edc9cae13949a13e04969f58238e690",
+      "title": "Մասնագետներ",
       "filters": [],
       "parameters": []
     },
@@ -896,6 +974,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_001/worksheets/000_bads_and_hosp.json",
       "sha256": "e390cec111652f38364c697d66ee13a85864736878a7ad29032d193494519464",
+      "title": " Մահճակալներ, Հոսպիտալացում,\nԱԱՊ հաճախումների թիվ\n",
       "filters": [],
       "parameters": []
     },
@@ -915,6 +994,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_001/worksheets/001_hr.json",
       "sha256": "27883e5250fbb8033bc05df2f52f1808435878b0ea15288c6241a373e7c1c918",
+      "title": "Կադրային ներուժ",
       "filters": [],
       "parameters": []
     },
@@ -940,6 +1020,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_001/worksheets/002_hr_մաՐԶ_sex_2.json",
       "sha256": "08cf2f20e9c832fd2cb5bdd31458b38a15728d6ac54cc46bc217e73b6b8b3087",
+      "title": "Կադրային ներուժ՝ ըստ սեռի",
       "filters": [],
       "parameters": []
     },
@@ -963,6 +1044,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_001/worksheets/003_marz.json",
       "sha256": "e160ad3b5bdab844ef1b29d91bcb0c90e8eca082291011d358e1739336aae0e8",
+      "title": "Մարզային տվյալներ",
       "filters": [
         {
           "column": "Մարզ (Kadrer)",
@@ -1026,6 +1108,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_001/worksheets/004_հոսպ_մարզ.json",
       "sha256": "67d9e8e6c19c00818a74736d5bf41cf3b1190b15c76036dce3068359c08216cd",
+      "title": "Բուժհաստատություններ \nըստ տեսակի",
       "filters": [],
       "parameters": []
     },
@@ -1055,6 +1138,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_001/worksheets/005_նեղ_մասնագ.json",
       "sha256": "28df072446b308294710c9f1df8f2fb0bfb8f150c073462af03f497066cb9f07",
+      "title": "Մասնագետներ",
       "filters": [],
       "parameters": []
     },
@@ -1075,6 +1159,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_002/worksheets/000_bads_and_hosp.json",
       "sha256": "eb35dc61177531d161665a6cacb0ec2fa9816df5c043ed9c2bb4f7ec9019a392",
+      "title": " Մահճակալներ, Հոսպիտալացում,\nԱԱՊ հաճախումների թիվ\n",
       "filters": [],
       "parameters": []
     },
@@ -1094,6 +1179,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_002/worksheets/001_hr.json",
       "sha256": "8bf9b633a16023ac688e480fadc932e625524dc7d825a861107a1993942bdacc",
+      "title": "Կադրային ներուժ",
       "filters": [],
       "parameters": []
     },
@@ -1119,6 +1205,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_002/worksheets/002_hr_մաՐԶ_sex_2.json",
       "sha256": "40c666fe5a394f7bddaafd71aebc4cd106f49fec263ce74eb0098197c4240275",
+      "title": "Կադրային ներուժ՝ ըստ սեռի",
       "filters": [],
       "parameters": []
     },
@@ -1142,6 +1229,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_002/worksheets/003_marz.json",
       "sha256": "aa64226701ab67a24a28357273bc8e55b05f8ff518363cd4cde7d524e47ee308",
+      "title": "Մարզային տվյալներ",
       "filters": [
         {
           "column": "Մարզ (Kadrer)",
@@ -1205,6 +1293,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_002/worksheets/004_հոսպ_մարզ.json",
       "sha256": "9d17130d7b0f41cc88310209c7b22fb23f64ab47277b25d717976e015c4175a6",
+      "title": "Բուժհաստատություններ \nըստ տեսակի",
       "filters": [],
       "parameters": []
     },
@@ -1234,6 +1323,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_002/worksheets/005_նեղ_մասնագ.json",
       "sha256": "ced5ca8b44e61362652f2254317101bf6d428ee1815f9e43139f9b84ef7e10f4",
+      "title": "Մասնագետներ",
       "filters": [],
       "parameters": []
     },
@@ -1254,6 +1344,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_004/worksheets/000_bads_and_hosp.json",
       "sha256": "bfe5fdd308a56735e292802987d614e13d3e2c10550a511cbcad808b40cd5012",
+      "title": " Մահճակալներ, Հոսպիտալացում,\nԱԱՊ հաճախումների թիվ\n",
       "filters": [],
       "parameters": []
     },
@@ -1273,6 +1364,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_004/worksheets/001_hr.json",
       "sha256": "c540a23a657c5d02e1321f2aea52fd7c4c93400cd973919eb73d214733963579",
+      "title": "Կադրային ներուժ",
       "filters": [],
       "parameters": []
     },
@@ -1298,6 +1390,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_004/worksheets/002_hr_մաՐԶ_sex_2.json",
       "sha256": "e45808c445be7394377af23af0425a2193edf9cf1133f58a032c1f11bc612c01",
+      "title": "Կադրային ներուժ՝ ըստ սեռի",
       "filters": [],
       "parameters": []
     },
@@ -1321,6 +1414,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_004/worksheets/003_marz.json",
       "sha256": "2e03998d3d4d16f0ec5a95d490ca387a8411108007a5682aedef382d491ea7dd",
+      "title": "Մարզային տվյալներ",
       "filters": [
         {
           "column": "Մարզ (Kadrer)",
@@ -1382,6 +1476,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_004/worksheets/004_հոսպ_մարզ.json",
       "sha256": "52ca31c5369a8fb13a8446fda958a704020c9a192ff4e0826f95db194e2232b2",
+      "title": "Բուժհաստատություններ \nըստ տեսակի",
       "filters": [],
       "parameters": []
     },
@@ -1411,6 +1506,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_004/worksheets/005_նեղ_մասնագ.json",
       "sha256": "1ea94313a2ba3f3823d7a70fc9eafabb62a639016206ba8aebe97eda5410f572",
+      "title": "Մասնագետներ",
       "filters": [],
       "parameters": []
     },
@@ -1431,6 +1527,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_005/worksheets/000_bads_and_hosp.json",
       "sha256": "ac30e6fa72717257ed59720d1952acfe88172c15ba523236ed4f80283ba0ab51",
+      "title": " Մահճակալներ, Հոսպիտալացում,\nԱԱՊ հաճախումների թիվ\n",
       "filters": [],
       "parameters": []
     },
@@ -1450,6 +1547,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_005/worksheets/001_hr.json",
       "sha256": "57978931ed7b5f40c0506f59c656fb3a9680beda9278ac2624ddd1d98458b9ce",
+      "title": "Կադրային ներուժ",
       "filters": [],
       "parameters": []
     },
@@ -1475,6 +1573,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_005/worksheets/002_hr_մաՐԶ_sex_2.json",
       "sha256": "a210f7777b72e5681fac54eb35376aa3f88c390d8cbb8cd29337066254a5b425",
+      "title": "Կադրային ներուժ՝ ըստ սեռի",
       "filters": [],
       "parameters": []
     },
@@ -1498,6 +1597,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_005/worksheets/003_marz.json",
       "sha256": "eb18580d9713ee19df6d82cacb6d7e6378c60d0b4c60d92c6d82c786600dcbee",
+      "title": "Մարզային տվյալներ",
       "filters": [
         {
           "column": "Մարզ (Kadrer)",
@@ -1561,6 +1661,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_005/worksheets/004_հոսպ_մարզ.json",
       "sha256": "82959cfdffa2afa63c74cbc32a64463127ddc0fb859399e32e69fbae6cd258dd",
+      "title": "Բուժհաստատություններ \nըստ տեսակի",
       "filters": [],
       "parameters": []
     },
@@ -1590,6 +1691,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_005/worksheets/005_նեղ_մասնագ.json",
       "sha256": "e09963f70520c3e0f2e7782fbd50699386f4645dfcae666230ea68cb909d96ef",
+      "title": "Մասնագետներ",
       "filters": [],
       "parameters": []
     },
@@ -1610,6 +1712,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_006/worksheets/000_bads_and_hosp.json",
       "sha256": "b4b868fa67d61fcf0e89abc6fb28a8363132eb640b76d0827d3ae5af54c8e9c5",
+      "title": " Մահճակալներ, Հոսպիտալացում,\nԱԱՊ հաճախումների թիվ\n",
       "filters": [],
       "parameters": []
     },
@@ -1629,6 +1732,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_006/worksheets/001_hr.json",
       "sha256": "72a763aca91e6a9a227a0be785b6ea13f5f08f4955ef8877dc058fc5a20fd9ac",
+      "title": "Կադրային ներուժ",
       "filters": [],
       "parameters": []
     },
@@ -1654,6 +1758,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_006/worksheets/002_hr_մաՐԶ_sex_2.json",
       "sha256": "84e2e039134dc4ce9ae8b7f555a2e6dfabb93a606578b9f929aa5a21b4ac2896",
+      "title": "Կադրային ներուժ՝ ըստ սեռի",
       "filters": [],
       "parameters": []
     },
@@ -1677,6 +1782,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_006/worksheets/003_marz.json",
       "sha256": "f1da52ce05196f5f11a7a83855b74320e05c3d49957615683f9ed08eb3fd69ce",
+      "title": "Մարզային տվյալներ",
       "filters": [
         {
           "column": "Մարզ (Kadrer)",
@@ -1740,6 +1846,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_006/worksheets/004_հոսպ_մարզ.json",
       "sha256": "5aca13d51d7bf6bda7730c1c9f956680e71136ccc7933bfabdd186f9258fd009",
+      "title": "Բուժհաստատություններ \nըստ տեսակի",
       "filters": [],
       "parameters": []
     },
@@ -1769,6 +1876,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_006/worksheets/005_նեղ_մասնագ.json",
       "sha256": "d4f5f5e8cbb65252ca9cc6c51555c5893045a1f7784831b5a4528e1eef890d31",
+      "title": "Մասնագետներ",
       "filters": [],
       "parameters": []
     },
@@ -1789,6 +1897,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_007/worksheets/000_bads_and_hosp.json",
       "sha256": "7910f5dab3cf659bb5bf18ed498ab1291ccc10efb966004bee6c4dc5a7bb167a",
+      "title": " Մահճակալներ, Հոսպիտալացում,\nԱԱՊ հաճախումների թիվ\n",
       "filters": [],
       "parameters": []
     },
@@ -1808,6 +1917,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_007/worksheets/001_hr.json",
       "sha256": "0d0c52be21e131e8e897da317a84abe2941bdd5f0e359d884ca206a902b25847",
+      "title": "Կադրային ներուժ",
       "filters": [],
       "parameters": []
     },
@@ -1833,6 +1943,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_007/worksheets/002_hr_մաՐԶ_sex_2.json",
       "sha256": "7ccec7b94ccbcb02e5f7e3947b27bef94496000018c703a9d851787e71e1b168",
+      "title": "Կադրային ներուժ՝ ըստ սեռի",
       "filters": [],
       "parameters": []
     },
@@ -1856,6 +1967,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_007/worksheets/003_marz.json",
       "sha256": "3c766a372e29d08453920fc671f58e8c05014ea3b552ede5a09fc0c588629929",
+      "title": "Մարզային տվյալներ",
       "filters": [
         {
           "column": "Մարզ (Kadrer)",
@@ -1919,6 +2031,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_007/worksheets/004_հոսպ_մարզ.json",
       "sha256": "bb060e93940aa2447dacad540931320b43884317c173fc01666d6723e7d36a6a",
+      "title": "Բուժհաստատություններ \nըստ տեսակի",
       "filters": [],
       "parameters": []
     },
@@ -1948,6 +2061,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_007/worksheets/005_նեղ_մասնագ.json",
       "sha256": "7e5cac7443ac921b698c7afffe6d94d8032a1febf21f6dc37f8459bc127effc7",
+      "title": "Մասնագետներ",
       "filters": [],
       "parameters": []
     },
@@ -1968,6 +2082,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_008/worksheets/000_bads_and_hosp.json",
       "sha256": "cc1d67e4d44870fe2107c4e7dd580eae07564bb234b4bd878bc37e473ecbbe26",
+      "title": " Մահճակալներ, Հոսպիտալացում,\nԱԱՊ հաճախումների թիվ\n",
       "filters": [],
       "parameters": []
     },
@@ -1987,6 +2102,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_008/worksheets/001_hr.json",
       "sha256": "690a5a6f350f513a6427bd55a6dca10393cf9055327b9617722f4df5b1fe966e",
+      "title": "Կադրային ներուժ",
       "filters": [],
       "parameters": []
     },
@@ -2012,6 +2128,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_008/worksheets/002_hr_մաՐԶ_sex_2.json",
       "sha256": "0d78b98b927467be32d49e08fe6693dbef838c1c6a374a40264ff0ceadd090fa",
+      "title": "Կադրային ներուժ՝ ըստ սեռի",
       "filters": [],
       "parameters": []
     },
@@ -2035,6 +2152,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_008/worksheets/003_marz.json",
       "sha256": "30d3b251ac3a865d7ba028359af1d2c0ccb16fc999dd8afb8a9fc3c32634e922",
+      "title": "Մարզային տվյալներ",
       "filters": [
         {
           "column": "Մարզ (Kadrer)",
@@ -2098,6 +2216,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_008/worksheets/004_հոսպ_մարզ.json",
       "sha256": "cbdee1e2a7c5f3988879644c6ff75d710a7bd3ff137c98859a507739c8d77275",
+      "title": "Բուժհաստատություններ \nըստ տեսակի",
       "filters": [],
       "parameters": []
     },
@@ -2127,6 +2246,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_008/worksheets/005_նեղ_մասնագ.json",
       "sha256": "4581a23e00d127a2b63ac4fc382e5b8791334fa60cdb37d173d2ca3e8fa5938a",
+      "title": "Մասնագետներ",
       "filters": [],
       "parameters": []
     },
@@ -2147,6 +2267,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_009/worksheets/000_bads_and_hosp.json",
       "sha256": "0687587a19b2775ddcdbfcc5cdb5cab39d1621f7e14b9c2f6a3c2d7473274c1e",
+      "title": " Մահճակալներ, Հոսպիտալացում,\nԱԱՊ հաճախումների թիվ\n",
       "filters": [],
       "parameters": []
     },
@@ -2166,6 +2287,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_009/worksheets/001_hr.json",
       "sha256": "95c7c6eb88bcce03708b069586e4369095df7aa0d090cedb051e97da53cd7972",
+      "title": "Կադրային ներուժ",
       "filters": [],
       "parameters": []
     },
@@ -2191,6 +2313,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_009/worksheets/002_hr_մաՐԶ_sex_2.json",
       "sha256": "1fb10045936e9fd2a26204b049acfaac1bab6941436304081649537614b4b199",
+      "title": "Կադրային ներուժ՝ ըստ սեռի",
       "filters": [],
       "parameters": []
     },
@@ -2214,6 +2337,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_009/worksheets/003_marz.json",
       "sha256": "8858ca0948dfe8144a924beb2ec381019efcad89e5a18fbf00667eb7431865b9",
+      "title": "Մարզային տվյալներ",
       "filters": [
         {
           "column": "Մարզ (Kadrer)",
@@ -2275,6 +2399,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_009/worksheets/004_հոսպ_մարզ.json",
       "sha256": "4c16d3cabef5189bdf9e8a5ee7efac0794dee2e37d8bf00a0eea4ae7df1a9327",
+      "title": "Բուժհաստատություններ \nըստ տեսակի",
       "filters": [],
       "parameters": []
     },
@@ -2304,6 +2429,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_009/worksheets/005_նեղ_մասնագ.json",
       "sha256": "538cd2304971955365e70efeee40ee51869c05c0ca346723083e1b545e0463fe",
+      "title": "Մասնագետներ",
       "filters": [],
       "parameters": []
     },
@@ -2324,6 +2450,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_010/worksheets/000_bads_and_hosp.json",
       "sha256": "31f8b88424600aac1f05721d5f3d6e7ecf2011dd3fb52a2a0b3d2b03f17c5298",
+      "title": " Մահճակալներ, Հոսպիտալացում,\nԱԱՊ հաճախումների թիվ\n",
       "filters": [],
       "parameters": []
     },
@@ -2343,6 +2470,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_010/worksheets/001_hr.json",
       "sha256": "4fd3c1f7601eea7751304d476446e233d13c7e769245290920a43bcb0617fcea",
+      "title": "Կադրային ներուժ",
       "filters": [],
       "parameters": []
     },
@@ -2368,6 +2496,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_010/worksheets/002_hr_մաՐԶ_sex_2.json",
       "sha256": "569e9fb06cafe765e06e217f92b2a3d90deedd3383e9a8127a62b3090f3858dc",
+      "title": "Կադրային ներուժ՝ ըստ սեռի",
       "filters": [],
       "parameters": []
     },
@@ -2391,6 +2520,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_010/worksheets/003_marz.json",
       "sha256": "066b50d8e593a273ac63ca861a6b5a3e231184749d639966220172ec249b6b5c",
+      "title": "Մարզային տվյալներ",
       "filters": [
         {
           "column": "Մարզ (Kadrer)",
@@ -2454,6 +2584,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_010/worksheets/004_հոսպ_մարզ.json",
       "sha256": "de8c08f0f5261d0c7eb3c3a7ad7e8b3ef0c90b0492642802c1df3890a4c94a87",
+      "title": "Բուժհաստատություններ \nըստ տեսակի",
       "filters": [],
       "parameters": []
     },
@@ -2483,6 +2614,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_14/states/filter_navigation_001_03_010/worksheets/005_նեղ_մասնագ.json",
       "sha256": "e846407f59a815c4740a47fdadf055a2d95be57f270e44bb2773f128bf70d3d6",
+      "title": "Մասնագետներ",
       "filters": [],
       "parameters": []
     }

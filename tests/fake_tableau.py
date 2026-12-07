@@ -5,15 +5,17 @@
 the zones that a command re-rendered and replaces the data dictionary with every response, so a worksheet decoded
 late or against the wrong dictionary gets wrong values. Like the real server it also returns a filter to "all" only
 when `filter-all` comes with an empty index list, and once a filter has been used it lists an additional empty member
-at the head of its domain, which shifts the position of every value.
+at the head of its domain, which shifts the position of every value. With `exclude_sex` the sex filter is published
+in exclude mode with nothing excluded: the members that a command names disappear. Like the real server it sends the title of a
+worksheet again only when the title changed, and the text zones of a dashboard only when the dashboard opens.
 
 The workbook has two visible dashboards and a hidden one:
 
-Main    by sex   depends on its own quick filter, which publishes all values selected
-        share    depends on the region filter
-        total    depends on the year parameter; published only as formatted text
-        trend    depends on the region filter and on the year parameter
-Second  map      static; two panes that list the regions in a different order
+Main    by sex   depends on its own quick filter, which publishes all values selected; its title states no year
+        share    depends on the region filter; its title states one year
+        total    depends on the year parameter; published only as formatted text; its title names the selected year
+        trend    depends on the region filter and on the year parameter; its marks carry the year, its title a range
+Second  map      static; two panes that list the regions in a different order; no title, the dashboard states a period
 Hidden  secret   never shown
 """
 
@@ -37,6 +39,10 @@ REGION_FILTER = "[ds].[Region Set]"
 SEX_FILTER = "[ds].[none:Sex:nk]"
 YEAR_PARAMETER = "[Parameters].[Year]"
 MAIN = ["by sex", "share", "total", "trend"]
+TITLES = {"by sex": "Cases by sex", "share": " Share of cases by region, 2025\n\n", "trend": "Cases, 2010-2025"}
+# Text zones as (zone id, text, x, y); the zone ids are not in reading order.
+TEXTS = {"Main": [("90", "Source: demo data", 10, 300), ("91", "Demo dashboard", 10, 5)],
+         "Second": [("90", "Period: 01/01/2024-01/09/2024", 0, 0)]}
 SHEETS = [
     {"sheet": "Main", "isDashboard": True, "isVisible": True, "namesOfSubsheets": MAIN, "windowId": "{MAIN}"},
     {"sheet": "Second", "isDashboard": True, "isVisible": True, "namesOfSubsheets": ["map"], "windowId": "{SECOND}"},
@@ -94,17 +100,19 @@ def viz_data(pool: Pool, panes: list[list[tuple]]) -> dict:
 
 
 class FakeTableau:
-    def __init__(self, refuse=(), forget_default: bool = False, forget_all: bool = False):
+    def __init__(self, refuse=(), forget_default: bool = False, forget_all: bool = False, exclude_sex: bool = False):
         self.dashboard = "Main"
         self.regions = [REGIONS[0]]
         self.sexes = list(SEXES)
         self.all_sexes = True
         self.sex_domain = list(SEXES)
         self.forget_all = forget_all
+        self.exclude_sex = exclude_sex
         self.year = YEARS[-1]
         self.generation = 0
         self.refuse = set(refuse)
         self.forget_default = forget_default
+        self.sent_titles = {}
         self.requests = []
 
     # Content
@@ -140,22 +148,35 @@ class FakeTableau:
                           "tuples": [{"s": region in self.regions, "t": [{"v": region}]} for region in REGIONS]},
             }]
         if name == "by sex":
+            # An include filter marks the members it shows, an exclude filter the members it hides.
+            marked = [sex for sex in self.sex_domain if (sex in self.sexes) != self.exclude_sex]
             return [{
                 "caption": "Sex", "fieldCaption": "Sex", "name": ["ds", "none:Sex:nk"], "mode": "checklist", "all": self.all_sexes,
-                "targetSheets": ["by sex"],
+                "exclude": self.exclude_sex, "targetSheets": ["by sex"],
                 # A filter on "all" marks no member; a partial selection marks its members.
                 "table": {"schema": [{"caption": "Sex", "name": ["ds", "none:Sex:nk"], "ordinal": 0}],
-                          "tuples": [{"t": [{"v": sex}]} if self.all_sexes else {"s": sex in self.sexes, "t": [{"v": sex}]}
+                          "tuples": [{"t": [{"v": sex}]} if self.all_sexes else {"s": sex in marked, "t": [{"v": sex}]}
                                      for sex in self.sex_domain]},
             }]
         return []
 
-    def zones(self, names: list[str], pool: Pool | None, parameter: bool) -> dict:
+    def title(self, name: str) -> str | None:
+        return f"Total, {self.year}" if name == "total" else TITLES.get(name)
+
+    def zones(self, names: list[str], pool: Pool | None, parameter: bool, opened: bool = False) -> dict:
         zones = {}
+        if opened:
+            self.sent_titles = {}
+            for zone_id, text, x, y in TEXTS.get(self.dashboard, []):
+                zones[zone_id] = {"zoneCommon": {"x": x, "y": y}, "presModelHolder": {"dashboardText": {"caption": text}}}
         for name in names:
             visual = {"filtersJson": json.dumps(self.filters(name), ensure_ascii=False)}
             if pool is not None:
                 visual["vizData"] = self.worksheet(name, pool)
+            title = self.title(name)
+            if title is not None and self.sent_titles.get(name) != title:
+                visual["visualTitle"] = {"caption": title}
+                self.sent_titles[name] = title
             zones[str(len(zones) + 1)] = {"worksheet": name, "presModelHolder": {"visual": visual}}
         if parameter:
             zones[str(len(zones) + 1)] = {"presModelHolder": {"parameterControl": {
@@ -171,7 +192,7 @@ class FakeTableau:
         worksheets = {name: {"presModelHolder": {"genVizDataPresModel": self.worksheet(name, pool)}} for name in MAIN}
         info = {"sheetName": "Main", "worldUpdate": {"applicationPresModel": {
             "workbookPresModel": {"sheetsInfo": SHEETS, "dashboardPresModel": {
-                "sheetPath": {"sheetName": "Main"}, "zones": self.zones(MAIN, None, True)}},
+                "sheetPath": {"sheetName": "Main"}, "zones": self.zones(MAIN, None, True, opened=True)}},
             "dataDictionary": {"dataSegments": {}},
         }}}
         data = {"secondaryInfo": {"presModelMap": {
@@ -185,7 +206,7 @@ class FakeTableau:
         previous = self.generation
         self.generation += 1
         pool = Pool(self.generation)
-        zones = self.zones(names, pool, parameter)
+        zones = self.zones(names, pool, parameter, opened=new_world)
         return {"vqlCmdResponse": {"layoutStatus": {"isWorldNew": new_world, "applicationPresModel": {
             "dataDictionary": {"dataSegments": {str(previous): None, str(self.generation): pool.segment()}},
             "workbookPresModel": {"dashboardPresModel": {"sheetPath": {"sheetName": self.dashboard}, "zones": zones}},
@@ -209,6 +230,8 @@ class FakeTableau:
                         self.sexes, self.all_sexes = list(SEXES), True
                 else:
                     selection = [self.sex_domain[index] for index in json.loads(fields["filterIndices"])]
+                    if self.exclude_sex:
+                        selection = [sex for sex in SEXES if sex not in selection]
                     if not self.refuse.intersection(selection):
                         self.sexes, self.all_sexes = selection, False
                 self.sex_domain = [None, *SEXES]

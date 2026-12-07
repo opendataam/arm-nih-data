@@ -28,9 +28,11 @@ CREATE TABLE meta_source (
     blog_updated VARCHAR,
     local_page_path VARCHAR NOT NULL,
     page_sha256 VARCHAR NOT NULL,
-    fetched_at TIMESTAMPTZ NOT NULL
+    fetched_at TIMESTAMPTZ NOT NULL,
+    title_year INTEGER
 );
 COMMENT ON TABLE meta_source IS 'The Blogger pages linked from the NIH Health Analytics Center section, with trilingual titles and source checksums.';
+COMMENT ON COLUMN meta_source.title_year IS 'Year that the page title states, when it states exactly one; NULL otherwise.';
 
 CREATE TABLE meta_snapshot (
     source_id VARCHAR PRIMARY KEY,
@@ -69,10 +71,15 @@ CREATE TABLE meta_state (
     worksheet_count INTEGER NOT NULL,
     row_count INTEGER NOT NULL,
     state_year INTEGER,
+    dashboard_texts_json VARCHAR NOT NULL,
+    text_year INTEGER,
     PRIMARY KEY (source_id, state_id)
 );
 COMMENT ON TABLE meta_state IS 'Initial, navigated, filter-value and parameter-value states. selection_json records the exact filter combination or parameter value; no state is silently treated as another.';
 COMMENT ON COLUMN meta_state.extraction_method IS 'initial | navigation | filter_value | parameter_value.';
+COMMENT ON COLUMN meta_state.state_year IS 'Year selected by a quick filter of a filter_value state; NULL otherwise.';
+COMMENT ON COLUMN meta_state.dashboard_texts_json IS 'Texts of the text zones of the dashboard in this state, exactly as published, in reading order: notes, legends and the stated period. A JSON array; they are not translated.';
+COMMENT ON COLUMN meta_state.text_year IS 'Year of the date ranges that the dashboard texts state, for example 01/01/2025-01/09/2025, when all of them lie within one year; NULL otherwise. No other year of a text is used: a text can name the year of publication.';
 COMMENT ON COLUMN meta_state.target_worksheet_name IS 'Worksheet whose quick filter was changed. The state keeps every worksheet that the change re-rendered with different data; NULL for other states.';
 
 CREATE TABLE state_filter (
@@ -118,7 +125,7 @@ COMMENT ON COLUMN meta_control.column_name IS 'Caption of the filter field or pa
 COMMENT ON COLUMN meta_control.domain_count IS 'Values that the control offers.';
 COMMENT ON COLUMN meta_control.selected_count IS 'Values selected in the default state.';
 COMMENT ON COLUMN meta_control.default_value IS 'The selected value when exactly one value is selected in the default state; NULL otherwise.';
-COMMENT ON COLUMN meta_control.expansion IS 'expanded: a parameter, or a filter that publishes a part of its values selected; every value was requested, filters of one worksheet in combination, and has its own state unless it changes nothing | expanded_from_all: a filter that publishes all values selected; every value was requested alone, with every other control in its default state | all_selected: all values are selected and nothing was expanded, because the filter offers one value or is an exclude or multi-column filter | not_expandable: an exclude or multi-column filter, a filter without a published domain, or a parameter that is not a list.';
+COMMENT ON COLUMN meta_control.expansion IS 'expanded: a parameter, or a filter that publishes a part of its values selected; every value was requested, filters of one worksheet in combination, and has its own state unless it changes nothing | expanded_from_all: a filter that publishes all values selected, or an exclude filter that excludes none; every value was requested alone, with every other control in its default state, for an exclude filter by excluding every other value | all_selected: all values are selected and nothing was expanded, because the filter offers one value or is a multi-column filter | not_expandable: an exclude filter that excludes a part of its values, a multi-column filter, a filter without a published domain, or a parameter that is not a list.';
 COMMENT ON COLUMN meta_control.collected_value_count IS 'Values of an expanded or expanded_from_all control that are the single default selection or select an additional state; NULL for other controls. It is lower than domain_count when a value changes no worksheet or the server did not accept it.';
 COMMENT ON COLUMN meta_control.affected_worksheet_count IS 'Worksheets that Tableau declares as targets of the filter, or worksheets that changed with at least one value of the parameter.';
 
@@ -146,6 +153,8 @@ CREATE TABLE meta_worksheet_snapshot (
     sha256 VARCHAR NOT NULL,
     filters_json VARCHAR,
     parameters_json VARCHAR,
+    title_text VARCHAR,
+    title_year INTEGER,
     PRIMARY KEY (source_id, state_id, worksheet_index)
 );
 COMMENT ON TABLE meta_worksheet_snapshot IS 'A worksheet in one dashboard state, with its normalized JSON snapshot, schema, checksum, filter definitions and parameter context.';
@@ -153,6 +162,8 @@ COMMENT ON COLUMN meta_worksheet_snapshot.worksheet_index IS 'Position of the wo
 COMMENT ON COLUMN meta_worksheet_snapshot.row_count IS 'Marks of the worksheet, summed over its panes.';
 COMMENT ON COLUMN meta_worksheet_snapshot.pane_count IS 'Tableau panes of the worksheet. Each pane has its own marks and its own subset of the columns.';
 COMMENT ON COLUMN meta_worksheet_snapshot.cell_count IS 'Cells that exist in the source: for every pane, its marks times its columns.';
+COMMENT ON COLUMN meta_worksheet_snapshot.title_text IS 'Title of the worksheet in this state as published, without surrounding whitespace; NULL when the worksheet shows no title. A title can change with a filter or parameter, so it belongs to the state. It is not translated.';
+COMMENT ON COLUMN meta_worksheet_snapshot.title_year IS 'Year that the title states, when it states exactly one; NULL for a title without a year, with a range or with several years.';
 COMMENT ON COLUMN meta_worksheet_snapshot.parameters_json IS 'Dashboard parameters that this worksheet depends on, with the value in effect for this snapshot; empty when no collected parameter changes the worksheet.';
 
 CREATE TABLE dim_field (
@@ -208,6 +219,7 @@ CREATE TABLE observation (
     field_key VARCHAR NOT NULL,
     field_id VARCHAR NOT NULL,
     period_year INTEGER,
+    period_year_basis VARCHAR,
     region_id VARCHAR,
     value_kind VARCHAR NOT NULL,
     value_text VARCHAR,
@@ -222,7 +234,8 @@ COMMENT ON TABLE observation IS 'Long-format field observations with Tableau val
 COMMENT ON COLUMN observation.row_num IS 'Zero-based mark of the worksheet snapshot. Fields with the same row_num belong to the same mark, so they can be joined safely.';
 COMMENT ON COLUMN observation.pane_index IS 'Zero-based Tableau pane of the mark. Different panes of a worksheet hold different measures or layers and are never aligned by position.';
 COMMENT ON COLUMN observation.field_key IS 'Field caption, extended with the full field name when two fields of the worksheet share a caption.';
-COMMENT ON COLUMN observation.period_year IS 'Year detected in a year field of the mark or inherited from a year selected by a quick filter; NULL when no explicit year is published. A year chosen through a dashboard parameter is not propagated, see meta_worksheet_snapshot.parameters_json.';
+COMMENT ON COLUMN observation.period_year IS 'Year of the observation from the most specific statement that the source publishes, see period_year_basis; NULL when none exists. The value of a dashboard parameter is never used by itself, see meta_worksheet_snapshot.parameters_json: a worksheet can show years relative to it.';
+COMMENT ON COLUMN observation.period_year_basis IS 'Where period_year comes from, in order of precedence: mark (a year field of the mark, or a field of the mark that is named by a year) | filter (the year selected by the quick filter of the state) | worksheet_title (the single year in the title of the worksheet in this state, meta_worksheet_snapshot.title_year) | dashboard_text (the year of the period stated in a text of the dashboard, meta_state.text_year) | source_title (the single year in the title of the page, meta_source.title_year). NULL when period_year is NULL.';
 COMMENT ON COLUMN observation.region_id IS 'Canonical region for exact recognized region labels; NULL for every other value.';
 COMMENT ON COLUMN observation.label_hy IS 'Armenian-containing source label selected from value/alias for translation; NULL for numeric or non-Armenian values.';
 COMMENT ON COLUMN observation.value_number IS 'Numeric Tableau value, or a number published only as formatted text and parsed strictly by the convention of its source, see meta_snapshot.number_format. Percent-formatted strings and ranges are not parsed; no scaling is applied.';

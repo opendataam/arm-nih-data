@@ -10,6 +10,8 @@ from arm_nih_data.decode import (
     is_expandable,
     parse_filters,
     serialize_table,
+    shown_values,
+    shows_all,
     table_signature,
 )
 
@@ -49,13 +51,20 @@ TWO_PANES = {"paneColumnsData": {
 VALUES = {"integer": [2022, 2023, 2024, 100, 200, 300], "real": [3.5, 1.5, 2.5], "cstring": ["3.50", "1.50", "2.50", "%null%"]}
 
 
-def zone(worksheet, viz_data=None, filters=None):
+def zone(worksheet, viz_data=None, filters=None, title=None):
     visual = {}
     if viz_data is not None:
         visual["vizData"] = viz_data
     if filters is not None:
         visual["filtersJson"] = json.dumps(filters)
+    if title is not None:
+        visual["visualTitle"] = {"caption": title}
     return {"worksheet": worksheet, "presModelHolder": {"visual": visual}}
+
+
+def text_zone(caption, x=None, y=None):
+    placed = {"zoneCommon": {"x": x, "y": y}} if x is not None else {}
+    return {**placed, "presModelHolder": {"dashboardText": {"caption": caption}}}
 
 
 def response(zones, segments=None, new_world=False, sheet="Board"):
@@ -63,6 +72,14 @@ def response(zones, segments=None, new_world=False, sheet="Board"):
         "dataDictionary": {"dataSegments": segments or {}},
         "workbookPresModel": {"dashboardPresModel": {"sheetPath": {"sheetName": sheet}, "zones": zones}},
     }}}}
+
+
+def region_filter(selected, **options):
+    """A quick filter on three regions that marks the given ones."""
+    schema = [{"caption": "Region", "name": ["ds", "none:Region:nk"], "ordinal": 0}]
+    tuples = [{"s": value in selected, "t": [{"v": value}]} for value in ("A", "B", "C")[:options.pop("size", 3)]]
+    columns = schema * options.pop("columns", 1)
+    return parse_filters(json.dumps([{"name": ["ds", "none:Region:nk"], "table": {"schema": columns, "tuples": tuples}, **options}]))[0]
 
 
 def single_pane(indices):
@@ -144,6 +161,22 @@ class VizStateTest(unittest.TestCase):
         self.assertEqual(list(state.tables), ["c"])
         self.assertEqual(state.tables["c"]["data"], [[70]])
 
+    def test_titles_and_texts_stay_until_the_server_sends_them_again(self):
+        state = VizState()
+        state.apply_command(response({
+            "1": zone("a", single_pane([0]), title="Cases, 2024"), "2": zone("b", single_pane([0])),
+            "7": text_zone("Second note", 0, 200), "8": text_zone("First note", 50, 10), "9": text_zone("  ", 0, 0),
+        }, {"0": segment(integer=[10])}, new_world=True))
+        self.assertEqual(state.titles, {"a": "Cases, 2024"})
+        # Reading order, not zone order; a text zone without text is not a text.
+        self.assertEqual(state.dashboard_texts(), ["First note", "Second note"])
+        # A command sends only what changed: the title of a, and a text without its position.
+        state.apply_command(response({"1": zone("a", title="Cases, 2023"), "7": text_zone("Second note, changed")}))
+        self.assertEqual(state.titles, {"a": "Cases, 2023"})
+        self.assertEqual(state.dashboard_texts(), ["First note", "Second note, changed"])
+        state.apply_command(response({"1": zone("c", single_pane([0]))}, {"0": segment(integer=[70])}, new_world=True, sheet="Other"))
+        self.assertEqual((state.titles, state.dashboard_texts()), ({}, []))
+
 
 class FilterTest(unittest.TestCase):
     def test_filter_is_addressed_by_its_own_name(self):
@@ -168,24 +201,28 @@ class FilterTest(unittest.TestCase):
         self.assertEqual(filters[0]["selection"], ["A", "B"])
 
     def test_filters_are_expanded_by_their_published_selection(self):
-        def definition(selected, **options):
-            schema = [{"caption": "Region", "name": ["ds", "none:Region:nk"], "ordinal": 0}]
-            tuples = [{"s": value in selected, "t": [{"v": value}]} for value in ("A", "B", "C")[:options.pop("size", 3)]]
-            columns = schema * options.pop("columns", 1)
-            return parse_filters(json.dumps([{"name": ["ds", "none:Region:nk"], "table": {"schema": columns, "tuples": tuples}, **options}]))[0]
-
         kinds = {
-            "part of the domain": definition("A"),
-            "flag all": definition("", all=True),
-            "every value checked": definition("ABC"),
-            "single value": definition("A", size=1),
-            "exclude": definition("", all=True, exclude=True),
-            "two columns": definition("A", columns=2),
+            "part of the domain": region_filter("A"),
+            "flag all": region_filter("", all=True),
+            "every value checked": region_filter("ABC"),
+            "single value": region_filter("A", size=1),
+            "exclude nothing": region_filter("", all=True, exclude=True),
+            "exclude nothing of one value": region_filter("", all=True, exclude=True, size=1),
+            "exclude a part": region_filter("A", exclude=True),
+            "two columns": region_filter("A", columns=2),
+            "exclude nothing of two columns": region_filter("", all=True, exclude=True, columns=2),
         }
         self.assertEqual({name: (is_expandable(item), is_complete(item)) for name, item in kinds.items()}, {
             "part of the domain": (True, False), "flag all": (False, True), "every value checked": (False, True),
-            "single value": (False, False), "exclude": (False, False), "two columns": (False, False),
+            "single value": (False, False), "exclude nothing": (False, True), "exclude nothing of one value": (False, False),
+            "exclude a part": (False, False), "two columns": (False, False), "exclude nothing of two columns": (False, False),
         })
+
+    def test_exclude_filter_shows_the_values_that_it_does_not_exclude(self):
+        nothing, part, include = region_filter("", all=True, exclude=True), region_filter("AC", exclude=True), region_filter("AC")
+        self.assertEqual([shown_values(item) for item in (nothing, part, include)], [["A", "B", "C"], ["B"], ["A", "C"]])
+        self.assertEqual([shows_all(item) for item in (nothing, part, include, region_filter("", exclude=True), region_filter("ABC"))],
+                         [True, False, False, True, True])
 
 
 if __name__ == "__main__":

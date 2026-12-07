@@ -30,6 +30,9 @@
       "parent_state_id": null,
       "worksheet_count": 2,
       "row_count": 44,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "missing_worksheets": []
     },
     {
@@ -39,6 +42,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 2,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Տոկոս",
       "selection": [
         {
@@ -68,6 +74,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 2,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Տոկոս",
       "selection": [
         {
@@ -97,6 +106,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 2,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Տոկոս",
       "selection": [
         {
@@ -126,6 +138,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 2,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Տոկոս",
       "selection": [
         {
@@ -155,6 +170,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 2,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Տոկոս",
       "selection": [
         {
@@ -184,6 +202,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 2,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Տոկոս",
       "selection": [
         {
@@ -213,6 +234,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 2,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Տոկոս",
       "selection": [
         {
@@ -242,6 +266,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 2,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Տոկոս",
       "selection": [
         {
@@ -271,6 +298,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 2,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Տոկոս",
       "selection": [
         {
@@ -300,6 +330,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 2,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Տոկոս",
       "selection": [
         {
@@ -329,6 +362,9 @@
       "parent_state_id": "initial",
       "worksheet_count": 1,
       "row_count": 2,
+      "dashboard_texts": [
+        "բ․ա․/a.v.-բացարձակ արժեք/absolute value\nհ․ա․/r.v.-հարաբերական արժեք/ relative value\n"
+      ],
       "target_worksheet_name": "Տոկոս",
       "selection": [
         {
@@ -371,6 +407,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_3/states/initial/worksheets/000_kesaryan.json",
       "sha256": "46ed1b750b9957a1fa4440fa6818368a1df8714fcb615cc2de4758d0b72ec127",
+      "title": " Ծնունդների և կեսարյան հատումների  թիվը, \nNumber of births and caesarean sections, 2025\n\n\n",
       "filters": [],
       "parameters": []
     },
@@ -395,6 +432,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_3/states/initial/worksheets/001_Տոկոս.json",
       "sha256": "523a5cb83d4f78fc450044896eae5b3a7aaf9f9349a20e82946ee4a4e40d82bb",
+      "title": "Կեսարյան հատումների  և ծնունդների թիվը ըստ մարզերի\nThe number of caesarean sections and births by regions, 2025\n\n",
       "filters": [
         {
           "column": "Մարզ1",
@@ -461,6 +499,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_000/worksheets/001_Տոկոս.json",
       "sha256": "535e844c179c1427f399fc543dc6b08f29a6e061b8a24c7d3a5f3978813d201d",
+      "title": "Կեսարյան հատումների  և ծնունդների թիվը ըստ մարզերի\nThe number of caesarean sections and births by regions, 2025\n\n",
       "filters": [
         {
           "column": "Մարզ1",
@@ -517,6 +556,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_001/worksheets/001_Տոկոս.json",
       "sha256": "ca6ccb780598b86f6d3f0c5af4a4e625f9d28c164613c454c96e787407b36787",
+      "title": "Կեսարյան հատումների  և ծնունդների թիվը ըստ մարզերի\nThe number of caesarean sections and births by regions, 2025\n\n",
       "filters": [
         {
           "column": "Մարզ1",
@@ -573,6 +613,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_002/worksheets/001_Տոկոս.json",
       "sha256": "86c9370229e764abe6618b3b9c4d64f0193d63f1c490d677405a9f9095ea2664",
+      "title": "Կեսարյան հատումների  և ծնունդների թիվը ըստ մարզերի\nThe number of caesarean sections and births by regions, 2025\n\n",
       "filters": [
         {
           "column": "Մարզ1",
@@ -629,6 +670,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_003/worksheets/001_Տոկոս.json",
       "sha256": "cba5c8cae6689de1561cfc81a8170bff1379d069bc6b5a314c36529cc4e9bb44",
+      "title": "Կեսարյան հատումների  և ծնունդների թիվը ըստ մարզերի\nThe number of caesarean sections and births by regions, 2025\n\n",
       "filters": [
         {
           "column": "Մարզ1",
@@ -685,6 +727,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_004/worksheets/001_Տոկոս.json",
       "sha256": "b34443f13785c023aee09256e883b0148775a0f4330ee1fc26467d2c0873dffd",
+      "title": "Կեսարյան հատումների  և ծնունդների թիվը ըստ մարզերի\nThe number of caesarean sections and births by regions, 2025\n\n",
       "filters": [
         {
           "column": "Մարզ1",
@@ -741,6 +784,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_005/worksheets/001_Տոկոս.json",
       "sha256": "99ea70100cc528179c1f39b06ceccf8d2783418f589b4f1d6872ef19eb65aceb",
+      "title": "Կեսարյան հատումների  և ծնունդների թիվը ըստ մարզերի\nThe number of caesarean sections and births by regions, 2025\n\n",
       "filters": [
         {
           "column": "Մարզ1",
@@ -797,6 +841,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_006/worksheets/001_Տոկոս.json",
       "sha256": "6c68b011a22a535ce7a7823d971202b82d26c61dc73cf1ecadd21fe91fc82ff1",
+      "title": "Կեսարյան հատումների  և ծնունդների թիվը ըստ մարզերի\nThe number of caesarean sections and births by regions, 2025\n\n",
       "filters": [
         {
           "column": "Մարզ1",
@@ -853,6 +898,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_007/worksheets/001_Տոկոս.json",
       "sha256": "f92c920f8512e11677c918a23b7ca98a53e4183a1623da2bff1fea8f01bbb93e",
+      "title": "Կեսարյան հատումների  և ծնունդների թիվը ըստ մարզերի\nThe number of caesarean sections and births by regions, 2025\n\n",
       "filters": [
         {
           "column": "Մարզ1",
@@ -909,6 +955,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_008/worksheets/001_Տոկոս.json",
       "sha256": "0eb164f2ccb4958fcd85e4adbc2ed85af32004a5bcd8870fcfc3872554b194ad",
+      "title": "Կեսարյան հատումների  և ծնունդների թիվը ըստ մարզերի\nThe number of caesarean sections and births by regions, 2025\n\n",
       "filters": [
         {
           "column": "Մարզ1",
@@ -965,6 +1012,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_009/worksheets/001_Տոկոս.json",
       "sha256": "88b64c86b79d638913b95e8c33bc5d344d28a24cc931c28659884737f5aef628",
+      "title": "Կեսարյան հատումների  և ծնունդների թիվը ըստ մարզերի\nThe number of caesarean sections and births by regions, 2025\n\n",
       "filters": [
         {
           "column": "Մարզ1",
@@ -1021,6 +1069,7 @@
       ],
       "local_path": "data/raw/tableau/blog-page_3/states/filter_initial_01_00_010/worksheets/001_Տոկոս.json",
       "sha256": "2a0280d1b7e0c335ce0e9e11c042a035612aca41d4821b8882eec827ff60f7c4",
+      "title": "Կեսարյան հատումների  և ծնունդների թիվը ըստ մարզերի\nThe number of caesarean sections and births by regions, 2025\n\n",
       "filters": [
         {
           "column": "Մարզ1",

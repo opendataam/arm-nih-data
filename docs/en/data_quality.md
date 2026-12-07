@@ -5,10 +5,10 @@ Run `make qc` after every build. The final snapshot passes all checks:
 | check | result |
 |---|---|
 | NIH-linked pages / canonical workbooks | 15 / 11 |
-| Initial / navigation / filter-value / parameter-value states | 15 / 16 / 887 / 60 |
-| Worksheet snapshots / worksheet rows (marks) | 6,331 / 65,036 |
-| Raw cells / expected from pane dimensions | 444,032 / 444,032 |
-| Normalized observations / numeric values | 265,493 / 121,234 |
+| Initial / navigation / filter-value / parameter-value states | 15 / 16 / 902 / 60 |
+| Worksheet snapshots / worksheet rows (marks) | 6,376 / 65,636 |
+| Raw cells / expected from pane dimensions | 448,023 / 448,023 |
+| Normalized observations / numeric values | 267,911 / 122,769 |
 | Filter or parameter states without a worksheet | 0 |
 | Filter or parameter states with zero marks | 0 |
 | Marks whose cells or observations disagree on the pane | 0 |
@@ -18,19 +18,22 @@ Run `make qc` after every build. The final snapshot passes all checks:
 | Filter or parameter states with a worksheet identical to the default state | 0 |
 | Published filter combinations and parameter values with neither a state nor a recorded reason | 0 |
 | Partially selected quick filters / parameters expanded by value | 18 / 12 |
-| Quick filters published with all values selected, expanded one value at a time / their values | 40 / 681 |
-| Quick filters kept with all values selected (exclude mode, not expanded) | 1 |
-| States / worksheet snapshots reproduced offline from raw responses (`make replay`) | 978 / 6,331 |
+| Quick filters that show all values, expanded one value at a time / their values | 41 / 696 |
+| Quick filters kept with all values selected / controls that cannot be expanded | 0 / 0 |
+| States / worksheet snapshots reproduced offline from raw responses (`make replay`) | 993 / 6,376 |
 | Derived years outside 2000–2100 | 0 |
+| Observations with a year / without a year | 191,515 / 76,396 |
+| Year from a field of the mark / a year filter / the worksheet title / a dashboard text / the page title | 108,843 / 6,075 / 74,480 / 1,739 / 378 |
+| Worksheet snapshots whose title states another year than their marks or filter | 0 |
 | Armenian strings missing English or Russian | 0 / 0 |
 
 ## Completeness controls
 
 - The catalogue lists every distinct Blogger page that the NIH section links; their number is not fixed. A new page is collected, and a page that disappears stops `make catalog` until the removal is accepted with `--accept-removed`, so a broken NIH page cannot silently shrink the dataset. Canonical workbook slugs are resolved from Tableau configuration, including a shared link.
-- All visible dashboard tabs are visited, and every dashboard state contains exactly the worksheets that the workbook declares for that dashboard. All 887 filter states and 60 parameter states contain every worksheet that the selection changed; the selection reported by the server is verified for each state, and the default state is verified again after every loop.
+- All visible dashboard tabs are visited, and every dashboard state contains exactly the worksheets that the workbook declares for that dashboard. All 902 filter states and 60 parameter states contain every worksheet that the selection changed; the selection reported by the server is verified for each state, and the default state is verified again after every loop.
 - The build repeats these verifications on the stored collection, independently of the collector (`checks.py`). The worksheets of every state are compared with the worksheets that the workbook declares for its dashboard; the filter and parameter values that every stored worksheet reports are compared with the selection of its state; every additional state must differ from its default state; and every published filter combination, every value of a filter published with all values selected and every parameter value must have a state, a recorded skip or a recorded command. Findings are listed in `qc_collection_issue`, and an error-level finding fails the build. `meta_control` lists every quick filter and parameter with the size of its domain and its expansion.
 - Every worksheet JSON file is checked for existence, SHA-256, row, pane and cell counts and row width during the build.
-- Config, bootstrap, the command log, every command response and every worksheet snapshot are checksummed. `make replay` decodes the raw responses again and must reproduce all states and worksheet snapshots exactly. DuckDB is built in a temporary file and replaces the working database only after the error-level checks pass.
+- Config, bootstrap, the command log, every command response and every worksheet snapshot are checksummed. `make replay` decodes the raw responses again and must reproduce all states and worksheet snapshots exactly; after a decoder change `make redecode` writes them again from the same responses, without network access. DuckDB is built in a temporary file and replaces the working database only after the error-level checks pass.
 - Every raw cell expected from the pane dimensions — marks × columns of each pane — is present. No normalization step changes the raw JSON snapshot. Numbers keep the full precision published by Tableau, and Tableau's null marker is stored as `NULL`.
 
 ## Interpretation cautions
@@ -40,17 +43,18 @@ Run `make qc` after every build. The final snapshot passes all checks:
 - Do not sum value and alias columns. They are alternative representations of the same field, not independent measures.
 - Do not assume that `SUM(...)` in a Tableau caption is safe to aggregate again across regions, years, treatment types or dashboard states. Published values may already be totals, rates, percentages, moving averages or differences.
 - `alias_text` may contain thousands separators, symbols or formatting. `value_number` is preferred for computation where available; `alias_text` explains the published display. A number that the source publishes only as formatted text is parsed by the convention detected for its workbook (`meta_snapshot.number_format`): `27,754` and `4.94` in a decimal-point workbook, `1 560` in the decimal-comma Oncology workbook. Percent-formatted text is never parsed.
-- Year and region propagation is deliberately conservative. `NULL` means that the source row/filter did not provide unambiguous context, not that the observation is invalid.
-- The year selector of the new Oncology/CVD workbooks is a dashboard parameter. Its value is in `parameter_json` and `state_filter`, not in `period_year`: worksheets with a `-1` or `-2` suffix show the preceding years relative to the selected one.
+- `period_year` comes from the most specific statement that the source publishes, and `period_year_basis` names it: a year field of the mark, or a column that is named by a year such as «2010թ» (`mark`), the year selected by a quick filter (`filter`), the single year in the title of the worksheet in that state (`worksheet_title`), the year of a period stated in a text of the dashboard (`dashboard_text`) or the single year in the title of the page (`source_title`). A title with a range or with several years gives no year, and no other year of a dashboard text is used: a text can name the year of publication. `NULL` for a year or a region means that the source states no unambiguous context, not that the observation is invalid.
+- A year from a title or a text is a statement of the publisher about a whole worksheet, dashboard or page, not a property of a mark. Use `period_year_basis IN ('mark', 'filter')` to keep only the years that the data carry themselves. The child nutrition and blood test dashboards (`blog-page_28`, `0-2`) state the period 01/01/2025-01/09/2025, a part of a year; their observations carry 2025. Four worksheets of the maps page (`blog-page_19`) state no year and have none.
+- The year selector of the new Oncology/CVD workbooks is a dashboard parameter. Its value is in `parameter_json` and `state_filter` and is never copied to `period_year` by itself: worksheets with a `-1` or `-2` suffix show the preceding years relative to the selected one. Where the title of a worksheet names the selected year, the title changes with the parameter and the observations of that state get its year (`worksheet_title`).
 - Empty initial navigation pages in the new Oncology/CVD workbooks are expected. Their analytical navigation states are non-empty.
 - A quick filter that is published with all values selected is expanded one value at a time, with every other filter and parameter in its default state. Combinations of such filters are not collected: they would multiply to tens of thousands of states. Partially selected filters of one worksheet are collected in combination. Filter states use the default parameter value and parameter states use the default filter selection. `meta_control.expansion` tells the two kinds apart: `expanded_from_all` and `expanded`.
-- One quick filter is published in exclude mode with nothing excluded: the disease name of worksheet `marz` in the CVD workbook (`blog-page_991`, 15 values). Selecting a value of such a filter removes that value instead of isolating it, so the filter is kept in its default state and `meta_control` lists it with `expansion = 'all_selected'`. The ICD-10 code filter of the same worksheet is expanded.
+- One quick filter is published in exclude mode with nothing excluded: the disease name of worksheet `marz` in the CVD workbook (`blog-page_991`, 15 values). Naming a value of such a filter removes that value, so each value is collected by excluding all the others; the stored worksheet lists the excluded values in `filters_json`. `meta_control` shows the filter as `expanded_from_all`, like the filters that publish all values selected. An exclude filter that already excludes a part of its values would not be expanded; none is published now.
 - Two filters on the same classification — the ICD-10 code and the name of the disease in the Oncology workbook, for example — can produce states with identical data. Select the states of one filter through `v_state_filter` before adding values up.
 - Translation coverage is complete, but machine translation is not human clinical review. Inspect `translation.method` and `reviewed`, and use `overrides.csv` for terminology corrections.
 - The source contains public aggregate health statistics, not individual patient records. Small-cell or suppression conventions, where present, remain those of the publisher.
 
 ## Known source conventions
 
-Annual series generally run 2010–2025; the new Oncology/CVD analyses run 2020–2025. Regional resources, obstetrics, maps and child nutrition include cross-sectional or non-calendar dimensions. The repository does not invent a year for these records.
+Annual series generally run 2010–2025; the new Oncology/CVD analyses run 2020–2025. Regional resources, obstetrics, maps and child nutrition are cross-sections with non-calendar dimensions: their marks carry no year. Their year comes from a worksheet title, a dashboard text or the page title where the publisher states one; the repository does not invent a year where none is stated.
 
 Tableau workbooks may be republished. `meta_workbook.last_published_at`, collection timestamps and SHA-256 manifests identify the exact snapshot used here.

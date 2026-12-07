@@ -1,0 +1,32 @@
+{
+  "state_id": "filter_navigation_003_00_01_003",
+  "extraction_method": "filter_value",
+  "dashboard_name": "Կյանքում առաջին անգամ  ախտորոշումների վերլուծություն",
+  "parent_state_id": "navigation_003",
+  "worksheet_count": 3,
+  "row_count": 45,
+  "dashboard_texts": [],
+  "target_worksheet_name": "marz",
+  "selection": [
+    {
+      "column": "Հիվանդություն",
+      "caption": "Հիվանդություն",
+      "global_field_name": "[federated.083dxr80authxk13danut07wkm9k].[none:Հիվանդություն:nk]",
+      "value": "Ինսուլտ` չճշտված, որպես արյունազեղում կամ ինֆարկտ՝ արյունազեղում կամ ինֆարկտ"
+    }
+  ],
+  "changed_worksheets": [
+    "marz",
+    "pie",
+    "year_sex"
+  ],
+  "commands": [
+    {
+      "index": 27,
+      "command": "categorical-filter-by-index",
+      "local_path": "data/raw/tableau/blog-page_991/commands/0027_categorical-filter-by-index.json.gz",
+      "sha256": "038f210d6f353a4159252bf103a87b4308235fc400deedfaa43f797c535e96fb"
+    }
+  ],
+  "command_index": 27
+}

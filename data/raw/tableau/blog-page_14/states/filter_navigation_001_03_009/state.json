@@ -5,6 +5,11 @@
   "parent_state_id": "navigation_001",
   "worksheet_count": 6,
   "row_count": 24,
+  "dashboard_texts": [
+    "ՀՀ տվյալներ",
+    "Մարզային տվյալներ",
+    "ՀՀ տվյալները դիտելու համար փոխեք անջատիչի դիրքը\n"
+  ],
   "target_worksheet_name": "marz",
   "selection": [
     {
