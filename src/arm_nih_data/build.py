@@ -279,7 +279,8 @@ def row_year(field_key: str, caption: str, value, alias, fallback: int | None) -
             return int(number)
         for candidate in (value, alias):
             if isinstance(candidate, str):
-                match = YEAR.fullmatch(clean_text(candidate) or "")
+                # A year label may carry the Armenian year mark, such as «2023թ», when it has no published alias.
+                match = YEAR_COLUMN.fullmatch(clean_text(candidate) or "")
                 if match:
                     return int(match.group(1))
     column = YEAR_COLUMN.fullmatch(normalized_caption)
