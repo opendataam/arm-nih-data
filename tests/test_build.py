@@ -86,6 +86,14 @@ class ContextTest(unittest.TestCase):
         self.assertEqual(row_year("2020-2025", "2020-2025", 5, None, 2023), 2023)
         self.assertEqual(row_year("20255", "20255", 5, None, None), None)
 
+    def test_year_label_with_the_armenian_year_mark_dates_its_row(self):
+        # Published aliases read «2022», but a year without an alias keeps its label «2023թ».
+        self.assertEqual(row_year("Թվական", "Թվական", "2022թ", "2022", None), 2022)
+        self.assertEqual(row_year("Թվական", "Թվական", "2023թ", "2023թ", None), 2023)
+        self.assertEqual(row_year("Թվական", "Թվական", "2024 թ․", None, None), 2024)
+        # A range of years is no year of the row.
+        self.assertEqual(row_year("Տարեթվեր", "Տարեթվեր", "2003-2005", "2003-2005", None), None)
+
     def test_region_is_recognized_from_exact_labels(self):
         self.assertEqual(region_id("Երևան"), "yerevan")
         self.assertEqual(region_id(None, "Լոռի / Lori"), "lori")

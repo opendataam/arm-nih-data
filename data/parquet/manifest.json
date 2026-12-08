@@ -1,17 +1,17 @@
 {
   "format_version": 1,
-  "created_at": "2026-12-07T09:27:42.840868+00:00",
+  "created_at": "2026-12-07T10:35:07.857253+00:00",
   "source_database": {
     "file": "arm_nih_data.duckdb",
     "size_bytes": 68694016,
-    "sha256": "cbf19ca9494e25f9358288bee80a7c8ee991aa3a8c68a5b330a0240e36d16f4f"
+    "sha256": "bc7d5ffe607d6357cf54001f116321cb1d4ab87a70635b5c861eba48babb5c7e"
   },
   "compressed_database": {
     "file": "arm_nih_data.duckdb.zst",
     "compression": "ZStandard",
     "level": 19,
-    "size_bytes": 3024952,
-    "sha256": "6dce2d0a84a25ef81af5d7896794814ec3c2a78bd5d10d27034ec90af9299308"
+    "size_bytes": 3024910,
+    "sha256": "fa214d36be216b6421fcb35650b19c8955ce82c0a98b86bf999d407674192c66"
   },
   "parquet_compression": "ZStandard",
   "verification": "Exact two-way EXCEPT ALL comparison for every table and view",
@@ -634,8 +634,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 707452,
-      "sha256": "c51c94a351150fa5728133534a803d7ddf6741fea6418ad21d1fde6cf83a7180",
+      "size_bytes": 707419,
+      "sha256": "002e6ce4a0fe17dc56634941fa5919fee5e18f09a4cbc610eb0305637ed5fb69",
       "verified": true
     },
     {
@@ -895,8 +895,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 1918,
-      "sha256": "d67f9cb000d061a60d94f8b8c5bc50730fec1280b873c7f1414df87df1e89f48",
+      "size_bytes": 1920,
+      "sha256": "e1915409050dfd7eca24dcc976053c9e34a8d1a6f44daa7e6c4898bf195b86d3",
       "verified": true
     },
     {
@@ -1129,8 +1129,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 239957,
-      "sha256": "43a11066f1fcfedd85a3fa838540e59754441b2f6aa78f2448167e59dcf97aaf",
+      "size_bytes": 239917,
+      "sha256": "284853f69db7c37b821c8cb00f776d4a21a34dc3f99772e9187292b7c1195a96",
       "verified": true
     },
     {
@@ -1519,8 +1519,8 @@
           "type": "VARCHAR"
         }
       ],
-      "size_bytes": 981253,
-      "sha256": "1ca57a96bd7628dbc1bf7170eb33ef2319c0d481667f66d66149c05ebb692d68",
+      "size_bytes": 981218,
+      "sha256": "3c6a59361766e38ef30bb0c6a618cdde7a5553a04897e7b489214a6831dd7974",
       "verified": true
     },
     {
@@ -1793,8 +1793,8 @@
           "type": "INTEGER"
         }
       ],
-      "size_bytes": 6266,
-      "sha256": "21ef8c7a0984a55b3386c3aea3e816f4c55cf13bfaf722a17f6140bfda2e4f68",
+      "size_bytes": 6267,
+      "sha256": "75d18c988e4184a383e19e68504d1349fa8fe440015ad1e1b93380c0f7c9c34d",
       "verified": true
     },
     {
